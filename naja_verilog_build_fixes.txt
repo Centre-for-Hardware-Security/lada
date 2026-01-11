@@ -1,9 +1,19 @@
+https://github.com/najaeda/naja-verilog
+
 Bug 1:
 %define variable 'api.parser.class' is not used %define api.parser.class {VerilogParser}
 Response:
 Went to src/VerilogParser.yy and replaced "api.parser.class" in line 11 with "parser_class_name"
+https://discuss.nebula-graph.com.cn/t/topic/8528
 
 Bug 2:
 `std::filesystem::__cxx11::path::_M_split_cmpts()'
 Response:
 Went to CMakeLists.txt and added "stdc++fs" within the parentheses attached to any instance of "target_link_libraries" in the file
+https://github.com/azerothcore/azerothcore-wotlk/issues/6889#issuecomment-878552846
+
+https://github.com/OpenTimer/Parser-Verilog
+
+Encountered Bug 1 again, same fix
+
+Encountered Bug 2 again
