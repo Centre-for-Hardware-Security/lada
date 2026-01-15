@@ -8,7 +8,7 @@
 %defines 
 %define api.namespace {naja::verilog}
 %language "c++"
-%define api.parser.class {VerilogParser}
+%define parser_class_name {VerilogParser}
 
 %define parse.error verbose
 
