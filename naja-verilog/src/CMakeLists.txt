@@ -64,6 +64,6 @@ if(PROJECT_IS_TOP_LEVEL)
   add_executable(naja_verilog_test NajaVerilogSnippet.cpp)
   target_link_libraries(naja_verilog_test naja_verilog stdc++fs)
 
-  add_executable(extract_registers ExtractRegisters.cpp)
-  target_link_libraries(extract_registers naja_verilog stdc++fs)
+  # add_executable(extract_registers ExtractRegisters.cpp)
+  # target_link_libraries(extract_registers naja_verilog stdc++fs)
 endif()

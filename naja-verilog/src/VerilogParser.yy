@@ -202,9 +202,14 @@ list_of_descriptions: description | list_of_descriptions description;
 description: module_declaration;
 
 identifier
-  : IDENTIFIER_TK { $$ = naja::verilog::Identifier($1); }
+  : IDENTIFIER_TK { 
+    // std::cerr << "IDENTIFIER nonterminal: [" << $1 << "]\n"; 
+    $$ = naja::verilog::Identifier($1); 
+    // std::cerr << "IDENTIFIER nonterminal: [" << $$.getString() << "]\n"; 
+    }
   | ESCAPED_IDENTIFIER_TK {
     std::string escaped = $1.substr(1, $1.size()-2);
+    // std::cerr << "IDENTIFIER nonterminal (escaped): [" << escaped << "]\n";
     $$ = naja::verilog::Identifier(escaped, true);
   }
 
@@ -413,7 +418,7 @@ list_of_ordered_port_connections
 | list_of_ordered_port_connections ',' ordered_port_connection
 ;
 
-port_identifier: identifier;
+port_identifier: identifier { $$ = $1; };
 
 named_port_connection: '.' port_identifier '(' expression.opt ')' {
   constructor->setCurrentLocation(@$.begin.line, @$.begin.column);
@@ -429,7 +434,7 @@ list_of_port_connections
 
 list_of_port_connections.opt: %empty | list_of_port_connections;
 
-name_of_module_instance: identifier 
+name_of_module_instance: identifier { $$ = $1; };
 
 module_instance: name_of_module_instance {
   constructor->setCurrentLocation(@$.begin.line, @$.begin.column);
@@ -465,7 +470,7 @@ module_instantiation: module_identifier {
   constructor->endInstantiation();
 }
 
-module_identifier: identifier 
+module_identifier: identifier { $$ = $1; };
 
 port: identifier {
   constructor->setCurrentLocation(@$.begin.line, @$.begin.column);
@@ -492,6 +497,7 @@ list_of_module_args.opt: %empty | '(' ')' | '(' list_of_module_args ')';
 
 module_declaration: list_of_attribute_instance.opt {
 } MODULE_KW module_identifier {
+  std::cout << "PARSER module_instance: [" << $4.getString() << "]" << std::endl;
   constructor->setCurrentLocation(@$.begin.line, @$.begin.column);
   constructor->internalStartModule(std::move($4));
 } list_of_module_args.opt ';' list_of_module_items.opt ENDMODULE_KW {

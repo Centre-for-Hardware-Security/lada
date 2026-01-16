@@ -45,6 +45,22 @@ class VerilogConstructorExample: public naja::verilog::VerilogConstructor {
     void addParameterAssignment(const naja::verilog::Identifier& parameter, const naja::verilog::Expression& expression) override {
       std::cout << "addParameterAssignment: " << parameter.getString() << ": " <<  expression.getString() << std::endl;
     }
+    void startGateInstantiation(const naja::verilog::GateType& type) override {
+      std::cout << "startGateInstantiation: " << type.getString() << std::endl;
+    }
+    void addGateInstance(const naja::verilog::Identifier& id) override {
+      std::cout << "addGateInstance: " << id.getString() << std::endl;
+    }
+    void addGateOutputInstanceConnection(size_t portIndex, const naja::verilog::RangeIdentifiers identifiers) override {
+      std::cout << "addGateOutputInstanceConnection: " << portIndex << std::endl;
+    }
+    void addGateInputInstanceConnection(size_t portIndex, const naja::verilog:: Expression& expression) override {
+      std::cout << "addGateInputInstanceConnection: " << portIndex << ": " << expression.getString() << std::endl;
+    }
+    void endGateInstantiation() override {
+      std::cout << "endGateInstantiation" << std::endl; 
+    }
+    
     virtual void addDefParameterAssignment(
       const naja::verilog::Identifiers& hierarchicalParameter,
       const naja::verilog::ConstantExpression& expression) override {
