@@ -2,8 +2,8 @@
 //
 // SPDX-License-Identifier: Apache-2.0
 
-#ifndef __EXTRACT_REGISTERS_H_
-#define __EXTRACT_REGISTERS_H_
+#ifndef __REGISTER_ALGORITHM_H_
+#define __REGISTER_ALGORITHM_H_
 
 #include <list>
 #include <filesystem>
@@ -17,15 +17,16 @@ namespace nv = naja::verilog;
 
 namespace re_registers {
   
-class ExtractRegisters {
+class RegisterAlgorithm {
   public:
-    ExtractRegisters() = default;
+    RegisterAlgorithm() = default;
 
-    void createNetlistGraph(const VerilogConstructorTest::Module* module);
+    void createNetlistGraph();
 
   private:
+    
 };
 
 }
 
-#endif /* __EXTRACT_REGISTERS_H_ */
+#endif
