@@ -3,6 +3,9 @@
 
 #include "VerilogConstructor.h"
 #include "VerilogTypes.h"
+#include "ParseNetlist.h"
+#include "RegisterAlgorithm.h"
+#include "NetlistGraphTypes.h"
 
 namespace nv = naja::verilog;
 
@@ -21,8 +24,10 @@ int main(int argc, char* argv[]) {
 
   re_registers::ParseNetlist constructor;
   constructor.parse(filePath);
+  constructor.printGraph();
+  // re_registers::NetlistGraph netlistGraph = constructor.getNetlistGraph();
 
-  re_registers::RegisterAlgorithm revEngProgram;
-  revEngProgram.createNetlistGraph();
+  // re_registers::RegisterAlgorithm revEngProgram;
+  // revEngProgram.createNetlistGraph();
   return 0;
 }

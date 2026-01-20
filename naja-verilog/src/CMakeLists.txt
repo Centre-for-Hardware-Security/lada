@@ -29,12 +29,17 @@ set(SOURCES
   ${FLEX_VerilogScanner_OUTPUTS}
   VerilogTypes.cpp
   VerilogConstructor.cpp
+  ParseNetlist.cpp
+  RegisterAlgorithm.cpp
 )
 
 set(HEADERS
   VerilogTypes.h
   VerilogConstructor.h
   VerilogException.h
+  NetlistGraphTypes.h
+  ParseNetlist.h
+  RegisterAlgorithm.h
 )
 
 add_library(naja_verilog STATIC ${SOURCES})
@@ -61,9 +66,9 @@ if(PROJECT_IS_TOP_LEVEL)
   install(TARGETS naja_verilog
     LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
     PUBLIC_HEADER DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
-  add_executable(naja_verilog_test NajaVerilogSnippet.cpp)
-  target_link_libraries(naja_verilog_test naja_verilog stdc++fs)
+  # add_executable(naja_verilog_test NajaVerilogSnippet.cpp)
+  # target_link_libraries(naja_verilog_test naja_verilog stdc++fs)
 
-  # add_executable(extract_registers ExtractRegisters.cpp)
-  # target_link_libraries(extract_registers naja_verilog stdc++fs)
+  add_executable(extract_registers ExtractRegisters.cpp)
+  target_link_libraries(extract_registers naja_verilog stdc++fs)
 endif()
