@@ -14,30 +14,29 @@ namespace re_registers {
   
   // Modification of NajaVerilogSnippet
   void ParseNetlist::startInstantiation(const nv::Identifier& model) {
-    // std::cout << "startInstantiation: " << model.getString() << std::endl;
     currentNode = GateNode(model.getString());
   }
 
   void ParseNetlist::addInstance(const nv::Identifier& instance) {
-    // std::cout << "addInstance: " << instance.getString() << std::endl;
     currentNode.name = instance.getString();
+    circuitGraph.gates.push_back(currentNode);
   }
 
   void ParseNetlist::addInstanceConnection(const nv::Identifier& port, const nv::Expression& expression) {
-    // std::cout << "addInstanceConnection: " << port.getString() << ": " << expression.getString() << std::endl;
-    NetEdge currentEdge = NetEdge(expression.getString());
     if (outputPorts.count(port.getString())) {
-      currentEdge.outGates.push_back(std::make_tuple(port.getString(), currentNode));
+      circuitGraph.nets[expression.getString()].outGates.push_back(std::make_tuple(port.getString(), currentNode));
     }
     else {
-      currentEdge.inGates.push_back(std::make_tuple(port.getString(), currentNode));
+      circuitGraph.nets[expression.getString()].inGates.push_back(std::make_tuple(port.getString(), currentNode));
     }
-    circuitGraph.nets[expression.getString()] = currentEdge;  
+    if (circuitGraph.nets[expression.getString()].name.empty()) {
+      circuitGraph.nets[expression.getString()].name = expression.getString();
+    }
   }
 
   void ParseNetlist::printGraph() {
     for (const GateNode& gate : circuitGraph.gates) {
-      std::cout << "Gate: " << gate.name << " Type: " << gate.type << std::endl;
+      std::cout << "Gate: " << gate.name << " Type: " << gate.type << std::endl; // << " ID: " << addressof(gate)
     }
     for (const auto& netPair : circuitGraph.nets) {
       const NetEdge& net = netPair.second;
