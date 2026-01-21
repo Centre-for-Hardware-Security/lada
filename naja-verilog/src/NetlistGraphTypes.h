@@ -8,18 +8,15 @@
 #define __NETLISTGRAPH_TYPES_H
 
 namespace re_registers {
-  class GateNode {
-    public:
-      GateNode() = default;
-      GateNode(const std::string& gateType): type(gateType) {}
+  struct GateNode {
+    GateNode() = default;
+    GateNode(const std::string& gateType): type(gateType) {}
 
-      std::string type;
-      std::string name;
-      // Port name, connected gate
-      std::vector<std::tuple<std::string, GateNode>> inGates;
-      std::vector<std::tuple<std::string, GateNode>> outGates;
-  
-    private:
+    std::string type;
+    std::string name;
+    // Port name, connected gate
+    std::vector<std::tuple<std::string, GateNode*>> inGates;
+    std::vector<std::tuple<std::string, GateNode*>> outGates;
   };
 
   struct NetEdge {
@@ -27,15 +24,16 @@ namespace re_registers {
     NetEdge(const std::string& netName): name(netName) {}
 
     std::string name;
-    std::vector<std::tuple<std::string, GateNode>> inGates;
-    std::vector<std::tuple<std::string, GateNode>> outGates;
+    // Port name, connected gate
+    std::vector<std::tuple<std::string, GateNode*>> inGates;
+    std::vector<std::tuple<std::string, GateNode*>> outGates;
   };
 
   class NetlistGraph {
     public:
       NetlistGraph() = default;
 
-      std::vector<GateNode> gates;
+      std::vector<GateNode*> gates;
 
       // Net name, port name, gate 
       std::map<std::string, NetEdge> nets;

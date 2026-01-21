@@ -18,16 +18,22 @@ namespace re_registers {
             void startInstantiation(const nv::Identifier& model) override;
             void addInstance(const nv::Identifier& instance) override;
             void addInstanceConnection(const nv::Identifier& port, const nv::Expression& expression) override;
+            void endInstantiation() override;
             
-
+            void constructGraphConnections();
             void printGraph();
             NetlistGraph getNetlistGraph() const;
 
         private:
             NetlistGraph circuitGraph; 
-            GateNode currentNode;
+            // GateNode currentNode;
+            // GateNode* nodePointer;
             NetEdge currentNet;
             std::set<std::string> outputPorts = {"Y", "Q", "QN", "GCLK", "CON", "SN", "L"};
+            std::string instanceType;
+            std::string instanceName;
+            std::vector<std::string> connectedNets;
+            std::vector<std::string> connectedPorts;
     };
 }
 

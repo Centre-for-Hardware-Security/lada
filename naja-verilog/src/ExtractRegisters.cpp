@@ -24,7 +24,8 @@ int main(int argc, char* argv[]) {
 
   re_registers::ParseNetlist constructor;
   constructor.parse(filePath);
-  constructor.printGraph();
+  constructor.constructGraphConnections();
+  // constructor.printGraph();
   // re_registers::NetlistGraph netlistGraph = constructor.getNetlistGraph();
 
   // re_registers::RegisterAlgorithm revEngProgram;
