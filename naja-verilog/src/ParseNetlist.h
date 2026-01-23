@@ -12,8 +12,7 @@ using namespace std;
 namespace re_registers {
     class ParseNetlist: public nv::VerilogConstructor {
         public:
-            ParseNetlist() = default;
-            
+            ParseNetlist() = default;            
 
             void startInstantiation(const nv::Identifier& model) override;
             void addInstance(const nv::Identifier& instance) override;
@@ -26,8 +25,8 @@ namespace re_registers {
 
         private:
             NetlistGraph circuitGraph; 
-            // GateNode currentNode;
-            // GateNode* nodePointer;
+            GateNode currentNode;
+            GateNode* nodePointer;
             NetEdge currentNet;
             std::set<std::string> outputPorts = {"Y", "Q", "QN", "GCLK", "CON", "SN", "L"};
             std::string instanceType;
