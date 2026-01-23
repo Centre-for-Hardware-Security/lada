@@ -8,7 +8,12 @@
 namespace nv = naja::verilog;
 
 namespace re_registers {
-  //  void RegisterAlgorithm::createNetlistGraph(const VerilogConstructorTest::Module* inputModule) {
+  
+}
+
+
+// Scrapped
+//  void RegisterAlgorithm::createNetlistGraph(const VerilogConstructorTest::Module* inputModule) {
   //     std::vector<VerilogConstructorTest::Instance*> instances = inputModule->instances_;
   //     std::vector<nv::Net> nets = inputModule->nets_;
   //     std::vector<nv::Port> ports = inputModule->ports_;
@@ -26,4 +31,3 @@ namespace re_registers {
   //       std::cout.put('\n');
   //     }
   //  }
-}

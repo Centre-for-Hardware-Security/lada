@@ -14,43 +14,27 @@ namespace re_registers {
         public:
             ParseNetlist() = default;            
 
+            // VerilogConstructor methods
             void startInstantiation(const nv::Identifier& model) override;
             void addInstance(const nv::Identifier& instance) override;
             void addInstanceConnection(const nv::Identifier& port, const nv::Expression& expression) override;
             void endInstantiation() override;
             
+            // Netlist circuit graph methods  
             void constructGraphConnections();
             void printGraph();
-            NetlistGraph getNetlistGraph() const;
+            NetlistGraph* getNetlistGraph();;
 
         private:
+            // Graph data structure and a set of known output port names used in determining I/O relationships 
             NetlistGraph circuitGraph; 
-            GateNode currentNode;
-            GateNode* nodePointer;
-            NetEdge currentNet;
             std::set<std::string> outputPorts = {"Y", "Q", "QN", "GCLK", "CON", "SN", "L"};
-            std::string instanceType;
-            std::string instanceName;
+
+            // Iterator variables for constructing graph
+            GateNode currentNode;
             std::vector<std::string> connectedNets;
             std::vector<std::string> connectedPorts;
+            std::string instanceType;
+            std::string instanceName;
     };
 }
-
-// Scrapped
-// struct Instance {
-    //   string name;
-    //   string gateType;
-    //   // Store tuple in order of (port name, connected instance)  
-    //   vector<tuple<string, Instance*>> connections; 
-    // };
-
-    // struct Net {
-    //     // Store tuple in order of (port name, connected instance)  
-    //     vector<tuple<string, Instance*>> drivenBy; 
-    //     vector<tuple<string, Instance*>> drives;   
-    // };
-
-    // struct NetlistGraph {
-    //     vector<Instance*> instances;
-    //     vector<Net*> nets;
-    // };

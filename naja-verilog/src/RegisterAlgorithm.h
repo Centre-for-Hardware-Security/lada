@@ -21,8 +21,6 @@ class RegisterAlgorithm {
   public:
     RegisterAlgorithm() = default;
 
-    void createNetlistGraph();
-
   private:
     
 };
