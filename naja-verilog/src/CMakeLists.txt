@@ -31,6 +31,8 @@ set(SOURCES
   VerilogConstructor.cpp
   ParseNetlist.cpp
   RegisterAlgorithm.cpp
+  NetlistGraph.cpp
+  RELICImplementation.cpp
 )
 
 set(HEADERS
@@ -40,6 +42,7 @@ set(HEADERS
   NetlistGraphTypes.h
   ParseNetlist.h
   RegisterAlgorithm.h
+  RELICImplementation.h
 )
 
 add_library(naja_verilog STATIC ${SOURCES})

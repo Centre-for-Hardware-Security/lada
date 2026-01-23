@@ -49,55 +49,11 @@ namespace re_registers {
     }
   }
 
-  // Use the wires' stored I/O information to construct connections between gates in the graph 
-  void ParseNetlist::constructGraphConnections() {
-    for (const auto& netPair : circuitGraph.nets) {
-      const NetEdge& net = netPair.second;
-      
-      std::string outPortName;
-      std::string outGate;
-      std::string inPortName;
-      std::string inGate;
-      for (const auto& outGateTuple : net.outGates) {
-        for (const auto& inGateTuple : net.inGates) {
-          outPortName = std::get<0>(outGateTuple);
-          outGate = std::get<1>(outGateTuple);
-          inPortName = std::get<0>(inGateTuple);
-          inGate = std::get<1>(inGateTuple);
-
-          circuitGraph.gates[inGate].inGates.push_back(std::make_tuple(inPortName, &circuitGraph.gates[outGate]));
-
-          circuitGraph.gates[outGate].outGates.push_back(std::make_tuple(outPortName, &circuitGraph.gates[inGate]));          
-        }
-      }
-    }
-  }
-
-  // Print the graph to the console
-  void ParseNetlist::printGraph() {
-    for (const auto& gatePair : circuitGraph.gates) {
-      const GateNode& gate = gatePair.second;
-      std::cout << "Gate: " << gate.name << " Type: " << gate.type << std::endl; // << " ID: " << addressof(gate)
-      std::cout << "  Input Connections:" << std::endl;
-      for (const auto& inGateTuple : gate.inGates) {
-          const std::string& portName = std::get<0>(inGateTuple); 
-          GateNode* connectedGate = std::get<1>(inGateTuple);
-          std::cout << "    Port: " << portName << " from Gate: " << connectedGate->name << " " << std::endl;
-      }
-      std::cout << "  Output Connections:" << std::endl;
-      for (const auto& outGateTuple : gate.outGates) {
-          const std::string& portName = std::get<0>(outGateTuple);
-          GateNode* connectedGate = std::get<1>(outGateTuple);
-          std::cout << "    Port: " << portName << " to Gate: " << connectedGate->name << " " << std::endl;
-      }
-    }  
-  }
-
   // Return the circuit graph, specifically, the pointer for memory efficiency (?)
   NetlistGraph* ParseNetlist::getNetlistGraph() {
     return &circuitGraph;
   } 
-};
+}
 
 
 
