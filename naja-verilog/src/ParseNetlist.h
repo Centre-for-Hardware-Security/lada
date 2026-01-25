@@ -2,7 +2,6 @@
 #include <string>
 
 #include "VerilogConstructor.h"
-#include "VerilogTypes.h"
 #include "NetlistGraphTypes.h"
 
 namespace nv = naja::verilog;
@@ -35,6 +34,10 @@ namespace re_registers {
             std::vector<std::string> connectedNets;
             std::vector<std::string> connectedPorts;
             std::string instanceType;
+            GenericGateType instanceGenericType;
             std::string instanceName;
+            std::string firstTwoChars;
+            std::string firstThreeChars;
+            char firstChar;            
     };
 }
