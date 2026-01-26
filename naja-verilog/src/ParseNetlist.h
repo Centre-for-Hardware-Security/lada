@@ -23,6 +23,7 @@ namespace re_registers {
             void constructGraphConnections();
             void printGraph();
             NetlistGraph* getNetlistGraph();
+            std::vector<std::string> unknownGates();
 
         private:
             // Graph data structure and a set of known output port names used in determining I/O relationships 
@@ -36,9 +37,9 @@ namespace re_registers {
             std::string instanceType;
             GenericGateType instanceGenericType;
             std::string instanceName;
-            std::string firstTwoChars;
-            std::string firstThreeChars;
-            char firstChar;            
+            // std::string firstTwoChars;
+            // std::string firstThreeChars;
+            // char firstChar;
 
             GenericGateType classifyASAP7Cell(std::string_view s);
     };

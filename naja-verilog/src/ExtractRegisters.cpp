@@ -27,8 +27,7 @@ int main(int argc, char* argv[]) {
 
   re_registers::NetlistGraph* circuitGraph = constructor.getNetlistGraph();
   circuitGraph->constructGraphConnections();
-  circuitGraph->printGraph();
-  // re_registers::NetlistGraph netlistGraph = constructor.getNetlistGraph();
+  // circuitGraph->printGraph();
 
   // re_registers::RegisterAlgorithm revEngProgram;
   // revEngProgram.createNetlistGraph();

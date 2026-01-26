@@ -16,6 +16,9 @@ namespace re_registers {
   void ParseNetlist::startInstantiation(const nv::Identifier& model) {
     instanceType = model.getString();
     instanceGenericType = classifyASAP7Cell(instanceType);
+    if (instanceGenericType == GenericGateType::UNKNOWN) {
+      std::cout << instanceType << std::endl;
+    }
     connectedNets.clear();
     connectedPorts.clear(); 
   }
