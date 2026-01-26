@@ -8,10 +8,50 @@
 #define __NETLISTGRAPH_TYPES_H
 
 namespace re_registers { 
+  enum GenericGateType {
+    // Basic combinational
+    INV,
+    BUF,
+
+    AND,
+    OR,
+    NAND,
+    NOR,
+    XOR,
+    XNOR,
+
+    // Complex combinational
+    AOI,   // includes AOI, A2O...I
+    OAI,   // includes OAI, O2A...I
+    AO,    
+    OA,    
+    MUX, 
+    MAJ,   // MAJ, MAJI
+
+    // Arithmetic
+    HA,
+    FA,
+
+    // Sequential
+    DFF,     // DFF
+    LATCH,   // DHL, DLL
+
+    // Scan sequential
+    SDFF,    // SDFH
+
+    // Clock / special
+    CLKINV,  // CKINV
+    TBUF,    // TBUF
+    TIEHI,   // TIEHI
+    TIELO,   // TIELO
+
+    UNKNOWN
+  };
+
   struct GateNode {
     GateNode() = default;
     GateNode(const std::string& gateType): type(gateType) {}
-    GateNode(const std::string& gateType, const std::string& gateName): type(gateType), name(gateName) {}
+    GateNode(const std::string& gateType, const std::string& gateName, const GenericGateType& genericName): type(gateType), name(gateName), genericType(genericName) {}
 
     std::string type;
     GenericGateType genericType;
@@ -47,53 +87,7 @@ namespace re_registers {
 
       void convertToAIG();
     private:      
-  };
-
-  enum GenericGateType {
-    // Basic combinational
-    INV,
-    BUF,
-
-    AND,
-    OR,
-    NAND,
-    NOR,
-    XOR,
-    XNOR,
-
-    // Complex combinational (common in stdcells)
-    AOI,    // AND-OR-Invert family: AOI21/AOI22/AOI211/...
-    OAI,    // OR-AND-Invert family: OAI21/OAI22/OAI211/...
-    MUX,    // 2:1 mux and friends (MUX2/MUXI/...)
-    MAJ,    // majority (if present)
-    AO,     // AND-OR (non-inverting) if present
-    OA,     // OR-AND (non-inverting) if present
-
-    // Arithmetic (sometimes provided as cells)
-    HA,     // half adder
-    FA,     // full adder
-
-    // Constants / special
-    // TIEHI,
-    // TIELO,
-
-    // Sequential
-    DFF,        // vanilla D flip-flop
-    DFFR,       // async reset
-    DFFS,       // async set
-    DFFSR,      // async set+reset (if present)
-    LATCH,      // level-sensitive latch (DLATCH)
-    SDFF,       // scan DFF (if present)
-    SDLATCH,    // scan latch (if present)
-
-    // Clock / power management (common in libraries)
-    CLKBUF,     // clock buffer / inverter specialized
-    ICG,        // integrated clock gating (latch + and/or)
-    ISO,  // isolation cell (if present)
-    LEVELSHIFTER, // if present (more common in multi-VDD libs)
-
-    // Catch-all
-    UNKNOWN
+      std::string_view genericToString(GenericGateType g);
   };
 } 
 

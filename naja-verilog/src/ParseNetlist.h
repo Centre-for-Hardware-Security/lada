@@ -22,7 +22,7 @@ namespace re_registers {
             // Netlist circuit graph methods  
             void constructGraphConnections();
             void printGraph();
-            NetlistGraph* getNetlistGraph();;
+            NetlistGraph* getNetlistGraph();
 
         private:
             // Graph data structure and a set of known output port names used in determining I/O relationships 
@@ -39,5 +39,7 @@ namespace re_registers {
             std::string firstTwoChars;
             std::string firstThreeChars;
             char firstChar;            
+
+            GenericGateType classifyASAP7Cell(std::string_view s);
     };
 }
