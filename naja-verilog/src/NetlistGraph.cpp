@@ -55,6 +55,10 @@ namespace re_registers {
         }
     }
 
+    void NetlistGraph::printNumberOfGates() {
+        std::cout << "Total number of gates in the graph: " << gates.size() << std::endl;
+    }
+
     std::string_view NetlistGraph::genericToString(GenericGateType g) {
         switch (g) {
             case GenericGateType::INV:     return "INV";
@@ -89,8 +93,9 @@ namespace re_registers {
         }
         return "UNKNOWN";
     }
+}
 
-    // Print enums (particularly, the generic gate type)
+// Print enums (particularly, the generic gate type)
     // std::ostream& operator<<(std::ostream& out, const GenericGateType value){
     //     return out << [value]{
     //     #define PROCESS_VAL(p) case(p): return #p;
@@ -127,4 +132,3 @@ namespace re_registers {
     //     #undef PROCESS_VAL
     //     };
     // }
-}

@@ -52,6 +52,7 @@ namespace re_registers {
     GateNode() = default;
     GateNode(const std::string& gateType): type(gateType) {}
     GateNode(const std::string& gateType, const std::string& gateName, const GenericGateType& genericName): type(gateType), name(gateName), genericType(genericName) {}
+    GateNode(const std::string& gateName, const GenericGateType& genericName): name(gateName), genericType(genericName) {}
 
     std::string type;
     GenericGateType genericType;
@@ -85,7 +86,7 @@ namespace re_registers {
 
       void printGraph();
 
-      void convertToAIG();
+      void printNumberOfGates();
     private:      
       std::string_view genericToString(GenericGateType g);
   };
