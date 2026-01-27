@@ -26,12 +26,14 @@ namespace re_registers {
   // Store gate name (to add it later to the circuit graph)
   void ParseNetlist::addInstance(const nv::Identifier& instance) {
     instanceName = instance.getString();
+    // std::cout << instanceName << std::endl;
   }  
 
   // Store net and port names (to add them later to the circuit graph)
   void ParseNetlist::addInstanceConnection(const nv::Identifier& port, const nv::Expression& expression) {
     connectedNets.push_back(expression.getString());
     connectedPorts.push_back(port.getString());
+    // std::cout << "  " << port.getString() << " -> " << expression.getString() << std::endl;
   }
 
   // Now that we have all the net and gate information, add the gate to its corresponding hash map, and add the net connected gate info 

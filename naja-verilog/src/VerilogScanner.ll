@@ -60,7 +60,8 @@ STRING \"[^\"]*\"
   Check the escape rule inside character class 
   https://www.regular-expressions.info/charclass.html
 */
-ESCAPED_IDENTIFIER \\[\\^!"#$%&',()*+\-.a-zA-Z0-9/{|}~[\]_:;<=>?@]+[\n\t\f ]
+ESCAPED_IDENTIFIER \\[^ \t\f\r\n]+[ \t\f\r\n]
+/* ESCAPED_IDENTIFIER \\[\\^!"#$%&',()*+\-.a-zA-Z0-9/{|}~[\]_:;<=>?@]+[\n\t\f ] */
 
 %%
 %{          /** Code executed at the beginning of yylex **/
