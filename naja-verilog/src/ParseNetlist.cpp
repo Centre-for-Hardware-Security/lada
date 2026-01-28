@@ -41,19 +41,119 @@ namespace re_registers {
     currentNode = GateNode(instanceType, instanceName, instanceGenericType);
     circuitGraph.gates[instanceName] = currentNode;
 
+    // If the AOIG preprocessing flag is set, convert the gate to AOIG format and connect the nets accordingly to the multitude of resulting gates
+    if (doAOIG) {
+      convertToAOIGFormat();
+    }
+    // Otherwise, add the net connections normally
+    else {
+      addNetPortConnections(instanceName, instanceName);
+      // for (int i = 0; i < connectedPorts.size(); i++) {
+      //   if (outputPorts.count(connectedPorts[i])) {
+      //     circuitGraph.nets[connectedNets[i]].outGates.push_back(std::make_tuple(connectedPorts[i], instanceName));
+      //   }
+      //   else {
+      //     circuitGraph.nets[connectedNets[i]].inGates.push_back(std::make_tuple(connectedPorts[i], instanceName));
+      //   }
+      //   if (circuitGraph.nets[connectedNets[i]].name.empty()) {
+      //     circuitGraph.nets[connectedNets[i]].name = connectedNets[i];
+      //   }
+      // }
+    }
+  }
+
+  // Convert selected gate to AIG representation and label the wires that are on original I/O boundaries of this gate 
+  void ParseNetlist::convertToAOIGFormat() {
+    switch (currentNode.genericType) {
+      // No conversion is needed for AND/OR/INV gates themselves
+      case GenericGateType::INV:
+        addNetPortConnections(instanceName, instanceName);
+        break;
+      case GenericGateType::AND:
+        addNetPortConnections(instanceName, instanceName);
+        break;
+      case GenericGateType::OR:
+        addNetPortConnections(instanceName, instanceName);
+        break;
+      // 
+      case GenericGateType::BUF:
+        break;
+      // For this case, we can get away with just converting the NAND gate that already exists into an AND gate (to save
+      // on memory) and then add an inverter after it
+      // Comments here will serve as an illustrative example of the AOIG conversion process (for simple inverted gates)
+      case GenericGateType::NAND:
+        // Add the AOIG gates to the circuit graph 
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);
+        circuitGraph.gates[instanceName].genericType = GenericGateType::AND;
+
+        // Link the gates of the AOIG representation, specifically, add the pointers to each other's edge lists 
+        connectTwoGates(circuitGraph.gates[instanceName], circuitGraph.gates[std::to_string(instanceNameCounter)]);
+
+        // Label the nets connected to the original gate as connected to the input and output boundary gates of the AOIG representation
+        // Since this method loops over all recognized ports/nets, this will actually handle cases where there are NAND gates with 
+        // more than 2 inputs. As long as we tie the output net to the inverter, the rest of the nets can all be connected to the AND gate.
+        addNetPortConnections(instanceName, std::to_string(instanceNameCounter));
+        instanceNameCounter++;            
+        break;
+      // Similarly, for NOR, turn the existing gate into an OR gate and add an inverter after it
+      case GenericGateType::NOR:
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);
+        circuitGraph.gates[instanceName].genericType = GenericGateType::OR;
+        connectTwoGates(circuitGraph.gates[instanceName], circuitGraph.gates[std::to_string(instanceNameCounter)]);
+        addNetPortConnections(instanceName, std::to_string(instanceNameCounter));
+        instanceNameCounter++;          
+        break;
+      // Luckily, XOR has no variants with more than 2 inputs  
+      case GenericGateType::XOR:
+        // XOR = a'b + b'a
+        // That makes 2 AND gates, 2 inverters, and 1 OR gate
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericGateType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericGateType::AND);
+        circuitGraph.gates[instanceName].genericType = GenericGateType::AND;
+        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericGateType::OR);
+        
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter)], circuitGraph.gates[std::to_string(instanceNameCounter+2)]);
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+1)], circuitGraph.gates[instanceName]);
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+2)], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
+        connectTwoGates(circuitGraph.gates[instanceName], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
+    
+        // Is it advisable to just route all of the input connections to one of the gates? It makes the algorithm less 
+        // complicated but it also makes the circuit representation less accurate and essentially separates the rest of the
+        // AOIG gates from the circuit graph. Something to chew on.
+        addNetPortConnections(instanceName, std::to_string(instanceNameCounter+3));
+
+        instanceNameCounter += 4;
+        break;
+      default:
+        break;
+    }
+  }
+
+  // Form edge between two gates by adding references to each other in their internal edge lists
+  void ParseNetlist::connectTwoGates(GateNode& fromGate, GateNode& toGate) {
+    // Give the ports a nonsensical name like "Z" to indicate these are internal AOIG-derived ports, not actual gate ports or nets 
+    fromGate.outGates.push_back(std::make_tuple("Z", &toGate)); 
+    toGate.inGates.push_back(std::make_tuple("Z", &fromGate));
+  }
+
+  // Define net objects by adding the gates in which the nets are connected as an input or output
+  // It's guaranteed that the number of nets is the same as the number of ports
+  void ParseNetlist::addNetPortConnections(const std::string& inputBoundaryGate, const std::string& outputBoundaryGate) {
     for (int i = 0; i < connectedPorts.size(); i++) {
-      if (outputPorts.count(connectedPorts[i])) {
-        circuitGraph.nets[connectedNets[i]].outGates.push_back(std::make_tuple(connectedPorts[i], instanceName));
-      }
-      else {
-        circuitGraph.nets[connectedNets[i]].inGates.push_back(std::make_tuple(connectedPorts[i], instanceName));
-      }
       if (circuitGraph.nets[connectedNets[i]].name.empty()) {
         circuitGraph.nets[connectedNets[i]].name = connectedNets[i];
+      }
+      if (outputPorts.count(connectedPorts[i])) {
+        circuitGraph.nets[connectedNets[i]].outGates.push_back(std::make_tuple(connectedPorts[i], outputBoundaryGate));
+      }
+      else {
+        circuitGraph.nets[connectedNets[i]].inGates.push_back(std::make_tuple(connectedPorts[i], inputBoundaryGate));
       }
     }
   }
 
+  
   // Return the circuit graph, specifically, the pointer for memory efficiency (?)
   NetlistGraph* ParseNetlist::getNetlistGraph() {
     return &circuitGraph;
@@ -159,75 +259,3 @@ namespace re_registers {
     }
   }
 }
-
-
-// firstTwoChars = instanceName.substr(0,2);
-    // firstChar = std::toupper(instanceName[0]);
-    // firstTwoChars = instanceName.substr(0,2);
-    // firstThreeChars = instanceName.substr(0,3);
-
-    //   // Convert the cell library type to the generic gate type
-    //   switch (firstChar) {
-    //   // Mostly inverters
-    //   case 'I': {
-    //     if (firstThreeChars == "INV") { instanceGenericType = GenericGateType::INV; break; }
-    //     if (firstThreeChars == "ICG") { instanceGenericType = GenericGateType::ICG; break; }
-    //     // if (firstThreeChars == "ISO") { instanceGenericType = GenericGateType::ISO; break; }
-    //     else { instanceGenericType = GenericGateType::UNKNOWN; break; }
-    //   }
-    //   // Buffers
-    //   case 'B': {
-    //     if (firstThreeChars == "BUF") { instanceGenericType = GenericGateType::BUF; break; }
-    //     // TBUF ?
-    //     else { instanceGenericType = GenericGateType::UNKNOWN; break; }
-    //   }
-    //   // AND vs AOI vs AO...
-    //   case 'A': {      
-    //     if (firstThreeChars == "AND") { instanceGenericType = GenericGateType::AND; break; }
-    //     if (firstThreeChars == "AOI") { instanceGenericType = GenericGateType::AOI; break; }
-    //     if (firstTwoChars == "AO") { instanceGenericType = GenericGateType::AO; break; }
-    //     else { instanceGenericType = GenericGateType::UNKNOWN; break; }
-    //   }
-    //   // OR vs OAI vs OA...
-    //   case 'O': {      
-    //     if (firstTwoChars == "OR") { instanceGenericType = GenericGateType::OR; break; }
-    //     if (firstThreeChars == "OAI") { instanceGenericType = GenericGateType::OAI; break; }
-    //     if (firstTwoChars == "OA") { instanceGenericType = GenericGateType::OA; break; }
-    //     else { instanceGenericType = GenericGateType::UNKNOWN; break; }
-    //   }
-    //   // NAND, NOR
-    //   case 'N': {      
-    //     if (firstThreeChars == "NAN") { instanceGenericType = GenericGateType::NAND; break; }
-    //     if (firstThreeChars == "NOR") { instanceGenericType = GenericGateType::NOR; break; }
-    //     else { instanceGenericType = GenericGateType::UNKNOWN; break; }
-    //   }
-    //   // XOR, XNOR
-    //   case 'X': {      
-    //     if (firstThreeChars == "XOR") { instanceGenericType = GenericGateType::XNOR; break; }
-    //     if (firstThreeChars == "XNO") { instanceGenericType = GenericGateType::XOR; break; }
-    //     else { instanceGenericType = GenericGateType::UNKNOWN; break; }
-    //   }
-    //   // DFF, DLATCH
-    //   case 'D': {      
-    //     if (firstThreeChars == "DFF") { instanceGenericType = GenericGateType::DFF; break; }
-    //     // DFFR and DFFS? 
-    //     // Not sure if this is the right latch term
-    //     if (firstThreeChars == "DLL") { instanceGenericType = GenericGateType::LATCH; break; }
-    //     else { instanceGenericType = GenericGateType::UNKNOWN; break; }
-    //   }
-    //   // MUX, MAX
-    //   case 'M': {
-    //     if (firstThreeChars == "MUX") { instanceGenericType = GenericGateType::MUX; break; }
-    //     if (firstThreeChars == "MAJ") { instanceGenericType = GenericGateType::MAJ; break; }
-    //     else { instanceGenericType = GenericGateType::UNKNOWN; break; }
-    //   }
-    //   // TIEHI/TIELO
-    //   // case 'T': {      
-    //   //   if (s.size() >= 5 && std::toupper([1])=='I' && std::toupper([2])=='E' && std::toupper([3])=='H') instanceGenericType = GenericGateType::TIEHI;
-    //   //   if (s.size() >= 5 && std::toupper([1])=='I' && std::toupper([2])=='E' && std::toupper([3])=='L') instanceGenericType = GenericGateType::TIELO;
-    //   //   instanceGenericType = GenericGateType::UNKNOWN;
-    //   // }
-
-    //   default:
-    //     instanceGenericType = GenericGateType::UNKNOWN;
-    // }

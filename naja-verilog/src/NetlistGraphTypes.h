@@ -69,7 +69,9 @@ namespace re_registers {
 
     std::string name;
     // Port name, connected gate name
+    // Gates in which the net is connected to an input port
     std::vector<std::tuple<std::string, std::string>> inGates;
+    // Gates in which the net is connected to an output port 
     std::vector<std::tuple<std::string, std::string>> outGates;
   };
 
