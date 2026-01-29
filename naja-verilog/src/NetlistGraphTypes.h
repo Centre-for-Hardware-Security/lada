@@ -3,6 +3,7 @@
 #include <tuple>
 #include <map>
 #include <set>
+#include <unordered_map>
 
 #ifndef __NETLISTGRAPH_TYPES_H
 #define __NETLISTGRAPH_TYPES_H
@@ -79,10 +80,10 @@ namespace re_registers {
     public:
       NetlistGraph() = default;
 
-      std::map<std::string, GateNode> gates;
+      std::unordered_map<std::string, GateNode> gates;
 
       // Net name, port name, gate 
-      std::map<std::string, NetEdge> nets;
+      std::unordered_map<std::string, NetEdge> nets;
 
       void constructGraphConnections();
 

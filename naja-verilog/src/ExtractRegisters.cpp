@@ -26,7 +26,7 @@ int main(int argc, char* argv[]) {
 
   re_registers::ParseNetlist constructor;
   constructor.parse(filePath);
-  constructor.doAOIG = true; 
+  // constructor.doAOIG = true; 
 
   re_registers::NetlistGraph* circuitGraph = constructor.getNetlistGraph();
   circuitGraph->constructGraphConnections();

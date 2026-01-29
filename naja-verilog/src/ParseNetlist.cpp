@@ -62,6 +62,34 @@ namespace re_registers {
     }
   }
 
+  // Return the circuit graph, specifically, the pointer for memory efficiency (?)
+  NetlistGraph* ParseNetlist::getNetlistGraph() {
+    return &circuitGraph;
+  } 
+
+  // Form edge between two gates by adding references to each other in their internal edge lists
+  void ParseNetlist::connectTwoGates(GateNode& fromGate, GateNode& toGate) {
+    // Give the ports a nonsensical name like "Z" to indicate these are internal AOIG-derived ports, not actual gate ports or nets 
+    fromGate.outGates.push_back(std::make_tuple("Z", &toGate)); 
+    toGate.inGates.push_back(std::make_tuple("Z", &fromGate));
+  }
+
+  // Define net objects by adding the gates in which the nets are connected as an input or output
+  // It's guaranteed that the number of nets is the same as the number of ports
+  void ParseNetlist::addNetPortConnections(const std::string& inputBoundaryGate, const std::string& outputBoundaryGate) {
+    for (int i = 0; i < connectedPorts.size(); i++) {
+      if (circuitGraph.nets[connectedNets[i]].name.empty()) {
+        circuitGraph.nets[connectedNets[i]].name = connectedNets[i];
+      }
+      if (outputPorts.count(connectedPorts[i])) {
+        circuitGraph.nets[connectedNets[i]].outGates.push_back(std::make_tuple(connectedPorts[i], outputBoundaryGate));
+      }
+      else {
+        circuitGraph.nets[connectedNets[i]].inGates.push_back(std::make_tuple(connectedPorts[i], inputBoundaryGate));
+      }
+    }
+  }
+
   // Convert selected gate to AIG representation and label the wires that are on original I/O boundaries of this gate 
   void ParseNetlist::convertToAOIGFormat() {
     switch (currentNode.genericType) {
@@ -113,8 +141,100 @@ namespace re_registers {
         circuitGraph.gates[instanceName].genericType = GenericGateType::AND;
         circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericGateType::OR);
         
+        // Connect an INV to the input of the AND gates
         connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter)], circuitGraph.gates[std::to_string(instanceNameCounter+2)]);
         connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+1)], circuitGraph.gates[instanceName]);
+        // Connect the two AND gates to the OR gate
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+2)], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
+        connectTwoGates(circuitGraph.gates[instanceName], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
+    
+        // Is it advisable to just route all of the input connections to one of the gates? It makes the algorithm less 
+        // complicated but it also makes the circuit representation less accurate and essentially separates the rest of the
+        // AOIG gates from the circuit graph. 
+        
+        // Well this is my reasoning for not connecting every input of every gate to every input net. Think about how
+        // the DFS will proceed. If you go straight down a path, eventually it will "leave" the AOIG gates, go to
+        // the gates connected to the actual input nets, and explore them. These gates will be marked as "visited."
+        // Therefore, it's redundant for the other AOIG gates to be connected to those AOIG gates, right? You might 
+        // as well include the inverters for structural matching, but otherwise these gates wouldn't be able to 
+        // the input net gates because they've already been visited. So just connect one of our gates here to the 
+        // nets. 
+        addNetPortConnections(instanceName, std::to_string(instanceNameCounter+3));
+
+        instanceNameCounter += 4;
+        break;
+      case GenericGateType::XNOR:
+        // XNOR = ab + a'b'
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericGateType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericGateType::AND);
+        circuitGraph.gates[instanceName].genericType = GenericGateType::AND;
+        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericGateType::OR);
+
+        // Connect the INV pair to the inputs of the generated AND gate 
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter)], circuitGraph.gates[std::to_string(instanceNameCounter+2)]);
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+1)], circuitGraph.gates[std::to_string(instanceNameCounter+2)]);
+        // Connect the two AND gates to the OR gate 
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+2)], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
+        connectTwoGates(circuitGraph.gates[instanceName], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
+
+        addNetPortConnections(instanceName, std::to_string(instanceNameCounter+3));
+        instanceNameCounter += 4;
+        break;
+      case GenericGateType::FA:
+        // a ^ b ^ cin
+        // cout is not included in the ASAP7 implementations? 
+        // (a'b + ab') ^ cin = (a'b + ab') cin' + ((a+b')(a'+b)) cin 
+        // = cin'a'b + cin'ab' + (0 + ab + b'a' + 0) cin = cin'a'b + cin'ab' + cinab + cina'b'
+        // = a' b cin' + a b' cin' + a b cin + a' b' cin
+
+        // 4 AND3 gates, of which 3 will have 2 inverted inputs (6 inverters)
+        // We could simplify by just making 3 inverters and connecting them as needed to the AND gates,
+        // which the comment in XOR advised against...Eh. 
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);   // a
+        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericGateType::INV); // b
+        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericGateType::INV); // cin
+        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericGateType::AND);
+        circuitGraph.gates[std::to_string(instanceNameCounter+4)] = GateNode("", GenericGateType::AND);
+        circuitGraph.gates[std::to_string(instanceNameCounter+5)] = GateNode("", GenericGateType::AND);
+        circuitGraph.gates[instanceName].genericType = GenericGateType::AND;  
+        
+        // a'bcin'
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter)], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+2)], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
+
+        // ab'cin'
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+1)], circuitGraph.gates[std::to_string(instanceNameCounter+4)]);
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+2)], circuitGraph.gates[std::to_string(instanceNameCounter+4)]);
+
+        // a'b'cin
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter)], circuitGraph.gates[std::to_string(instanceNameCounter+5)]);
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+1)], circuitGraph.gates[std::to_string(instanceNameCounter+5)]);
+
+        // 4-input OR gate to tie everyone together 
+        circuitGraph.gates[std::to_string(instanceNameCounter+6)] = GateNode("", GenericGateType::OR);
+        connectTwoGates(circuitGraph.gates[instanceName], circuitGraph.gates[std::to_string(instanceNameCounter+6)]);
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+3)], circuitGraph.gates[std::to_string(instanceNameCounter+6)]);
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+4)], circuitGraph.gates[std::to_string(instanceNameCounter+6)]);
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+5)], circuitGraph.gates[std::to_string(instanceNameCounter+6)]);
+
+        instanceNameCounter += 7;        
+        break;
+      case GenericGateType::HA:
+        // sum = a ^ b
+        // We can just reuse the XOR gate code
+        // XOR = a'b + b'a
+        // That makes 2 AND gates, 2 inverters, and 1 OR gate
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericGateType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericGateType::AND);
+        circuitGraph.gates[instanceName].genericType = GenericGateType::AND;
+        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericGateType::OR);
+        
+        // Connect an INV to the input of the AND gates
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter)], circuitGraph.gates[std::to_string(instanceNameCounter+2)]);
+        connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+1)], circuitGraph.gates[instanceName]);
+        // Connect the two AND gates to the OR gate
         connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+2)], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
         connectTwoGates(circuitGraph.gates[instanceName], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
     
@@ -125,39 +245,11 @@ namespace re_registers {
 
         instanceNameCounter += 4;
         break;
+
       default:
         break;
     }
   }
-
-  // Form edge between two gates by adding references to each other in their internal edge lists
-  void ParseNetlist::connectTwoGates(GateNode& fromGate, GateNode& toGate) {
-    // Give the ports a nonsensical name like "Z" to indicate these are internal AOIG-derived ports, not actual gate ports or nets 
-    fromGate.outGates.push_back(std::make_tuple("Z", &toGate)); 
-    toGate.inGates.push_back(std::make_tuple("Z", &fromGate));
-  }
-
-  // Define net objects by adding the gates in which the nets are connected as an input or output
-  // It's guaranteed that the number of nets is the same as the number of ports
-  void ParseNetlist::addNetPortConnections(const std::string& inputBoundaryGate, const std::string& outputBoundaryGate) {
-    for (int i = 0; i < connectedPorts.size(); i++) {
-      if (circuitGraph.nets[connectedNets[i]].name.empty()) {
-        circuitGraph.nets[connectedNets[i]].name = connectedNets[i];
-      }
-      if (outputPorts.count(connectedPorts[i])) {
-        circuitGraph.nets[connectedNets[i]].outGates.push_back(std::make_tuple(connectedPorts[i], outputBoundaryGate));
-      }
-      else {
-        circuitGraph.nets[connectedNets[i]].inGates.push_back(std::make_tuple(connectedPorts[i], inputBoundaryGate));
-      }
-    }
-  }
-
-  
-  // Return the circuit graph, specifically, the pointer for memory efficiency (?)
-  NetlistGraph* ParseNetlist::getNetlistGraph() {
-    return &circuitGraph;
-  } 
 
   // Static methods for string comparison
   static char up(char c) {

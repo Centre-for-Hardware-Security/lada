@@ -30,7 +30,7 @@ namespace re_registers {
         private:
             // Graph data structure and a set of known output port names used in determining I/O relationships 
             NetlistGraph circuitGraph; 
-            std::set<std::string> outputPorts = {"Y", "Q", "QN", "GCLK", "CON", "SN", "L"};
+            std::set<std::string> outputPorts = {"Y", "Q", "QN", "GCLK", "CON", "SN", "L", "H"};
             std::string inputPorts[5] = {"A", "B", "C", "D", "E"};
 
             // Iterator variables for constructing graph
@@ -40,7 +40,7 @@ namespace re_registers {
             std::string instanceType;
             GenericGateType instanceGenericType;
             std::string instanceName;
-            int instanceNameCounter = 1000;
+            int instanceNameCounter = 1000; 
  
             // Helper methods 
             GenericGateType classifyASAP7Cell(std::string_view s);
