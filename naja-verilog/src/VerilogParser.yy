@@ -208,7 +208,13 @@ identifier
     // std::cerr << "IDENTIFIER nonterminal: [" << $$.getString() << "]\n"; 
     }
   | ESCAPED_IDENTIFIER_TK {
+    // $$ = naja::verilog::Identifier($1);
+
+    // $$ = naja::verilog::Identifier($1.substr(1, $1.size()-2));
+    
+    // std::cout << $$.getString() << std::endl;
     std::string escaped = $1.substr(1, $1.size()-2);
+
     // std::cerr << "IDENTIFIER nonterminal (escaped): [" << escaped << "]\n";
     $$ = naja::verilog::Identifier(escaped, true);
   }
@@ -331,6 +337,7 @@ module_or_generate_item_declaration: net_declaration;
 net_declaration: net_type range.opt list_of_identifiers ';' {
   for (auto netIdentifier: $3) {
     constructor->setCurrentLocation(@$.begin.line, @$.begin.column);
+    // std::cout << $1.getString() << std::endl;
     constructor->addNet(Net(netIdentifier, $2, $1));
   }
 }

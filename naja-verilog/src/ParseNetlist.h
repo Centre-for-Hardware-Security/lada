@@ -37,6 +37,8 @@ namespace re_registers {
             GateNode currentNode;
             std::vector<std::string> connectedNets;
             std::vector<std::string> connectedPorts;
+
+            int instanceNum = 1000; 
             std::string instanceType;
             GenericGateType instanceGenericType;
             std::string instanceName;
@@ -46,6 +48,6 @@ namespace re_registers {
             GenericGateType classifyASAP7Cell(std::string_view s);
             void convertToAOIGFormat(); 
             void connectTwoGates(GateNode& fromGate, GateNode& toGate);
-            void addNetPortConnections(const std::string& inputBoundaryGate, const std::string& outputBoundaryGate);
+            void addNetPortConnections(const int& inputBoundaryGate, const int& outputBoundaryGate);
     };
 }

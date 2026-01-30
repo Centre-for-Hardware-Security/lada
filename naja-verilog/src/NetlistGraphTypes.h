@@ -71,16 +71,16 @@ namespace re_registers {
     std::string name;
     // Port name, connected gate name
     // Gates in which the net is connected to an input port
-    std::vector<std::tuple<std::string, std::string>> inGates;
+    std::vector<std::tuple<std::string, int>> inGates;
     // Gates in which the net is connected to an output port 
-    std::vector<std::tuple<std::string, std::string>> outGates;
+    std::vector<std::tuple<std::string, int>> outGates;
   };
 
   class NetlistGraph {
     public:
       NetlistGraph() = default;
 
-      std::unordered_map<std::string, GateNode> gates;
+      std::unordered_map<int, GateNode> gates;
 
       // Net name, port name, gate 
       std::unordered_map<std::string, NetEdge> nets;

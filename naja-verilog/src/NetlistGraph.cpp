@@ -15,21 +15,21 @@ namespace re_registers {
       const NetEdge& net = netPair.second;
       
       std::string outPortName;
-      std::string outGate;
+      int outGate;
       std::string inPortName;
-      std::string inGate;
+      int inGate;
 
       // Use the wires' stored I/O information to construct connections between gates in the graph 
       for (const auto& outGateTuple : net.outGates) {
         for (const auto& inGateTuple : net.inGates) {
-            outPortName = std::get<0>(outGateTuple);
-            outGate = std::get<1>(outGateTuple);
-            inPortName = std::get<0>(inGateTuple);
-            inGate = std::get<1>(inGateTuple);
+          outPortName = std::get<0>(outGateTuple);
+          outGate = std::get<1>(outGateTuple);
+          inPortName = std::get<0>(inGateTuple);
+          inGate = std::get<1>(inGateTuple);
 
-            gates[inGate].inGates.push_back(std::make_tuple(inPortName, &gates[outGate]));
+          gates[inGate].inGates.push_back(std::make_tuple(inPortName, &gates[outGate]));
 
-            gates[outGate].outGates.push_back(std::make_tuple(outPortName, &gates[inGate]));          
+          gates[outGate].outGates.push_back(std::make_tuple(outPortName, &gates[inGate]));          
         }
       }
     }

@@ -25,12 +25,13 @@ int main(int argc, char* argv[]) {
   // And then use that to set the doAIG flag 
 
   re_registers::ParseNetlist constructor;
-  constructor.parse(filePath);
+  constructor.parse(filePath); 
+  
   // constructor.doAOIG = true; 
 
   re_registers::NetlistGraph* circuitGraph = constructor.getNetlistGraph();
   circuitGraph->constructGraphConnections();
-  // circuitGraph->printGraph();
+  circuitGraph->printGraph();
   circuitGraph->printNumberOfGates();
 
   // re_registers::RegisterAlgorithm revEngProgram;

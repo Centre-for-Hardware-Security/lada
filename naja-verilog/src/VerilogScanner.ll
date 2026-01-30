@@ -51,6 +51,7 @@ COMMENT_BEGIN "/*"
 COMMENT_END   "*/" 
 COMMENT_LINE  "//".*\n
 
+/* IDENTIFIER \\*[_a-zA-Z][$_a-zA-Z0-9]* */
 IDENTIFIER [_a-zA-Z][$_a-zA-Z0-9]*
 UNSIGNED_NUMBER [0-9][0-9_]*
 STRING \"[^\"]*\"
@@ -60,8 +61,11 @@ STRING \"[^\"]*\"
   Check the escape rule inside character class 
   https://www.regular-expressions.info/charclass.html
 */
+
+/* ESCAPED_IDENTIFIER \\[^ \n]+[ \n]  */
 ESCAPED_IDENTIFIER \\[^ \t\f\r\n]+[ \t\f\r\n]
 /* ESCAPED_IDENTIFIER \\[\\^!"#$%&',()*+\-.a-zA-Z0-9/{|}~[\]_:;<=>?@]+[\n\t\f ] */
+
 
 %%
 %{          /** Code executed at the beginning of yylex **/
@@ -124,6 +128,7 @@ not         { return token::NOT_KW; }
   yylval->build<std::string>( yytext );
   return token::ESCAPED_IDENTIFIER_TK; 
 }
+
 {STRING}              { yylval->build<std::string>( yytext ); return token::STRING_TK; }
 
 {UNSIGNED_NUMBER} {
