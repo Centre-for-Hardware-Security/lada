@@ -51,6 +51,7 @@ COMMENT_BEGIN "/*"
 COMMENT_END   "*/" 
 COMMENT_LINE  "//".*\n
 
+/* IDENTIFIER [_a-zA-Z][$_a-zA-Z0-9]* */
 /* IDENTIFIER \\*[_a-zA-Z][$_a-zA-Z0-9]* */
 IDENTIFIER [_a-zA-Z][$_a-zA-Z0-9]*
 UNSIGNED_NUMBER [0-9][0-9_]*
@@ -62,6 +63,7 @@ STRING \"[^\"]*\"
   https://www.regular-expressions.info/charclass.html
 */
 
+/* ESCAPED_IDENTIFIER   \\[^ \t\f\r\n,;(){}\[\]]+ */
 /* ESCAPED_IDENTIFIER \\[^ \n]+[ \n]  */
 ESCAPED_IDENTIFIER \\[^ \t\f\r\n]+[ \t\f\r\n]
 /* ESCAPED_IDENTIFIER \\[\\^!"#$%&',()*+\-.a-zA-Z0-9/{|}~[\]_:;<=>?@]+[\n\t\f ] */
@@ -122,12 +124,17 @@ not         { return token::NOT_KW; }
 {ESCAPED_IDENTIFIER}  {
   //if the character ending the escape identifier is '\n'
   //we need to update the line number
-  if (yytext[strlen(yytext)-1] == '\n') {
+  if (yytext[yyleng-1] == '\n') {
     loc->lines();
   }
+  // if (yytext[strlen(yytext)-1] == '\n') {
+  //   loc->lines();
+  // }
+  
   yylval->build<std::string>( yytext );
+  // std::cerr << "ESCAPED_IDENTIFIER length = " << yyleng << "\n";
   return token::ESCAPED_IDENTIFIER_TK; 
-}
+} 
 
 {STRING}              { yylval->build<std::string>( yytext ); return token::STRING_TK; }
 
