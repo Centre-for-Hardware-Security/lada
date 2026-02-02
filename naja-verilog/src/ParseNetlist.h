@@ -39,6 +39,7 @@ namespace re_registers {
             std::vector<std::string> connectedPorts;
 
             int instanceNum = 1000; 
+            int netNum = 1000;
             std::string instanceType;
             GenericGateType instanceGenericType;
             std::string instanceName;

@@ -71,6 +71,8 @@ namespace re_registers {
     for (int i = 0; i < connectedPorts.size(); i++) {
       if (circuitGraph.nets[connectedNets[i]].name.empty()) {
         circuitGraph.nets[connectedNets[i]].name = connectedNets[i];
+        circuitGraph.nets[connectedNets[i]].numId = netNum;
+        netNum++;
       }
       if (outputPorts.count(connectedPorts[i])) {
         circuitGraph.nets[connectedNets[i]].outGates.push_back(std::make_tuple(connectedPorts[i], outputBoundaryGate));
