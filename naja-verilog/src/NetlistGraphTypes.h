@@ -68,7 +68,7 @@ namespace re_registers {
     NetEdge() = default;
     NetEdge(const std::string& netName): name(netName) {}
 
-    int numId;
+    int numID;
     std::string name;
     // Port name, connected gate name
     // Gates in which the net is connected to an input port

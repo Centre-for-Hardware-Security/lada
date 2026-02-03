@@ -38,12 +38,12 @@ namespace re_registers {
             std::vector<std::string> connectedNets;
             std::vector<std::string> connectedPorts;
 
-            int instanceNum = 1000; 
-            int netNum = 1000;
+            int instanceNum = 0; 
+            int netNum = 0;
             std::string instanceType;
             GenericGateType instanceGenericType;
             std::string instanceName;
-            int instanceNameCounter = 1000; 
+            // int instanceNameCounter = 1000; 
  
             // Helper methods 
             GenericGateType classifyASAP7Cell(std::string_view s);
