@@ -73,13 +73,15 @@ namespace re_registers {
         const NetEdge& candidateWire = candidateWirePair.second;
         const NetEdge& comparisonWire = comparisonWirePair.second;
 
-        // If the wires have already been compared, we can skip through them but otherwise proceed with the similarity score calculation
+        // If the wires have already been compared, we can skip through them but if otherwise, calculate their similarity score
         if (!doesScoreExist(candidateWire.numID, comparisonWire.numID, wireScores, netDim)) {
+
           float similarityScore = getSimilarityScore(candidateWire, comparisonWire, depth);
+
+          // And store the similarity score for later memoization
           wireScores[computeIndex(candidateWire.numID, comparisonWire.numID, netDim)] = similarityScore;
           wireScores[computeIndex(comparisonWire.numID, candidateWire.numID, netDim)] = similarityScore;
         }
-
       }
     }
   }
@@ -89,34 +91,45 @@ namespace re_registers {
     return dimension * id1 + id2;
   }
 
+  // Permutation independent call to see if the score has been set already 
   bool RELICImplementation::doesScoreExist(const int candidateID, const int comparisonID, const std::vector<float> preComputedScores, const int dim) {
     return (preComputedScores[computeIndex(candidateID, comparisonID, dim)] == -1.0 || 
       preComputedScores[computeIndex(comparisonID, candidateID, dim)] == -1.0) ? false : true;
   }
 
-  
-  float RELICImplementation::getSimilarityScore(const NetEdge& candidateWire, const NetEdge& comparisonWire, 
-                                                  const int searchDepth) {
+  float RELICImplementation::getSimilarityScore(const LogicVertex* candidate, const LogicVertex* comparison, const int searchDepth) {
+    float max = std::max(candidate->inGates.size(), comparison->inGates.size());
+    float min = std::max(candidate->inGates.size(), comparison->inGates.size());
 
-    const std::vector<std::tuple<std::string, int>>& candidateFanin = candidateWire.inGates;
-    const std::vector<std::tuple<std::string, int>>& comparisonFanin = comparisonWire.inGates;
-
-    GateNode* candidateGates[candidateFanin.size()];
-    GateNode* comparisonGates[comparisonFanin.size()];
-
-    for (int i = 0; i < candidateFanin.size(); i++) {
-      candidateGates[i] = candidateFanin[i]
-    }
-    for (int i = 0; i < candidateFanin.size(); i++) {
-      
+    // Exact structural matching of gate type (return 0 if they don't have the same gate type)
+    if (candidate.genericType != comparison.genericType) {
+      return 0;
     }
 
-    for () {
-      for () {
+    if (searchDepth == 0) {
+      return min / max;
+    }
 
+    bool bipartiteGraph[candidate->inGates.size()][comparison->inGates.size()];
+
+    for (int i = 0; i < candidate->inGates.size(); i++) {
+      for (int j = 0; j < comparison->inGates.size(); j++) {
+        // Try and retrieve similarity score if it's been computed already (memoization)
+        float similarityScore = gateScores[candidate->inGates[i].numID][comparison->inGates[j].numID];
+        if (similarityScore < 0.0) {
+          similarityScore = getSimilarityScore(candidate->inGates[i], comparison->inGates.size(), searchDepth - 1);
+        }
+
+        // Add edge from a to b in bipartite graph
+        if (similarityScore > similarityScoreThreshold) {
+          bipartiteGraph[i][j] = true;
+        }
       }
     }
+
+    return maximumMatching() / max;
   }
+
 
   
 }

@@ -49,6 +49,6 @@ namespace re_registers {
             GenericGateType classifyASAP7Cell(std::string_view s);
             void convertToAOIGFormat(); 
             void connectTwoGates(GateNode& fromGate, GateNode& toGate);
-            void addNetPortConnections(const int& inputBoundaryGate, const int& outputBoundaryGate);
+            void addNetPortConnections(const GateNode* inputBoundaryGate, const GateNode* outputBoundaryGate);
     };
 }

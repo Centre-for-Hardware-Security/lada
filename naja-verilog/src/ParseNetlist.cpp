@@ -40,6 +40,7 @@ namespace re_registers {
   void ParseNetlist::endInstantiation() {
     currentNode = GateNode(instanceType, instanceName, instanceGenericType);
     circuitGraph.gates[instanceNum] = currentNode;
+    circuitGraph.gates[instanceNum].numID = instanceNum;
 
     // // If the AOIG preprocessing flag is set, convert the gate to AOIG format and connect the nets accordingly to the multitude of resulting gates
     // if (doAOIG) {
@@ -49,7 +50,7 @@ namespace re_registers {
     // else {
     //   
     // }
-    addNetPortConnections(instanceNum, instanceNum);
+    addNetPortConnections(&circuitGraph.gates[instanceNum], &circuitGraph.gates[instanceNum]);
     instanceNum++;
   }
 
@@ -67,11 +68,12 @@ namespace re_registers {
 
   // Define net objects by adding the gates in which the nets are connected as an input or output
   // It's guaranteed that the number of nets is the same as the number of ports
-  void ParseNetlist::addNetPortConnections(const int& inputBoundaryGate, const int& outputBoundaryGate) {
+  void ParseNetlist::addNetPortConnections(const GateNode* inputBoundaryGate, const GateNode* outputBoundaryGate) {
     for (int i = 0; i < connectedPorts.size(); i++) {
       if (circuitGraph.nets[connectedNets[i]].name.empty()) {
         circuitGraph.nets[connectedNets[i]].name = connectedNets[i];
         circuitGraph.nets[connectedNets[i]].numID = netNum;
+        circuitGraph.nets[connectedNets[i]].genericType = GenericGateType::NET;
         netNum++;
       }
       if (outputPorts.count(connectedPorts[i])) {

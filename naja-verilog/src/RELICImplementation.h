@@ -24,17 +24,24 @@ namespace re_registers {
             bool doesScoreExist(const int candidateID, const int comparisonID, const std::vector<float> preComputedScores, const int dim);
 
             float getSimilarityScore(const NetEdge& candidateWire, const NetEdge& comparisonWire, const int searchDepth);
-         
-            // std::unordered_map<int, float> computedSimilarityScores;
 
+            float getSimilarityScore(const GateNode* candidateGate, const GateNode* comparisonGate, const int searchDepth);
+
+            float maximumMatching();
+
+            // Thresholds
+            float similarityScoreThreshold;
+            float similarPairThreshold; 
+
+            // Fields used during algorithm
             std::vector<float> wireScores;
             std::vector<float> gateScores;
             int netDim;
             int gateDim;
             
-            GateNode& currGate;
-            std::vector<std::tuple<std::string, GateNode*>>& currInGates;
-            std::vector<std::tuple<std::string, GateNode*>>& currOutGates;
+            // GateNode& currGate;
+            // std::vector<std::tuple<std::string, GateNode*>>& currInGates;
+            // std::vector<std::tuple<std::string, GateNode*>>& currOutGates;
     };
 }
 

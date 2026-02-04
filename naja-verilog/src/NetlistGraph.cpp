@@ -27,9 +27,9 @@ namespace re_registers {
           inPortName = std::get<0>(inGateTuple);
           inGate = std::get<1>(inGateTuple);
 
-          gates[inGate].inGates.push_back(std::make_tuple(inPortName, &gates[outGate]));
+          inGate->inGates.push_back(std::make_tuple(inPortName, outGate));
 
-          gates[outGate].outGates.push_back(std::make_tuple(outPortName, &gates[inGate]));          
+          outGate->outGates.push_back(std::make_tuple(outPortName, inGate));          
         }
       }
     }
