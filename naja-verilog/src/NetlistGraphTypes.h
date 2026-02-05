@@ -59,8 +59,10 @@ namespace re_registers {
     CircuitNode(const std::string inputName, const GenericType& genericName): name(inputName), genericType(genericName) {}
 
     // Port name, connected gate name 
-    std::vector<std::tuple<std::string, CircuitNode*>> inGates;
-    std::vector<std::tuple<std::string, CircuitNode*>> outGates;
+    std::vector<std::string> inPorts;
+    std::vector<std::string> outPorts;
+    std::vector<CircuitNode*> inGates;
+    std::vector<CircuitNode*> outGates;
 
     std::string name;
     GenericType genericType;
@@ -74,7 +76,7 @@ namespace re_registers {
     GateNode(const std::string& gateName, const GenericType& genericName): CircuitNode(gateName, genericName) {}
 
     // "Complex" cell library type, the full name
-    std::string type;d
+    std::string type;
   };
 
   struct NetEdge : CircuitNode {

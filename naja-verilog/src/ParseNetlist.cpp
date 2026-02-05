@@ -62,8 +62,10 @@ namespace re_registers {
   // Form edge between two gates by adding references to each other in their internal edge lists
   void ParseNetlist::connectTwoGates(GateNode& fromGate, GateNode& toGate) {
     // Give the ports a nonsensical name like "Z" to indicate these are internal AOIG-derived ports, not actual gate ports or nets 
-    fromGate.outGates.push_back(std::make_tuple("Z", &toGate)); 
-    toGate.inGates.push_back(std::make_tuple("Z", &fromGate));
+    fromGate.outPorts.push_back("Z");
+    fromGate.outGates.push_back(&toGate); 
+    toGate.inPorts.push_back("Z");
+    toGate.inGates.push_back(&fromGate);
   }
 
   // Define net objects by adding the gates in which the nets are connected as an input or output
@@ -77,10 +79,12 @@ namespace re_registers {
         netNum++;
       }
       if (outputPorts.count(connectedPorts[i])) {
-        circuitGraph.nets[connectedNets[i]].outGates.push_back(std::make_tuple(connectedPorts[i], outputBoundaryGate));
+        circuitGraph.nets[connectedNets[i]].outPorts.push_back(connectedPorts[i]);
+        circuitGraph.nets[connectedNets[i]].outGates.push_back(outputBoundaryGate);
       }
       else {
-        circuitGraph.nets[connectedNets[i]].inGates.push_back(std::make_tuple(connectedPorts[i], inputBoundaryGate));
+        circuitGraph.nets[connectedNets[i]].inPorts.push_back(connectedPorts[i]);
+        circuitGraph.nets[connectedNets[i]].inGates.push_back(inputBoundaryGate);
       }
     }
   }

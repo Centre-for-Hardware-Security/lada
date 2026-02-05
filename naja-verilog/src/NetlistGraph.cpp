@@ -15,22 +15,25 @@ namespace re_registers {
       const NetEdge& net = netPair.second;
       
       std::string outPortName;
-      CircuitNode* outGate;
       std::string inPortName;
-      CircuitNode* inGate;
 
       // Use the wires' stored I/O information to construct connections between gates in the graph 
-      for (const auto& outGateTuple : net.outGates) {
-        for (const auto& inGateTuple : net.inGates) {
-          outPortName = std::get<0>(outGateTuple);
-          outGate = std::get<1>(outGateTuple);
-          inPortName = std::get<0>(inGateTuple);
-          inGate = std::get<1>(inGateTuple);
+      int i = 0;      
+      for (CircuitNode* outGate : net.outGates) {
+        outPortName = net.outPorts[i]; 
+        int j = 0; 
 
-          inGate->inGates.push_back(std::make_tuple(inPortName, outGate));
+        for (CircuitNode* inGate : net.inGates) {
+          inPortName = net.inPorts[j];
 
-          outGate->outGates.push_back(std::make_tuple(outPortName, inGate));          
+          inGate->inGates.push_back(outGate);
+          inGate->inPorts.push_back(inPortName);
+
+          outGate->outGates.push_back(inGate);          
+          outGate->outPorts.push_back(outPortName);
+          j++;
         }
+        i++;
       }
     }
   }
@@ -41,16 +44,17 @@ namespace re_registers {
       const GateNode& gate = gatePair.second;
       std::cout << "Gate: " << gate.name << " Type: " << gate.type << " Generic: " << genericToString(gate.genericType) << std::endl; // << " ID: " << addressof(gate)
       std::cout << "  Input Connections:" << std::endl;
-      for (const auto& inGateTuple : gate.inGates) {
-          const std::string& portName = std::get<0>(inGateTuple); 
-          CircuitNode* connectedGate = std::get<1>(inGateTuple);
-          std::cout << "    Port: " << portName << " from Gate: " << connectedGate->name << " " << std::endl;
+      int i = 0;
+      for (CircuitNode* inGate : gate.inGates) {
+          std::cout << "    Port: " << gate.inPorts[i] << " from Gate: " << inGate->name << " " << std::endl;
+          i++;
       }
+
+      i = 0;
       std::cout << "  Output Connections:" << std::endl;
-      for (const auto& outGateTuple : gate.outGates) {
-          const std::string& portName = std::get<0>(outGateTuple);
-          CircuitNode* connectedGate = std::get<1>(outGateTuple);
-          std::cout << "    Port: " << portName << " to Gate: " << connectedGate->name << " " << std::endl;
+      for (CircuitNode* outGate : gate.outGates) {
+          std::cout << "    Port: " << gate.outPorts[i] << " to Gate: " << outGate->name << " " << std::endl;
+          i++;
       }
     }
   }
