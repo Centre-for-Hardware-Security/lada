@@ -15,9 +15,9 @@ namespace re_registers {
       const NetEdge& net = netPair.second;
       
       std::string outPortName;
-      LogicVertex* outGate;
+      CircuitNode* outGate;
       std::string inPortName;
-      LogicVertex* inGate;
+      CircuitNode* inGate;
 
       // Use the wires' stored I/O information to construct connections between gates in the graph 
       for (const auto& outGateTuple : net.outGates) {
@@ -43,13 +43,13 @@ namespace re_registers {
       std::cout << "  Input Connections:" << std::endl;
       for (const auto& inGateTuple : gate.inGates) {
           const std::string& portName = std::get<0>(inGateTuple); 
-          LogicVertex* connectedGate = std::get<1>(inGateTuple);
+          CircuitNode* connectedGate = std::get<1>(inGateTuple);
           std::cout << "    Port: " << portName << " from Gate: " << connectedGate->name << " " << std::endl;
       }
       std::cout << "  Output Connections:" << std::endl;
       for (const auto& outGateTuple : gate.outGates) {
           const std::string& portName = std::get<0>(outGateTuple);
-          LogicVertex* connectedGate = std::get<1>(outGateTuple);
+          CircuitNode* connectedGate = std::get<1>(outGateTuple);
           std::cout << "    Port: " << portName << " to Gate: " << connectedGate->name << " " << std::endl;
       }
     }
