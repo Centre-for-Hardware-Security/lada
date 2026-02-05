@@ -16,7 +16,7 @@ namespace re_registers {
   void ParseNetlist::startInstantiation(const nv::Identifier& model) {
     instanceType = model.getString();
     instanceGenericType = classifyASAP7Cell(instanceType);
-    if (instanceGenericType == GenericGateType::UNKNOWN) {
+    if (instanceGenericType == GenericType::UNKNOWN) {
       std::cout << instanceType << std::endl;
     }
     connectedNets.clear();
@@ -68,12 +68,12 @@ namespace re_registers {
 
   // Define net objects by adding the gates in which the nets are connected as an input or output
   // It's guaranteed that the number of nets is the same as the number of ports
-  void ParseNetlist::addNetPortConnections(const GateNode* inputBoundaryGate, const GateNode* outputBoundaryGate) {
+  void ParseNetlist::addNetPortConnections(GateNode* inputBoundaryGate, GateNode* outputBoundaryGate) {
     for (int i = 0; i < connectedPorts.size(); i++) {
       if (circuitGraph.nets[connectedNets[i]].name.empty()) {
         circuitGraph.nets[connectedNets[i]].name = connectedNets[i];
         circuitGraph.nets[connectedNets[i]].numID = netNum;
-        circuitGraph.nets[connectedNets[i]].genericType = GenericGateType::NET;
+        circuitGraph.nets[connectedNets[i]].genericType = GenericType::NET;
         netNum++;
       }
       if (outputPorts.count(connectedPorts[i])) {
@@ -102,86 +102,86 @@ namespace re_registers {
     return up(s[0])==a && up(s[1])==b && up(s[2])==c && up(s[3])==d && up(s[4])==e;
   }
 
-  GenericGateType ParseNetlist::classifyASAP7Cell(std::string_view s) {
-    if (s.empty()) return GenericGateType::UNKNOWN;
+  GenericType ParseNetlist::classifyASAP7Cell(std::string_view s) {
+    if (s.empty()) return GenericType::UNKNOWN;
     switch (up(s[0])) {
         // INV
       case 'I':
-        if (starts3(s, 'I','N','V')) return GenericGateType::INV;
-        return GenericGateType::UNKNOWN;
+        if (starts3(s, 'I','N','V')) return GenericType::INV;
+        return GenericType::UNKNOWN;
       // BUF
       case 'B':
-        if (starts3(s, 'B','U','F')) return GenericGateType::BUF;
-        return GenericGateType::UNKNOWN;
+        if (starts3(s, 'B','U','F')) return GenericType::BUF;
+        return GenericType::UNKNOWN;
       // HA, HB
       case 'H':  
-        if (s.size() >= 2 && up(s[0])=='H' && up(s[1])=='A') return GenericGateType::HA;
+        if (s.size() >= 2 && up(s[0])=='H' && up(s[1])=='A') return GenericType::HA;
         // HB* in ASAP7 behaves like a buffer family; classify as BUF
-        if (s.size() >= 2 && up(s[0])=='H' && up(s[1])=='B') return GenericGateType::BUF;
-        return GenericGateType::UNKNOWN;
+        if (s.size() >= 2 && up(s[0])=='H' && up(s[1])=='B') return GenericType::BUF;
+        return GenericType::UNKNOWN;
       // FAx
       case 'F':  
-        if (s.size() >= 2 && up(s[0])=='F' && up(s[1])=='A') return GenericGateType::FA;
-        return GenericGateType::UNKNOWN;
+        if (s.size() >= 2 && up(s[0])=='F' && up(s[1])=='A') return GenericType::FA;
+        return GenericType::UNKNOWN;
       // MAJ, MAJI
       case 'M':  
-        if (starts3(s, 'M','A','J')) return GenericGateType::MAJ;
-        return GenericGateType::UNKNOWN;
+        if (starts3(s, 'M','A','J')) return GenericType::MAJ;
+        return GenericType::UNKNOWN;
       // XOR, XNOR
       case 'X':  
-        if (starts4(s, 'X','N','O','R')) return GenericGateType::XNOR;
-        if (starts3(s, 'X','O','R'))     return GenericGateType::XOR;
-        return GenericGateType::UNKNOWN;
+        if (starts4(s, 'X','N','O','R')) return GenericType::XNOR;
+        if (starts3(s, 'X','O','R'))     return GenericType::XOR;
+        return GenericType::UNKNOWN;
       // NAND, NOR
       case 'N':  
-        if (starts4(s, 'N','A','N','D')) return GenericGateType::NAND;
-        if (starts3(s, 'N','O','R'))     return GenericGateType::NOR;
-        return GenericGateType::UNKNOWN;
+        if (starts4(s, 'N','A','N','D')) return GenericType::NAND;
+        if (starts3(s, 'N','O','R'))     return GenericType::NOR;
+        return GenericType::UNKNOWN;
       // AND, AOI, AO, A2O
       case 'A': {
-        if (starts3(s, 'A','N','D')) return GenericGateType::AND;
-        if (starts3(s, 'A','O','I')) return GenericGateType::AOI;
-        if (s.size() >= 2 && up(s[0])=='A' && up(s[1])=='O') return GenericGateType::AO;
+        if (starts3(s, 'A','N','D')) return GenericType::AND;
+        if (starts3(s, 'A','O','I')) return GenericType::AOI;
+        if (s.size() >= 2 && up(s[0])=='A' && up(s[1])=='O') return GenericType::AO;
         // ASAP7 also has A2O1A1I* / A2O1A1O1I* (complex AND/OR with inversion)
         // Treat these as AOI-family (complex gate with inverted output).
-        if (starts3(s, 'A','2','O')) return GenericGateType::AOI;
-        return GenericGateType::UNKNOWN;
+        if (starts3(s, 'A','2','O')) return GenericType::AOI;
+        return GenericType::UNKNOWN;
       }
       // OR, OAI, OA, O2A
       case 'O': {
-        if (s.size() >= 2 && up(s[0])=='O' && up(s[1])=='R') return GenericGateType::OR;
-        if (starts3(s, 'O','A','I')) return GenericGateType::OAI;
-        if (s.size() >= 2 && up(s[0])=='O' && up(s[1])=='A') return GenericGateType::OA;
+        if (s.size() >= 2 && up(s[0])=='O' && up(s[1])=='R') return GenericType::OR;
+        if (starts3(s, 'O','A','I')) return GenericType::OAI;
+        if (s.size() >= 2 && up(s[0])=='O' && up(s[1])=='A') return GenericType::OA;
         // O2A1O1I* (complex OR/AND with inversion) -> OAI-family
-        if (starts3(s, 'O','2','A')) return GenericGateType::OAI;
-        return GenericGateType::UNKNOWN;
+        if (starts3(s, 'O','2','A')) return GenericType::OAI;
+        return GenericType::UNKNOWN;
       }
       // DFF (DFFASRHQN, DFFHQN), DHL, DLL
       case 'D': {
-        if (starts3(s, 'D','F','F')) return GenericGateType::DFF;
-        if (starts3(s, 'D','H','L')) return GenericGateType::LATCH;
-        if (starts3(s, 'D','L','L')) return GenericGateType::LATCH;
-        return GenericGateType::UNKNOWN;
+        if (starts3(s, 'D','F','F')) return GenericType::DFF;
+        if (starts3(s, 'D','H','L')) return GenericType::LATCH;
+        if (starts3(s, 'D','L','L')) return GenericType::LATCH;
+        return GenericType::UNKNOWN;
       }
       // SDFH are scan DFFs 
       case 'S': {        
-        if (starts4(s, 'S','D','F','H')) return GenericGateType::SDFF;
-        return GenericGateType::UNKNOWN;
+        if (starts4(s, 'S','D','F','H')) return GenericType::SDFF;
+        return GenericType::UNKNOWN;
       }
       // CKINVDC (clock inverter variants)
       case 'C': {
-        if (starts5(s, 'C','K','I','N','V')) return GenericGateType::CLKINV;
-        return GenericGateType::UNKNOWN;
+        if (starts5(s, 'C','K','I','N','V')) return GenericType::CLKINV;
+        return GenericType::UNKNOWN;
       }
       // TBUF, TIEHI, TIELO
       case 'T': {
-        if (starts4(s, 'T','B','U','F')) return GenericGateType::TBUF;
-        if (starts5(s, 'T','I','E','H','I')) return GenericGateType::TIEHI;
-        if (starts5(s, 'T','I','E','L','O')) return GenericGateType::TIELO;
-        return GenericGateType::UNKNOWN;
+        if (starts4(s, 'T','B','U','F')) return GenericType::TBUF;
+        if (starts5(s, 'T','I','E','H','I')) return GenericType::TIEHI;
+        if (starts5(s, 'T','I','E','L','O')) return GenericType::TIELO;
+        return GenericType::UNKNOWN;
       }
       default:
-        return GenericGateType::UNKNOWN;
+        return GenericType::UNKNOWN;
     }
   }
 }
@@ -203,25 +203,25 @@ namespace re_registers {
   void ParseNetlist::convertToAOIGFormat() {
     switch (currentNode.genericType) {
       // No conversion is needed for AND/OR/INV gates themselves
-      case GenericGateType::INV:
+      case GenericType::INV:
         addNetPortConnections(instanceName, instanceName);
         break;
-      case GenericGateType::AND:
+      case GenericType::AND:
         addNetPortConnections(instanceName, instanceName);
         break;
-      case GenericGateType::OR:
+      case GenericType::OR:
         addNetPortConnections(instanceName, instanceName);
         break;
       // 
-      case GenericGateType::BUF:
+      case GenericType::BUF:
         break;
       // For this case, we can get away with just converting the NAND gate that already exists into an AND gate (to save
       // on memory) and then add an inverter after it
       // Comments here will serve as an illustrative example of the AOIG conversion process (for simple inverted gates)
-      case GenericGateType::NAND:
+      case GenericType::NAND:
         // Add the AOIG gates to the circuit graph 
-        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);
-        circuitGraph.gates[instanceName].genericType = GenericGateType::AND;
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericType::INV);
+        circuitGraph.gates[instanceName].genericType = GenericType::AND;
 
         // Link the gates of the AOIG representation, specifically, add the pointers to each other's edge lists 
         connectTwoGates(circuitGraph.gates[instanceName], circuitGraph.gates[std::to_string(instanceNameCounter)]);
@@ -233,22 +233,22 @@ namespace re_registers {
         instanceNameCounter++;            
         break;
       // Similarly, for NOR, turn the existing gate into an OR gate and add an inverter after it
-      case GenericGateType::NOR:
-        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);
-        circuitGraph.gates[instanceName].genericType = GenericGateType::OR;
+      case GenericType::NOR:
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericType::INV);
+        circuitGraph.gates[instanceName].genericType = GenericType::OR;
         connectTwoGates(circuitGraph.gates[instanceName], circuitGraph.gates[std::to_string(instanceNameCounter)]);
         addNetPortConnections(instanceName, std::to_string(instanceNameCounter));
         instanceNameCounter++;          
         break;
       // Luckily, XOR has no variants with more than 2 inputs  
-      case GenericGateType::XOR:
+      case GenericType::XOR:
         // XOR = a'b + b'a
         // That makes 2 AND gates, 2 inverters, and 1 OR gate
-        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);
-        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericGateType::INV);
-        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericGateType::AND);
-        circuitGraph.gates[instanceName].genericType = GenericGateType::AND;
-        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericGateType::OR);
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericType::AND);
+        circuitGraph.gates[instanceName].genericType = GenericType::AND;
+        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericType::OR);
         
         // Connect an INV to the input of the AND gates
         connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter)], circuitGraph.gates[std::to_string(instanceNameCounter+2)]);
@@ -272,13 +272,13 @@ namespace re_registers {
 
         instanceNameCounter += 4;
         break;
-      case GenericGateType::XNOR:
+      case GenericType::XNOR:
         // XNOR = ab + a'b'
-        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);
-        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericGateType::INV);
-        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericGateType::AND);
-        circuitGraph.gates[instanceName].genericType = GenericGateType::AND;
-        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericGateType::OR);
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericType::AND);
+        circuitGraph.gates[instanceName].genericType = GenericType::AND;
+        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericType::OR);
 
         // Connect the INV pair to the inputs of the generated AND gate 
         connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter)], circuitGraph.gates[std::to_string(instanceNameCounter+2)]);
@@ -290,7 +290,7 @@ namespace re_registers {
         addNetPortConnections(instanceName, std::to_string(instanceNameCounter+3));
         instanceNameCounter += 4;
         break;
-      case GenericGateType::FA:
+      case GenericType::FA:
         // a ^ b ^ cin
         // cout is not included in the ASAP7 implementations? 
         // (a'b + ab') ^ cin = (a'b + ab') cin' + ((a+b')(a'+b)) cin 
@@ -300,13 +300,13 @@ namespace re_registers {
         // 4 AND3 gates, of which 3 will have 2 inverted inputs (6 inverters)
         // We could simplify by just making 3 inverters and connecting them as needed to the AND gates,
         // which the comment in XOR advised against...Eh. 
-        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);   // a
-        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericGateType::INV); // b
-        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericGateType::INV); // cin
-        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericGateType::AND);
-        circuitGraph.gates[std::to_string(instanceNameCounter+4)] = GateNode("", GenericGateType::AND);
-        circuitGraph.gates[std::to_string(instanceNameCounter+5)] = GateNode("", GenericGateType::AND);
-        circuitGraph.gates[instanceName].genericType = GenericGateType::AND;  
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericType::INV);   // a
+        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericType::INV); // b
+        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericType::INV); // cin
+        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericType::AND);
+        circuitGraph.gates[std::to_string(instanceNameCounter+4)] = GateNode("", GenericType::AND);
+        circuitGraph.gates[std::to_string(instanceNameCounter+5)] = GateNode("", GenericType::AND);
+        circuitGraph.gates[instanceName].genericType = GenericType::AND;  
         
         // a'bcin'
         connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter)], circuitGraph.gates[std::to_string(instanceNameCounter+3)]);
@@ -321,7 +321,7 @@ namespace re_registers {
         connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+1)], circuitGraph.gates[std::to_string(instanceNameCounter+5)]);
 
         // 4-input OR gate to tie everyone together 
-        circuitGraph.gates[std::to_string(instanceNameCounter+6)] = GateNode("", GenericGateType::OR);
+        circuitGraph.gates[std::to_string(instanceNameCounter+6)] = GateNode("", GenericType::OR);
         connectTwoGates(circuitGraph.gates[instanceName], circuitGraph.gates[std::to_string(instanceNameCounter+6)]);
         connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+3)], circuitGraph.gates[std::to_string(instanceNameCounter+6)]);
         connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter+4)], circuitGraph.gates[std::to_string(instanceNameCounter+6)]);
@@ -329,16 +329,16 @@ namespace re_registers {
 
         instanceNameCounter += 7;        
         break;
-      case GenericGateType::HA:
+      case GenericType::HA:
         // sum = a ^ b
         // We can just reuse the XOR gate code
         // XOR = a'b + b'a
         // That makes 2 AND gates, 2 inverters, and 1 OR gate
-        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericGateType::INV);
-        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericGateType::INV);
-        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericGateType::AND);
-        circuitGraph.gates[instanceName].genericType = GenericGateType::AND;
-        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericGateType::OR);
+        circuitGraph.gates[std::to_string(instanceNameCounter)] = GateNode("", GenericType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+1)] = GateNode("", GenericType::INV);
+        circuitGraph.gates[std::to_string(instanceNameCounter+2)] = GateNode("", GenericType::AND);
+        circuitGraph.gates[instanceName].genericType = GenericType::AND;
+        circuitGraph.gates[std::to_string(instanceNameCounter+3)] = GateNode("", GenericType::OR);
         
         // Connect an INV to the input of the AND gates
         connectTwoGates(circuitGraph.gates[std::to_string(instanceNameCounter)], circuitGraph.gates[std::to_string(instanceNameCounter+2)]);

@@ -15,9 +15,9 @@ namespace re_registers {
       const NetEdge& net = netPair.second;
       
       std::string outPortName;
-      int outGate;
+      LogicVertex* outGate;
       std::string inPortName;
-      int inGate;
+      LogicVertex* inGate;
 
       // Use the wires' stored I/O information to construct connections between gates in the graph 
       for (const auto& outGateTuple : net.outGates) {
@@ -43,13 +43,13 @@ namespace re_registers {
       std::cout << "  Input Connections:" << std::endl;
       for (const auto& inGateTuple : gate.inGates) {
           const std::string& portName = std::get<0>(inGateTuple); 
-          GateNode* connectedGate = std::get<1>(inGateTuple);
+          LogicVertex* connectedGate = std::get<1>(inGateTuple);
           std::cout << "    Port: " << portName << " from Gate: " << connectedGate->name << " " << std::endl;
       }
       std::cout << "  Output Connections:" << std::endl;
       for (const auto& outGateTuple : gate.outGates) {
           const std::string& portName = std::get<0>(outGateTuple);
-          GateNode* connectedGate = std::get<1>(outGateTuple);
+          LogicVertex* connectedGate = std::get<1>(outGateTuple);
           std::cout << "    Port: " << portName << " to Gate: " << connectedGate->name << " " << std::endl;
       }
     }
@@ -59,44 +59,44 @@ namespace re_registers {
     std::cout << "Total number of gates in the graph: " << gates.size() << std::endl;
   }
 
-  std::string_view NetlistGraph::genericToString(GenericGateType g) {
+  std::string_view NetlistGraph::genericToString(GenericType g) {
     switch (g) {
-      case GenericGateType::INV:     return "INV";
-      case GenericGateType::BUF:     return "BUF";
+      case GenericType::INV:     return "INV";
+      case GenericType::BUF:     return "BUF";
 
-      case GenericGateType::AND:     return "AND";
-      case GenericGateType::OR:      return "OR";
-      case GenericGateType::NAND:    return "NAND";
-      case GenericGateType::NOR:     return "NOR";
-      case GenericGateType::XOR:     return "XOR";
-      case GenericGateType::XNOR:    return "XNOR";
+      case GenericType::AND:     return "AND";
+      case GenericType::OR:      return "OR";
+      case GenericType::NAND:    return "NAND";
+      case GenericType::NOR:     return "NOR";
+      case GenericType::XOR:     return "XOR";
+      case GenericType::XNOR:    return "XNOR";
 
-      case GenericGateType::AOI:     return "AOI";
-      case GenericGateType::OAI:     return "OAI";
-      case GenericGateType::AO:      return "AO";
-      case GenericGateType::OA:      return "OA";
-      case GenericGateType::MAJ:     return "MAJ";
+      case GenericType::AOI:     return "AOI";
+      case GenericType::OAI:     return "OAI";
+      case GenericType::AO:      return "AO";
+      case GenericType::OA:      return "OA";
+      case GenericType::MAJ:     return "MAJ";
 
-      case GenericGateType::HA:      return "HA";
-      case GenericGateType::FA:      return "FA";
+      case GenericType::HA:      return "HA";
+      case GenericType::FA:      return "FA";
 
-      case GenericGateType::DFF:     return "DFF";
-      case GenericGateType::LATCH:   return "LATCH";
-      case GenericGateType::SDFF:    return "SDFF";
+      case GenericType::DFF:     return "DFF";
+      case GenericType::LATCH:   return "LATCH";
+      case GenericType::SDFF:    return "SDFF";
 
-      case GenericGateType::CLKINV:  return "CLKINV";
-      case GenericGateType::TBUF:    return "TBUF";
-      case GenericGateType::TIEHI:   return "TIEHI";
-      case GenericGateType::TIELO:   return "TIELO";
+      case GenericType::CLKINV:  return "CLKINV";
+      case GenericType::TBUF:    return "TBUF";
+      case GenericType::TIEHI:   return "TIEHI";
+      case GenericType::TIELO:   return "TIELO";
 
-      case GenericGateType::UNKNOWN: return "UNKNOWN";
+      case GenericType::UNKNOWN: return "UNKNOWN";
     }
     return "UNKNOWN";
   }
 }
 
 // Print enums (particularly, the generic gate type)
-    // std::ostream& operator<<(std::ostream& out, const GenericGateType value){
+    // std::ostream& operator<<(std::ostream& out, const GenericType value){
     //     return out << [value]{
     //     #define PROCESS_VAL(p) case(p): return #p;
     //         switch(value){

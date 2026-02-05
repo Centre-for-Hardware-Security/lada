@@ -14,26 +14,30 @@ namespace re_registers {
 
             void preprocessNetlist(NetlistGraph& netlistGraph);
             
-            void identifyRegisters(const NetlistGraph& netlistGraph, const int depth);
+            void identifyRegisters(NetlistGraph& netlistGraph, const int depth);
             
         private:
             // void mergeGateInputWires(GateNode* inputGate, GateNode& currGate, int inputGateIndex);
 
-            int index1D(const int id1, const int id2);
+            int computeIndex(const int id1, const int id2, const int dimension);
 
             bool doesScoreExist(const int candidateID, const int comparisonID, const std::vector<float> preComputedScores, const int dim);
 
-            float getSimilarityScore(const NetEdge& candidateWire, const NetEdge& comparisonWire, const int searchDepth);
+            // float getSimilarityScore(const NetEdge& candidateWire, const NetEdge& comparisonWire, const int searchDepth);
 
-            float getSimilarityScore(const GateNode* candidateGate, const GateNode* comparisonGate, const int searchDepth);
+            float getSimilarityScore(const LogicVertex* candidateGate, const LogicVertex* comparisonGate, const int searchDepth);
 
-            float maximumMatching();
+            float maximumMatching();            
+
+            std::vector<NetEdge> dataRegisters;
+            std::vector<NetEdge> stateRegisters;
 
             // Thresholds
             float similarityScoreThreshold;
+            float similarityScoreThreshold2;
             float similarPairThreshold; 
 
-            // Fields used during algorithm
+            // Fields used during algorithm looping
             std::vector<float> wireScores;
             std::vector<float> gateScores;
             int netDim;

@@ -9,7 +9,7 @@
 #define __NETLISTGRAPH_TYPES_H
 
 namespace re_registers { 
-  enum GenericGateType {
+  enum GenericType {
     // Basic combinational
     INV,
     BUF,
@@ -55,24 +55,31 @@ namespace re_registers {
   // Superclass used in RELIC implementation 
   struct LogicVertex {
     LogicVertex() = default;
-    LogicVertex(const GenericGateType& genericName): genericType(genericName) {}
+    LogicVertex(const std::string inputName, const GenericType& genericName): name(inputName), genericType(genericName) {}
 
     // Port name, connected gate name 
     std::vector<std::tuple<std::string, LogicVertex*>> inGates;
     std::vector<std::tuple<std::string, LogicVertex*>> outGates;
-    GenericGateType genericType;
+
+    std::string name;
+    GenericType genericType;
+    int numID;
+    // 1 - State, 0 - Data
+    bool stateOrData; 
   };
 
   struct GateNode : LogicVertex {
     GateNode() = default;
     GateNode(const std::string& gateType): type(gateType) {}
-    GateNode(const std::string& gateType, const std::string& gateName, const GenericGateType& genericName): type(gateType), name(gateName), LogicVertex(genericName) {}
-    GateNode(const std::string& gateName, const GenericGateType& genericName): name(gateName), LogicVertex(genericName) {}
+    GateNode(const std::string& gateType, const std::string& gateName, const GenericType& genericName): type(gateType), LogicVertex(gateName, genericName) {}
+    GateNode(const std::string& gateName, const GenericType& genericName): LogicVertex(gateName, genericName) {}
 
+    // "Complex" cell library type, the full name
     std::string type;
-    // GenericGateType genericType;
-    std::string name;
-    int numID;
+
+    // GenericType genericType;
+    // std::string name;
+    // int numID;
 
     // Port name, connected gate
     // std::vector<std::tuple<std::string, GateNode*>> inGates;
@@ -81,10 +88,13 @@ namespace re_registers {
 
   struct NetEdge : LogicVertex {
     NetEdge() = default;
-    NetEdge(const std::string& netName): name(netName) {}
+    // NetEdge(const std::string& netName): name(netName) {}
 
-    int numID;
-    std::string name;
+    int similarPairs = 0;
+    // std::vector<float> highlySimilarScores;
+
+    // int numID;
+    // std::string name;
 
     // // Port name, connected gate name
     // // Gates in which the net is connected to an input port
@@ -108,7 +118,7 @@ namespace re_registers {
 
       void printNumberOfGates();
     private:      
-      std::string_view genericToString(GenericGateType g);
+      std::string_view genericToString(GenericType g);
   };
 } 
 

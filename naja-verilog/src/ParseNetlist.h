@@ -41,14 +41,14 @@ namespace re_registers {
             int instanceNum = 0; 
             int netNum = 0;
             std::string instanceType;
-            GenericGateType instanceGenericType;
+            GenericType instanceGenericType;
             std::string instanceName;
             // int instanceNameCounter = 1000; 
  
             // Helper methods 
-            GenericGateType classifyASAP7Cell(std::string_view s);
+            GenericType classifyASAP7Cell(std::string_view s);
             void convertToAOIGFormat(); 
             void connectTwoGates(GateNode& fromGate, GateNode& toGate);
-            void addNetPortConnections(const GateNode* inputBoundaryGate, const GateNode* outputBoundaryGate);
+            void addNetPortConnections(GateNode* inputBoundaryGate, GateNode* outputBoundaryGate);
     };
 }
