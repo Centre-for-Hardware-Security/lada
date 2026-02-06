@@ -33,6 +33,7 @@ set(SOURCES
   RegisterAlgorithm.cpp
   NetlistGraph.cpp
   RELICImplementation.cpp
+  RunRELIC.cpp
 )
 
 set(HEADERS
@@ -74,4 +75,7 @@ if(PROJECT_IS_TOP_LEVEL)
 
   add_executable(extract_registers ExtractRegisters.cpp)
   target_link_libraries(extract_registers naja_verilog stdc++fs)
+
+  add_executable(run_relic RunRELIC.cpp)
+  target_link_libraries(run_relic naja_verilog stdc++fs)
 endif()

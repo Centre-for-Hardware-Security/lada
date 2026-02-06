@@ -56,7 +56,7 @@ namespace re_registers {
   // 
   struct CircuitNode {
     CircuitNode() = default;
-    CircuitNode(const std::string inputName, const GenericType& genericName): name(inputName), genericType(genericName) {}
+    CircuitNode(const std::string inputName, const GenericType genericName): name(inputName), genericType(genericName) {}
 
     // Port name, connected gate name 
     std::vector<std::string> inPorts;
@@ -72,8 +72,8 @@ namespace re_registers {
   struct GateNode : CircuitNode {
     GateNode() = default;
     GateNode(const std::string& gateType): type(gateType) {}
-    GateNode(const std::string& gateType, const std::string& gateName, const GenericType& genericName): type(gateType), CircuitNode(gateName, genericName) {}
-    GateNode(const std::string& gateName, const GenericType& genericName): CircuitNode(gateName, genericName) {}
+    GateNode(const std::string& gateType, const std::string& gateName, const GenericType genericName): type(gateType), CircuitNode(gateName, genericName) {}
+    GateNode(const std::string& gateName, const GenericType genericName): CircuitNode(gateName, genericName) {}
 
     // "Complex" cell library type, the full name
     std::string type;

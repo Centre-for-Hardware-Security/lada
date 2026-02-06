@@ -42,7 +42,7 @@ namespace re_registers {
   void NetlistGraph::printGraph() {
     for (const auto& gatePair : gates) {
       const GateNode& gate = gatePair.second;
-      std::cout << "Gate: " << gate.name << " Type: " << gate.type << " Generic: " << genericToString(gate.genericType) << std::endl; // << " ID: " << addressof(gate)
+      std::cout << "Gate: " << gate.name << " Type: " << gate.type << " Generic: " << genericToString(gate.genericType) << " ID: " << gate.numID << std::endl; // << " ID: " << addressof(gate)
       std::cout << "  Input Connections:" << std::endl;
       int i = 0;
       for (CircuitNode* inGate : gate.inGates) {

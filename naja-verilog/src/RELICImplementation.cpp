@@ -9,44 +9,106 @@ namespace re_registers {
 
   // Convert netlist to AIG representation and merge wires 
   // Nevermind, we're not doing the AND-OR-INVERT conversion. Instead, just do the wire and gate merging 
-  void RELICImplementation::preprocessNetlist(NetlistGraph& netlistGraph) {      
-    for (const auto& gateTuple : netlistGraph.gates) {
-      GateNode gate = gateTuple.second;
+  void RELICImplementation::preprocessNetlist(NetlistGraph& netlistGraph) {  
+    // Store the original size to generate number IDs for (possible) new gates    
+    int originalSize = netlistGraph.gates.size();
+
+    for (auto& gatePair : netlistGraph.gates) {
+      GateNode& gate = gatePair.second;
 
       // The preprocessing steps only apply to AND-OR-INV logic 
       if (gate.genericType == GenericType::AND || gate.genericType == GenericType::OR) {
+
+        // Store the original set of inputs in a different array because inGates is going to be modified in this method
+        // That means we can't iterate over it here because that would cause a segmentation fault 
+        CircuitNode* originalFanin[gate.inGates.size()];
+        for (int j = 0; j < gate.inGates.size(); j++) {
+          originalFanin[j] = gate.inGates[j];
+        }
+
         int inputGateIndex = 0;
-        for (CircuitNode* inputGate : gate.inGates) {
+        for (CircuitNode* inputGate : originalFanin) {
+
+          std::cout << " " << std::endl;
+          std::cout << gate.name << " " << inputGate -> name << std::endl;
+          for (CircuitNode* test : gate.inGates) {
+            std::cout << test->name << std::endl;
+          }
+
           // First case:
           // Merge an input gate when its AND-OR type is the same as the current gate
+          // Also, it seems the optimizations in RELIC assume that the input gate is only connected to the current gate, 
+          // and no others, so filter gates with a fan-out greater than 1 
+          std::cout << "INPUT " << inputGate->name << std::endl;
           if ((inputGate->genericType == GenericType::AND || inputGate->genericType == GenericType::OR) 
-          && inputGate->genericType == gate.genericType) {
+          && inputGate->genericType == gate.genericType && inputGate->outGates.size() == 1) { 
+            std::cout << "before case 1 insertion" << std::endl;
             // General procedure for merging described here
             // First, remove the input gate from the current gate's fan-in 
             gate.inGates.erase(gate.inGates.begin() + inputGateIndex);
+            gate.inPorts.erase(gate.inPorts.begin() + inputGateIndex);
 
             // Second, connect the input wires of input gate to the current gate's fan-in. 
             // This completes the merging.
             gate.inGates.insert(gate.inGates.end(), std::make_move_iterator(inputGate->inGates.begin()), 
               std::make_move_iterator(inputGate->inGates.end()));
+            gate.inPorts.insert(gate.inPorts.end(), std::make_move_iterator(inputGate->inPorts.begin()), 
+              std::make_move_iterator(inputGate->inPorts.end()));
+
+            netlistGraph.gates.erase(inputGate->numID);
+
+            std::cout << "after case 1 insertion" << std::endl;
+          }
+
+          std::cout << "continuing on" << std::endl;
+          for (CircuitNode* test : gate.inGates) {
+            std::cout << test->name << std::endl;
           }
 
           // Second case:
           // Merge an input gate when there's an inverter in front of it and its AND-OR type is opposite from the current gate
           // So first check if the input gate is an inverter
-          if (inputGate->genericType == GenericType::INV) {            
-            // Then check if any of the input gate's inputs are "opposite" of the current AND-OR 
-            for (CircuitNode* secondLayerGate : inputGate->inGates) {              
-              if ((secondLayerGate->genericType == GenericType::AND || secondLayerGate->genericType == GenericType::OR)
-              && secondLayerGate->genericType != gate.genericType) {
-                // Remove inverter from current gate's fan-in
-                gate.inGates.erase(gate.inGates.begin() + inputGateIndex);
+          if (inputGate->genericType == GenericType::INV && inputGate->inGates.size() > 0) {           
+            std::cout << "CASE 1 INNER" << std::endl;
 
-                // Add the input wires from the inverter's input gate
-                gate.inGates.insert(gate.inGates.end(), std::make_move_iterator(secondLayerGate->inGates.begin()), 
-                  std::make_move_iterator(secondLayerGate->inGates.end()));
+            // Then check if any of the input gate's inputs are "opposite" of the current AND-OR 
+            // Or actually, there's only one gate input to the inverter because...it's an inverter
+            CircuitNode* secondLayerGate = inputGate->inGates[0];
+
+            std::cout << "CASE 2 INNER" << std::endl;          
+
+            if ((secondLayerGate->genericType == GenericType::AND || secondLayerGate->genericType == GenericType::OR)
+            && secondLayerGate->genericType != gate.genericType && secondLayerGate->outGates.size() == 1) {
+              std::cout << "before case 2 insertion" << std::endl;
+              // Remove inverter from current gate's fan-in
+              gate.inGates.erase(gate.inGates.begin() + inputGateIndex);
+              gate.inPorts.erase(gate.inPorts.begin() + inputGateIndex);
+
+              // Add the input wires from the inverter's input gate and place an inverter for each 
+              for (int k = 0; k < secondLayerGate->inGates.size(); k++) {
+                // Make an inverter
+                int newID = originalSize + 1;
+                netlistGraph.gates[newID] = GateNode(secondLayerGate->inGates[k]->name, GenericType::INV);
+                netlistGraph.gates[newID].numID = newID;
+
+                // Connect the second layer of gates to the new inverter
+                netlistGraph.gates[newID].inGates.push_back(secondLayerGate->inGates[k]);
+                netlistGraph.gates[newID].inPorts.push_back(secondLayerGate->inPorts[k]);
+
+                // Connect the new inverter to the original gate's fan-in
+                gate.inGates.push_back(&netlistGraph.gates[newID]);
+                gate.inPorts.push_back("Z");
+
+                // Update the record of the original graph size so we can add more gates
+                originalSize++;
               }
-            }
+              
+
+              netlistGraph.gates.erase(inputGate->numID);
+              netlistGraph.gates.erase(secondLayerGate->numID);
+              
+              std::cout << "after case 2 insertion" << std::endl;
+            }            
           }
 
           inputGateIndex++;
