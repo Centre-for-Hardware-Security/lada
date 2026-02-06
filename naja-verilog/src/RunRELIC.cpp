@@ -28,14 +28,12 @@ int main(int argc, char* argv[]) {
   constructor.parse(filePath); 
   re_registers::NetlistGraph* circuitGraph = constructor.getNetlistGraph();
   circuitGraph->constructGraphConnections();
-  circuitGraph->printGraph();
+  // circuitGraph->printGraph();
   
   re_registers::RELICImplementation relic; 
-  std::cout << "before preprocess" << std::endl;
   relic.preprocessNetlist(*circuitGraph);
-  std::cout << "after preprocess" << std::endl;
   
-  circuitGraph->printGraph();
+  // circuitGraph->printGraph();
   circuitGraph->printNumberOfGates();
   return 0;
 }

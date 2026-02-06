@@ -28,21 +28,12 @@ namespace re_registers {
 
         int inputGateIndex = 0;
         for (CircuitNode* inputGate : originalFanin) {
-
-          std::cout << " " << std::endl;
-          std::cout << gate.name << " " << inputGate -> name << std::endl;
-          for (CircuitNode* test : gate.inGates) {
-            std::cout << test->name << std::endl;
-          }
-
           // First case:
           // Merge an input gate when its AND-OR type is the same as the current gate
           // Also, it seems the optimizations in RELIC assume that the input gate is only connected to the current gate, 
           // and no others, so filter gates with a fan-out greater than 1 
-          std::cout << "INPUT " << inputGate->name << std::endl;
           if ((inputGate->genericType == GenericType::AND || inputGate->genericType == GenericType::OR) 
           && inputGate->genericType == gate.genericType && inputGate->outGates.size() == 1) { 
-            std::cout << "before case 1 insertion" << std::endl;
             // General procedure for merging described here
             // First, remove the input gate from the current gate's fan-in 
             gate.inGates.erase(gate.inGates.begin() + inputGateIndex);
@@ -56,30 +47,18 @@ namespace re_registers {
               std::make_move_iterator(inputGate->inPorts.end()));
 
             netlistGraph.gates.erase(inputGate->numID);
-
-            std::cout << "after case 1 insertion" << std::endl;
-          }
-
-          std::cout << "continuing on" << std::endl;
-          for (CircuitNode* test : gate.inGates) {
-            std::cout << test->name << std::endl;
           }
 
           // Second case:
           // Merge an input gate when there's an inverter in front of it and its AND-OR type is opposite from the current gate
           // So first check if the input gate is an inverter
-          if (inputGate->genericType == GenericType::INV && inputGate->inGates.size() > 0) {           
-            std::cout << "CASE 1 INNER" << std::endl;
-
+          if (inputGate->genericType == GenericType::INV && inputGate->inGates.size() > 0) {
             // Then check if any of the input gate's inputs are "opposite" of the current AND-OR 
             // Or actually, there's only one gate input to the inverter because...it's an inverter
             CircuitNode* secondLayerGate = inputGate->inGates[0];
 
-            std::cout << "CASE 2 INNER" << std::endl;          
-
             if ((secondLayerGate->genericType == GenericType::AND || secondLayerGate->genericType == GenericType::OR)
             && secondLayerGate->genericType != gate.genericType && secondLayerGate->outGates.size() == 1) {
-              std::cout << "before case 2 insertion" << std::endl;
               // Remove inverter from current gate's fan-in
               gate.inGates.erase(gate.inGates.begin() + inputGateIndex);
               gate.inPorts.erase(gate.inPorts.begin() + inputGateIndex);
@@ -106,8 +85,6 @@ namespace re_registers {
 
               netlistGraph.gates.erase(inputGate->numID);
               netlistGraph.gates.erase(secondLayerGate->numID);
-              
-              std::cout << "after case 2 insertion" << std::endl;
             }            
           }
 
