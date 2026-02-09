@@ -19,18 +19,18 @@ namespace re_registers {
 
       // Use the wires' stored I/O information to construct connections between gates in the graph 
       int i = 0;      
-      for (CircuitNode* outGate : net.outGates) {
-        outPortName = net.outPorts[i]; 
+      for (CircuitNode* inGate : net.inGates) {
+        inPortName = net.inPorts[i]; 
         int j = 0; 
 
-        for (CircuitNode* inGate : net.inGates) {
-          inPortName = net.inPorts[j];
+        for (CircuitNode* outGate : net.outGates) {
+          outPortName = net.outPorts[j];
 
-          inGate->inGates.push_back(outGate);
-          inGate->inPorts.push_back(inPortName);
+          outGate->inGates.push_back(inGate);
+          outGate->inPorts.push_back(outPortName);
 
-          outGate->outGates.push_back(inGate);          
-          outGate->outPorts.push_back(outPortName);
+          inGate->outGates.push_back(outGate);          
+          inGate->outPorts.push_back(inPortName);
           j++;
         }
         i++;

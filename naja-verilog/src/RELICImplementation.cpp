@@ -81,7 +81,6 @@ namespace re_registers {
                 // Update the record of the original graph size so we can add more gates
                 originalSize++;
               }
-              
 
               netlistGraph.gates.erase(inputGate->numID);
               netlistGraph.gates.erase(secondLayerGate->numID);
@@ -95,7 +94,12 @@ namespace re_registers {
   }
 
   // Main register identification algorithm, following fastRELIC and RELIC's description
-  void RELICImplementation::identifyRegisters(NetlistGraph& netlistGraph, const int depth) {
+  void RELICImplementation::identifyRegisters(NetlistGraph& netlistGraph, const int depth, const float similarityScoreThresholdIn, const float similarityScoreThreshold2In, const int similarPairThresholdIn) {
+    similarityScoreThreshold = similarityScoreThresholdIn;
+    similarityScoreThreshold2 = similarityScoreThreshold2In;
+    similarPairThreshold = similarPairThresholdIn;
+    setDepth = depth;
+
     // Initialize the memoization variables with a value that signifies undefined similarity score 
     // -1 works because it's impossible for similarity to be negative (lowest is 0)
     netDim = netlistGraph.nets.size();
@@ -106,6 +110,11 @@ namespace re_registers {
     
     for (auto& candidateWirePair : netlistGraph.nets) {
       for (auto& comparisonWirePair : netlistGraph.nets) {
+        // Skip if they're the same wire 
+        if (&candidateWirePair.second.numID == &comparisonWirePair.second.numID) {
+          continue;
+        }
+
         NetEdge* candidateWire = &candidateWirePair.second;
         NetEdge* comparisonWire = &comparisonWirePair.second;
 
@@ -129,12 +138,23 @@ namespace re_registers {
     for (auto& wirePair : netlistGraph.nets) {
       NetEdge& currWire = wirePair.second;
       if (currWire.similarPairs > similarPairThreshold) {
-        dataRegisters.push_back(currWire); 
+        dataRegisters.push_back(&currWire); 
       }
       else {
-        stateRegisters.push_back(currWire);
+        stateRegisters.push_back(&currWire);
       }
     }
+
+    // Print results
+    std::cout << "Data Registers" << std::endl;
+    for (NetEdge* dataRegister : dataRegisters) {
+      std::cout << dataRegister->name << std::endl;
+    }
+    std::cout << "\n\nState Registers" << std::endl;
+    for (NetEdge* stateRegister : stateRegisters) {
+      std::cout << stateRegister->name << std::endl;
+    }
+
   }
 
   // DOUBLECHECK this assumption of the calculation for the index
@@ -149,28 +169,43 @@ namespace re_registers {
   }
 
   float RELICImplementation::getSimilarityScore(const CircuitNode* candidate, const CircuitNode* comparison, const int searchDepth) {
+    bool isFirstStage = (candidate->genericType == GenericType::NET && comparison->genericType == GenericType::NET);
+
     float max = std::max(candidate->inGates.size(), comparison->inGates.size());
     float min = std::max(candidate->inGates.size(), comparison->inGates.size());
 
+    // std::cout << candidate->genericType << " " << comparison->genericType << std::endl;
+
     // Exact structural matching of gate type (return 0 if they don't have the same gate type)
     if (candidate->genericType != comparison->genericType) {
-      return 0;
+      return 0.0;
     }
 
     if (searchDepth == 0) {
       return min / max;
     }
-
-    HopcroftKarp bipartiteGraph = HopcroftKarp(candidate->inGates.size(), comparison->inGates.size());
+    
+    // std::cout << searchDepth << " " << candidate-> name << " " << comparison->name << std::endl;
+        
+    HopcroftKarp bipartiteGraph = HopcroftKarp(candidate->inGates.size(), comparison->inGates.size());    
 
     for (int i = 0; i < candidate->inGates.size(); i++) {
       for (int j = 0; j < comparison->inGates.size(); j++) {
         // Try and retrieve similarity score if it's been computed already (memoization)
         float similarityScore = gateScores[computeIndex(candidate->inGates[i]->numID, comparison->inGates[j]->numID, gateDim)];
+        // std::cout << similarityScore << std::endl;
         if (similarityScore == -1.0) {
+          // std::cout << candidate->inGates[i]->name << " " << comparison->inGates[j]->name << std::endl;
+          // std::cout << candidate->inGates[i]->numID << " " << comparison->inGates[j]->numID << std::endl;
+          // std::cout << candidate->inGates[i] << " " << comparison->inGates[j] << " " << searchDepth << std::endl;
           similarityScore = getSimilarityScore(candidate->inGates[i], comparison->inGates[j], searchDepth - 1);
-          gateScores[computeIndex(candidate->numID, comparison->numID, gateDim)] = similarityScore;
-          gateScores[computeIndex(comparison->numID, candidate->numID, gateDim)] = similarityScore;
+          // std::cout << "bye" << std::endl;
+
+
+          if (searchDepth == setDepth - 1) {
+            gateScores[computeIndex(candidate->numID, comparison->numID, gateDim)] = similarityScore;
+            gateScores[computeIndex(comparison->numID, candidate->numID, gateDim)] = similarityScore;
+          }
         }
 
         // Add edge from a to b in bipartite graph if score passes the threshold
@@ -180,8 +215,20 @@ namespace re_registers {
       }
     }
 
+    // for (std::vector<int> vec : bipartiteGraph.graph) {
+    //   for (int biNode : vec) {
+    //     std::cout << biNode << std::endl;
+    //   }
+    // }
 
-    return bipartiteGraph.runMaximumMatching() / max;
+    // std::cout << "Started matching" << std::endl;
+    float matchScore = bipartiteGraph.runMaximumMatching();
+    // std::cout << matchScore << std::endl;
+
+    // if (searchDepth == 6) {
+    //   std::cout << matchScore << std::endl;
+    // }
+    return matchScore / max;
   }
 
   // Hopcroft-Karp implementation for maximum bipartite matching

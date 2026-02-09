@@ -35,5 +35,7 @@ int main(int argc, char* argv[]) {
   
   // circuitGraph->printGraph();
   circuitGraph->printNumberOfGates();
+  
+  relic.identifyRegisters(*circuitGraph, 6, 0.5f, 0.5f, 5.0f);
   return 0;
 }

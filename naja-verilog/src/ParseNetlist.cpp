@@ -79,12 +79,12 @@ namespace re_registers {
         netNum++;
       }
       if (outputPorts.count(connectedPorts[i])) {
-        circuitGraph.nets[connectedNets[i]].outPorts.push_back(connectedPorts[i]);
-        circuitGraph.nets[connectedNets[i]].outGates.push_back(outputBoundaryGate);
+        circuitGraph.nets[connectedNets[i]].inPorts.push_back(connectedPorts[i]);
+        circuitGraph.nets[connectedNets[i]].inGates.push_back(outputBoundaryGate);
       }
       else {
-        circuitGraph.nets[connectedNets[i]].inPorts.push_back(connectedPorts[i]);
-        circuitGraph.nets[connectedNets[i]].inGates.push_back(inputBoundaryGate);
+        circuitGraph.nets[connectedNets[i]].outPorts.push_back(connectedPorts[i]);
+        circuitGraph.nets[connectedNets[i]].outGates.push_back(inputBoundaryGate);
       }
     }
   }

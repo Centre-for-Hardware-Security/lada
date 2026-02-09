@@ -12,25 +12,26 @@ namespace re_registers {
 
             void preprocessNetlist(NetlistGraph& netlistGraph);
             
-            void identifyRegisters(NetlistGraph& netlistGraph, const int depth);
+            void identifyRegisters(NetlistGraph& netlistGraph, const int depth, const float similarityScoreThresholdIn, const float similarityScoreThreshold2In, const int similarPairThresholdIn);
             
         private:
             int computeIndex(const int id1, const int id2, const int dimension);
 
             bool doesScoreExist(const int candidateID, const int comparisonID, const std::vector<float> preComputedScores, const int dim);
 
-            float getSimilarityScore(const CircuitNode* candidateGate, const CircuitNode* comparisonGate, const int searchDepth);      
+            float getSimilarityScore(const CircuitNode* candidateGate, const CircuitNode* comparisonGate, const int searchDepth);
 
             // 
-            std::vector<NetEdge> dataRegisters;
-            std::vector<NetEdge> stateRegisters;
+            std::vector<NetEdge*> dataRegisters;
+            std::vector<NetEdge*> stateRegisters;
 
-            // Thresholds
+            // Thresholds and parameters
             float similarityScoreThreshold;
             float similarityScoreThreshold2;
-            float similarPairThreshold; 
+            int similarPairThreshold; 
+            int setDepth;
 
-            // Fields used during algorithm looping
+            // Fields stored for access across all methods during algorithm looping
             std::vector<float> wireScores;
             std::vector<float> gateScores;
             int netDim;
@@ -44,7 +45,7 @@ namespace re_registers {
     // Constants used by our algorithm
     namespace HKConstants {
         const int NIL       = 0;
-        const int MAX_SIZE  = 100000;
+        const int MAX_SIZE  = 1000;
         const int INF       = 1000000;
     }
 
