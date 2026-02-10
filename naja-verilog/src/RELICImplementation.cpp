@@ -130,7 +130,12 @@ namespace re_registers {
           // For every wire, keep track of the number of pairs it's highly similar to
           if (similarityScore > similarityScoreThreshold) {
             candidateWire->similarPairs++;
+            comparisonWire->similarPairs++;
           }
+
+          // if (candidateWire->name == "haddr[1]") {
+          //   std::cout << similarityScore << std::endl;
+          // }
         }
       }
     }
@@ -146,13 +151,13 @@ namespace re_registers {
     }
 
     // Print results
-    std::cout << "Data Registers" << std::endl;
+    std::cout << "\nData Registers" << std::endl;
     for (NetEdge* dataRegister : dataRegisters) {
-      std::cout << dataRegister->name << std::endl;
+      std::cout << dataRegister->name << "\t\t" << dataRegister->similarPairs << std::endl;
     }
     std::cout << "\n\nState Registers" << std::endl;
     for (NetEdge* stateRegister : stateRegisters) {
-      std::cout << stateRegister->name << std::endl;
+      std::cout << stateRegister->name << "\t\t" << stateRegister->similarPairs << std::endl;
     }
 
   }
@@ -172,25 +177,45 @@ namespace re_registers {
     bool isFirstStage = (candidate->genericType == GenericType::NET && comparison->genericType == GenericType::NET);
 
     float max = std::max(candidate->inGates.size(), comparison->inGates.size());
-    float min = std::max(candidate->inGates.size(), comparison->inGates.size());
+    float min = std::min(candidate->inGates.size(), comparison->inGates.size());
 
     // std::cout << candidate->genericType << " " << comparison->genericType << std::endl;
 
     // Exact structural matching of gate type (return 0 if they don't have the same gate type)
     if (candidate->genericType != comparison->genericType) {
       return 0.0;
+    }    
+
+    if (searchDepth == 0 || candidate->inGates.size() == 0) {
+      // If the candidate net doesn't have a fan-in (meaning it's just a primary input), then there's no similarity
+      if (searchDepth == setDepth) {
+        return 0;
+      }
+      // If the candidate gate has no fan-in but we haven't hit the search depth yet, doing max/min won't work because we know 
+      // for sure the gates have the same type (passed the earlier check), and max / min = 0 then (which wouldn't be accurate).
+      // So we have to return a 1 to reflect that the pair are of the same gate type, and normalization is unnecessary because 
+      // the candidate gate has no fan-in anyways
+      else if (max == 0 || min == 0) {
+      // else if (searchDepth > 0 && (max == 0 || min == 0)) {
+        return 1;
+      }
+      // Default RELIC case for normalizing the similarity
+      else {
+        return min / max;
+      }
+      // return ((max == 0 || min == 0) && candidate->inGates.size() == 0) ? 1 : min / max;
     }
 
-    if (searchDepth == 0) {
-      return min / max;
-    }
-    
-    // std::cout << searchDepth << " " << candidate-> name << " " << comparison->name << std::endl;
-        
+    // std::cout << searchDepth << " " << candidate->name << " " << comparison->name << std::endl;    
+
     HopcroftKarp bipartiteGraph = HopcroftKarp(candidate->inGates.size(), comparison->inGates.size());    
 
     for (int i = 0; i < candidate->inGates.size(); i++) {
       for (int j = 0; j < comparison->inGates.size(); j++) {
+        // if (candidate->inGates[i]->numID == comparison->inGates[j]->numID) {
+        //   continue;
+        // }
+
         // Try and retrieve similarity score if it's been computed already (memoization)
         float similarityScore = gateScores[computeIndex(candidate->inGates[i]->numID, comparison->inGates[j]->numID, gateDim)];
         // std::cout << similarityScore << std::endl;
@@ -201,28 +226,47 @@ namespace re_registers {
           similarityScore = getSimilarityScore(candidate->inGates[i], comparison->inGates[j], searchDepth - 1);
           // std::cout << "bye" << std::endl;
 
-
           if (searchDepth == setDepth - 1) {
             gateScores[computeIndex(candidate->numID, comparison->numID, gateDim)] = similarityScore;
             gateScores[computeIndex(comparison->numID, candidate->numID, gateDim)] = similarityScore;
           }
+
+          // std::cout << "Computed SS of " << candidate->inGates[i]->name << " and " << comparison->inGates[j]->name << " " << similarityScore << std::endl;
+        }
+        else {
+          // std::cout << "SS already found: " << candidate->inGates[i]->name << " " << comparison->inGates[j]->name << " " << similarityScore << std::endl;
         }
 
         // Add edge from a to b in bipartite graph if score passes the threshold
         if (similarityScore > similarityScoreThreshold) {
-          bipartiteGraph.addEdge(i, j);
+          bipartiteGraph.addEdge(i+1, j+1);
+          // std::cout << "i " << i << " j " << j << std::endl;
+          // std::cout << searchDepth << " " << candidate->name << " " << comparison->name << std::endl;
+          // std::cout << searchDepth << "Add edge: " << candidate->inGates[i]->name << " " << comparison->inGates[j]->name << std::endl;
         }
       }
     }
 
     // for (std::vector<int> vec : bipartiteGraph.graph) {
     //   for (int biNode : vec) {
-    //     std::cout << biNode << std::endl;
+    //     std::cout << biNode;
+    //   }
+    //   if (vec.size() > 0) {
+    //     std::cout << std::endl;
     //   }
     // }
 
     // std::cout << "Started matching" << std::endl;
+
+
     float matchScore = bipartiteGraph.runMaximumMatching();
+    // if (bipartiteGraph.graph[0].size() > 0 || bipartiteGraph.graph[1].size() > 0 || bipartiteGraph.graph[2].size() > 0) {
+    //   std::cout << bipartiteGraph.num_nodes_left << " " << bipartiteGraph.num_nodes_right << std::endl;
+    //   std::cout << "Graph size " << bipartiteGraph.currSize << std::endl;
+    //   // std::cout << "Random matching " << bipartiteGraph.matching[0] << std::endl;
+    //   std::cout << "Match score " << matchScore << " " << &bipartiteGraph << std::endl;      
+    // }
+    
     // std::cout << matchScore << std::endl;
 
     // if (searchDepth == 6) {
@@ -238,6 +282,7 @@ namespace re_registers {
   void HopcroftKarp::addEdge(int left_edge, int right_edge) {
     graph[left_edge].push_back(right_edge + num_nodes_left);
     graph[right_edge + num_nodes_left].push_back(left_edge);
+    currSize++;
   }
 
   bool HopcroftKarp::bfs() {
@@ -287,7 +332,7 @@ namespace re_registers {
           if(dfs(matching[right])) {
             matching[left] = right;
             matching[right] = left;
-            std::cout<<"\n\tFound Matching; left: "<<left<<", right: "<<right;
+            // std::cout<<"\n\tFound Matching; left: "<<left<<", right: "<<right;
             return true;
           }
         }
@@ -305,11 +350,11 @@ namespace re_registers {
 
   float HopcroftKarp::runMaximumMatching() {
     // Run the algorithm to count max matching
-    float num_matching;
+    float num_matching = 0.0;
     while(bfs()) {
       for(int i = 0; i <= num_nodes_left; i++) {
         if(matching[i] == HKConstants::NIL && dfs(i)) {
-          num_matching = num_matching + 1.0;
+          num_matching += 1.0;
         }
       }
     }

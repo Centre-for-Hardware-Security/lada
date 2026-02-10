@@ -37,5 +37,25 @@ int main(int argc, char* argv[]) {
   circuitGraph->printNumberOfGates();
   
   relic.identifyRegisters(*circuitGraph, 6, 0.5f, 0.5f, 5.0f);
+
+  re_registers::HopcroftKarp hktest = re_registers::HopcroftKarp(1, 1);
+  hktest.addEdge(1, 1);
+  // hktest.addEdge(1, 0);
+  std::cout << " " << std::endl;
+  for (std::vector<int> vec : hktest.graph) {
+    for (int biNode : vec) {
+      std::cout << biNode << " ";
+    }
+    if (vec.size() > 0) {
+      std::cout << " " << std::endl;
+    }
+  }
+  if (hktest.graph[0].size() > 0) {
+    std::cout << hktest.num_nodes_left << " " << hktest.num_nodes_right << std::endl;
+  }
+  float matchScore = hktest.runMaximumMatching();
+  std::cout << " " << std::endl;
+  std::cout << matchScore << std::endl;
+
   return 0;
 }

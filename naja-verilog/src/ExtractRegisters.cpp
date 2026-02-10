@@ -31,7 +31,7 @@ int main(int argc, char* argv[]) {
 
   re_registers::NetlistGraph* circuitGraph = constructor.getNetlistGraph();
   circuitGraph->constructGraphConnections();
-  // circuitGraph->printGraph();
+  circuitGraph->printGraph();
   circuitGraph->printNumberOfGates();
 
   // re_registers::RegisterAlgorithm revEngProgram;

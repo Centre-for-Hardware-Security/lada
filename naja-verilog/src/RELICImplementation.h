@@ -45,21 +45,12 @@ namespace re_registers {
     // Constants used by our algorithm
     namespace HKConstants {
         const int NIL       = 0;
-        const int MAX_SIZE  = 1000;
-        const int INF       = 1000000;
+        const int MAX_SIZE  = 100; // 100000
+        const int INF       = 1000; // 1000000
     }
 
     class HopcroftKarp {
         private:            
-            // Cached number of nodes on each side
-            int num_nodes_left, num_nodes_right;
-
-            // A mapping of matched nodes used during the algorithm
-            int matching[HKConstants::MAX_SIZE];
-
-            // Distance stored during search
-            int distance[HKConstants::MAX_SIZE];
-
             // Private functions
             void input_data_test();
             void input_data();
@@ -69,7 +60,22 @@ namespace re_registers {
 
         public:
             HopcroftKarp() = default;
-            HopcroftKarp(int in_num_nodes_left, int in_num_nodes_right): num_nodes_left(in_num_nodes_left), num_nodes_right(in_num_nodes_right) {}
+            // Make sure to clear out "stale" memory in the constructor. Previously, there was a bug where Hopcroft Karp objects would somehow
+            // keep the old matching values from a previously initialized object (even though they should have been different). Or maybe 
+            // it was just some initialization problem. But either way, you have to clear the arrays 
+            HopcroftKarp(int in_num_nodes_left, int in_num_nodes_right): num_nodes_left(in_num_nodes_left), num_nodes_right(in_num_nodes_right) {
+                int N = num_nodes_left + num_nodes_right + 1; // include NIL=0, nodes up to L+R
+
+                if (N >= HKConstants::MAX_SIZE) {
+                    throw std::runtime_error("HopcroftKarp: MAX_SIZE too small");
+                }
+
+                // Clear adjacency lists for nodes we may touch
+                for (int i = 0; i <= N; ++i) graph[i].clear();
+
+                // Initialize algorithm arrays
+                for (int i = 0; i <= N; ++i) matching[i] = HKConstants::NIL;
+            }
 
             // Nodes for both sides in the bipartite graph stored in arrays of vectors
             // We don't care about the values/weights of the nodes, just that they exist
@@ -81,6 +87,16 @@ namespace re_registers {
             //      on the right side of the graph.
             // This logic with index node numbering also extends to matching and distance
             std::vector<int> graph[HKConstants::MAX_SIZE];
+            int currSize = 0;
+
+            // Cached number of nodes on each side
+            int num_nodes_left, num_nodes_right;
+
+            // A mapping of matched nodes used during the algorithm
+            int matching[HKConstants::MAX_SIZE];
+
+            // Distance stored during search
+            int distance[HKConstants::MAX_SIZE];
 
             void addEdge(int id1, int id2);
 
