@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+3c765e7eca61b7b9580fe140655d3579 naja-verilog-build/src/VerilogParser.cpp
+539375015e2fe5d4b589b3e510176269 naja-verilog-build/src/VerilogScanner.cpp

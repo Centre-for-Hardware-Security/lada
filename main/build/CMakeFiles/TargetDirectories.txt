@@ -1,0 +1,8 @@
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/main/build/CMakeFiles/netlist_coords_re.dir
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/main/build/CMakeFiles/edit_cache.dir
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/main/build/CMakeFiles/rebuild_cache.dir
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/main/build/naja-verilog-build/CMakeFiles/edit_cache.dir
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/main/build/naja-verilog-build/CMakeFiles/rebuild_cache.dir
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/main/build/naja-verilog-build/src/CMakeFiles/naja_verilog.dir
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/main/build/naja-verilog-build/src/CMakeFiles/edit_cache.dir
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/main/build/naja-verilog-build/src/CMakeFiles/rebuild_cache.dir

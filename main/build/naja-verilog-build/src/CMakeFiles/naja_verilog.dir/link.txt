@@ -1,0 +1,2 @@
+/usr/bin/ar qc libnaja_verilog.a CMakeFiles/naja_verilog.dir/VerilogParser.cpp.o CMakeFiles/naja_verilog.dir/VerilogScanner.cpp.o CMakeFiles/naja_verilog.dir/VerilogTypes.cpp.o CMakeFiles/naja_verilog.dir/VerilogConstructor.cpp.o
+/usr/bin/ranlib libnaja_verilog.a

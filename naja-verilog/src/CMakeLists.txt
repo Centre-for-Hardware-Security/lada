@@ -29,11 +29,6 @@ set(SOURCES
   ${FLEX_VerilogScanner_OUTPUTS}
   VerilogTypes.cpp
   VerilogConstructor.cpp
-  ParseNetlist.cpp
-  RegisterAlgorithm.cpp
-  NetlistGraph.cpp
-  RELICImplementation.cpp
-  RunRELIC.cpp
 )
 
 set(HEADERS
