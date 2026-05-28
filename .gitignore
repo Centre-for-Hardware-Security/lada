@@ -40,4 +40,9 @@
 # debug information files
 *.dwo
 
+# Files in this directory
 commands.txt
+cadence.cmu.bash
+
+# Directories
+innovus
