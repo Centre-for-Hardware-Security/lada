@@ -13,32 +13,8 @@ report_only = "-report" in sys.argv
 
 netlists_dir = "../resynth/netlists"
 run_dir = "innovus/run/"
-# designs_dir = "../designs"
-# netlists_dir = "../netlists"
 
 innovus_script = "../scripts/innovus.tcl"
-# genus_script_new = "../scripts/genus_new.tcl"
-# genus_script_old = "../scripts/genus_old.tcl"
-# dc_script_new = "../scripts/DC_new.tcl"
-# dc_script_old = "../scripts/DC_old.tcl"
-
-innovus_path = "/afs/ece.cmu.edu/support/cds/share/image/usr/cds/innovus-21.16/bin/innovus"
-# innovus_path = "/afs/ece.cmu.edu/support/cds/share/image/usr/cds/innovus-21.16/tools.lnx86"
-
-# genus_new_path = "/afs/ece/support/cds/share/image/usr/cds/ddi-23.10/bin/genus"
-# genus_old_path = "/afs/ece.cmu.edu/support/cds/share/image/usr/cds/ARCHIVED/rc-14.25/bin/rc"
-# dc_new_path = "/afs/ece/support/synopsys/synopsys.release/Foundation-V/syn/V-2023.12-SP5-3/linux64/syn/bin/dc_shell-xg-t"
-# dc_old_path = "/afs/ece/support/synopsys/synopsys.release/syn-vC-2009.06-SP5/bin/dc_shell-xg-t"
-
-# speeds = ["slow", "fast"]
-
-# List of (tool_binary_path, tcl_script_path, tool_name, version_name)
-# tools = [
-#     (dc_new_path,    dc_script_new,    "toolB", "new"),
-#     (dc_old_path,    dc_script_old,    "toolB", "old"),
-#     (genus_new_path, genus_script_new, "toolA", "new"),
-#     (genus_old_path, genus_script_old, "toolA", "old")
-# ]
 
 # Parse filename to extract design, tool, age, and speed
 def parse_filename(fname):
@@ -74,13 +50,12 @@ def extract_features(netlists):
         env = os.environ.copy()
         env["NETLIST_PATH"] = netlist
         env["NETLIST_FILENAME"] = os.path.basename(netlist)
-        env["DESIGN_NAME"] = parse_filename(os.path.basename(netlist))["design"] # Path(netlist).name.removesuffix("".join(file_path.suffixes))
+        env["DESIGN_NAME"] = parse_filename(os.path.basename(netlist))["design"] 
         print(env["NETLIST_FILENAME"])
 
         try:
             path_run_dir = Path(run_dir).resolve()
 
-            # subprocess.run(cmd, cwd=path_run_dir, env = env, check=True)
             subprocess.run(
             [
                 "innovus",
@@ -90,16 +65,6 @@ def extract_features(netlists):
             env=env,          
             check=True
             )
-
-            # result = subprocess.run(
-            #     [innovus_path, "-f", innovus_script],
-            #     env=env,
-            #     check=True,
-            #     stdout=subprocess.PIPE,
-            #     stderr=subprocess.PIPE,
-            #     universal_newlines=True
-            # )
-
         except subprocess.CalledProcessError as e:
             print(f"Error: failed to extract features for {design}")
             print("STDOUT:\n", e.stdout)
@@ -122,84 +87,17 @@ def main():
 
     netlists = []
 
+    # Prevent user from defining both params at once, which would be contradictory  
     if (args.folder_name != "-" and args.file_name != "-"):
-        # Raise exception
-        print("Exception (temp)")
+        print("You can't define a folder and file name at the same time.")
     elif (args.file_name != "-"):
         netlists = [ os.path.abspath(args.file_name) ]
-        # netlists = [ args.file_name ]
     else:
         netlists = [ os.path.abspath(os.path.join(netlists_dir, d)) for d in os.listdir(netlists_dir) if d.endswith('.v.gz')]
-        # netlists = [d for d in os.listdir(netlists_dir) if d.endswith('.v.gz')]
 
-        # designs = [d for d in os.listdir(designs_dir) if os.path.isdir(os.path.join(designs_dir, d))]
-
-    extract_features(netlists)
+    # Only run the method when user has inputted the param in a valid manner
+    if (len(netlists) > 0):
+        extract_features(netlists)
     
 if __name__ == "__main__":
     main()
-
-# for design in designs:
-#     for speed in speeds:
-#         for (tool_path, tcl_script, tool_name, version_name) in tools:
-#             netlist_name = f"{design}.{tool_name}.{version_name}.{speed}.v.gz"
-#             netlist_path = os.path.join(netlists_dir, netlist_name)
-#             expected_netlists.append((netlist_name, netlist_path))
-
-#             if os.path.exists(netlist_path):
-#                 if report_only:
-#                     try:
-#                         with gzip.open(netlist_path, 'rt') as f:
-#                             line_count = sum(1 for _ in f)
-#                         print(f"{netlist_name}: {line_count} lines")
-#                     except Exception as e:
-#                         print(f"{netlist_name}: Error reading file — {e}")
-#                 else:
-#                     print(f"Skipping '{design}' at speed '{speed}' with {version_name} {tool_name}: netlist already exists.")
-#                 continue
-#             else:
-#                 if report_only:
-#                     print(f"{netlist_name}: Netlist not found")
-
-#             if report_only:
-#                 continue  # Skip synthesis in report mode
-
-#             print(f"\nSynthesizing design '{design}' at speed '{speed}' using {version_name} {tool_name}")
-#             env = os.environ.copy()
-#             env["DESIGN"] = design
-#             env["SPEED"] = speed
-
-#             try:
-#                 result = subprocess.run(
-#                     [tool_path, "-f", tcl_script],
-#                     env=env,
-#                     check=True,
-#                     stdout=subprocess.PIPE,
-#                     stderr=subprocess.PIPE,
-#                     universal_newlines=True
-#                 )
-
-#                 if os.path.exists(netlist_path):
-#                     with gzip.open(netlist_path, 'rt') as f:
-#                         line_count = sum(1 for _ in f)
-#                     print(f"Done: {design} at {speed} ({tool_name}-{version_name}) — {line_count} lines in netlist\n")
-#                 else:
-#                     print(f"Done: {design} at {speed} ({tool_name}-{version_name}) — Netlist file not found\n")
-
-#             except subprocess.CalledProcessError as e:
-#                 print(f"Error: {design} at {speed} ({tool_name}-{version_name})")
-#                 print("STDOUT:\n", e.stdout)
-#                 print("STDERR:\n", e.stderr)
-
-# print(f"\nTotal number of designs: {len(designs)}")
-
-# # Final check for any still-missing netlists
-# missing_netlists = []
-# for netlist_name, netlist_path in expected_netlists:
-#     if not os.path.exists(netlist_path):
-#         missing_netlists.append(netlist_name)
-
-# if missing_netlists:
-#     print("\nMissing netlists:")
-#     for net in missing_netlists:
-#         print("  -", net)
