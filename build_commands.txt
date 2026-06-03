@@ -1,0 +1,18 @@
+Assuming you start in the directory of CMakeLists (a level above the src and above the build folder)
+
+rm -r build
+
+mkdir build
+
+cd build
+
+cmake ..
+
+make
+
+cd ../..
+
+./[name of executable]
+
+
+

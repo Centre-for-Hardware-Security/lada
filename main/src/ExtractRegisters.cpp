@@ -1,11 +1,13 @@
 #include <iostream>
 #include <string>
 
+// From src and naja-verilog
 #include "VerilogConstructor.h"
 #include "VerilogTypes.h"
 #include "ParseNetlist.h"
 #include "RegisterAlgorithm.h"
 #include "NetlistGraphTypes.h"
+#include "ParseDef.h"
 
 namespace nv = naja::verilog;
 
@@ -36,5 +38,12 @@ int main(int argc, char* argv[]) {
 
   // re_registers::RegisterAlgorithm revEngProgram;
   // revEngProgram.createNetlistGraph();
+
+  re_registers::ParseDef defParser;
+  defParser.readCellCoords("innovus/db/sha256_v21.def");
+  defParser.printCellCoords();
+
   return 0;
 }
+
+
