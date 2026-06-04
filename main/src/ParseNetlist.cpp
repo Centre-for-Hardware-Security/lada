@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <cstring>
 
 #include "VerilogConstructor.h"
 #include "NetlistGraphTypes.h"
@@ -94,101 +95,171 @@ namespace re_registers {
     return static_cast<char>(std::toupper(static_cast<unsigned char>(c)));
   }
 
-  static bool starts3(std::string_view s, char a, char b, char c) {
-    return up(s[0])==a && up(s[1])==b && up(s[2])==c;
-  }
+  // Check if substring at the beginning is equal to a given string
+  bool startsWith(std::string_view s, const char* prefix) {
+    return s.size() >= std::strlen(prefix) && std::strncmp(s.data(), prefix, std::strlen(prefix)) == 0;
+  }  
 
-  static bool starts4(std::string_view s, char a, char b, char c, char d) {
-    return up(s[0])==a && up(s[1])==b && up(s[2])==c && up(s[3])==d;
-  }
-
-  static bool starts5(std::string_view s, char a, char b, char c, char d, char e) {
-    return up(s[0])==a && up(s[1])==b && up(s[2])==c && up(s[3])==d && up(s[4])==e;
-  }
-
+  // Determine a generic gate type (independent of technology library) by analyzing the substring at beginning
   GenericType ParseNetlist::classifyASAP7Cell(std::string_view s) {
     if (s.empty()) return GenericType::UNKNOWN;
+
     switch (up(s[0])) {
-        // INV
       case 'I':
-        if (starts3(s, 'I','N','V')) return GenericType::INV;
-        return GenericType::UNKNOWN;
-      // BUF
+        if (startsWith(s, "INV")) return GenericType::INV;
+
       case 'B':
-        if (starts3(s, 'B','U','F')) return GenericType::BUF;
-        return GenericType::UNKNOWN;
-      // HA, HB
-      case 'H':  
-        if (s.size() >= 2 && up(s[0])=='H' && up(s[1])=='A') return GenericType::HA;
-        // HB* in ASAP7 behaves like a buffer family; classify as BUF
-        if (s.size() >= 2 && up(s[0])=='H' && up(s[1])=='B') return GenericType::BUF;
-        return GenericType::UNKNOWN;
-      // FAx
-      case 'F':  
-        if (s.size() >= 2 && up(s[0])=='F' && up(s[1])=='A') return GenericType::FA;
-        return GenericType::UNKNOWN;
-      // MAJ, MAJI
-      case 'M':  
-        if (starts3(s, 'M','A','J')) return GenericType::MAJ;
-        return GenericType::UNKNOWN;
-      // XOR, XNOR
-      case 'X':  
-        if (starts4(s, 'X','N','O','R')) return GenericType::XNOR;
-        if (starts3(s, 'X','O','R'))     return GenericType::XOR;
-        return GenericType::UNKNOWN;
-      // NAND, NOR
-      case 'N':  
-        if (starts4(s, 'N','A','N','D')) return GenericType::NAND;
-        if (starts3(s, 'N','O','R'))     return GenericType::NOR;
-        return GenericType::UNKNOWN;
-      // AND, AOI, AO, A2O
-      case 'A': {
-        if (starts3(s, 'A','N','D')) return GenericType::AND;
-        if (starts3(s, 'A','O','I')) return GenericType::AOI;
-        if (s.size() >= 2 && up(s[0])=='A' && up(s[1])=='O') return GenericType::AO;
-        // ASAP7 also has A2O1A1I* / A2O1A1O1I* (complex AND/OR with inversion)
-        // Treat these as AOI-family (complex gate with inverted output).
-        if (starts3(s, 'A','2','O')) return GenericType::AOI;
-        return GenericType::UNKNOWN;
-      }
-      // OR, OAI, OA, O2A
-      case 'O': {
-        if (s.size() >= 2 && up(s[0])=='O' && up(s[1])=='R') return GenericType::OR;
-        if (starts3(s, 'O','A','I')) return GenericType::OAI;
-        if (s.size() >= 2 && up(s[0])=='O' && up(s[1])=='A') return GenericType::OA;
-        // O2A1O1I* (complex OR/AND with inversion) -> OAI-family
-        if (starts3(s, 'O','2','A')) return GenericType::OAI;
-        return GenericType::UNKNOWN;
-      }
-      // DFF (DFFASRHQN, DFFHQN), DHL, DLL
-      case 'D': {
-        if (starts3(s, 'D','F','F')) return GenericType::DFF;
-        if (starts3(s, 'D','H','L')) return GenericType::LATCH;
-        if (starts3(s, 'D','L','L')) return GenericType::LATCH;
-        return GenericType::UNKNOWN;
-      }
-      // SDFH are scan DFFs 
-      case 'S': {        
-        if (starts4(s, 'S','D','F','H')) return GenericType::SDFF;
-        return GenericType::UNKNOWN;
-      }
-      // CKINVDC (clock inverter variants)
-      case 'C': {
-        if (starts5(s, 'C','K','I','N','V')) return GenericType::CLKINV;
-        return GenericType::UNKNOWN;
-      }
-      // TBUF, TIEHI, TIELO
-      case 'T': {
-        if (starts4(s, 'T','B','U','F')) return GenericType::TBUF;
-        if (starts5(s, 'T','I','E','H','I')) return GenericType::TIEHI;
-        if (starts5(s, 'T','I','E','L','O')) return GenericType::TIELO;
-        return GenericType::UNKNOWN;
-      }
+        if (startsWith(s, "BUF")) return GenericType::BUF;
+
+      case 'H':
+        if (startsWith(s, "HA")) return GenericType::HA;
+        if (startsWith(s, "HB")) return GenericType::BUF;
+
+      case 'F':
+        if (startsWith(s, "FA")) return GenericType::FA;
+
+      case 'M':
+        if (startsWith(s, "MAJ")) return GenericType::MAJ;
+
+      case 'X':
+        if (startsWith(s, "XNOR")) return GenericType::XNOR;
+        if (startsWith(s, "XOR"))  return GenericType::XOR;
+
+      case 'N':
+        if (startsWith(s, "NAND")) return GenericType::NAND;
+        if (startsWith(s, "NOR"))  return GenericType::NOR;
+
+      case 'A':
+        if (startsWith(s, "AND")) return GenericType::AND;
+        if (startsWith(s, "AOI")) return GenericType::AOI;
+        if (startsWith(s, "AO"))  return GenericType::AO;
+        if (startsWith(s, "A2O")) return GenericType::AOI;
+
+      case 'O':
+        if (startsWith(s, "OR"))  return GenericType::OR;
+        if (startsWith(s, "OAI")) return GenericType::OAI;
+        if (startsWith(s, "OA"))  return GenericType::OA;
+        if (startsWith(s, "O2A")) return GenericType::OAI;
+
+      case 'D':
+        if (startsWith(s, "DFF")) return GenericType::DFF;
+        if (startsWith(s, "DHL")) return GenericType::LATCH;
+        if (startsWith(s, "DLL")) return GenericType::LATCH;
+
+      case 'S':
+        if (startsWith(s, "SDFH")) return GenericType::SDFF;
+
+      case 'C':
+        if (startsWith(s, "CKINV")) return GenericType::CLKINV;
+
+      case 'T':
+        if (startsWith(s, "TBUF"))  return GenericType::TBUF;
+        if (startsWith(s, "TIEHI")) return GenericType::TIEHI;
+        if (startsWith(s, "TIELO")) return GenericType::TIELO;
+
       default:
         return GenericType::UNKNOWN;
     }
+
+    // If it falls through all cases, then it's an unknown gate
+    return GenericType::UNKNOWN;
   }
 }
+
+// static bool starts3(std::string_view s, char a, char b, char c) {
+  //   return up(s[0])==a && up(s[1])==b && up(s[2])==c;
+  // }
+
+  // static bool starts4(std::string_view s, char a, char b, char c, char d) {
+  //   return up(s[0])==a && up(s[1])==b && up(s[2])==c && up(s[3])==d;
+  // }
+
+  // static bool starts5(std::string_view s, char a, char b, char c, char d, char e) {
+  //   return up(s[0])==a && up(s[1])==b && up(s[2])==c && up(s[3])==d && up(s[4])==e;
+  // }
+
+// GenericType ParseNetlist::classifyASAP7Cell(std::string_view s) {
+//     if (s.empty()) return GenericType::UNKNOWN;
+//     switch (up(s[0])) {
+//         // INV
+//       case 'I':
+//         if (starts3(s, 'I','N','V')) return GenericType::INV;
+//         return GenericType::UNKNOWN;
+//       // BUF
+//       case 'B':
+//         if (starts3(s, 'B','U','F')) return GenericType::BUF;
+//         return GenericType::UNKNOWN;
+//       // HA, HB
+//       case 'H':  
+//         if (s.size() >= 2 && up(s[0])=='H' && up(s[1])=='A') return GenericType::HA;
+//         // HB* in ASAP7 behaves like a buffer family; classify as BUF
+//         if (s.size() >= 2 && up(s[0])=='H' && up(s[1])=='B') return GenericType::BUF;
+//         return GenericType::UNKNOWN;
+//       // FAx
+//       case 'F':  
+//         if (s.size() >= 2 && up(s[0])=='F' && up(s[1])=='A') return GenericType::FA;
+//         return GenericType::UNKNOWN;
+//       // MAJ, MAJI
+//       case 'M':  
+//         if (starts3(s, 'M','A','J')) return GenericType::MAJ;
+//         return GenericType::UNKNOWN;
+//       // XOR, XNOR
+//       case 'X':  
+//         if (starts4(s, 'X','N','O','R')) return GenericType::XNOR;
+//         if (starts3(s, 'X','O','R'))     return GenericType::XOR;
+//         return GenericType::UNKNOWN;
+//       // NAND, NOR
+//       case 'N':  
+//         if (starts4(s, 'N','A','N','D')) return GenericType::NAND;
+//         if (starts3(s, 'N','O','R'))     return GenericType::NOR;
+//         return GenericType::UNKNOWN;
+//       // AND, AOI, AO, A2O
+//       case 'A': {
+//         if (starts3(s, 'A','N','D')) return GenericType::AND;
+//         if (starts3(s, 'A','O','I')) return GenericType::AOI;
+//         if (s.size() >= 2 && up(s[0])=='A' && up(s[1])=='O') return GenericType::AO;
+//         // ASAP7 also has A2O1A1I* / A2O1A1O1I* (complex AND/OR with inversion)
+//         // Treat these as AOI-family (complex gate with inverted output).
+//         if (starts3(s, 'A','2','O')) return GenericType::AOI;
+//         return GenericType::UNKNOWN;
+//       }
+//       // OR, OAI, OA, O2A
+//       case 'O': {
+//         if (s.size() >= 2 && up(s[0])=='O' && up(s[1])=='R') return GenericType::OR;
+//         if (starts3(s, 'O','A','I')) return GenericType::OAI;
+//         if (s.size() >= 2 && up(s[0])=='O' && up(s[1])=='A') return GenericType::OA;
+//         // O2A1O1I* (complex OR/AND with inversion) -> OAI-family
+//         if (starts3(s, 'O','2','A')) return GenericType::OAI;
+//         return GenericType::UNKNOWN;
+//       }
+//       // DFF (DFFASRHQN, DFFHQN), DHL, DLL
+//       case 'D': {
+//         if (starts3(s, 'D','F','F')) return GenericType::DFF;
+//         if (starts3(s, 'D','H','L')) return GenericType::LATCH;
+//         if (starts3(s, 'D','L','L')) return GenericType::LATCH;
+//         return GenericType::UNKNOWN;
+//       }
+//       // SDFH are scan DFFs 
+//       case 'S': {        
+//         if (starts4(s, 'S','D','F','H')) return GenericType::SDFF;
+//         return GenericType::UNKNOWN;
+//       }
+//       // CKINVDC (clock inverter variants)
+//       case 'C': {
+//         if (starts5(s, 'C','K','I','N','V')) return GenericType::CLKINV;
+//         return GenericType::UNKNOWN;
+//       }
+//       // TBUF, TIEHI, TIELO
+//       case 'T': {
+//         if (starts4(s, 'T','B','U','F')) return GenericType::TBUF;
+//         if (starts5(s, 'T','I','E','H','I')) return GenericType::TIEHI;
+//         if (starts5(s, 'T','I','E','L','O')) return GenericType::TIELO;
+//         return GenericType::UNKNOWN;
+//       }
+//       default:
+//         return GenericType::UNKNOWN;
+//     }
+//   }
 
 // for (int i = 0; i < connectedPorts.size(); i++) {
 //   if (outputPorts.count(connectedPorts[i])) {
