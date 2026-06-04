@@ -17,9 +17,12 @@ public:
     ParseDef() = default;
     void readCellCoords(const std::string& defPath);
     void printCellCoords() const;
+    std::unordered_map<std::string, CellCoord>* getCellCoords();
+    void saveFFCellCoords(const std::string& filename);
 
 private:
     std::unordered_map<std::string, CellCoord> cellCoords_;
+    bool startsWith(std::string_view s, const char* prefix);
 };
 
 }

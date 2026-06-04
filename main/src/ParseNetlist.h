@@ -47,6 +47,7 @@ namespace re_registers {
  
             // Helper methods 
             GenericType classifyASAP7Cell(std::string_view s);
+            bool startsWith(std::string_view s, const char* prefix);
             void convertToAOIGFormat(); 
             void connectTwoGates(GateNode& fromGate, GateNode& toGate);
             void addNetPortConnections(GateNode* inputBoundaryGate, GateNode* outputBoundaryGate);

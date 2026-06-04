@@ -8,6 +8,7 @@
 #include <cstring>
 #include <iostream>
 #include <stdexcept>
+#include <fstream>
 
 #include "defrReader.hpp"
 #include "defiComponent.hpp"
@@ -79,10 +80,30 @@ void ParseDef::readCellCoords(const std::string& defPath) {
     }
 }
 
+bool ParseDef::startsWith(std::string_view s, const char* prefix) {
+    return s.size() >= std::strlen(prefix) && std::strncmp(s.data(), prefix, std::strlen(prefix)) == 0;
+}
+
 // Print layout information for the standard cells that have been parsed
 void ParseDef::printCellCoords() const {
     for (const auto& [instName, coord] : cellCoords_) {
         std::cout << instName << " " << coord.cellType << " " << coord.x << " " << coord.y << " " << coord.orient << "\n";
+    }
+}
+
+std::unordered_map<std::string, CellCoord>* ParseDef::getCellCoords() {
+    return &cellCoords_;
+}
+
+void ParseDef::saveFFCellCoords(const std::string& filename) {
+    std::ofstream out(filename);
+
+    out << "instance_name,cell_type,x,y\n";
+
+    for (const auto& [instName, coord] : cellCoords_) {
+        if (startsWith(coord.cellType, "DFF")) {
+            out << instName << "," << coord.cellType << "," << coord.x << "," << coord.y << "\n";
+        }
     }
 }
 

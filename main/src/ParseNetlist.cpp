@@ -90,21 +90,17 @@ namespace re_registers {
     }
   }
 
-  // Static methods for string comparison
-  static char up(char c) {
-    return static_cast<char>(std::toupper(static_cast<unsigned char>(c)));
-  }
-
   // Check if substring at the beginning is equal to a given string
-  bool startsWith(std::string_view s, const char* prefix) {
+  bool ParseNetlist::startsWith(std::string_view s, const char* prefix) {
     return s.size() >= std::strlen(prefix) && std::strncmp(s.data(), prefix, std::strlen(prefix)) == 0;
-  }  
+  }
 
   // Determine a generic gate type (independent of technology library) by analyzing the substring at beginning
   GenericType ParseNetlist::classifyASAP7Cell(std::string_view s) {
     if (s.empty()) return GenericType::UNKNOWN;
 
-    switch (up(s[0])) {
+    // Assume gate is already uppercase
+    switch (s[0]) {
       case 'I':
         if (startsWith(s, "INV")) return GenericType::INV;
 
@@ -165,6 +161,11 @@ namespace re_registers {
     return GenericType::UNKNOWN;
   }
 }
+
+// // Static methods for string comparison
+  // static char up(char c) {
+  //   return static_cast<char>(std::toupper(static_cast<unsigned char>(c)));
+  // }
 
 // static bool starts3(std::string_view s, char a, char b, char c) {
   //   return up(s[0])==a && up(s[1])==b && up(s[2])==c;
