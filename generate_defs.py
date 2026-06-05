@@ -100,7 +100,7 @@ def extract_features(netlists):
         # Second, do a ratio calculation based on the relationship between the sha256 netlist and the # of rows in tutorial script
         layout_dim = math.ceil(math.sqrt(math.pow(165, 2) / 9222 * float(num_gates)))
         # Finally, save computed value as environment variable 
-        env["LAYOUT_DIM"] = layout_dim
+        env["LAYOUT_DIM"] = str(layout_dim)
 
         print(env["NETLIST_FILENAME"])
 
@@ -131,12 +131,12 @@ def extract_features(netlists):
 def main():
     parser = argparse.ArgumentParser(description="Generate layout for netlists and extract the standard cell coordinates as features.")
     parser.add_argument(
-        "--folder-name",
+        "--folder",
         default = "-",
         help="Select a folder of netlists to extract features from (write path)."
     )
     parser.add_argument(
-        "--file-name",
+        "--file",
         default = "-",
         help="Select an individual netlist to extract features from (write path)."
     )
@@ -145,12 +145,12 @@ def main():
     netlists = []
 
     # Prevent user from defining both params at once, which would be contradictory  
-    if (args.folder_name != "-" and args.file_name != "-"):
+    if (args.folder != "-" and args.file != "-"):
         print("You can't define a folder and file name at the same time.")
-    elif (args.file_name != "-"):
-        netlists = [ os.path.abspath(args.file_name) ]
+    elif (args.file != "-"):
+        netlists = [ os.path.abspath(args.file) ]
     else:
-        netlists = [ os.path.abspath(os.path.join(netlists_dir, d)) for d in os.listdir(netlists_dir) if d.endswith('.v.gz')]
+        netlists = [ os.path.abspath(os.path.join(args.folder, d)) for d in os.listdir(args.folder) if d.endswith('.v.gz')]
 
     # Only run the method when user has inputted the param in a valid manner
     if (len(netlists) > 0):
