@@ -6,6 +6,7 @@ import argparse
 import re
 import math
 from pathlib import Path
+from collections import deque
 
 # Built off run_synthesis from resynth project
 
@@ -80,6 +81,39 @@ def process_line(line):
     design, tool, age, speed, gates, flops, area = components
     return {"design": design, "tool": tool, "age": age, "speed": speed, "gates": gates, "flops": flops}
 
+# Extract the primary inputs and primary outputs from a netlist, while ensuring that arrays are bit-blasted into individual objects
+def getprimlist(lines):
+    priminlist = deque()
+    primoutlist = deque()
+    for l in lines:
+        if 'input' in l or 'output' in l:
+            # Take out input and output keywords
+            temp = l.split(' ', 1)[1]
+            temp = temp.split(' ', 1)[1]
+            temp = temp.split(' ', 1)[1]
+            temp = temp.split(',')
+
+            for prim in temp:
+                prim = prim.rstrip(';\n')
+                if re.match('\[\d*:\d*]', prim):
+                    numbering, name = prim.split(' ')
+                    stop, start = re.findall('\d+', prim)
+                    for i in range(int(start), int(stop) + 1):
+                        # Separate the items so that pins with brackets go at the end of the list
+                        if 'input' in l:
+                            priminlist.append(name+'['+str(i)+']')
+                        else:
+                            primoutlist.append(name+'['+str(i)+']')
+                else:
+                    # And pins without brackets go at the beginning of the list
+                    # Essentially, this sorts the returned PI/PO lists so that the arrays go at the end 
+                    if 'input' in l:
+                        priminlist.appendleft(prim.strip())
+                    else:
+                        primoutlist.appendleft(prim.strip())
+
+    return priminlist, primoutlist
+
 # Examine every Cadence netlist in the resynth folder and input it to the Innovus script, which generates the layout coordinates for gates/standard cells
 # If it's assumed that the input param is a list every time, then it doesn't matter if the user selects an individual netlist or a folder of netlists
 def extract_features(netlists):
@@ -87,8 +121,35 @@ def extract_features(netlists):
     design_sizes = extract_stats(netlists_dir)
 
     for netlist in netlists:
+        # Read the content of the netlist (unfortunately, this has to be done in order to extract the primary inputs and outputs/PIs and POs)
+        netlist_content = []        
+        with gzip.open(netlist, 'rt') as f:
+            counter = 0
+            for line in f:
+                # Assume that any opening parentheses past the first line (reserved for module) marks the first appearance of a gate 
+                # When there's a gate, stop collecting lines because we're only interested in collecting the primary inputs and outputs right now 
+                if (counter > 1 and "(" in line):
+                    break
+                else:
+                    netlist_content.append(line)
+                    counter += 1
+
+        # Extract the module input-output port names, which will be turned into the pin definition
+        PIlist, POlist = getprimlist(netlist_content)
+
+        # Join the PI/PO lists into single strings, while formatting them to fit the "editPin" param requirement 
+        PIstring = ""
+        POstring = ""
+        for PI in PIlist:
+            PIstring = "".join([PIstring, f"{{{PI}}}", " "]) if (PI[-1] == "]") else "".join([PIstring, PI, " "])
+        for PO in POlist:
+            POstring = "".join([POstring, f"{{{PO}}}", " "]) if (PO[-1] == "]") else "".join([POstring, PO, " "])
+
         # Setup parameter variables for the TCL script
         env = os.environ.copy()
+        env["IN_PINS"] = PIstring
+        env["OUT_PINS"] = POstring
+
         parsed_name = parse_filename(os.path.basename(netlist))
         env["NETLIST_PATH"] = netlist
         env["NETLIST_FILENAME"] = os.path.basename(netlist)
