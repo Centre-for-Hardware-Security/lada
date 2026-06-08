@@ -14,6 +14,7 @@ from collections import deque
 netlists_dir = "../resynth/netlists"
 run_dir = "innovus/run/"
 innovus_script = "../scripts/innovus.tcl"
+db_dir = "layout_data/"
 
 # Parse filename to extract design, tool, age, and speed
 # Modified version of the resynth method
@@ -85,6 +86,7 @@ def process_line(line):
 def getprimlist(lines):
     priminlist = deque()
     primoutlist = deque()
+    clk = ""
     for l in lines:
         if 'input' in l or 'output' in l:
             # Take out input and output keywords
@@ -109,10 +111,14 @@ def getprimlist(lines):
                     # Essentially, this sorts the returned PI/PO lists so that the arrays go at the end 
                     if 'input' in l:
                         priminlist.appendleft(prim.strip())
+
+                        # Take note of the clock signal 
+                        if 'clk' in l or 'clock' in l:
+                            clk = prim.strip()
                     else:
                         primoutlist.appendleft(prim.strip())
 
-    return priminlist, primoutlist
+    return priminlist, primoutlist, clk
 
 # Examine every Cadence netlist in the resynth folder and input it to the Innovus script, which generates the layout coordinates for gates/standard cells
 # If it's assumed that the input param is a list every time, then it doesn't matter if the user selects an individual netlist or a folder of netlists
@@ -121,6 +127,16 @@ def extract_features(netlists):
     design_sizes = extract_stats(netlists_dir)
 
     for netlist in netlists:
+        parsed_name = parse_filename(os.path.basename(netlist))
+        # Lop off the .v and the .gz but keep the dot notation for the rest of the name 
+        filename_wo_extension = f"{parsed_name['design']}.{parsed_name['tool']}.{parsed_name['age']}.{parsed_name['speed']}"
+        # os.path.splitext(os.path.splitext(os.path.basename(netlist))[0])[0]
+
+        # Save on time by skipping over netlists that have already been generated
+        if os.path.isfile(f"layout_data/{filename_wo_extension}_v21.def"): # Version of Innovus at end 
+            print(f"Skipping {filename_wo_extension} because its def file already exists.")
+            continue
+
         # Read the content of the netlist (unfortunately, this has to be done in order to extract the primary inputs and outputs/PIs and POs)
         netlist_content = []        
         with gzip.open(netlist, 'rt') as f:
@@ -135,7 +151,7 @@ def extract_features(netlists):
                     counter += 1
 
         # Extract the module input-output port names, which will be turned into the pin definition
-        PIlist, POlist = getprimlist(netlist_content)
+        PIlist, POlist, clk = getprimlist(netlist_content)
 
         # Join the PI/PO lists into single strings, while formatting them to fit the "editPin" param requirement 
         PIstring = ""
@@ -145,23 +161,46 @@ def extract_features(netlists):
         for PO in POlist:
             POstring = "".join([POstring, f"{{{PO}}}", " "]) if (PO[-1] == "]") else "".join([POstring, PO, " "])
 
-        # Setup parameter variables for the TCL script
-        env = os.environ.copy()
-        env["IN_PINS"] = PIstring
-        env["OUT_PINS"] = POstring
-
-        parsed_name = parse_filename(os.path.basename(netlist))
-        env["NETLIST_PATH"] = netlist
-        env["NETLIST_FILENAME"] = os.path.basename(netlist)
-        env["DESIGN_NAME"] = parsed_name["design"]
-
         # Use number of gates to estimate the layout dimension that is needed 
         # First, grab the number of gates 
         num_gates = design_sizes[os.path.basename(netlist)]
         # Second, do a ratio calculation based on the relationship between the sha256 netlist and the # of rows in tutorial script
-        layout_dim = math.ceil(math.sqrt(math.pow(165, 2) / 9222 * float(num_gates)))
+        ratio_dim = math.ceil(math.sqrt(math.pow(165, 2) / 9222 * float(num_gates)))
+
+        # Check for edge case where the PI or PO calculated length exceeds the area calculated dimension
+        # This results in an "overflow," with too many pins on a side. In that case, the floorplan side length has to be bumped up 
+        cellhgrid = 0.216
+        fp_multiply = 5.0
+        in_spacing = 2.016
+        PI_dim = in_spacing * len(PIlist)
+        PO_dim = in_spacing * len(POlist)
+        # Divide by two, because I assume that the pins for all PIs/POs can be distributed over two sides instead of being crammed into just one 
+        PI_dim = math.ceil(PI_dim / (cellhgrid * fp_multiply * 2.0))
+        PO_dim = math.ceil(PO_dim / (cellhgrid * fp_multiply * 2.0))
+        layout_dim = max([PI_dim, PO_dim, ratio_dim])
+        pin_overflow = (PI_dim > ratio_dim or PO_dim > ratio_dim)
+        print(PI_dim)
+        print(PO_dim)
+        print(ratio_dim)
+
+        # Initialize environment
+        env = os.environ.copy()
+
         # Finally, save computed value as environment variable 
         env["LAYOUT_DIM"] = str(layout_dim)
+        env["PIN_OVERFLOW"] = str(pin_overflow)
+
+        # Setup parameter variables for the TCL script        
+        env["IN_PINS"] = PIstring
+        env["OUT_PINS"] = POstring
+        env["CLK_NAME"] = clk
+        env["NETLIST_PATH"] = netlist
+        env["NETLIST_FILENAME"] = os.path.basename(netlist)   
+        env["NETLIST_FILE_WOEXT"] = filename_wo_extension # Filename without extension
+        
+        env["DESIGN_NAME"] = parsed_name["design"]
+        # Adjust period based on the synthesis clock speeds used in Resynth database
+        env["CLK_PERIOD"] = "1000" if (parsed_name["speed"] == "fast") else "1000000"
 
         print(env["NETLIST_FILENAME"])
 
@@ -193,7 +232,7 @@ def main():
     parser = argparse.ArgumentParser(description="Generate layout for netlists and extract the standard cell coordinates as features.")
     parser.add_argument(
         "--folder",
-        default = "-",
+        default = "netlists",
         help="Select a folder of netlists to extract features from (write path)."
     )
     parser.add_argument(
