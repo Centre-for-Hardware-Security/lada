@@ -1,0 +1,7 @@
+Report density
+
+checkFPlan -reportUtil
+
+Placement density with standard cells is the same as core utilization 
+
+checkPlace 

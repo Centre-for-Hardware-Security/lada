@@ -55,10 +55,6 @@ def extract_stats(directory):
     # Read every row and get the design name with gate count as key-value pair
     i = 0
     while i < len(lines):
-        # # Skip all lines until we reach the beginning of the table
-        # if lines[i][0] != "|" and not started_reading_table:
-        #     i += 1
-        #     continue
         # Mark the beginning of the table and skip past header
         if lines[i][0] == "|" and started_reading_table == False:
             started_reading_table = True
@@ -66,7 +62,7 @@ def extract_stats(directory):
         # Get the count from all rows, skip past the stats at the end of the file
         elif lines[i][0] == "|":
             line = process_line(lines[i])
-            design_sizes[f"{line['design']}.{line['tool']}.{line['age']}.{line['speed']}.v.gz"] = int(line["gates"].strip()) + int(line["flops"].strip())
+            design_sizes[f"{line['design']}.{line['tool']}.{line['age']}.{line['speed']}.v.gz"] = [int(line["gates"].strip()) + int(line["flops"].strip()), float(line["area"].strip())]
         i += 1
         
     return design_sizes
@@ -80,7 +76,7 @@ def process_line(line):
         components[i] = component.strip()
 
     design, tool, age, speed, gates, flops, area = components
-    return {"design": design, "tool": tool, "age": age, "speed": speed, "gates": gates, "flops": flops}
+    return {"design": design, "tool": tool, "age": age, "speed": speed, "gates": gates, "flops": flops, "area": area}
 
 # Extract the primary inputs and primary outputs from a netlist, while ensuring that arrays are bit-blasted into individual objects
 def getprimlist(lines):
@@ -161,27 +157,33 @@ def extract_features(netlists):
         for PO in POlist:
             POstring = "".join([POstring, f"{{{PO}}}", " "]) if (PO[-1] == "]") else "".join([POstring, PO, " "])
 
-        # Use number of gates to estimate the layout dimension that is needed 
-        # First, grab the number of gates 
-        num_gates = design_sizes[os.path.basename(netlist)]
-        # Second, do a ratio calculation based on the relationship between the sha256 netlist and the # of rows in tutorial script
-        ratio_dim = math.ceil(math.sqrt(math.pow(165, 2) / 9222 * float(num_gates)))
-
-        # Check for edge case where the PI or PO calculated length exceeds the area calculated dimension
-        # This results in an "overflow," with too many pins on a side. In that case, the floorplan side length has to be bumped up 
+        # Constants taken from the Innovus script
         cellhgrid = 0.216
         fp_multiply = 5.0
         in_spacing = 2.016
+
+        # Use number of gates and the estimated area from netlist database stats, to compute the possible layout dimension that is needed 
+        # First, grab the estimated area
+        area = design_sizes[os.path.basename(netlist)][1]
+        # Second, consider area as 75% density and take sqrt of computed area
+        density_dim = math.ceil(math.sqrt(area / 0.75 / (cellhgrid * fp_multiply)))
+        # # First, grab the number of gates 
+        # num_gates = design_sizes[os.path.basename(netlist)]
+        # # Second, do a ratio calculation based on the relationship between the sha256 netlist and the # of rows in tutorial script
+        # ratio_dim = math.ceil(math.sqrt(math.pow(165, 2) / 9222 * float(num_gates)))
+
+        # Check for edge case where the PI or PO calculated length exceeds the area calculated dimension
+        # This results in an "overflow," with too many pins on a side. In that case, the floorplan side length has to be bumped up 
         PI_dim = in_spacing * len(PIlist)
         PO_dim = in_spacing * len(POlist)
         # Divide by two, because I assume that the pins for all PIs/POs can be distributed over two sides instead of being crammed into just one 
         PI_dim = math.ceil(PI_dim / (cellhgrid * fp_multiply * 2.0))
         PO_dim = math.ceil(PO_dim / (cellhgrid * fp_multiply * 2.0))
-        layout_dim = max([PI_dim, PO_dim, ratio_dim])
-        pin_overflow = (PI_dim > ratio_dim or PO_dim > ratio_dim)
+        layout_dim = max([PI_dim, PO_dim, density_dim])
+        pin_overflow = (PI_dim > density_dim or PO_dim > density_dim)
         print(PI_dim)
         print(PO_dim)
-        print(ratio_dim)
+        print(density_dim)
 
         # Initialize environment
         env = os.environ.copy()
