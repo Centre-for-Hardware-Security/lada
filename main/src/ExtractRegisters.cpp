@@ -39,11 +39,6 @@ int main(int argc, char* argv[]) {
   // re_registers::RegisterAlgorithm revEngProgram;
   // revEngProgram.createNetlistGraph();
 
-  re_registers::ParseDef defParser;
-  defParser.readCellCoords("innovus/db/sha256_v21.def");
-  // defParser.printCellCoords();
-  defParser.saveFFCellCoords("dff_coords.csv");
-
   return 0;
 }
 

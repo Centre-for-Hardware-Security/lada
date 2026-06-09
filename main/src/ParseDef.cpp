@@ -9,6 +9,7 @@
 #include <iostream>
 #include <stdexcept>
 #include <fstream>
+#include <filesystem>
 
 #include "defrReader.hpp"
 #include "defiComponent.hpp"
@@ -95,6 +96,7 @@ std::unordered_map<std::string, CellCoord>* ParseDef::getCellCoords() {
     return &cellCoords_;
 }
 
+// Save the coordinates of the flip flops and all the related, parsed information to a csv 
 void ParseDef::saveFFCellCoords(const std::string& filename) {
     std::ofstream out(filename);
 
