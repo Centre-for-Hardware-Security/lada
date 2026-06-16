@@ -85,7 +85,7 @@ CTestTestfile.cmake
 *.lib
 
 # Executables
-*.exe
+# *.exe
 *.out
 *.app
 # C++ objects and libs

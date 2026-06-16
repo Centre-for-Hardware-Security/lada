@@ -239,10 +239,13 @@ namespace hal
                 switch (type)
                 {
                     case SolverType::Z3:
+                        // return boost::spirit::x3::phrase_parse(iter, s.end(), boost::spirit::x3::omit[ModelParser::Z3_MODEL_GRAMMAR], boost::spirit::x3::space);
                         return boost::spirit::x3::phrase_parse(iter, s.end(), ModelParser::Z3_MODEL_GRAMMAR, boost::spirit::x3::space);
                     case SolverType::Boolector:
+                        // return boost::spirit::x3::phrase_parse(iter, s.end(), boost::spirit::x3::omit[ModelParser::BOOLECTOR_MODEL_GRAMMAR], boost::spirit::x3::space);
                         return boost::spirit::x3::phrase_parse(iter, s.end(), ModelParser::BOOLECTOR_MODEL_GRAMMAR, boost::spirit::x3::space);
                     case SolverType::Bitwuzla:
+                        // return boost::spirit::x3::phrase_parse(iter, s.end(), boost::spirit::x3::omit[ModelParser::Z3_MODEL_GRAMMAR], boost::spirit::x3::space);
                         return boost::spirit::x3::phrase_parse(iter, s.end(), ModelParser::Z3_MODEL_GRAMMAR, boost::spirit::x3::space);
 
                     default:

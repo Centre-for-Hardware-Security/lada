@@ -26,4 +26,20 @@ HAL
 
 cd build
 
-cmake .. -DCMAKE_PREFIX_PATH=$(realpath ../../../../local)
+cmake .. -DCMAKE_PREFIX_PATH=../../../../local -DCMAKE_EXTRA_INCLUDES=../../../../local/include -DCMAKE_EXTRA_LIBRARIES=../../../../local/lib
+
+cmake .. -DPython3_EXECUTABLE=/usr/bin/python3.6 \
+  -DPython3_INCLUDE_DIR=/usr/include/python3.6m \
+  -DPython3_LIBRARY=/usr/lib64/libpython3.6m.so \
+  -DPYTHON_EXECUTABLE=/usr/bin/python3.6 \
+  -DPYTHON_INCLUDE_DIR=/usr/include/python3.6m \
+  -DPYTHON_LIBRARY=/usr/lib64/libpython3.6m.so \
+  -DPython3_INCLUDE_DIR=/usr/include/python \
+  -DCMAKE_PREFIX_PATH=$(realpath ../../../../local) -DCMAKE_EXTRA_INCLUDES=../../../../local/include -DCMAKE_EXTRA_LIBRARIES=../../../../local/lib
+
+make
+
+
+Run from command line modules 
+
+hal -h 
