@@ -8,6 +8,7 @@
 #include "hal_core/plugin_system/plugin_manager.h"
 #include "hal_core/utilities/log.h"
 #include "hal_core/utilities/utils.h"
+#include <iomanip>
 
 #include <fstream>
 
