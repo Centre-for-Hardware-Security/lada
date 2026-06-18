@@ -36,6 +36,8 @@
 #include "hal_core/netlist/pins/module_pin.h"
 #include "hal_core/netlist/pins/pin_group.h"
 
+#include "dataflow_analysis/LayoutData.h"
+
 #include <set>
 #include <unordered_set>
 #include <vector>
@@ -318,6 +320,14 @@ namespace hal
              * @returns The updated dataflow analysis configuration.
              */
             Configuration& with_type_consistency(bool enable = true);
+
+
+            // DANA modification
+
+            /**
+             * @brief Contains mapping of gate name to the gate's coordinates on layout.
+             */
+            std::unordered_map<std::string, LayoutCoord> gateNameToCoord;
         };
     }    // namespace dataflow
 }    // namespace hal

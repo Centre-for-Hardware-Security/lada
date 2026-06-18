@@ -55,4 +55,6 @@ DANA
 ==========================================================================================
 
 ./build/bin/hal -i hal-benchmarks/cpu/edge/edge_lsi_10k_synopsys.v --dataflow --path dana_results --gate-library lsi_10k.hgl 
+
+./build/bin/hal -i hal-benchmarks/cpu/edge/edge_lsi_10k_synopsys.v --dataflow --path dana_results --gate-library lsi_10k.hgl --layout-dir ../ff_coords/
  
