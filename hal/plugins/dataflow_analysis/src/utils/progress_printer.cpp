@@ -6,6 +6,7 @@
 #include <sstream>
 #include <sys/ioctl.h>    //ioctl() and TIOCGWINSZ
 #include <unistd.h>       // for STDOUT_FILENO
+#include <iomanip>
 
 const int dont_believe_in_terminal_width_bigger_than_this_value = 4096;
 
