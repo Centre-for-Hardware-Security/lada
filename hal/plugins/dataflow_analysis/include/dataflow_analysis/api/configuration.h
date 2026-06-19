@@ -324,10 +324,13 @@ namespace hal
 
             // DANA modification
 
+            // Fields 
             /**
              * @brief Contains mapping of gate name to the gate's coordinates on layout.
              */
             std::unordered_map<std::string, LayoutCoord> gateNameToCoord;
+
+            
         };
     }    // namespace dataflow
 }    // namespace hal

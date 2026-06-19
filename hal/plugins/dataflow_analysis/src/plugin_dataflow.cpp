@@ -55,6 +55,8 @@ namespace hal
 
         description.add("--bad_group_size", "(optional) specify the bad group size", {""});
 
+        description.add("--layout-dir", "specify the path of the layout coordinate data", {""});
+
         return description;
     }
 
