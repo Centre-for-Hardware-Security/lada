@@ -15,7 +15,7 @@ namespace hal::dataflow
     class LayoutMap {
         public:
             LayoutMap() = default;
-            std::unordered_map<std::string, LayoutCoord> loadLayoutCsv(const std::filesystem::path& csv_path);
+            std::unordered_map<std::string, LayoutCoord> loadLayoutCsv(const std::filesystem::path& csvPath);
         private:
             std::unordered_map<std::string, LayoutCoord> gateNameToCoord;
     }; 

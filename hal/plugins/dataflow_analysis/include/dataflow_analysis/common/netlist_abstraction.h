@@ -84,6 +84,10 @@ namespace hal
             std::unordered_map<u32, std::unordered_set<u32>> gate_to_known_successor_groups;
             std::unordered_map<u32, std::vector<std::vector<u32>>> gate_to_output_shape;
             std::unordered_map<u32, std::vector<std::vector<u32>>> gate_to_input_shape;
+
+            std::vector<float> ffToDistance;
+            float meanDistance;
+            float medianDistance;
         };
     }    // namespace dataflow
 }    // namespace hal

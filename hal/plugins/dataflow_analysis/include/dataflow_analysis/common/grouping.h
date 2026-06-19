@@ -188,6 +188,10 @@ namespace hal
              */
             bool is_group_allowed_to_split(u32 group_id) const;
 
+
+
+            u64 getPairKey(u32 id1, u32 id2);
+
         private:
             /* caches */
             mutable struct

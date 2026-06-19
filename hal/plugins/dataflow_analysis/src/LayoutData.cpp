@@ -23,43 +23,41 @@ namespace hal::dataflow {
     }
 
     // Read the csv of layout data and store the data in memory (in a dictionary)
-    std::unordered_map<std::string, LayoutCoord> LayoutMap::loadLayoutCsv(const std::filesystem::path& csv_path) {
-        std::unordered_map<std::string, LayoutCoord> layoutMap;
-
+    std::unordered_map<std::string, LayoutCoord> LayoutMap::loadLayoutCsv(const std::filesystem::path& csvPath) {
         // Read csv file of layout coordinates 
-        std::ifstream ifs(csv_path);
+        std::ifstream ifs(csvPath);
         std::string line;
 
         // Skip past the header
-        // Header: instance_name, cell_type, x, y
+        // Header: instanceName, cellType, x, y
         std::getline(ifs, line);
 
         // Iterate over entire csv 
         while (std::getline(ifs, line))
         {
             std::stringstream ss(line);
-            std::string instance_name;
-            std::string cell_type;
-            std::string x_str;
-            std::string y_str;
+            std::string instanceName;
+            std::string cellType;
+            std::string strX;
+            std::string strY;
 
             // Store the column data in variables
-            std::getline(ss, instance_name, ',');
-            std::getline(ss, cell_type, ',');
-            std::getline(ss, x_str, ',');
-            std::getline(ss, y_str, ',');
+            std::getline(ss, instanceName, ',');
+            std::getline(ss, cellType, ',');
+            std::getline(ss, strX, ',');
+            std::getline(ss, strY, ',');
 
-            trim(instance_name);
-            trim(cell_type);
-            trim(x_str);
-            trim(y_str);
+            trim(instanceName);
+            trim(cellType);
+            trim(strX);
+            trim(strY);
 
             // Store mapping of gate name to the layout coordinate
-            gateNameToCoord[instance_name] = LayoutCoord{std::stoi(x_str), std::stoi(y_str)};
+            gateNameToCoord[instanceName] = LayoutCoord{std::stoi(strX), std::stoi(strY)};
         }
 
-        log_info("dataflow", "loaded {} layout coordinate entries from '{}'.", layoutMap.size(), csv_path.string());
+        log_info("dataflow", "loaded {} layout coordinate entries from '{}'.", gateNameToCoord.size(), csvPath.string());
 
-        return layoutMap;
+        return gateNameToCoord;
     }
 }

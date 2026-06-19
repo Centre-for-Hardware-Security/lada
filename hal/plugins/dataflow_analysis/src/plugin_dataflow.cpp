@@ -9,6 +9,7 @@
 #include <chrono>
 #include <thread>
 #include <fstream>
+#include <iostream>
 
 namespace hal
 {
@@ -102,6 +103,18 @@ namespace hal
             }
         }
 
+        // Begin process of reading the layout netlist coordinate data 
+        dataflow::LayoutMap layoutMap;
+
+        // Read from given directory of the netlist coordinate data csv files
+        if (args.is_option_set("--layout-dir"))
+        {
+            // Build path from expected filename format
+            const auto netlistStem = nl->get_input_filename().stem().string();
+            const auto csvPath = std::filesystem::path(args.get_parameter("--layout-dir")) / (netlistStem + "_v21.def_dff_coords.csv");
+            config.gateNameToCoord = layoutMap.loadLayoutCsv(csvPath);
+        }
+
         auto grouping_res = dataflow::analyze(config);
         if (grouping_res.is_error())
         {
@@ -121,46 +134,25 @@ namespace hal
                 log_error("dataflow", "could not write .txt file:\n{}", res.get_error().get());
             }
         }
+        
 
-
-        // Begin process of reading the layout netlist coordinate data 
-        dataflow::LayoutMap layoutMap;
-
-        // Read from given directory of the netlist coordinate data csv files
-        if (args.is_option_set("--layout-dir"))
-        {
-            // Build path from expected filename format
-            const auto netlistStem = nl->get_input_filename().stem().string();
-            const auto csvPath = std::filesystem::path(args.get_parameter("--layout-dir")) / (netlistStem + ".def_dff_coords.csv");
-            config.gateNameToCoord = layoutMap.loadLayoutCsv(csvPath);
-        }
-
-        // Temporary test output
-        if (!config.gateNameToCoord.empty())
-        {
-            std::filesystem::create_directories(path);
-            std::ofstream ofs(path + "layout_coords_debug.txt");
-
-            std::size_t printed = 0;
-            for (const auto& [name, coord] : config.gateNameToCoord)
-            {
-                log_info("dataflow", "layout: {} ({}, {})", name, coord.x, coord.y);
-
-                if (ofs.is_open())
-                {
-                    ofs << name << " " << coord.x << " " << coord.y << "\n";
-                }
-
-                if (++printed >= 20)
-                {
-                    break;
-                }
-            }
-
-            log_info("dataflow", "wrote layout debug sample to '{}'.", path + "layout_coords_debug.txt");
-        }
-
-        // End of modification to DANA 
+        // // Temporary test output for checking the successful loading of layout coordinate data
+        // std::filesystem::create_directories(path);
+        // std::ofstream ofs(path + "layout_coords_debug.txt");
+        // std::size_t printed = 0;
+        // for (const auto& [name, coord] : config.gateNameToCoord)
+        // {
+        //     // log_info("dataflow", "layout: {} ({}, {})", name, coord.x, coord.y);
+        //     if (ofs.is_open())
+        //     {
+        //         ofs << name << " " << coord.x << " " << coord.y << "\n";
+        //     }
+        //     // if (++printed >= 20)
+        //     // {
+        //     //     break;
+        //     // }
+        // }
+        // log_info("dataflow", "wrote layout debug sample to '{}'.", path + "layout_coords_debug.txt");
 
         return true;
     }

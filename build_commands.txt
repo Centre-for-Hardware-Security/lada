@@ -59,6 +59,8 @@ DANA
 ./build/bin/hal -i hal-benchmarks/cpu/edge/edge_lsi_10k_synopsys.v --dataflow --path dana_results --gate-library lsi_10k.hgl --layout-dir ../ff_coords/
 
 ./build/bin/hal -i resynth-benchmarks/ae18/ae18_core.toolB.new.fast.v --dataflow --path dana_results --gate-library plugins/gate_libraries/definitions/asap7sc7p5t_LVT_TT_nldm_merged.lib --layout-dir ../ff_coords/
+./build/bin/hal -p resynth-benchmarks/ae18/ae18_core.toolB.new.fast.v --dataflow --path dana_results --gate-library plugins/gate_libraries/definitions/asap7sc7p5t_LVT_TT_nldm_merged.lib --layout-dir ../ff_coords/
+
 
 
 
