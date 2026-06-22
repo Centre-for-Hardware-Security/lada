@@ -103,16 +103,13 @@ namespace hal
             }
         }
 
-        // Begin process of reading the layout netlist coordinate data 
-        dataflow::LayoutMap layoutMap;
-
         // Read from given directory of the netlist coordinate data csv files
         if (args.is_option_set("--layout-dir"))
         {
             // Build path from expected filename format
             const auto netlistStem = nl->get_input_filename().stem().string();
             const auto csvPath = std::filesystem::path(args.get_parameter("--layout-dir")) / (netlistStem + "_v21.def_dff_coords.csv");
-            config.gateNameToCoord = layoutMap.loadLayoutCsv(csvPath);
+            config.csvPath = csvPath;
         }
 
         auto grouping_res = dataflow::analyze(config);

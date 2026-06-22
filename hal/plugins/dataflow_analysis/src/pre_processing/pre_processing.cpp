@@ -328,8 +328,8 @@ namespace hal
                             netlist_abstr.gate_to_predecessors[suc->get_id()].insert(gate->get_id());
 
                             // Grab coordinates from pre-loaded layout coordinates data 
-                            LayoutCoord gateCoord = config.gateNameToCoord[gate->get_name()];
-                            LayoutCoord sucCoord = config.gateNameToCoord[suc->get_name()];
+                            LayoutCoord gateCoord = netlist_abstr.gateNameToCoord.at(gate->get_name());
+                            LayoutCoord sucCoord = netlist_abstr.gateNameToCoord.at(suc->get_name());
 
                             // Compute Euclidean distance between coordinates
                             float dx = static_cast<float>(gateCoord.x) - static_cast<float>(sucCoord.x);
@@ -337,7 +337,7 @@ namespace hal
                             float distance = static_cast<float>(std::sqrt(dx * dx + dy * dy));
 
                             // Compute index of FF pair and store in mapping of FF pairs to coordinate distance
-                            int pairKey = config.getPairKey(gate->get_id(), suc->get_id());
+                            int pairKey = netlist_abstr.getPairKeyIndex(gate->get_id(), suc->get_id());
                             netlist_abstr.ffToDistance[pairKey] = distance;
                         }
                     }
@@ -386,6 +386,13 @@ namespace hal
                 log_info("dataflow", "pre-processing netlist...");
                 measure_block_time("pre-processing");
                 NetlistAbstraction netlist_abstr(config.netlist);
+
+                // Begin process of reading the netlist layout coordinate data 
+                dataflow::LayoutMap layoutMap;
+                // Load the coordinates from stored data and store in netlist abstraction, which will carry the data for rest of program
+                netlist_abstr.gateNameToCoord = layoutMap.loadLayoutCsv(config.csvPath);
+
+                // DANA original preprocessing
                 std::vector<std::vector<Gate*>> known_target_groups;
                 std::vector<std::vector<Net*>> known_net_groups;
                 identify_all_target_gates(config, netlist_abstr);

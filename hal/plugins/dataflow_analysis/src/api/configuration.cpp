@@ -320,6 +320,5 @@ namespace hal
             this->enforce_type_consistency = enable;
             return *this;
         }
-
     }    // namespace dataflow
 }    // namespace hal

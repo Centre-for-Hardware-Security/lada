@@ -33,6 +33,8 @@
 #include "hal_core/defines.h"
 #include "hal_core/netlist/gate_library/enums/pin_type.h"
 
+#include "dataflow_analysis/LayoutData.h"
+
 #include <set>
 #include <unordered_map>
 #include <unordered_set>
@@ -88,6 +90,13 @@ namespace hal
             std::vector<float> ffToDistance;
             float meanDistance;
             float medianDistance;
+
+            // DANA modification
+            // Methods
+            int getPairKeyIndex(u32 id1, u32 id2);
+            // Fields
+            // Contains mapping of gate name to the gate's coordinates on layout.
+            std::unordered_map<std::string, LayoutCoord> gateNameToCoord;
         };
     }    // namespace dataflow
 }    // namespace hal

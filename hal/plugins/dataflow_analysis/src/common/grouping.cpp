@@ -334,17 +334,5 @@ namespace hal
             return false;
         }
 
-        // Compute the index in triangular array (FF pair -> layout coordinate map)
-        int Grouping::getPairKey(u32 id1, u32 id2) const
-        {
-            // HAL gate IDs start at 1, triangular array expects 0-based dense indices.
-            u32 a = id1 - 1;
-            u32 b = id2 - 1;
-
-            if (a > b)
-                std::swap(a, b);
-
-            return static_cast<int>(a) * netlist_abstr.target_gates.size() - static_cast<int>(a) * (a + 1) / 2 + static_cast<int>(b - a - 1);        
-        }
     }    // namespace dataflow
 }    // namespace hal
