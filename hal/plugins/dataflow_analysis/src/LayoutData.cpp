@@ -23,7 +23,7 @@ namespace hal::dataflow {
     }
 
     // Read the csv of layout data and store the data in memory (in a dictionary)
-    std::unordered_map<std::string, LayoutCoord> LayoutMap::loadLayoutCsv(const std::filesystem::path& csvPath) {
+    std::unordered_map<u32, LayoutCoord> LayoutMap::loadLayoutCsv(const std::filesystem::path& csvPath, std::unordered_map<std::string, u32>& gateNameToId) {
         // Read csv file of layout coordinates 
         std::ifstream ifs(csvPath);
         std::string line;
@@ -53,7 +53,7 @@ namespace hal::dataflow {
             trim(strY);
 
             // Store mapping of gate name to the layout coordinate
-            gateNameToCoord[instanceName] = LayoutCoord{std::stoi(strX), std::stoi(strY)};
+            gateNameToCoord[gateNameToId[instanceName]] = LayoutCoord{std::stoi(strX), std::stoi(strY)};
         }
 
         log_info("dataflow", "loaded {} layout coordinate entries from '{}'.", gateNameToCoord.size(), csvPath.string());

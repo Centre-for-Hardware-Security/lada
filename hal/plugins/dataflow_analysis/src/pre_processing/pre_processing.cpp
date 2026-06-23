@@ -98,7 +98,7 @@ namespace hal
                     // Initialize triangular array based on number of FFs 
                     int numGates = netlist_abstr.target_gates.size();
                     int numPairs = numGates * (numGates - 1) / 2;
-                    netlist_abstr.ffToDistance.assign(numPairs, std::numeric_limits<float>::quiet_NaN());
+                    // netlist_abstr.ffToDistance.assign(numPairs, std::numeric_limits<float>::quiet_NaN());
 
                     // cache map of nets to group indices of known net groups
                     std::unordered_map<const Net*, u32> net_to_group_index;
@@ -327,52 +327,57 @@ namespace hal
                             netlist_abstr.gate_to_successors[gate->get_id()].insert(suc->get_id());
                             netlist_abstr.gate_to_predecessors[suc->get_id()].insert(gate->get_id());
 
+                            log_info("dataflow", "Gate: {}, Successor {}", gate->get_name(), suc->get_name());
+
                             // Grab coordinates from pre-loaded layout coordinates data 
-                            LayoutCoord gateCoord = netlist_abstr.gateNameToCoord.at(gate->get_name());
-                            LayoutCoord sucCoord = netlist_abstr.gateNameToCoord.at(suc->get_name());
+                            LayoutCoord gateCoord = netlist_abstr.gateIdToCoord[gate->get_id()];
+                            LayoutCoord sucCoord = netlist_abstr.gateIdToCoord[suc->get_id()];
 
                             // Compute Euclidean distance between coordinates
-                            float dx = static_cast<float>(gateCoord.x) - static_cast<float>(sucCoord.x);
-                            float dy = static_cast<float>(gateCoord.y) - static_cast<float>(sucCoord.y);
-                            float distance = static_cast<float>(std::sqrt(dx * dx + dy * dy));
+                            float dx = static_cast<float>(gateCoord.x - sucCoord.x);
+                            float dy = static_cast<float>(gateCoord.y - sucCoord.y);
+                            float distance = std::sqrt(dx * dx + dy * dy);
+
+                            log_info("dataflow", "{} {} {} {} {} {} {}", gateCoord.x, gateCoord.y, sucCoord.x, sucCoord.y, dx, dy, distance);
 
                             // Compute index of FF pair and store in mapping of FF pairs to coordinate distance
-                            int pairKey = netlist_abstr.getPairKeyIndex(gate->get_id(), suc->get_id());
-                            netlist_abstr.ffToDistance[pairKey] = distance;
+                            u32 pairKey = netlist_abstr.getPairKeyIndex(gate->get_id(), suc->get_id());
+                            log_info("dataflow", "{} {} {} {}", gate->get_id(), suc->get_id(), pairKey, netlist_abstr.ffToDistance.size());
+                            // Triangular array does not leave any positions open for FFs connected to themselves (feedback)
+                            // Therefore, only add non-feedback distances to the vector
+                            if (pairKey != -1) {
+                                netlist_abstr.ffToDistance[pairKey] = distance;
+                            }
                         }
                     }
 
                     // Finally, calculate mean and median of all FF pair distances
 
-                    std::vector<float> validDistances;
-                    validDistances.reserve(netlist_abstr.ffToDistance.size());
-                    double sum = 0.0;
+                        std::vector<float> validDistances;
+                        validDistances.reserve(netlist_abstr.ffToDistance.size());
 
-                    // Sum up distances
-                    for (float d : netlist_abstr.ffToDistance)
-                    {
-                        if (!std::isnan(d))
-                        {
-                            validDistances.push_back(d);
-                            sum += static_cast<double>(d);
+                        float sum = 0.0;
+
+                        // Sum up distances
+                        for (const auto& [pairKey, distance] : netlist_abstr.ffToDistance) {
+                            validDistances.push_back(distance);
+                            sum += distance;                             
                         }
-                    }
 
-                    // Calculate mean
-                    netlist_abstr.meanDistance = static_cast<float>(sum / static_cast<double>(validDistances.size()));
+                        // Calculate mean
+                        netlist_abstr.meanDistance = sum / static_cast<float>(validDistances.size());
 
-                    std::sort(validDistances.begin(), validDistances.end());
+                        std::sort(validDistances.begin(), validDistances.end());
 
-                    // Determine median
-                    const std::size_t n = validDistances.size();
-                    if (n % 2 == 1)
-                    {
-                        netlist_abstr.medianDistance = validDistances[n / 2];
-                    }
-                    else
-                    {
-                        netlist_abstr.medianDistance = 0.5f * (validDistances[n / 2 - 1] + validDistances[n / 2]);
-                    }
+                        // Determine median
+                        const std::size_t n = validDistances.size();
+
+                        if (n % 2 == 1) {
+                            netlist_abstr.medianDistance = validDistances[n / 2];
+                        }
+                        else {
+                            netlist_abstr.medianDistance = 0.5f * (validDistances[n / 2 - 1] + validDistances[n / 2]);
+                        }
 
                     progress_bar.clear();
                 }
@@ -387,12 +392,19 @@ namespace hal
                 measure_block_time("pre-processing");
                 NetlistAbstraction netlist_abstr(config.netlist);
 
-                // Begin process of reading the netlist layout coordinate data 
-                dataflow::LayoutMap layoutMap;
-                // Load the coordinates from stored data and store in netlist abstraction, which will carry the data for rest of program
-                netlist_abstr.gateNameToCoord = layoutMap.loadLayoutCsv(config.csvPath);
+                // Read the netlist layout coordinate data 
+                // Original layout coordinate data doesn't know the gate ID system used in HAL, so we have to manually build a map of instance names to their gate IDs
+                for (Gate* gate : netlist_abstr.nl->get_gates()) {
+                    netlist_abstr.gateNameToId[gate->get_name()] = gate->get_id();
+                }
 
-                // DANA original preprocessing
+                // Initialize layout coordinate data parser object
+                dataflow::LayoutMap layoutMap;
+
+                // Load the coordinates from stored data and store in netlist abstraction, which will carry the data for rest of program
+                netlist_abstr.gateIdToCoord = layoutMap.loadLayoutCsv(config.csvPath, netlist_abstr.gateNameToId);
+
+                // Original DANA preprocessing
                 std::vector<std::vector<Gate*>> known_target_groups;
                 std::vector<std::vector<Net*>> known_net_groups;
                 identify_all_target_gates(config, netlist_abstr);

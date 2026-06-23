@@ -34,6 +34,10 @@ namespace hal
             m_netlist = nl;
 
             const auto& na = grouping.netlist_abstr;
+            
+            // Store reference to netlist abstraction
+            netlist_abstr = &grouping.netlist_abstr;
+
             for (const auto* gate : na.target_gates)
             {
                 auto gate_id = gate->get_id();
@@ -829,6 +833,11 @@ namespace hal
             }
 
             return OK(new_group_ids);
+        }
+
+        // DANA modification
+        const NetlistAbstraction* dataflow::Result::getNetlistAbstraction() {
+            return netlist_abstr;
         }
     }    // namespace dataflow
 }    // namespace hal

@@ -6,6 +6,8 @@
 #include "hal_core/plugin_system/plugin_manager.h"
 #include "hal_core/utilities/log.h"
 
+#include "hal_core/netlist/gate.h"
+
 #include <chrono>
 #include <thread>
 #include <fstream>
@@ -130,8 +132,48 @@ namespace hal
             {
                 log_error("dataflow", "could not write .txt file:\n{}", res.get_error().get());
             }
+
+
+            // Temporary test output to check if the layout coordinate distances are being computed correctly 
+            auto netlist_abstr = grouping.getNetlistAbstraction();
+            log_info("dataflow", "Distances between FFs within the same group:");
+
+            // Loop through all FFs in all groups and check one by one the distances between them (not a full pairwise, O(N^2) comparison)
+            // Also store the first FF from each group and check the distances between them
+            std::vector<Gate*> firstFFs;
+            for (const auto& [groupId, gateSet] : grouping.get_groups()) {
+                std::vector<Gate*> gates(gateSet.begin(), gateSet.end());
+
+                for (std::size_t i = 0; i + 1 < gates.size(); i++) {
+                    Gate* g1 = gates[i];
+                    Gate* g2 = gates[i + 1];
+
+                    if (i == 0) {
+                        firstFFs.push_back(g1);
+                    }
+
+                    u32 pairKey = netlist_abstr->getPairKeyIndex(g1->get_id(), g2->get_id());
+                    float pairDistance = netlist_abstr->ffToDistance.at(pairKey);
+
+                    log_info("dataflow", "Distance from {} (id {}) to {} (id {}), in group {}, is {}.",
+                            g1->get_name(), g1->get_id(), g2->get_name(), g2->get_id(), groupId, pairDistance);
+                }
+            }
+
+            log_info("dataflow", "Distances between FFs from different groups:");
+
+            for (std::size_t i = 0; i + 1 < firstFFs.size(); i++) {
+                Gate* g1 = firstFFs[i];
+                Gate* g2 = firstFFs[i + 1];
+
+                u32 pairKey = netlist_abstr->getPairKeyIndex(g1->get_id(), g2->get_id());
+                float pairDistance = netlist_abstr->ffToDistance.at(pairKey);
+
+                log_info("dataflow", "Distance from {} (id {}) to {} (id {}), is {}.",
+                        g1->get_name(), g1->get_id(), g2->get_name(), g2->get_id(), pairDistance);
+            }
         }
-        
+                
 
         // // Temporary test output for checking the successful loading of layout coordinate data
         // std::filesystem::create_directories(path);

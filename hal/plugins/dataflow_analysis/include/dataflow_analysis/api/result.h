@@ -56,7 +56,7 @@ namespace hal
         class Result
         {
         public:
-            Result(Netlist* nl, const Grouping& grouping);
+            Result(Netlist* nl, const Grouping& grouping);            
 
             /**
              * @brief Get the netlist on which dataflow analysis has been performed.
@@ -64,6 +64,13 @@ namespace hal
              * @returns The netlist.
              */
             Netlist* get_netlist() const;
+
+            /**
+             * @brief Get netlist abstraction for debugging and loggin purposes.
+             * 
+             * @returns The netlist abstraction object. 
+             */
+            const NetlistAbstraction* getNetlistAbstraction();
 
             /**
              * @brief Get the groups of sequential gates resulting from dataflow analysis. 
@@ -243,6 +250,12 @@ namespace hal
              * The associated netlist.
              */
             Netlist* m_netlist;
+
+            // DANA modification
+            /**
+             * Add in the netlist abstraction here for debugging and logging purposes 
+             */
+            const NetlistAbstraction* netlist_abstr;
 
             /**
              * The last assigned group ID.

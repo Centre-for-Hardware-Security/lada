@@ -87,16 +87,20 @@ namespace hal
             std::unordered_map<u32, std::vector<std::vector<u32>>> gate_to_output_shape;
             std::unordered_map<u32, std::vector<std::vector<u32>>> gate_to_input_shape;
 
-            std::vector<float> ffToDistance;
+            // DANA modification
+
+            // Methods
+            u32 getPairKeyIndex(u32 id1, u32 id2) const;
+
+            // Fields
+            // Contains mapping of a pair of gate IDs to the computed distance between them  
+            std::unordered_map<u32, float> ffToDistance;
+            // Pre-computed statistics for the mean and median distance between FFs
             float meanDistance;
             float medianDistance;
-
-            // DANA modification
-            // Methods
-            int getPairKeyIndex(u32 id1, u32 id2);
-            // Fields
-            // Contains mapping of gate name to the gate's coordinates on layout.
-            std::unordered_map<std::string, LayoutCoord> gateNameToCoord;
+            // Together, these map a gate ID or name to the gate's coordinates on layout.
+            std::unordered_map<u32, LayoutCoord> gateIdToCoord;
+            std::unordered_map<std::string, u32> gateNameToId;
         };
     }    // namespace dataflow
 }    // namespace hal
