@@ -87,13 +87,9 @@ namespace hal
             std::unordered_map<u32, std::vector<std::vector<u32>>> gate_to_output_shape;
             std::unordered_map<u32, std::vector<std::vector<u32>>> gate_to_input_shape;
 
-            // DANA modification
-
-            // Methods
-            u32 getPairKeyIndex(u32 id1, u32 id2) const;
-
-            // Fields
-            // Contains mapping of a pair of gate IDs to the computed distance between them  
+            
+                        // Contains mapping of a pair of FF IDs to the computed distance between them  
+            // Only for FFs that are directly connected with wire 
             std::unordered_map<u32, float> ffToDistance;
             // Pre-computed statistics for the mean and median distance between FFs
             float meanDistance;

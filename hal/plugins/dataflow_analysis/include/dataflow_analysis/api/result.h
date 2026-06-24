@@ -255,7 +255,7 @@ namespace hal
             /**
              * Add in the netlist abstraction here for debugging and logging purposes 
              */
-            const NetlistAbstraction* netlist_abstr;
+            NetlistAbstraction netlist_abstr;
 
             /**
              * The last assigned group ID.

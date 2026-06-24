@@ -22,6 +22,38 @@ namespace hal::dataflow {
         }
     }
 
+    // Compute Euclidean distance between coordinates
+    float coordDistance(const LayoutCoord& coord1, const LayoutCoord& coord2) {        
+        float dx = static_cast<float>(coord1.x - coord2.x);
+        float dy = static_cast<float>(coord1.y - coord2.y);
+        return std::sqrt(dx * dx + dy * dy);
+    }
+
+    // Compute the index in triangular array (FF pair -> layout coordinate map)
+    u64 getPairKeyIndex(u32 id1, u32 id2) {
+        // Triangular array does not leave any positions open for FFs connected to themselves
+        // Therefore, handle this edge case by returning an invalid index 
+        if (id1 == id2) {
+            return -1;
+        }
+
+        // Cantor pairing function
+        u32 a = std::min(id1, id2);
+        u32 b = std::max(id1, id2);
+
+        // return ((a+b)*(a+b+1))/2 + b;
+        return (static_cast<u64>(a) << 32) | b;
+
+        // // HAL gate IDs start at 1, triangular array expects 0-based dense indices.
+        // u32 a = id1 - 1;
+        // u32 b = id2 - 1;
+
+        // if (a > b)
+        //     std::swap(a, b);
+
+        // return static_cast<u64>(a) * target_gates.size() - static_cast<u64>(a) * (a + 1) / 2 + static_cast<u64>(b - a - 1);
+    }
+
     // Read the csv of layout data and store the data in memory (in a dictionary)
     std::unordered_map<u32, LayoutCoord> LayoutMap::loadLayoutCsv(const std::filesystem::path& csvPath, std::unordered_map<std::string, u32>& gateNameToId) {
         // Read csv file of layout coordinates 

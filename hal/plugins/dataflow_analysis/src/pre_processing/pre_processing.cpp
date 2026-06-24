@@ -327,24 +327,23 @@ namespace hal
                             netlist_abstr.gate_to_successors[gate->get_id()].insert(suc->get_id());
                             netlist_abstr.gate_to_predecessors[suc->get_id()].insert(gate->get_id());
 
-                            log_info("dataflow", "Gate: {}, Successor {}", gate->get_name(), suc->get_name());
+                            // log_info("dataflow", "Gate: {}, Successor {}", gate->get_name(), suc->get_name());
 
                             // Grab coordinates from pre-loaded layout coordinates data 
                             LayoutCoord gateCoord = netlist_abstr.gateIdToCoord[gate->get_id()];
                             LayoutCoord sucCoord = netlist_abstr.gateIdToCoord[suc->get_id()];
 
-                            // Compute Euclidean distance between coordinates
-                            float dx = static_cast<float>(gateCoord.x - sucCoord.x);
-                            float dy = static_cast<float>(gateCoord.y - sucCoord.y);
-                            float distance = std::sqrt(dx * dx + dy * dy);
-
-                            log_info("dataflow", "{} {} {} {} {} {} {}", gateCoord.x, gateCoord.y, sucCoord.x, sucCoord.y, dx, dy, distance);
+                            float distance = coordDistance(gateCoord, sucCoord);
+                            
+                            // log_info("dataflow", "{} {} {} {} {} {} {}", gateCoord.x, gateCoord.y, sucCoord.x, sucCoord.y, dx, dy, distance);
 
                             // Compute index of FF pair and store in mapping of FF pairs to coordinate distance
-                            u32 pairKey = netlist_abstr.getPairKeyIndex(gate->get_id(), suc->get_id());
-                            log_info("dataflow", "{} {} {} {}", gate->get_id(), suc->get_id(), pairKey, netlist_abstr.ffToDistance.size());
-                            // Triangular array does not leave any positions open for FFs connected to themselves (feedback)
-                            // Therefore, only add non-feedback distances to the vector
+                            u64 pairKey = getPairKeyIndex(gate->get_id(), suc->get_id());
+                            
+                            // log_info("dataflow", "{} {} {} {}", gate->get_id(), suc->get_id(), pairKey, netlist_abstr.ffToDistance.size());
+
+                            // Handle edge case for FFs connected to themselves (feedback)
+                            // We can assume that distance during feedback is 0, so only add non-feedback distances to the vector
                             if (pairKey != -1) {
                                 netlist_abstr.ffToDistance[pairKey] = distance;
                             }
@@ -352,32 +351,31 @@ namespace hal
                     }
 
                     // Finally, calculate mean and median of all FF pair distances
+                    std::vector<float> validDistances;
+                    validDistances.reserve(netlist_abstr.ffToDistance.size());
 
-                        std::vector<float> validDistances;
-                        validDistances.reserve(netlist_abstr.ffToDistance.size());
+                    float sum = 0.0;
+                    // Sum up distances
+                    for (const auto& [pairKey, distance] : netlist_abstr.ffToDistance) {
+                        validDistances.push_back(distance);
+                        sum += distance;                             
+                    }
 
-                        float sum = 0.0;
+                    // Calculate mean
+                    netlist_abstr.meanDistance = sum / static_cast<float>(validDistances.size());
 
-                        // Sum up distances
-                        for (const auto& [pairKey, distance] : netlist_abstr.ffToDistance) {
-                            validDistances.push_back(distance);
-                            sum += distance;                             
-                        }
+                    std::sort(validDistances.begin(), validDistances.end());
 
-                        // Calculate mean
-                        netlist_abstr.meanDistance = sum / static_cast<float>(validDistances.size());
+                    // Determine median
+                    const std::size_t n = validDistances.size();
 
-                        std::sort(validDistances.begin(), validDistances.end());
-
-                        // Determine median
-                        const std::size_t n = validDistances.size();
-
-                        if (n % 2 == 1) {
-                            netlist_abstr.medianDistance = validDistances[n / 2];
-                        }
-                        else {
-                            netlist_abstr.medianDistance = 0.5f * (validDistances[n / 2 - 1] + validDistances[n / 2]);
-                        }
+                    if (n % 2 == 1) {
+                        netlist_abstr.medianDistance = validDistances[n / 2];
+                    }
+                    else {
+                        netlist_abstr.medianDistance = 0.5f * (validDistances[n / 2 - 1] + validDistances[n / 2]);
+                    }
+                    // log_info("dataflow", "mean {} median {} ", netlist_abstr.meanDistance, netlist_abstr.medianDistance);
 
                     progress_bar.clear();
                 }
@@ -416,6 +414,8 @@ namespace hal
                 {
                     identify_register_stages(netlist_abstr);
                 }
+
+                
 
                 initial_grouping = std::make_shared<dataflow::Grouping>(netlist_abstr, known_target_groups);
 

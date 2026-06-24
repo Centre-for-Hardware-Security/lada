@@ -29,15 +29,12 @@ namespace hal
             }
         }    // namespace
 
-        dataflow::Result::Result(Netlist* nl, const Grouping& grouping)
+        dataflow::Result::Result(Netlist* nl, const Grouping& grouping) : netlist_abstr(grouping.netlist_abstr) // Store netlist abstraction because otherwise it seems to get wiped for some reason 
         {
             m_netlist = nl;
 
             const auto& na = grouping.netlist_abstr;
             
-            // Store reference to netlist abstraction
-            netlist_abstr = &grouping.netlist_abstr;
-
             for (const auto* gate : na.target_gates)
             {
                 auto gate_id = gate->get_id();
@@ -837,7 +834,7 @@ namespace hal
 
         // DANA modification
         const NetlistAbstraction* dataflow::Result::getNetlistAbstraction() {
-            return netlist_abstr;
+            return &netlist_abstr;
         }
     }    // namespace dataflow
 }    // namespace hal

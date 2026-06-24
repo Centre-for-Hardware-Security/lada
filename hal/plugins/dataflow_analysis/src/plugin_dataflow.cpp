@@ -7,6 +7,7 @@
 #include "hal_core/utilities/log.h"
 
 #include "hal_core/netlist/gate.h"
+#include "dataflow_analysis/LayoutData.h"
 
 #include <chrono>
 #include <thread>
@@ -124,6 +125,7 @@ namespace hal
         if (!path.empty())
         {
             auto grouping = grouping_res.get();
+
             if (const auto res = grouping.write_dot(path); res.is_error())
             {
                 log_error("dataflow", "could not write .dot file:\n{}", res.get_error().get());
@@ -152,8 +154,14 @@ namespace hal
                         firstFFs.push_back(g1);
                     }
 
-                    u32 pairKey = netlist_abstr->getPairKeyIndex(g1->get_id(), g2->get_id());
-                    float pairDistance = netlist_abstr->ffToDistance.at(pairKey);
+                    u64 pairKey = dataflow::getPairKeyIndex(g1->get_id(), g2->get_id());
+                    const dataflow::LayoutCoord& coord1 = netlist_abstr->gateIdToCoord.at(g1->get_id());
+                    const dataflow::LayoutCoord& coord2 = netlist_abstr->gateIdToCoord.at(g2->get_id());
+
+                    // log_info("dataflow", "{} {} {} {}", coord1.x, coord1.y, coord2.x, coord2.y);
+                    // float pairDistance = netlist_abstr->ffToDistance.at(pairKey);
+
+                    float pairDistance = dataflow::coordDistance(coord1, coord2);
 
                     log_info("dataflow", "Distance from {} (id {}) to {} (id {}), in group {}, is {}.",
                             g1->get_name(), g1->get_id(), g2->get_name(), g2->get_id(), groupId, pairDistance);
@@ -166,12 +174,18 @@ namespace hal
                 Gate* g1 = firstFFs[i];
                 Gate* g2 = firstFFs[i + 1];
 
-                u32 pairKey = netlist_abstr->getPairKeyIndex(g1->get_id(), g2->get_id());
-                float pairDistance = netlist_abstr->ffToDistance.at(pairKey);
+                u64 pairKey = dataflow::getPairKeyIndex(g1->get_id(), g2->get_id());
+                const dataflow::LayoutCoord& coord1 = netlist_abstr->gateIdToCoord.at(g1->get_id());
+                const dataflow::LayoutCoord& coord2 = netlist_abstr->gateIdToCoord.at(g2->get_id());
+                // float pairDistance = netlist_abstr->ffToDistance.at(pairKey);
+                float pairDistance = dataflow::coordDistance(coord1, coord2);
 
                 log_info("dataflow", "Distance from {} (id {}) to {} (id {}), is {}.",
                         g1->get_name(), g1->get_id(), g2->get_name(), g2->get_id(), pairDistance);
             }
+
+            log_info("dataflow", "Mean distance of connected FFs: {}", netlist_abstr->meanDistance);
+            log_info("dataflow", "Median distance of connected FFs: {}", netlist_abstr->medianDistance);
         }
                 
 
