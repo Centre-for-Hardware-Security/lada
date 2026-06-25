@@ -351,11 +351,12 @@ namespace hal
                     }
 
                     // Finally, calculate mean and median of all FF pair distances
+                    // Create vector to hold distances
                     std::vector<float> validDistances;
                     validDistances.reserve(netlist_abstr.ffToDistance.size());
 
-                    float sum = 0.0;
                     // Sum up distances
+                    float sum = 0.0;
                     for (const auto& [pairKey, distance] : netlist_abstr.ffToDistance) {
                         validDistances.push_back(distance);
                         sum += distance;                             
@@ -375,9 +376,21 @@ namespace hal
                     else {
                         netlist_abstr.medianDistance = 0.5f * (validDistances[n / 2 - 1] + validDistances[n / 2]);
                     }
-                    // log_info("dataflow", "mean {} median {} ", netlist_abstr.meanDistance, netlist_abstr.medianDistance);
+
+                    // log_info("dataflow", "FF distances: Mean {} and Median {} ", netlist_abstr.meanDistance, netlist_abstr.medianDistance);
 
                     progress_bar.clear();
+                }
+
+                void identifyNearbyFFs(const dataflow::Configuration& config, NetlistAbstraction& netlist_abstr) {
+                    // Test code that checks if the gate ID is correlated with increasing layout coordinates 
+                    // It's unlikely but done so that we can be sure that the k-d tree is not excessively imbalanced
+                    for (auto g : netlist_abstr.target_gates) {
+                        log_info("dataflow", "Gate id: {}   Coordinate: {} {}", g->get_id(), 
+                            netlist_abstr.gateIdToCoord[g->get_id()].x, netlist_abstr.gateIdToCoord[g->get_id()].y);
+                    }
+
+                    // k-d tree
                 }
 
                 // New 
@@ -409,13 +422,14 @@ namespace hal
                 identify_all_control_signals(config, netlist_abstr);
                 identify_known_groups(config, netlist_abstr, known_target_groups);
                 identify_successors_predecessors(config, netlist_abstr);
+                
+                // Modified DANA preprocessing that finds the closest FFs for every FF
+                identifyNearbyFFs(config, netlist_abstr);
 
                 if (config.enable_stages)
                 {
                     identify_register_stages(netlist_abstr);
-                }
-
-                
+                }               
 
                 initial_grouping = std::make_shared<dataflow::Grouping>(netlist_abstr, known_target_groups);
 
