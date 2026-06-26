@@ -334,5 +334,68 @@ namespace hal
             return false;
         }
 
+        // Duplicate of DANA methods for combining groups, reapplied to the maps for netlist layout coordinate data  
+        std::unordered_set<u32> Grouping::getNearestGroupsMean(u32 group_id) const
+        {
+            {
+                std::shared_lock lock(cache.mutex);
+                if (auto it = cache.distanceMeanCache.find(group_id); it != cache.distanceMeanCache.end())
+                {
+                    return it->second;
+                }
+            }
+            std::unique_lock lock(cache.mutex);
+
+            // check again, since another thread might have gotten the unique lock first
+            if (auto it = cache.distanceMeanCache.find(group_id); it != cache.distanceMeanCache.end())
+            {
+                return it->second;
+            }
+
+            std::unordered_set<u32> vicinity;
+            for (auto gate : gates_of_group.at(group_id))
+            {
+                for (auto gate_id : this->netlist_abstr.gateToNbsMean.at(gate))
+                {
+                    vicinity.insert(parent_group_of_gate.at(gate_id));
+                }
+            }
+
+            cache.distanceMeanCache.emplace(group_id, vicinity);
+
+            return vicinity;
+        }
+
+        std::unordered_set<u32> Grouping::getNearestGroupsMedian(u32 group_id) const
+        {
+            {
+                std::shared_lock lock(cache.mutex);
+                if (auto it = cache.distanceMedianCache.find(group_id); it != cache.distanceMedianCache.end())
+                {
+                    return it->second;
+                }
+            }
+            std::unique_lock lock(cache.mutex);
+
+            // check again, since another thread might have gotten the unique lock first
+            if (auto it = cache.distanceMedianCache.find(group_id); it != cache.distanceMedianCache.end())
+            {
+                return it->second;
+            }
+
+            std::unordered_set<u32> vicinity;
+            for (auto gate : gates_of_group.at(group_id))
+            {
+                for (auto gate_id : this->netlist_abstr.gateToNbsMedian.at(gate))
+                {
+                    vicinity.insert(parent_group_of_gate.at(gate_id));
+                }
+            }
+
+            cache.distanceMedianCache.emplace(group_id, vicinity);
+
+            return vicinity;
+        }
+
     }    // namespace dataflow
 }    // namespace hal

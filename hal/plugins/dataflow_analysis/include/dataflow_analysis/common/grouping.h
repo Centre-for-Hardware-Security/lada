@@ -188,6 +188,10 @@ namespace hal
              */
             bool is_group_allowed_to_split(u32 group_id) const;
 
+            // DANA modification
+            std::unordered_set<u32> getNearestGroupsMean(u32 group_id) const;
+            std::unordered_set<u32> getNearestGroupsMedian(u32 group_id) const;
+
         private:
             /* caches */
             mutable struct
@@ -197,6 +201,8 @@ namespace hal
                 std::unordered_map<u32, std::unordered_set<u32>> pred_cache;
                 std::unordered_map<u32, std::unordered_set<u32>> suc_known_group_cache;
                 std::unordered_map<u32, std::unordered_set<u32>> pred_known_group_cache;
+                std::unordered_map<u32, std::unordered_set<u32>> distanceMeanCache;
+                std::unordered_map<u32, std::unordered_set<u32>> distanceMedianCache;
                 std::set<std::set<u32>> comparison_cache;
             } cache;
 
