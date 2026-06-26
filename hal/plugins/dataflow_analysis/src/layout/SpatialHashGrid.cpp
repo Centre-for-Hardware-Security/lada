@@ -1,28 +1,29 @@
 #include "hal_core/utilities/log.h"
 #include "dataflow_analysis/common/netlist_abstraction.h"
 #include "hal_core/netlist/gate.h"
-#include "dataflow_analysis/LayoutData.h"
+#include "dataflow_analysis/layout/LayoutData.h"
+#include "dataflow_analysis/layout/SpatialHashGrid.h"
 
 #include <fstream>
 #include <sstream>
 
 namespace hal::dataflow {
     // Build the spatial hash grid 
-    SpatialHashGrid(float distanceThreshold, float thresholdDivisor, const NetlistAbstraction& netlist_abstr) {
+    SpatialHashGrid::SpatialHashGrid(int maxCoord, float distanceThreshold, float thresholdDivisor, NetlistAbstraction& netlist_abstr) {
         // Store params in internal fields
-        this.distanceThreshold = distanceThreshold;
-        this.thresholdDivisor = thresholdDivisor;
+        this->distanceThreshold = distanceThreshold;
+        this->thresholdDivisor = thresholdDivisor;
 
         // Width of each cell is determined based on the threshold distance (mean or median distance between FFs connected by wires)
         // There's also an option to divide the threshold distance (e.g. by 2 or 3) because the threshold distance could be quite large
         // And if it's too large, then that reduces the number of cells, which would make the spatial hashing grid inefficient
         cellWidth = distanceThreshold / thresholdDivisor;
-        gridSize = netlist_abstr.maxCoord / cellWidth; // Come up with this value later 
+        gridSize = std::ceil(static_cast<float>(maxCoord) / cellWidth); 
         
         // Sort the FFs into the cell to which their coordinate belongs
         for (Gate* gate : netlist_abstr.target_gates) {
-            LayoutCoord* gateCoord = &netlist_abstr.gateIdToCoord[gate->get_id()]
-            uniformGrid[coordToCellId(gateCoord)].push_back(gate);
+            const LayoutCoord& gateCoord = netlist_abstr.gateIdToCoord[gate->get_id()];
+            uniformGrid[coordToCellId(gateCoord)].push_back(gate->get_id());
         }
 
         // Unrelated to previous operations, define the set of movements that allow the method to "explore" adjacent cells
@@ -38,12 +39,12 @@ namespace hal::dataflow {
     }
 
     // Search adjacent cells to the cell of given FF and locate all FFs within a computed distance threshold based on netlist layout coordinates
-    std::unordered_set<u32> SpatialHashGrid::findNearestFFs(u32 gate, const NetlistAbstraction& netlist_abstr) {
+    std::unordered_set<u32> SpatialHashGrid::findNearestFFs(u32 gate, NetlistAbstraction& netlist_abstr) {
         // Initially, get the cell that the current FF is located in
-        LayoutCoord* gateCoord = &netlist_abstr.gateIdToCoord[gate->get_id()];
+        const LayoutCoord& gateCoord = netlist_abstr.gateIdToCoord[gate];
         int cellId = coordToCellId(gateCoord);
         // Value to return
-        std::unordered_set<u32> nearestFFs;        
+        std::unordered_set<u32> nearestFFs;
         
         // Search the current cell and its adjacent cells (for 9 cells maximum in the search)
         for (int displacement : findAdjacentCells) {
@@ -63,7 +64,7 @@ namespace hal::dataflow {
             for (u32 cellGate : gatesInCell) {
                 // Why use cell width instead of the given distance threshold?
                 // Cell width already takes into account the threshold divisor and it's more convenient than making another variable
-                if (coordDistance(netlist_abstr.gateIdToCoord(gate), netlist_abstr.gateIdToCoord(cellGate)) < cellWidth) {
+                if (coordDistance(netlist_abstr.gateIdToCoord[gate], netlist_abstr.gateIdToCoord[cellGate]) < cellWidth) {
                     nearestFFs.insert(cellGate);
                 }
             }

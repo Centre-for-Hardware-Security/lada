@@ -33,7 +33,7 @@
 #include "hal_core/defines.h"
 #include "hal_core/netlist/gate_library/enums/pin_type.h"
 
-#include "dataflow_analysis/LayoutData.h"
+#include "dataflow_analysis/layout/LayoutData.h"
 
 #include <set>
 #include <unordered_map>

@@ -14,7 +14,8 @@
 #include "hal_core/netlist/netlist_utils.h"
 #include "hal_core/utilities/log.h"
 
-#include "dataflow_analysis/LayoutData.h"
+#include "dataflow_analysis/layout/LayoutData.h"
+#include "dataflow_analysis/layout/SpatialHashGrid.h"
 
 #include <algorithm>
 #include <chrono>
@@ -391,15 +392,21 @@ namespace hal
                     //         netlist_abstr.gateIdToCoord[g->get_id()].x, netlist_abstr.gateIdToCoord[g->get_id()].y);
                     // }
 
+                    // Approximate the dimension of the floorplan by finding the largest x or y value 
+                    int maxCoord = 0;
+                    for (const auto& [gateId, coord] : netlist_abstr.gateIdToCoord) {
+                        maxCoord = std::max(maxCoord, std::max(coord.x, coord.y));
+                    }
+
                     // Construct a spatial hashing grid that divides the floorplan coordinates into a grid 
                     // and then organizes FFs into the specific 
-                    SpatialHashGrid meanGrid(config.thresholdDivisor, netlist_abstr);
-                    SpatialHashGrid medianGrid(config.thresholdDivisor, netlist_abstr);
+                    SpatialHashGrid meanGrid(maxCoord, netlist_abstr.meanDistance, config.thresholdDivisor, netlist_abstr);
+                    SpatialHashGrid medianGrid(maxCoord, netlist_abstr.medianDistance, config.thresholdDivisor, netlist_abstr);
 
                     // Iterate over every FF and find the set of FFs that are nearby (within a certain distance threshold)
                     for (auto gate : netlist_abstr.target_gates) {
-                        netlist_abstr.gateToNbsMean[gate] = meanGrid.findNearestFFs(gate, netlist_abstr);
-                        netlist_abstr.gateToNbsMedian[gate] medianGrid.findNearestFFs(gate, netlist_abstr);
+                        netlist_abstr.gateToNbsMean[gate->get_id()] = meanGrid.findNearestFFs(gate->get_id(), netlist_abstr);
+                        netlist_abstr.gateToNbsMedian[gate->get_id()] = medianGrid.findNearestFFs(gate->get_id(), netlist_abstr);
                     }
                 }
 

@@ -7,7 +7,7 @@
 #include "hal_core/utilities/log.h"
 
 #include "hal_core/netlist/gate.h"
-#include "dataflow_analysis/LayoutData.h"
+#include "dataflow_analysis/layout/LayoutData.h"
 
 #include <chrono>
 #include <thread>
