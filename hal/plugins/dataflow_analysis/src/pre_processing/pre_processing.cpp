@@ -382,15 +382,25 @@ namespace hal
                     progress_bar.clear();
                 }
 
+                // Get the FFs that are closest (in terms of netlist layout coordinates) to any given FF
                 void identifyNearbyFFs(const dataflow::Configuration& config, NetlistAbstraction& netlist_abstr) {
-                    // Test code that checks if the gate ID is correlated with increasing layout coordinates 
-                    // It's unlikely but done so that we can be sure that the k-d tree is not excessively imbalanced
-                    for (auto g : netlist_abstr.target_gates) {
-                        log_info("dataflow", "Gate id: {}   Coordinate: {} {}", g->get_id(), 
-                            netlist_abstr.gateIdToCoord[g->get_id()].x, netlist_abstr.gateIdToCoord[g->get_id()].y);
-                    }
+                    // // Test code that checks if the gate ID is correlated with increasing layout coordinates 
+                    // // It's unlikely but done so that we can be sure that the k-d tree is not excessively imbalanced
+                    // for (auto g : netlist_abstr.target_gates) {
+                    //     log_info("dataflow", "Gate id: {}   Coordinate: {} {}", g->get_id(), 
+                    //         netlist_abstr.gateIdToCoord[g->get_id()].x, netlist_abstr.gateIdToCoord[g->get_id()].y);
+                    // }
 
-                    // k-d tree
+                    // Construct a spatial hashing grid that divides the floorplan coordinates into a grid 
+                    // and then organizes FFs into the specific 
+                    SpatialHashGrid meanGrid(config.thresholdDivisor, netlist_abstr);
+                    SpatialHashGrid medianGrid(config.thresholdDivisor, netlist_abstr);
+
+                    // Iterate over every FF and find the set of FFs that are nearby (within a certain distance threshold)
+                    for (auto gate : netlist_abstr.target_gates) {
+                        netlist_abstr.gateToNbsMean[gate] = meanGrid.findNearestFFs(gate, netlist_abstr);
+                        netlist_abstr.gateToNbsMedian[gate] medianGrid.findNearestFFs(gate, netlist_abstr);
+                    }
                 }
 
                 // New 

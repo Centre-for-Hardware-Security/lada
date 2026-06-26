@@ -320,8 +320,8 @@ namespace hal
             Configuration& with_type_consistency(bool enable = true);
 
             // DANA modification
-
-            std::string csvPath;            
+            std::string csvPath;
+            float thresholdDivisor;
         };
 
     }    // namespace dataflow
