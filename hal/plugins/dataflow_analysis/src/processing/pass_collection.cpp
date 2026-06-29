@@ -54,6 +54,10 @@ namespace hal
                     PassConfiguration split_by_successor_known_groups;
                     PassConfiguration split_by_predecessor_known_groups;
 
+                    // // DANA modification
+                    // PassConfiguration groupByLayoutDistanceMean;
+                    // PassConfiguration groupByLayoutDistanceMedian;
+
                     void initialize(const Configuration& config)
                     {
                         using namespace std::placeholders;
