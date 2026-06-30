@@ -40,10 +40,14 @@ def collect_verilog_files(design_path):
 def guess_top_module(design):
     # Override problematic cases here
     top_overrides = {
-        "edge": "Edge_Core",
-        # "aes": "...",
-        # "des": "...",
-        # "opentitan": "...",
+        "aes": "aes_128",
+        "des": "des"
+        "edge": "edge_core",
+        "ibex": "ibex_top",
+        "open8": "Open8", # Open8_CPU
+        "present": "PresentEnc",
+        "sha3": "keccak",
+
     }
     return top_overrides.get(design, design)
 
