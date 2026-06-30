@@ -1,0 +1,13 @@
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/crp.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/des.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/des3.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/key_sel.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/key_sel3.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/sbox1.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/sbox2.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/sbox3.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/sbox4.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/sbox5.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/sbox6.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/sbox7.v
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/des/sbox8.v

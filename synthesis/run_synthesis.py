@@ -2,24 +2,28 @@ import os
 import sys
 import subprocess
 import gzip
+import tempfile
+from pathlib import Path
+
 
 # Check for -report mode
 report_only = "-report" in sys.argv
 
-designs_dir = "designs"
+designs_dir = "dana_benchmarks_rtl"
 netlists_dir = "netlists"
+run_dir = "run"
 
 # genus_script_new = "synthesis_scripts/genus_new.tcl"
 # genus_script_old = "synthesis_scripts/genus_old.tcl"
-dc_script_new = "synthesis_scripts/DC_new.tcl"
-dc_script_old = "synthesis_scripts/DC_old.tcl"
+dc_script_new = "DC_new.tcl"
+dc_script_old = "DC_old.tcl"
 
 speeds = ["fast"]
 
 # List of (tool_binary_path, tcl_script_path, tool_name, version_name)
 tools = [
-    (dc_new_path,    dc_script_new,    "toolB", "new"),
-    (dc_old_path,    dc_script_old,    "toolB", "old") #,
+    (dc_new_path,    dc_script_new,    "toolB", "new") #,
+    # (dc_old_path,    dc_script_old,    "toolB", "old") #,
     # (genus_new_path, genus_script_new, "toolA", "new") #,
     # (genus_old_path, genus_script_old, "toolA", "old")
 ]
@@ -29,19 +33,55 @@ designs = [d for d in os.listdir(designs_dir) if os.path.isdir(os.path.join(desi
 # Track all expected netlists
 expected_netlists = []
 
-def collect_verilog_files(design_path):
+VERILOG_EXTS = {".v"}
+SYSTEMVERILOG_EXTS = {".sv"}
+VHDL_EXTS = {".vhd", ".vhdl"}
+RTL_EXTS = VERILOG_EXTS | SYSTEMVERILOG_EXTS | VHDL_EXTS
+
+def collect_rtl_files(design_path):
+    """Return all supported RTL files below design_path, sorted for repeatability."""
     rtl_files = []
     for root, _, files in os.walk(design_path):
-        for f in files:
-            if f.endswith((".v", ".sv")):
-                rtl_files.append(os.path.join(root, f))
+        for filename in files:
+            ext = Path(filename).suffix.lower()
+            if ext in RTL_EXTS:
+                rtl_files.append(os.path.abspath(os.path.join(root, filename)))
     return sorted(rtl_files)
+
+
+def classify_rtl_language(rtl_files):
+    """Classify the design language based on file extensions."""
+    has_v = any(Path(f).suffix.lower() in VERILOG_EXTS for f in rtl_files)
+    has_sv = any(Path(f).suffix.lower() in SYSTEMVERILOG_EXTS for f in rtl_files)
+    has_vhdl = any(Path(f).suffix.lower() in VHDL_EXTS for f in rtl_files)
+
+    if has_vhdl and (has_v or has_sv):
+        return "mixed"
+    if has_vhdl:
+        return "vhdl"
+    if has_sv:
+        # Treat .sv as SystemVerilog. A design can have both .v and .sv.
+        return "sverilog"
+    if has_v:
+        return "verilog"
+    return "unknown"
+
+
+def write_rtl_filelist(design, rtl_files):
+    """Write one path per line to avoid quoting problems with spaces in paths."""
+    filelist_dir = os.path.abspath(os.path.join("synthesis_filelists"))
+    os.makedirs(filelist_dir, exist_ok=True)
+    filelist_path = os.path.join(filelist_dir, f"{design}.rtl_files.f")
+    with open(filelist_path, "w", encoding="utf-8") as fp:
+        for rtl_file in rtl_files:
+            fp.write(rtl_file + "\n")
+    return filelist_path
 
 def guess_top_module(design):
     # Override problematic cases here
     top_overrides = {
         "aes": "aes_128",
-        "des": "des"
+        "des": "des",
         "edge": "edge_core",
         "ibex": "ibex_top",
         "open8": "Open8", # Open8_CPU
@@ -56,17 +96,17 @@ designs = [
     if os.path.isdir(os.path.join(designs_dir, d))
 ]
 
-expected_netlists = []
-
 for design in designs:
     design_path = os.path.join(designs_dir, design)
-    rtl_files = collect_verilog_files(design_path)
+    rtl_files = collect_rtl_files(design_path)
 
     if not rtl_files:
         print(f"Skipping {design}: no Verilog/SystemVerilog files found")
         continue
 
     top_module = guess_top_module(design)
+    rtl_language = classify_rtl_language(rtl_files)
+    rtl_filelist = write_rtl_filelist(design, rtl_files)
 
     for speed in speeds:
         for (tool_path, tcl_script, tool_name, version_name) in tools:
@@ -83,21 +123,30 @@ for design in designs:
                 continue
 
             print(f"\nSynthesizing '{design}' top={top_module} at {speed}")
+            print(f"  RTL files: {len(rtl_files)}")
+            print(f"  RTL filelist: {rtl_filelist}")
 
             env = os.environ.copy()
             env["DESIGN"] = design
             env["TOP_MODULE"] = top_module
-            env["RTL_FILES"] = " ".join(rtl_files)
+            env["RTL_LANGUAGE"] = rtl_language
             env["SPEED"] = str(speed)
-            env["NETLIST_DIR"] = netlists_dir
+            env["NETLIST_DIR"] = os.path.abspath(netlists_dir)
+            env["RTL_FILELIST"] = os.path.abspath(rtl_filelist)
+            env["RUN_DIR"] = os.path.abspath(run_dir)
+            env["DESIGN_ROOT"] = os.path.abspath(design_path)
+
+            run_dir = os.path.join("run", f"{design}_{tool_name}_{version_name}_{speed}")
+            os.makedirs(run_dir, exist_ok=True)
 
             try:
                 result = subprocess.run(
-                    [tool_path, "-f", tcl_script],
+                    [tool_path, "-f", os.path.abspath(tcl_script)],
+                    cwd=run_dir,
                     env=env,
                     check=True,
-                    stdout=subprocess.PIPE,
-                    stderr=subprocess.PIPE,
+                    # stdout=subprocess.PIPE,
+                    # stderr=subprocess.PIPE,
                     universal_newlines=True
                 )
             except subprocess.CalledProcessError as e:

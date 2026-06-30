@@ -1,0 +1,9 @@
+xrun(64): 19.03-s010: (c) Copyright 1995-2019 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	19.03-s010: Started on Jun 30, 2026 at 17:37:15 EDT
+xrun
+	-compile
+	dana_benchmarks_rtl/edge/zero_extend.v
+file: dana_benchmarks_rtl/edge/zero_extend.v
+	module worklib.zero_extend:v
+		errors: 0, warnings: 0
+TOOL:	xrun(64)	19.03-s010: Exiting on Jun 30, 2026 at 17:37:17 EDT  (total: 00:00:02)

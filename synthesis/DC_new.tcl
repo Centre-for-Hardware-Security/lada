@@ -23,6 +23,10 @@ if {[catch {
         exit 1
     }
 
+    set TOP_MODULE   $::env(TOP_MODULE)
+    set RTL_FILELIST $::env(RTL_FILELIST)
+    set RTL_LANGUAGE $::env(RTL_LANGUAGE)
+
     # TODO change these to manipulate the netlist naming
     set TOOL "toolB"
     set AGE "new"
@@ -33,8 +37,7 @@ if {[catch {
     # -------------------------------
     # Path Setup
     # -------------------------------
-    set RTL_PATH "../designs/$DESIGN/"
-    set LIB_PATH "../libs/asap7/"
+    set LIB_PATH "../../resynth/libs/asap7/"
 
     # -------------------------------
     # Helper Function: Recursive Glob
@@ -58,15 +61,9 @@ if {[catch {
     set LIB_LIST [glob -nocomplain ${LIB_PATH}/*.db]
 
     # -------------------------------
-    # RTL File Collection
-    # -------------------------------
-    set RTL_LIST_V  [recursive_glob $RTL_PATH "*.v"]
-    set RTL_LIST_SV [recursive_glob $RTL_PATH "*.sv"]
-
-    # -------------------------------
     # Setup Search Paths
     # -------------------------------
-    set search_path [list $LIB_PATH $RTL_PATH]
+    # set search_path [list $LIB_PATH $RTL_PATH]
 
     # Set the libraries used to implement the design
     set target_library $LIB_LIST
@@ -74,6 +71,51 @@ if {[catch {
 
     # Define a library where our synthesized design files will be stored
     define_design_lib WORK -path "./work"
+
+    # -------------------------------
+    # RTL File Collection from filelist
+    # -------------------------------
+    if {![file exists $RTL_FILELIST]} {
+        puts "ERROR: RTL_FILELIST does not exist: $RTL_FILELIST"
+        exit 1
+    }
+
+    set RTL_LIST_V    {}
+    set RTL_LIST_SV   {}
+    set RTL_LIST_VHDL {}
+
+    set fp [open $RTL_FILELIST r]
+    set filelist_data [split [read $fp] "\n"]
+    close $fp
+
+    foreach rtl_file $filelist_data {
+        set rtl_file [string trim $rtl_file]
+        if {$rtl_file eq ""} {
+            continue
+        }
+        set ext [string tolower [file extension $rtl_file]]
+        if {$ext eq ".v"} {
+            lappend RTL_LIST_V $rtl_file
+        } elseif {$ext eq ".sv"} {
+            lappend RTL_LIST_SV $rtl_file
+        } elseif {$ext eq ".vhd" || $ext eq ".vhdl"} {
+            lappend RTL_LIST_VHDL $rtl_file
+        } else {
+            puts "WARNING: Ignoring unsupported RTL file extension: $rtl_file"
+        }
+    }
+
+    puts "INFO: DESIGN       = $DESIGN"
+    puts "INFO: TOP_MODULE   = $TOP_MODULE"
+    puts "INFO: RTL_LANGUAGE = $RTL_LANGUAGE"
+    puts "INFO: Verilog files       : [llength $RTL_LIST_V]"
+    puts "INFO: SystemVerilog files : [llength $RTL_LIST_SV]"
+    puts "INFO: VHDL files          : [llength $RTL_LIST_VHDL]"
+
+    if {[llength $RTL_LIST_V] == 0 && [llength $RTL_LIST_SV] == 0 && [llength $RTL_LIST_VHDL] == 0} {
+        puts "ERROR: No supported RTL files found in $RTL_FILELIST"
+        exit 1
+    }
 
     # -------------------------------
     # HDL File Reading
@@ -96,26 +138,34 @@ if {[catch {
         }
     }
 
+    if {[llength $RTL_LIST_VHDL] > 0} {
+        if {[catch {analyze -format vhdl -lib WORK $RTL_LIST_VHDL} err]} {
+            puts "ERROR analyzing VHDL files: $err"
+            exit 1
+        }
+    }
+
     # -------------------------------
     # Top-Level Elaboration
     # -------------------------------
     
     # Synthesize the design into a technology-independent design, and link the
     # design to library components and references to other modules in the design.
-    if {![elaborate $DESIGN -lib WORK]} {
+    if {![elaborate $TOP_MODULE -lib WORK]} {
         exit 1
     }
+    # if {![elaborate $DESIGN -lib WORK]} {
+    #     exit 1
+    # }
+
+    current_design $TOP_MODULE
 
     # Even though the elaborate command already performs linking, it succeeds even
     # if linking fails, so link is run again to check for this case.
     if {![link]} {
         exit 1
     }
-
-
-    # Set the design to optimize as the top module. All modules in the hierarchy
-    # below will also be optimized.
-    current_design $DESIGN 
+ 
     set_flatten true
 
     # -------------------------------
