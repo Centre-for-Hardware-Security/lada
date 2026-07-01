@@ -18,6 +18,12 @@ run_dir = "run"
 dc_script_new = "DC_new.tcl"
 dc_script_old = "DC_old.tcl"
 
+genus_new_path = "/afs/ece/support/cds/share/image/usr/cds/ddi-23.10/bin/genus"
+genus_old_path = "/afs/ece.cmu.edu/support/cds/share/image/usr/cds/ARCHIVED/rc-14.25/bin/rc"
+dc_new_path = "/afs/ece/support/synopsys/synopsys.release/Foundation-V/syn/V-2023.12-SP5-3/linux64/syn/bin/dc_shell-xg-t"
+dc_old_path = "/afs/ece/support/synopsys/synopsys.release/syn-vC-2009.06-SP5/bin/dc_shell-xg-t"
+# dc_old_path = "/afs/ece.cmu.edu/support/synopsys/synopsys.release/Foundation-O/2018.06/syn/O-2018.06-SP2/bin/dc_shell-xg-t"
+
 speeds = ["fast"]
 
 # List of (tool_binary_path, tcl_script_path, tool_name, version_name)

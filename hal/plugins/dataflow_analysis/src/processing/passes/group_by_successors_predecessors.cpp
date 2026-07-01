@@ -70,15 +70,23 @@ namespace hal
 
                 /* merge groups */
                 u32 id_counter = -1;
+                // Each set consists of multiple groups that will be merged
                 for (const auto& groups_to_merge : merge_sets)
                 {
                     u32 new_group_id = ++id_counter;
 
+                    // Combine gates from the groups within a given set
                     for (const auto& old_group : groups_to_merge)
                     {
+                        // Make a bounding box for the first group of the merge groups
+                        // If its len is empty, make a new one or if it's pre-existing, just use that one
+                        // For subsequent groups, compare their added gates to the bounding box from initial one (which will serve as new group's bounding box)
                         auto gates                                             = state->gates_of_group.at(old_group);
                         new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*gates.begin());
                         new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(old_group);
+
+                        // Find a way to call new area check on every gate that gets added, reject those that don't pass 
+                        // Maybe skip the filtering step for when all groups are size 1 (aka the FFs are their own group), feels like that would filter too harshly
                         new_state->gates_of_group[new_group_id].insert(gates.begin(), gates.end());
                         for (const auto& sg : gates)
                         {
