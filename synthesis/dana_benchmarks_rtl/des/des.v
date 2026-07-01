@@ -61,7 +61,7 @@ always @(posedge clk)
         R <= #1 Rout;
         
 // Select a subkey from key.
-key_sel u1(
+key_selh u1(
 	.K_sub(		K_sub		),
 	.K(		key		),
 	.roundSel(	roundSel	),

@@ -122,6 +122,8 @@ wire mfc0D; /* Signal to MUX to choose register value from Coprocessor 0 */
 wire[M-1:0] ra1D;
 wire[1:0] MemRefSizeD;
 
+wire mtc0D; // Fix compile bug 
+
 /******************************** ID/EX Wires **********************************
 *
 *

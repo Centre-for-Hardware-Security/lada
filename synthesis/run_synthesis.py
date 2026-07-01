@@ -82,9 +82,9 @@ def guess_top_module(design):
     top_overrides = {
         "aes": "aes_128",
         "des": "des",
-        "edge": "edge_core",
+        "edge": "Edge_Core",
         "ibex": "ibex_top",
-        "open8": "Open8", # Open8_CPU
+        "open8": "Open8_CPU", # Open8
         "present": "PresentEnc",
         "sha3": "keccak",
 

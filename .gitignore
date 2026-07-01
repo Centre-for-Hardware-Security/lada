@@ -48,3 +48,7 @@ cadence.cmu.bash
 innovus
 scrapped
 synthesis/run
+
+# Logs
+**/xrun.history
+**/xrun.log

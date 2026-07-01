@@ -24,7 +24,9 @@
 /afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/ibex_register_file_fpga.sv
 /afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/ibex_register_file_latch.sv
 /afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/ibex_top.sv
-/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/ibex_top_tracing.sv
-/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/ibex_tracer.sv
 /afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/ibex_tracer_pkg.sv
 /afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/ibex_wb_stage.sv
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/prim_assert.sv
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/prim_buf.sv
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/prim_clock_gating.sv
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/ibex/prim_flop_macros.sv

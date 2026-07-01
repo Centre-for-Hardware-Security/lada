@@ -37,7 +37,7 @@ if {[catch {
     # -------------------------------
     # Path Setup
     # -------------------------------
-    set LIB_PATH "../../resynth/libs/asap7/"
+    set LIB_PATH "../../../../resynth/libs/asap7/"
 
     # -------------------------------
     # Helper Function: Recursive Glob
@@ -63,7 +63,8 @@ if {[catch {
     # -------------------------------
     # Setup Search Paths
     # -------------------------------
-    # set search_path [list $LIB_PATH $RTL_PATH]
+    set search_path [list $LIB_PATH] 
+    # $RTL_PATH]
 
     # Set the libraries used to implement the design
     set target_library $LIB_LIST
@@ -120,30 +121,60 @@ if {[catch {
     # -------------------------------
     # HDL File Reading
     # -------------------------------
-    
-    # Syntax check the source files, and create library objects for the files for
-    # design synthesis.
+
+    # Analyze Verilog files
     if {[llength $RTL_LIST_V] > 0} {
-        if {[catch {analyze -format verilog -lib WORK $RTL_LIST_V} err]} {
+        if {[catch {
+            analyze -format verilog -lib WORK $RTL_LIST_V
+        } err]} {
             puts "ERROR analyzing Verilog files: $err"
             exit 1
         }
     }
 
+    # Analyze SystemVerilog package files first
+    set RTL_LIST_SV_PKG {}
+    set RTL_LIST_SV_OTHER {}
 
-    if {[llength $RTL_LIST_SV] > 0} {
-        if {[catch {analyze -format sverilog -lib WORK $RTL_LIST_SV} err]} {
+    foreach f $RTL_LIST_SV {
+        if {[regexp {pkg\.sv$} $f]} {
+            lappend RTL_LIST_SV_PKG $f
+        } else {
+            lappend RTL_LIST_SV_OTHER $f
+        }
+    }
+
+    puts "INFO: SystemVerilog package files : [llength $RTL_LIST_SV_PKG]"
+    puts "INFO: SystemVerilog other files   : [llength $RTL_LIST_SV_OTHER]"
+
+    if {[llength $RTL_LIST_SV_PKG] > 0} {
+        if {[catch {
+            analyze -format sverilog -lib WORK $RTL_LIST_SV_PKG
+        } err]} {
+            puts "ERROR analyzing SystemVerilog package files: $err"
+            exit 1
+        }
+    }
+
+    if {[llength $RTL_LIST_SV_OTHER] > 0} {
+        if {[catch {
+            analyze -format sverilog -lib WORK $RTL_LIST_SV_OTHER
+        } err]} {
             puts "ERROR analyzing SystemVerilog files: $err"
             exit 1
         }
     }
 
+    # Analyze VHDL files
     if {[llength $RTL_LIST_VHDL] > 0} {
-        if {[catch {analyze -format vhdl -lib WORK $RTL_LIST_VHDL} err]} {
+        if {[catch {
+            analyze -format vhdl -lib WORK $RTL_LIST_VHDL
+        } err]} {
             puts "ERROR analyzing VHDL files: $err"
             exit 1
         }
     }
+
 
     # -------------------------------
     # Top-Level Elaboration
@@ -225,9 +256,10 @@ if {[catch {
     # -------------------------------
 
     # Ensure hierarchy is flattened
-    set_ungroup [get_designs *] -flatten
+    set_ungroup [get_designs *] true
+    # set_ungroup [get_designs *] -flatten
 
-    if {![compile -gate_clock -map_effort medium -area_effort medium]} {
+    if {![compile -map_effort medium -area_effort medium -gate_clock]} {
         exit 1
     }
 

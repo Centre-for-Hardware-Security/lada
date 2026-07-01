@@ -1,1 +1,6 @@
 s1(30Jun2026:17:37:16):  xrun -compile dana_benchmarks_rtl/edge/zero_extend.v 
+s2(01Jul2026:09:15:43):  xrun -compile dana_benchmarks_rtl/edge/edge_core.v 
+s3(01Jul2026:09:16:32):  xrun -compile dana_benchmarks_rtl/edge/edge_core.v 
+s4(01Jul2026:09:16:40):  xrun -compile dana_benchmarks_rtl/edge/edge_core.v 
+s5(01Jul2026:10:57:02):  xrun -compile dana_benchmarks_rtl/ibex/ibex_top.v 
+s6(01Jul2026:10:57:11):  xrun -compile dana_benchmarks_rtl/ibex/ibex_top.sv 
