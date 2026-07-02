@@ -64,7 +64,7 @@ def extract_stats(directory):
             line = process_line(lines[i])
             design_sizes[f"{line['design']}.{line['tool']}.{line['age']}.{line['speed']}.v.gz"] = [int(line["gates"].strip()) + int(line["flops"].strip()), float(line["area"].strip())]
         i += 1
-        
+
     return design_sizes
 
 # Break down a readme line into its column data
@@ -83,44 +83,113 @@ def getprimlist(lines):
     priminlist = deque()
     primoutlist = deque()
     clk = ""
-    for l in lines:
-        if 'input' in l or 'output' in l:
-            # Take out input and output keywords
-            temp = l.split(' ', 1)[1]
-            temp = temp.split(' ', 1)[1]
-            temp = temp.split(' ', 1)[1]
-            temp = temp.split(',')
 
-            for prim in temp:
-                prim = prim.rstrip(';\n')
-                if re.match('\[\d*:\d*]', prim):
-                    numbering, name = prim.split(' ')
-                    stop, start = re.findall('\d+', prim)
-                    for i in range(int(start), int(stop) + 1):
-                        # Separate the items so that pins with brackets go at the end of the list
-                        if 'input' in l:
-                            priminlist.append(name+'['+str(i)+']')
-                        else:
-                            primoutlist.append(name+'['+str(i)+']')
+    decls = []
+    collecting = False
+    current = ""
+
+    for line in lines:
+        stripped = line.strip()
+
+        if stripped.startswith("wire"):
+            break
+
+        if not collecting and re.match(r"^(input|output)\b", stripped):
+            collecting = True
+            current = stripped
+        elif collecting:
+            current += " " + stripped
+
+        if collecting and ";" in stripped:
+            decls.append(current)
+            collecting = False
+            current = ""
+
+    for decl in decls:
+        direction = "input" if decl.startswith("input") else "output"
+
+        decl = decl.rstrip(";")
+        decl = re.sub(r"^(input|output)\s+", "", decl)
+        decl = re.sub(r"\b(wire|reg|logic|signed)\b", "", decl).strip()
+
+        parts = [p.strip() for p in decl.split(",") if p.strip()]
+
+        current_range = None
+
+        for part in parts:
+            m = re.match(r"^(\[\d+:\d+\])\s+(.+)$", part)
+            if m:
+                current_range = m.group(1)
+                name = m.group(2).strip()
+            else:
+                name = part.strip()
+
+            # Escaped identifier: already one complete name
+            if name.startswith("\\"):
+                item_names = [name]
+            elif current_range:
+                hi, lo = map(int, re.findall(r"\d+", current_range))
+                step = 1 if lo <= hi else -1
+                item_names = [f"{name}[{i}]" for i in range(lo, hi + step, step)]
+            else:
+                item_names = [name]
+
+            for item in item_names:
+                if direction == "input":
+                    priminlist.append(item)
+                    if "clk" in item.lower() or "clock" in item.lower():
+                        clk = item
                 else:
-                    # And pins without brackets go at the beginning of the list
-                    # Essentially, this sorts the returned PI/PO lists so that the arrays go at the end 
-                    if 'input' in l:
-                        priminlist.appendleft(prim.strip())
-
-                        # Take note of the clock signal 
-                        if 'clk' in l or 'clock' in l:
-                            clk = prim.strip()
-                    else:
-                        primoutlist.appendleft(prim.strip())
+                    primoutlist.append(item)
 
     return priminlist, primoutlist, clk
+# def getprimlist(lines):
+#     priminlist = deque()
+#     primoutlist = deque()
+#     clk = ""
+    
+#     for l in lines:     
+#         if 'input' in l or 'output' in l:
+#             # Take out input and output keywords
+#             temp = l.split(' ', 1)[1]
+#             temp = temp.split(' ', 1)[1]
+#             temp = temp.split(' ', 1)[1]
+#             temp = temp.split(',')
+
+#             for prim in temp:
+#                 prim = prim.rstrip(';\n')
+#                 if re.match('\[\d*:\d*]', prim):
+#                     numbering, name = prim.split(' ')
+#                     stop, start = re.findall('\d+', prim)
+#                     for i in range(int(start), int(stop) + 1):
+#                         # Separate the items so that pins with brackets go at the end of the list
+#                         if 'input' in l:
+#                             priminlist.append(name+'['+str(i)+']')
+#                         else:
+#                             primoutlist.append(name+'['+str(i)+']')
+#                 else:
+#                     # And pins without brackets go at the beginning of the list
+#                     # Essentially, this sorts the returned PI/PO lists so that the arrays go at the end 
+#                     if 'input' in l:
+#                         priminlist.appendleft(prim.strip())
+
+#                         # Take note of the clock signal 
+#                         if 'clk' in l or 'clock' in l:
+#                             clk = prim.strip()
+#                     else:
+#                         primoutlist.appendleft(prim.strip())
+    
+#         # Skip past the main body of netlist
+#         if 'wire' in l:
+#             break 
+
+#     return priminlist, primoutlist, clk
 
 # Examine every Cadence netlist in the resynth folder and input it to the Innovus script, which generates the layout coordinates for gates/standard cells
 # If it's assumed that the input param is a list every time, then it doesn't matter if the user selects an individual netlist or a folder of netlists
-def extract_features(netlists):
+def extract_features(netlists, folder_path):
     # Grab the gate count (or more specifically, gate + FF count) from all rows in the resynth netlist stats file
-    design_sizes = extract_stats(netlists_dir)
+    design_sizes = extract_stats(folder_path) # (netlist_dir)
 
     for netlist in netlists:
         parsed_name = parse_filename(os.path.basename(netlist))
@@ -137,17 +206,40 @@ def extract_features(netlists):
         netlist_content = []        
         with gzip.open(netlist, 'rt') as f:
             counter = 0
+            clock_gate_toggled = False
             for line in f:
-                # Assume that any opening parentheses past the first line (reserved for module) marks the first appearance of a gate 
-                # When there's a gate, stop collecting lines because we're only interested in collecting the primary inputs and outputs right now 
-                if (counter > 1 and "(" in line):
+                # Skip past blank space
+                if len(line) == 0 or line == "\n":
+                    continue
+
+                # Skip past clock gating modules   
+                if 'module' in line and 'CLOCK_GATE' in line:
+                    clock_gate_toggled = True
+                if clock_gate_toggled:     
+                    if 'endmodule' in line:
+                        clock_gate_toggled = False
+                    continue
+                
+                if 'module' in line:
+                    temp = line.split(' ')
+                    module_name = temp[1] 
+
+                if 'wire' in line:
                     break
-                else:
-                    netlist_content.append(line)
-                    counter += 1
+
+                netlist_content.append(line)
+
+                # # Assume that any opening parentheses past the first line (reserved for module) marks the first appearance of a gate 
+                # # When there's a gate, stop collecting lines because we're only interested in collecting the primary inputs and outputs right now 
+                # if (counter > 1 and "(" in line):
+                #     break
+                # else:
+                #     netlist_content.append(line)
+                #     counter += 1
 
         # Extract the module input-output port names, which will be turned into the pin definition
         PIlist, POlist, clk = getprimlist(netlist_content)
+        print(module_name)
 
         # Join the PI/PO lists into single strings, while formatting them to fit the "editPin" param requirement 
         PIstring = ""
@@ -200,7 +292,7 @@ def extract_features(netlists):
         env["NETLIST_FILENAME"] = os.path.basename(netlist)   
         env["NETLIST_FILE_WOEXT"] = filename_wo_extension # Filename without extension
         
-        env["DESIGN_NAME"] = parsed_name["design"]
+        env["DESIGN_NAME"] = module_name # parsed_name["design"]
         # Adjust period based on the synthesis clock speeds used in Resynth database
         env["CLK_PERIOD"] = "1000" if (parsed_name["speed"] == "fast") else "1000000"
 
@@ -256,7 +348,7 @@ def main():
 
     # Only run the method when user has inputted the param in a valid manner
     if (len(netlists) > 0):
-        extract_features(netlists)
+        extract_features(netlists, args.folder)
     
 if __name__ == "__main__":
     main()
