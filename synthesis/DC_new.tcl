@@ -327,7 +327,8 @@ if {[catch {
     # -------------------------------
     # Write Synthesized Netlist
     # -------------------------------
-    write -format verilog -hierarchy -output $NETLIST_NAME $DESIGN
+    write -format verilog -hierarchy -output $NETLIST_NAME $TOP_MODULE 
+    # $DESIGN
 
     # Clean up tool banner headers
     exec sed -i {1,6d} $NETLIST_NAME
