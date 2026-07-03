@@ -546400,3 +546400,1636 @@
 [netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
 [netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
 [core] [info] unloaded all 7 plugins
+[netlist_persistent] [info] deserialized '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/resynth-benchmarks/ae18/ae18_core.toolB.new.fast/ae18_core.toolB.new.fast.hal' in 0.07 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[core] [info]   '--layout-dir': ../ff_coords/
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 1094 layout coordinate entries from '../ff_coords/ae18_core.toolB.new.fast_v21.def_dff_coords.csv'.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 5828
+[dataflow] [info]   #target gates: 1094
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.17s
+[dataflow] [info] pre-processing took 0.39s
+[dataflow] [info] Grouping state false
+[dataflow] [info] Grouping state (367888 81040) (367888 81040) len gates 1
+[dataflow] [info] Grouping state (455152 89680) (455152 89680) len gates 1
+[dataflow] [info] Grouping state (461200 85360) (461200 85360) len gates 1
+[dataflow] [info] Grouping state (452560 94000) (452560 94000) len gates 1
+[dataflow] [info] Grouping state (214960 42160) (214960 42160) len gates 1
+[dataflow] [info] Grouping state (246064 37840) (246064 37840) len gates 1
+[dataflow] [info] Grouping state (214960 33520) (214960 33520) len gates 1
+[dataflow] [info] Grouping state (140656 119920) (140656 119920) len gates 1
+[dataflow] [info] Grouping state (292720 258160) (292720 258160) len gates 1
+[dataflow] [info] Grouping state (308272 271120) (308272 271120) len gates 1
+[dataflow] [info] Grouping state (307408 275440) (307408 275440) len gates 1
+[dataflow] [info] Grouping state (290992 292720) (290992 292720) len gates 1
+[dataflow] [info] Grouping state (291856 288400) (291856 288400) len gates 1
+[dataflow] [info] Grouping state (295312 223600) (295312 223600) len gates 1
+[dataflow] [info] Grouping state (294448 227920) (294448 227920) len gates 1
+[dataflow] [info] Grouping state (295312 240880) (295312 240880) len gates 1
+[dataflow] [info] Grouping state (214960 50800) (214960 50800) len gates 1
+[dataflow] [info] Grouping state (214960 59440) (214960 59440) len gates 1
+[dataflow] [info] Grouping state (246064 46480) (246064 46480) len gates 1
+[dataflow] [info] Grouping state (214960 68080) (214960 68080) len gates 1
+[dataflow] [info] Grouping state (318640 249520) (318640 249520) len gates 1
+[dataflow] [info] Grouping state (348016 236560) (348016 236560) len gates 1
+[dataflow] [info] Grouping state (345424 245200) (345424 245200) len gates 1
+[dataflow] [info] Grouping state (347152 240880) (347152 240880) len gates 1
+[dataflow] [info] Grouping state (318640 253840) (318640 253840) len gates 1
+[dataflow] [info] Grouping state (367888 245200) (367888 245200) len gates 1
+[dataflow] [info] Grouping state (348016 262480) (348016 262480) len gates 1
+[dataflow] [info] Grouping state (318640 266800) (318640 266800) len gates 1
+[dataflow] [info] Grouping state (266800 184720) (266800 184720) len gates 1
+[dataflow] [info] Grouping state (266800 197680) (266800 197680) len gates 1
+[dataflow] [info] Grouping state (266800 214960) (266800 214960) len gates 1
+[dataflow] [info] Grouping state (266800 206320) (266800 206320) len gates 1
+[dataflow] [info] Grouping state (266800 210640) (266800 210640) len gates 1
+[dataflow] [info] Grouping state (266800 202000) (266800 202000) len gates 1
+[dataflow] [info] Grouping state (266800 193360) (266800 193360) len gates 1
+[dataflow] [info] Grouping state (266800 189040) (266800 189040) len gates 1
+[dataflow] [info] Grouping state (245200 55120) (245200 55120) len gates 1
+[dataflow] [info] Grouping state (370480 176080) (370480 176080) len gates 1
+[dataflow] [info] Grouping state (364432 197680) (364432 197680) len gates 1
+[dataflow] [info] Grouping state (370480 184720) (370480 184720) len gates 1
+[dataflow] [info] Grouping state (498352 150160) (498352 150160) len gates 1
+[dataflow] [info] Grouping state (474160 158800) (474160 158800) len gates 1
+[dataflow] [info] Grouping state (474160 171760) (474160 171760) len gates 1
+[dataflow] [info] Grouping state (474160 184720) (474160 184720) len gates 1
+[dataflow] [info] Grouping state (446512 37840) (446512 37840) len gates 1
+[dataflow] [info] Grouping state (449104 42160) (449104 42160) len gates 1
+[dataflow] [info] Grouping state (471568 42160) (471568 42160) len gates 1
+[dataflow] [info] Grouping state (472432 46480) (472432 46480) len gates 1
+[dataflow] [info] Grouping state (189040 106960) (189040 106960) len gates 1
+[dataflow] [info] Grouping state (290992 29200) (290992 29200) len gates 1
+[dataflow] [info] Grouping state (297040 37840) (297040 37840) len gates 1
+[dataflow] [info] Grouping state (250384 63760) (250384 63760) len gates 1
+[dataflow] [info] Grouping state (290992 33520) (290992 33520) len gates 1
+[dataflow] [info] Grouping state (250384 76720) (250384 76720) len gates 1
+[dataflow] [info] Grouping state (359248 180400) (359248 180400) len gates 1
+[dataflow] [info] Grouping state (355792 55120) (355792 55120) len gates 1
+[dataflow] [info] Grouping state (422320 128560) (422320 128560) len gates 1
+[dataflow] [info] Grouping state (315184 141520) (315184 141520) len gates 1
+[dataflow] [info] Grouping state (260752 42160) (260752 42160) len gates 1
+[dataflow] [info] Grouping state (266800 33520) (266800 33520) len gates 1
+[dataflow] [info] Grouping state (359248 158800) (359248 158800) len gates 1
+[dataflow] [info] Grouping state (365296 145840) (365296 145840) len gates 1
+[dataflow] [info] Grouping state (295312 150160) (295312 150160) len gates 1
+[dataflow] [info] Grouping state (303088 145840) (303088 145840) len gates 1
+[dataflow] [info] Grouping state (318640 137200) (318640 137200) len gates 1
+[dataflow] [info] Grouping state (342832 141520) (342832 141520) len gates 1
+[dataflow] [info] Grouping state (342832 145840) (342832 145840) len gates 1
+[dataflow] [info] Grouping state (500944 111280) (500944 111280) len gates 1
+[dataflow] [info] Grouping state (500080 119920) (500080 119920) len gates 1
+[dataflow] [info] Grouping state (498352 128560) (498352 128560) len gates 1
+[dataflow] [info] Grouping state (422320 119920) (422320 119920) len gates 1
+[dataflow] [info] Grouping state (411952 137200) (411952 137200) len gates 1
+[dataflow] [info] Grouping state (405904 145840) (405904 145840) len gates 1
+[dataflow] [info] Grouping state (462928 180400) (462928 180400) len gates 1
+[dataflow] [info] Grouping state (411952 150160) (411952 150160) len gates 1
+[dataflow] [info] Grouping state (422320 171760) (422320 171760) len gates 1
+[dataflow] [info] Grouping state (449104 184720) (449104 184720) len gates 1
+[dataflow] [info] Grouping state (422320 158800) (422320 158800) len gates 1
+[dataflow] [info] Grouping state (417136 189040) (417136 189040) len gates 1
+[dataflow] [info] Grouping state (422320 193360) (422320 193360) len gates 1
+[dataflow] [info] Grouping state (498352 137200) (498352 137200) len gates 1
+[dataflow] [info] Grouping state (208912 81040) (208912 81040) len gates 1
+[dataflow] [info] Grouping state (416272 184720) (416272 184720) len gates 1
+[dataflow] [info] Grouping state (203728 111280) (203728 111280) len gates 1
+[dataflow] [info] Grouping state (187312 68080) (187312 68080) len gates 1
+[dataflow] [info] Grouping state (187312 76720) (187312 76720) len gates 1
+[dataflow] [info] Grouping state (187312 89680) (187312 89680) len gates 1
+[dataflow] [info] Grouping state (198544 63760) (198544 63760) len gates 1
+[dataflow] [info] Grouping state (211504 85360) (211504 85360) len gates 1
+[dataflow] [info] Grouping state (365296 322960) (365296 322960) len gates 1
+[dataflow] [info] Grouping state (365296 340240) (365296 340240) len gates 1
+[dataflow] [info] Grouping state (365296 344560) (365296 344560) len gates 1
+[dataflow] [info] Grouping state (346288 327280) (346288 327280) len gates 1
+[dataflow] [info] Grouping state (343696 331600) (343696 331600) len gates 1
+[dataflow] [info] Grouping state (366160 331600) (366160 331600) len gates 1
+[dataflow] [info] Grouping state (342832 322960) (342832 322960) len gates 1
+[dataflow] [info] Grouping state (498352 55120) (498352 55120) len gates 1
+[dataflow] [info] Grouping state (498352 63760) (498352 63760) len gates 1
+[dataflow] [info] Grouping state (498352 37840) (498352 37840) len gates 1
+[dataflow] [info] Grouping state (498352 42160) (498352 42160) len gates 1
+[dataflow] [info] Grouping state (498352 227920) (498352 227920) len gates 1
+[dataflow] [info] Grouping state (449968 214960) (449968 214960) len gates 1
+[dataflow] [info] Grouping state (448240 197680) (448240 197680) len gates 1
+[dataflow] [info] Grouping state (399856 253840) (399856 253840) len gates 1
+[dataflow] [info] Grouping state (474160 193360) (474160 193360) len gates 1
+[dataflow] [info] Grouping state (446512 219280) (446512 219280) len gates 1
+[dataflow] [info] Grouping state (474160 227920) (474160 227920) len gates 1
+[dataflow] [info] Grouping state (418864 249520) (418864 249520) len gates 1
+[dataflow] [info] Grouping state (468976 232240) (468976 232240) len gates 1
+[dataflow] [info] Grouping state (417136 258160) (417136 258160) len gates 1
+[dataflow] [info] Grouping state (468112 189040) (468112 189040) len gates 1
+[dataflow] [info] Grouping state (422320 202000) (422320 202000) len gates 1
+[dataflow] [info] Grouping state (469840 236560) (469840 236560) len gates 1
+[dataflow] [info] Grouping state (418000 197680) (418000 197680) len gates 1
+[dataflow] [info] Grouping state (449104 193360) (449104 193360) len gates 1
+[dataflow] [info] Grouping state (405040 219280) (405040 219280) len gates 1
+[dataflow] [info] Grouping state (422320 37840) (422320 37840) len gates 1
+[dataflow] [info] Grouping state (417136 33520) (417136 33520) len gates 1
+[dataflow] [info] Grouping state (418000 29200) (418000 29200) len gates 1
+[dataflow] [info] Grouping state (411088 46480) (411088 46480) len gates 1
+[dataflow] [info] Grouping state (354064 33520) (354064 33520) len gates 1
+[dataflow] [info] Grouping state (342832 50800) (342832 50800) len gates 1
+[dataflow] [info] Grouping state (266800 331600) (266800 331600) len gates 1
+[dataflow] [info] Grouping state (266800 318640) (266800 318640) len gates 1
+[dataflow] [info] Grouping state (253840 344560) (253840 344560) len gates 1
+[dataflow] [info] Grouping state (290992 335920) (290992 335920) len gates 1
+[dataflow] [info] Grouping state (266800 322960) (266800 322960) len gates 1
+[dataflow] [info] Grouping state (266800 327280) (266800 327280) len gates 1
+[dataflow] [info] Grouping state (253840 335920) (253840 335920) len gates 1
+[dataflow] [info] Grouping state (290992 344560) (290992 344560) len gates 1
+[dataflow] [info] Grouping state (309136 340240) (309136 340240) len gates 1
+[dataflow] [info] Grouping state (309136 348880) (309136 348880) len gates 1
+[dataflow] [info] Grouping state (296176 327280) (296176 327280) len gates 1
+[dataflow] [info] Grouping state (310864 50800) (310864 50800) len gates 1
+[dataflow] [info] Grouping state (318640 29200) (318640 29200) len gates 1
+[dataflow] [info] Grouping state (310864 42160) (310864 42160) len gates 1
+[dataflow] [info] Grouping state (318640 33520) (318640 33520) len gates 1
+[dataflow] [info] Grouping state (348880 29200) (348880 29200) len gates 1
+[dataflow] [info] Grouping state (365296 37840) (365296 37840) len gates 1
+[dataflow] [info] Grouping state (295312 331600) (295312 331600) len gates 1
+[dataflow] [info] Grouping state (266800 227920) (266800 227920) len gates 1
+[dataflow] [info] Grouping state (247792 245200) (247792 245200) len gates 1
+[dataflow] [info] Grouping state (266800 258160) (266800 258160) len gates 1
+[dataflow] [info] Grouping state (266800 223600) (266800 223600) len gates 1
+[dataflow] [info] Grouping state (246928 232240) (246928 232240) len gates 1
+[dataflow] [info] Grouping state (241744 262480) (241744 262480) len gates 1
+[dataflow] [info] Grouping state (265072 262480) (265072 262480) len gates 1
+[dataflow] [info] Grouping state (243472 258160) (243472 258160) len gates 1
+[dataflow] [info] Grouping state (318640 314320) (318640 314320) len gates 1
+[dataflow] [info] Grouping state (318640 327280) (318640 327280) len gates 1
+[dataflow] [info] Grouping state (318640 322960) (318640 322960) len gates 1
+[dataflow] [info] Grouping state (318640 301360) (318640 301360) len gates 1
+[dataflow] [info] Grouping state (214960 124240) (214960 124240) len gates 1
+[dataflow] [info] Grouping state (214960 102640) (214960 102640) len gates 1
+[dataflow] [info] Grouping state (214960 119920) (214960 119920) len gates 1
+[dataflow] [info] Grouping state (250384 85360) (250384 85360) len gates 1
+[dataflow] [info] Grouping state (214960 145840) (214960 145840) len gates 1
+[dataflow] [info] Grouping state (253840 119920) (253840 119920) len gates 1
+[dataflow] [info] Grouping state (239152 81040) (239152 81040) len gates 1
+[dataflow] [info] Grouping state (250384 89680) (250384 89680) len gates 1
+[dataflow] [info] Grouping state (296176 322960) (296176 322960) len gates 1
+[dataflow] [info] Grouping state (239152 279760) (239152 279760) len gates 1
+[dataflow] [info] Grouping state (213232 288400) (213232 288400) len gates 1
+[dataflow] [info] Grouping state (212368 305680) (212368 305680) len gates 1
+[dataflow] [info] Grouping state (244336 327280) (244336 327280) len gates 1
+[dataflow] [info] Grouping state (244336 322960) (244336 322960) len gates 1
+[dataflow] [info] Grouping state (265936 288400) (265936 288400) len gates 1
+[dataflow] [info] Grouping state (499216 72400) (499216 72400) len gates 1
+[dataflow] [info] Grouping state (500080 102640) (500080 102640) len gates 1
+[dataflow] [info] Grouping state (500080 76720) (500080 76720) len gates 1
+[dataflow] [info] Grouping state (500944 89680) (500944 89680) len gates 1
+[dataflow] [info] Grouping state (197680 180400) (197680 180400) len gates 1
+[dataflow] [info] Grouping state (417136 176080) (417136 176080) len gates 1
+[dataflow] [info] Grouping state (451696 158800) (451696 158800) len gates 1
+[dataflow] [info] Grouping state (459472 167440) (459472 167440) len gates 1
+[dataflow] [info] Grouping state (462928 176080) (462928 176080) len gates 1
+[dataflow] [info] Grouping state (214096 193360) (214096 193360) len gates 1
+[dataflow] [info] Grouping state (214960 167440) (214960 167440) len gates 1
+[dataflow] [info] Grouping state (214960 132880) (214960 132880) len gates 1
+[dataflow] [info] Grouping state (214960 106960) (214960 106960) len gates 1
+[dataflow] [info] Grouping state (249520 111280) (249520 111280) len gates 1
+[dataflow] [info] Grouping state (394672 189040) (394672 189040) len gates 1
+[dataflow] [info] Grouping state (399856 158800) (399856 158800) len gates 1
+[dataflow] [info] Grouping state (407632 154480) (407632 154480) len gates 1
+[dataflow] [info] Grouping state (402448 180400) (402448 180400) len gates 1
+[dataflow] [info] Grouping state (201136 163120) (201136 163120) len gates 1
+[dataflow] [info] Grouping state (240016 197680) (240016 197680) len gates 1
+[dataflow] [info] Grouping state (198544 176080) (198544 176080) len gates 1
+[dataflow] [info] Grouping state (249520 98320) (249520 98320) len gates 1
+[dataflow] [info] Grouping state (250384 68080) (250384 68080) len gates 1
+[dataflow] [info] Grouping state (214960 154480) (214960 154480) len gates 1
+[dataflow] [info] Grouping state (239152 72400) (239152 72400) len gates 1
+[dataflow] [info] Grouping state (214960 94000) (214960 94000) len gates 1
+[dataflow] [info] Grouping state (205456 197680) (205456 197680) len gates 1
+[dataflow] [info] Grouping state (108688 180400) (108688 180400) len gates 1
+[dataflow] [info] Grouping state (239152 214960) (239152 214960) len gates 1
+[dataflow] [info] Grouping state (214960 202000) (214960 202000) len gates 1
+[dataflow] [info] Grouping state (240016 202000) (240016 202000) len gates 1
+[dataflow] [info] Grouping state (296176 154480) (296176 154480) len gates 1
+[dataflow] [info] Grouping state (474160 305680) (474160 305680) len gates 1
+[dataflow] [info] Grouping state (239152 266800) (239152 266800) len gates 1
+[dataflow] [info] Grouping state (512176 305680) (512176 305680) len gates 1
+[dataflow] [info] Grouping state (512176 301360) (512176 301360) len gates 1
+[dataflow] [info] Grouping state (265936 284080) (265936 284080) len gates 1
+[dataflow] [info] Grouping state (506128 318640) (506128 318640) len gates 1
+[dataflow] [info] Grouping state (394672 331600) (394672 331600) len gates 1
+[dataflow] [info] Grouping state (450832 318640) (450832 318640) len gates 1
+[dataflow] [info] Grouping state (451696 305680) (451696 305680) len gates 1
+[dataflow] [info] Grouping state (469840 314320) (469840 314320) len gates 1
+[dataflow] [info] Grouping state (473296 318640) (473296 318640) len gates 1
+[dataflow] [info] Grouping state (474160 322960) (474160 322960) len gates 1
+[dataflow] [info] Grouping state (506992 322960) (506992 322960) len gates 1
+[dataflow] [info] Grouping state (514768 331600) (514768 331600) len gates 1
+[dataflow] [info] Grouping state (511312 327280) (511312 327280) len gates 1
+[dataflow] [info] Grouping state (446512 284080) (446512 284080) len gates 1
+[dataflow] [info] Grouping state (394672 301360) (394672 301360) len gates 1
+[dataflow] [info] Grouping state (140656 89680) (140656 89680) len gates 1
+[dataflow] [info] Grouping state (135472 132880) (135472 132880) len gates 1
+[dataflow] [info] Grouping state (135472 154480) (135472 154480) len gates 1
+[dataflow] [info] Grouping state (135472 158800) (135472 158800) len gates 1
+[dataflow] [info] Grouping state (163120 150160) (163120 150160) len gates 1
+[dataflow] [info] Grouping state (397264 284080) (397264 284080) len gates 1
+[dataflow] [info] Grouping state (163120 141520) (163120 141520) len gates 1
+[dataflow] [info] Grouping state (163120 106960) (163120 106960) len gates 1
+[dataflow] [info] Grouping state (138064 102640) (138064 102640) len gates 1
+[dataflow] [info] Grouping state (36976 227920) (36976 227920) len gates 1
+[dataflow] [info] Grouping state (36976 236560) (36976 236560) len gates 1
+[dataflow] [info] Grouping state (59440 245200) (59440 245200) len gates 1
+[dataflow] [info] Grouping state (59440 227920) (59440 227920) len gates 1
+[dataflow] [info] Grouping state (59440 236560) (59440 236560) len gates 1
+[dataflow] [info] Grouping state (36112 258160) (36112 258160) len gates 1
+[dataflow] [info] Grouping state (36112 245200) (36112 245200) len gates 1
+[dataflow] [info] Grouping state (59440 258160) (59440 258160) len gates 1
+[dataflow] [info] Grouping state (209776 292720) (209776 292720) len gates 1
+[dataflow] [info] Grouping state (47344 137200) (47344 137200) len gates 1
+[dataflow] [info] Grouping state (48208 171760) (48208 171760) len gates 1
+[dataflow] [info] Grouping state (47344 154480) (47344 154480) len gates 1
+[dataflow] [info] Grouping state (34384 167440) (34384 167440) len gates 1
+[dataflow] [info] Grouping state (46480 150160) (46480 150160) len gates 1
+[dataflow] [info] Grouping state (36112 132880) (36112 132880) len gates 1
+[dataflow] [info] Grouping state (36976 128560) (36976 128560) len gates 1
+[dataflow] [info] Grouping state (42160 111280) (42160 111280) len gates 1
+[dataflow] [info] Grouping state (42160 85360) (42160 85360) len gates 1
+[dataflow] [info] Grouping state (42160 63760) (42160 63760) len gates 1
+[dataflow] [info] Grouping state (38704 55120) (38704 55120) len gates 1
+[dataflow] [info] Grouping state (31792 46480) (31792 46480) len gates 1
+[dataflow] [info] Grouping state (46480 50800) (46480 50800) len gates 1
+[dataflow] [info] Grouping state (53392 59440) (53392 59440) len gates 1
+[dataflow] [info] Grouping state (43888 72400) (43888 72400) len gates 1
+[dataflow] [info] Grouping state (42160 89680) (42160 89680) len gates 1
+[dataflow] [info] Grouping state (43888 115600) (43888 115600) len gates 1
+[dataflow] [info] Grouping state (394672 305680) (394672 305680) len gates 1
+[dataflow] [info] Grouping state (239152 331600) (239152 331600) len gates 1
+[dataflow] [info] Grouping state (239152 340240) (239152 340240) len gates 1
+[dataflow] [info] Grouping state (239152 318640) (239152 318640) len gates 1
+[dataflow] [info] Grouping state (394672 335920) (394672 335920) len gates 1
+[dataflow] [info] Grouping state (209776 284080) (209776 284080) len gates 1
+[dataflow] [info] Grouping state (214096 275440) (214096 275440) len gates 1
+[dataflow] [info] Grouping state (191632 253840) (191632 253840) len gates 1
+[dataflow] [info] Grouping state (394672 344560) (394672 344560) len gates 1
+[dataflow] [info] Grouping state (454288 128560) (454288 128560) len gates 1
+[dataflow] [info] Grouping state (449104 124240) (449104 124240) len gates 1
+[dataflow] [info] Grouping state (446512 132880) (446512 132880) len gates 1
+[dataflow] [info] Grouping state (243472 353200) (243472 353200) len gates 1
+[dataflow] [info] Grouping state (239152 348880) (239152 348880) len gates 1
+[dataflow] [info] Grouping state (414544 141520) (414544 141520) len gates 1
+[dataflow] [info] Grouping state (474160 102640) (474160 102640) len gates 1
+[dataflow] [info] Grouping state (473296 59440) (473296 59440) len gates 1
+[dataflow] [info] Grouping state (471568 81040) (471568 81040) len gates 1
+[dataflow] [info] Grouping state (470704 76720) (470704 76720) len gates 1
+[dataflow] [info] Grouping state (294448 249520) (294448 249520) len gates 1
+[dataflow] [info] Grouping state (462928 150160) (462928 150160) len gates 1
+[dataflow] [info] Grouping state (468976 132880) (468976 132880) len gates 1
+[dataflow] [info] Grouping state (455152 137200) (455152 137200) len gates 1
+[dataflow] [info] Grouping state (462064 154480) (462064 154480) len gates 1
+[dataflow] [info] Grouping state (296176 297040) (296176 297040) len gates 1
+[dataflow] [info] Grouping state (291856 301360) (291856 301360) len gates 1
+[dataflow] [info] Grouping state (318640 297040) (318640 297040) len gates 1
+[dataflow] [info] Grouping state (367888 258160) (367888 258160) len gates 1
+[dataflow] [info] Grouping state (348016 279760) (348016 279760) len gates 1
+[dataflow] [info] Grouping state (367024 249520) (367024 249520) len gates 1
+[dataflow] [info] Grouping state (307408 305680) (307408 305680) len gates 1
+[dataflow] [info] Grouping state (318640 284080) (318640 284080) len gates 1
+[dataflow] [info] Grouping state (318640 279760) (318640 279760) len gates 1
+[dataflow] [info] Grouping state (370480 262480) (370480 262480) len gates 1
+[dataflow] [info] Grouping state (348016 275440) (348016 275440) len gates 1
+[dataflow] [info] Grouping state (308272 262480) (308272 262480) len gates 1
+[dataflow] [info] Grouping state (85360 305680) (85360 305680) len gates 1
+[dataflow] [info] Grouping state (83632 301360) (83632 301360) len gates 1
+[dataflow] [info] Grouping state (37840 197680) (37840 197680) len gates 1
+[dataflow] [info] Grouping state (36976 189040) (36976 189040) len gates 1
+[dataflow] [info] Grouping state (59440 206320) (59440 206320) len gates 1
+[dataflow] [info] Grouping state (59440 214960) (59440 214960) len gates 1
+[dataflow] [info] Grouping state (59440 223600) (59440 223600) len gates 1
+[dataflow] [info] Grouping state (36976 210640) (36976 210640) len gates 1
+[dataflow] [info] Grouping state (36976 219280) (36976 219280) len gates 1
+[dataflow] [info] Grouping state (59440 240880) (59440 240880) len gates 1
+[dataflow] [info] Grouping state (59440 262480) (59440 262480) len gates 1
+[dataflow] [info] Grouping state (36112 271120) (36112 271120) len gates 1
+[dataflow] [info] Grouping state (59440 279760) (59440 279760) len gates 1
+[dataflow] [info] Grouping state (59440 266800) (59440 266800) len gates 1
+[dataflow] [info] Grouping state (59440 275440) (59440 275440) len gates 1
+[dataflow] [info] Grouping state (36976 279760) (36976 279760) len gates 1
+[dataflow] [info] Grouping state (36976 284080) (36976 284080) len gates 1
+[dataflow] [info] Grouping state (59440 288400) (59440 288400) len gates 1
+[dataflow] [info] Grouping state (32656 301360) (32656 301360) len gates 1
+[dataflow] [info] Grouping state (31792 305680) (31792 305680) len gates 1
+[dataflow] [info] Grouping state (370480 279760) (370480 279760) len gates 1
+[dataflow] [info] Grouping state (370480 284080) (370480 284080) len gates 1
+[dataflow] [info] Grouping state (370480 288400) (370480 288400) len gates 1
+[dataflow] [info] Grouping state (349744 301360) (349744 301360) len gates 1
+[dataflow] [info] Grouping state (349744 297040) (349744 297040) len gates 1
+[dataflow] [info] Grouping state (348016 288400) (348016 288400) len gates 1
+[dataflow] [info] Grouping state (365296 305680) (365296 305680) len gates 1
+[dataflow] [info] Grouping state (314320 245200) (314320 245200) len gates 1
+[dataflow] [info] Grouping state (86224 184720) (86224 184720) len gates 1
+[dataflow] [info] Grouping state (83632 206320) (83632 206320) len gates 1
+[dataflow] [info] Grouping state (88816 189040) (88816 189040) len gates 1
+[dataflow] [info] Grouping state (468976 253840) (468976 253840) len gates 1
+[dataflow] [info] Grouping state (446512 253840) (446512 253840) len gates 1
+[dataflow] [info] Grouping state (451696 223600) (451696 223600) len gates 1
+[dataflow] [info] Grouping state (451696 227920) (451696 227920) len gates 1
+[dataflow] [info] Grouping state (449104 249520) (449104 249520) len gates 1
+[dataflow] [info] Grouping state (446512 240880) (446512 240880) len gates 1
+[dataflow] [info] Grouping state (446512 262480) (446512 262480) len gates 1
+[dataflow] [info] Grouping state (446512 232240) (446512 232240) len gates 1
+[dataflow] [info] Grouping state (468976 240880) (468976 240880) len gates 1
+[dataflow] [info] Grouping state (446512 271120) (446512 271120) len gates 1
+[dataflow] [info] Grouping state (453424 266800) (453424 266800) len gates 1
+[dataflow] [info] Grouping state (189040 275440) (189040 275440) len gates 1
+[dataflow] [info] Grouping state (214960 271120) (214960 271120) len gates 1
+[dataflow] [info] Grouping state (83632 197680) (83632 197680) len gates 1
+[dataflow] [info] Grouping state (155344 236560) (155344 236560) len gates 1
+[dataflow] [info] Grouping state (187312 292720) (187312 292720) len gates 1
+[dataflow] [info] Grouping state (135472 279760) (135472 279760) len gates 1
+[dataflow] [info] Grouping state (154480 245200) (154480 245200) len gates 1
+[dataflow] [info] Grouping state (111280 288400) (111280 288400) len gates 1
+[dataflow] [info] Grouping state (153616 253840) (153616 253840) len gates 1
+[dataflow] [info] Grouping state (135472 292720) (135472 292720) len gates 1
+[dataflow] [info] Grouping state (395536 227920) (395536 227920) len gates 1
+[dataflow] [info] Grouping state (98320 202000) (98320 202000) len gates 1
+[dataflow] [info] Grouping state (111280 197680) (111280 197680) len gates 1
+[dataflow] [info] Grouping state (363568 210640) (363568 210640) len gates 1
+[dataflow] [info] Grouping state (362704 219280) (362704 219280) len gates 1
+[dataflow] [info] Grouping state (367024 232240) (367024 232240) len gates 1
+[dataflow] [info] Grouping state (395536 249520) (395536 249520) len gates 1
+[dataflow] [info] Grouping state (239152 227920) (239152 227920) len gates 1
+[dataflow] [info] Grouping state (158800 214960) (158800 214960) len gates 1
+[dataflow] [info] Grouping state (83632 193360) (83632 193360) len gates 1
+[dataflow] [info] Grouping state (135472 206320) (135472 206320) len gates 1
+[dataflow] [info] Grouping state (364432 227920) (364432 227920) len gates 1
+[dataflow] [info] Grouping state (193360 249520) (193360 249520) len gates 1
+[dataflow] [info] Grouping state (187312 305680) (187312 305680) len gates 1
+[dataflow] [info] Grouping state (34384 184720) (34384 184720) len gates 1
+[dataflow] [info] Grouping state (135472 163120) (135472 163120) len gates 1
+[dataflow] [info] Grouping state (101776 284080) (101776 284080) len gates 1
+[dataflow] [info] Grouping state (84496 292720) (84496 292720) len gates 1
+[dataflow] [info] Grouping state (394672 33520) (394672 33520) len gates 1
+[dataflow] [info] Grouping state (395536 42160) (395536 42160) len gates 1
+[dataflow] [info] Grouping state (106960 301360) (106960 301360) len gates 1
+[dataflow] [info] Grouping state (157936 206320) (157936 206320) len gates 1
+[dataflow] [info] Grouping state (394672 24880) (394672 24880) len gates 1
+[dataflow] [info] Grouping state (140656 176080) (140656 176080) len gates 1
+[dataflow] [info] Grouping state (138064 202000) (138064 202000) len gates 1
+[dataflow] [info] Grouping state (145840 167440) (145840 167440) len gates 1
+[dataflow] [info] Grouping state (111280 189040) (111280 189040) len gates 1
+[dataflow] [info] Grouping state (100912 297040) (100912 297040) len gates 1
+[dataflow] [info] Grouping state (394672 81040) (394672 81040) len gates 1
+[dataflow] [info] Grouping state (400720 50800) (400720 50800) len gates 1
+[dataflow] [info] Grouping state (398128 59440) (398128 59440) len gates 1
+[dataflow] [info] Grouping state (397264 55120) (397264 55120) len gates 1
+[dataflow] [info] Grouping state (394672 76720) (394672 76720) len gates 1
+[dataflow] [info] Grouping state (397264 63760) (397264 63760) len gates 1
+[dataflow] [info] Grouping state (453424 106960) (453424 106960) len gates 1
+[dataflow] [info] Grouping state (451696 102640) (451696 102640) len gates 1
+[dataflow] [info] Grouping state (139792 193360) (139792 193360) len gates 1
+[dataflow] [info] Grouping state (394672 29200) (394672 29200) len gates 1
+[dataflow] [info] Grouping state (111280 193360) (111280 193360) len gates 1
+[dataflow] [info] Grouping state (139792 288400) (139792 288400) len gates 1
+[dataflow] [info] Grouping state (135472 171760) (135472 171760) len gates 1
+[dataflow] [info] Grouping state (187312 301360) (187312 301360) len gates 1
+[dataflow] [info] Grouping state (140656 284080) (140656 284080) len gates 1
+[dataflow] [info] Grouping state (198544 240880) (198544 240880) len gates 1
+[dataflow] [info] Grouping state (214960 262480) (214960 262480) len gates 1
+[dataflow] [info] Grouping state (214960 253840) (214960 253840) len gates 1
+[dataflow] [info] Grouping state (159664 223600) (159664 223600) len gates 1
+[dataflow] [info] Grouping state (404176 461200) (404176 461200) len gates 1
+[dataflow] [info] Grouping state (366160 456880) (366160 456880) len gates 1
+[dataflow] [info] Grouping state (421456 461200) (421456 461200) len gates 1
+[dataflow] [info] Grouping state (375664 439600) (375664 439600) len gates 1
+[dataflow] [info] Grouping state (451696 465520) (451696 465520) len gates 1
+[dataflow] [info] Grouping state (374800 418000) (374800 418000) len gates 1
+[dataflow] [info] Grouping state (446512 461200) (446512 461200) len gates 1
+[dataflow] [info] Grouping state (468976 262480) (468976 262480) len gates 1
+[dataflow] [info] Grouping state (97456 461200) (97456 461200) len gates 1
+[dataflow] [info] Grouping state (94000 508720) (94000 508720) len gates 1
+[dataflow] [info] Grouping state (94000 435280) (94000 435280) len gates 1
+[dataflow] [info] Grouping state (95728 495760) (95728 495760) len gates 1
+[dataflow] [info] Grouping state (102640 521680) (102640 521680) len gates 1
+[dataflow] [info] Grouping state (100912 482800) (100912 482800) len gates 1
+[dataflow] [info] Grouping state (97456 538960) (97456 538960) len gates 1
+[dataflow] [info] Grouping state (94000 465520) (94000 465520) len gates 1
+[dataflow] [info] Grouping state (187312 478480) (187312 478480) len gates 1
+[dataflow] [info] Grouping state (187312 526000) (187312 526000) len gates 1
+[dataflow] [info] Grouping state (192496 456880) (192496 456880) len gates 1
+[dataflow] [info] Grouping state (168304 538960) (168304 538960) len gates 1
+[dataflow] [info] Grouping state (168304 508720) (168304 508720) len gates 1
+[dataflow] [info] Grouping state (187312 487120) (187312 487120) len gates 1
+[dataflow] [info] Grouping state (162256 500080) (162256 500080) len gates 1
+[dataflow] [info] Grouping state (187312 508720) (187312 508720) len gates 1
+[dataflow] [info] Grouping state (261616 482800) (261616 482800) len gates 1
+[dataflow] [info] Grouping state (290992 526000) (290992 526000) len gates 1
+[dataflow] [info] Grouping state (259888 465520) (259888 465520) len gates 1
+[dataflow] [info] Grouping state (290992 534640) (290992 534640) len gates 1
+[dataflow] [info] Grouping state (264208 530320) (264208 530320) len gates 1
+[dataflow] [info] Grouping state (259024 504400) (259024 504400) len gates 1
+[dataflow] [info] Grouping state (264208 521680) (264208 521680) len gates 1
+[dataflow] [info] Grouping state (266800 491440) (266800 491440) len gates 1
+[dataflow] [info] Grouping state (468976 487120) (468976 487120) len gates 1
+[dataflow] [info] Grouping state (468976 530320) (468976 530320) len gates 1
+[dataflow] [info] Grouping state (468976 491440) (468976 491440) len gates 1
+[dataflow] [info] Grouping state (462064 534640) (462064 534640) len gates 1
+[dataflow] [info] Grouping state (468976 517360) (468976 517360) len gates 1
+[dataflow] [info] Grouping state (471568 465520) (471568 465520) len gates 1
+[dataflow] [info] Grouping state (462064 513040) (462064 513040) len gates 1
+[dataflow] [info] Grouping state (462064 478480) (462064 478480) len gates 1
+[dataflow] [info] Grouping state (468976 275440) (468976 275440) len gates 1
+[dataflow] [info] Grouping state (64624 400720) (64624 400720) len gates 1
+[dataflow] [info] Grouping state (64624 353200) (64624 353200) len gates 1
+[dataflow] [info] Grouping state (64624 426640) (64624 426640) len gates 1
+[dataflow] [info] Grouping state (83632 353200) (83632 353200) len gates 1
+[dataflow] [info] Grouping state (64624 340240) (64624 340240) len gates 1
+[dataflow] [info] Grouping state (64624 374800) (64624 374800) len gates 1
+[dataflow] [info] Grouping state (64624 318640) (64624 318640) len gates 1
+[dataflow] [info] Grouping state (64624 396400) (64624 396400) len gates 1
+[dataflow] [info] Grouping state (189040 327280) (189040 327280) len gates 1
+[dataflow] [info] Grouping state (163120 335920) (163120 335920) len gates 1
+[dataflow] [info] Grouping state (204592 335920) (204592 335920) len gates 1
+[dataflow] [info] Grouping state (145840 348880) (145840 348880) len gates 1
+[dataflow] [info] Grouping state (144112 314320) (144112 314320) len gates 1
+[dataflow] [info] Grouping state (162256 318640) (162256 318640) len gates 1
+[dataflow] [info] Grouping state (135472 322960) (135472 322960) len gates 1
+[dataflow] [info] Grouping state (167440 305680) (167440 305680) len gates 1
+[dataflow] [info] Grouping state (266800 357520) (266800 357520) len gates 1
+[dataflow] [info] Grouping state (294448 387760) (294448 387760) len gates 1
+[dataflow] [info] Grouping state (271984 366160) (271984 366160) len gates 1
+[dataflow] [info] Grouping state (300496 392080) (300496 392080) len gates 1
+[dataflow] [info] Grouping state (261616 422320) (261616 422320) len gates 1
+[dataflow] [info] Grouping state (254704 400720) (254704 400720) len gates 1
+[dataflow] [info] Grouping state (246928 409360) (246928 409360) len gates 1
+[dataflow] [info] Grouping state (255568 370480) (255568 370480) len gates 1
+[dataflow] [info] Grouping state (462064 374800) (462064 374800) len gates 1
+[dataflow] [info] Grouping state (462064 387760) (462064 387760) len gates 1
+[dataflow] [info] Grouping state (456016 366160) (456016 366160) len gates 1
+[dataflow] [info] Grouping state (467248 400720) (467248 400720) len gates 1
+[dataflow] [info] Grouping state (466384 418000) (466384 418000) len gates 1
+[dataflow] [info] Grouping state (462064 439600) (462064 439600) len gates 1
+[dataflow] [info] Grouping state (466384 409360) (466384 409360) len gates 1
+[dataflow] [info] Grouping state (458608 430960) (458608 430960) len gates 1
+[dataflow] [info] Grouping state (458608 301360) (458608 301360) len gates 1
+[dataflow] [info] Grouping state (36112 456880) (36112 456880) len gates 1
+[dataflow] [info] Grouping state (36976 491440) (36976 491440) len gates 1
+[dataflow] [info] Grouping state (45616 443920) (45616 443920) len gates 1
+[dataflow] [info] Grouping state (36976 495760) (36976 495760) len gates 1
+[dataflow] [info] Grouping state (41296 517360) (41296 517360) len gates 1
+[dataflow] [info] Grouping state (42160 474160) (42160 474160) len gates 1
+[dataflow] [info] Grouping state (41296 530320) (41296 530320) len gates 1
+[dataflow] [info] Grouping state (47344 461200) (47344 461200) len gates 1
+[dataflow] [info] Grouping state (214960 482800) (214960 482800) len gates 1
+[dataflow] [info] Grouping state (220144 517360) (220144 517360) len gates 1
+[dataflow] [info] Grouping state (220144 456880) (220144 456880) len gates 1
+[dataflow] [info] Grouping state (220144 538960) (220144 538960) len gates 1
+[dataflow] [info] Grouping state (166576 487120) (166576 487120) len gates 1
+[dataflow] [info] Grouping state (239152 487120) (239152 487120) len gates 1
+[dataflow] [info] Grouping state (162256 491440) (162256 491440) len gates 1
+[dataflow] [info] Grouping state (220144 500080) (220144 500080) len gates 1
+[dataflow] [info] Grouping state (349744 465520) (349744 465520) len gates 1
+[dataflow] [info] Grouping state (372208 521680) (372208 521680) len gates 1
+[dataflow] [info] Grouping state (348016 491440) (348016 491440) len gates 1
+[dataflow] [info] Grouping state (370480 534640) (370480 534640) len gates 1
+[dataflow] [info] Grouping state (342832 500080) (342832 500080) len gates 1
+[dataflow] [info] Grouping state (374800 504400) (374800 504400) len gates 1
+[dataflow] [info] Grouping state (342832 495760) (342832 495760) len gates 1
+[dataflow] [info] Grouping state (375664 500080) (375664 500080) len gates 1
+[dataflow] [info] Grouping state (404176 491440) (404176 491440) len gates 1
+[dataflow] [info] Grouping state (401584 538960) (401584 538960) len gates 1
+[dataflow] [info] Grouping state (394672 500080) (394672 500080) len gates 1
+[dataflow] [info] Grouping state (399856 530320) (399856 530320) len gates 1
+[dataflow] [info] Grouping state (394672 508720) (394672 508720) len gates 1
+[dataflow] [info] Grouping state (401584 474160) (401584 474160) len gates 1
+[dataflow] [info] Grouping state (394672 517360) (394672 517360) len gates 1
+[dataflow] [info] Grouping state (398992 482800) (398992 482800) len gates 1
+[dataflow] [info] Grouping state (394672 288400) (394672 288400) len gates 1
+[dataflow] [info] Grouping state (92272 405040) (92272 405040) len gates 1
+[dataflow] [info] Grouping state (96592 344560) (96592 344560) len gates 1
+[dataflow] [info] Grouping state (93136 418000) (93136 418000) len gates 1
+[dataflow] [info] Grouping state (109552 370480) (109552 370480) len gates 1
+[dataflow] [info] Grouping state (98320 340240) (98320 340240) len gates 1
+[dataflow] [info] Grouping state (88816 374800) (88816 374800) len gates 1
+[dataflow] [info] Grouping state (93136 327280) (93136 327280) len gates 1
+[dataflow] [info] Grouping state (94000 396400) (94000 396400) len gates 1
+[dataflow] [info] Grouping state (202864 396400) (202864 396400) len gates 1
+[dataflow] [info] Grouping state (157936 383440) (157936 383440) len gates 1
+[dataflow] [info] Grouping state (216688 387760) (216688 387760) len gates 1
+[dataflow] [info] Grouping state (156208 379120) (156208 379120) len gates 1
+[dataflow] [info] Grouping state (135472 383440) (135472 383440) len gates 1
+[dataflow] [info] Grouping state (187312 387760) (187312 387760) len gates 1
+[dataflow] [info] Grouping state (135472 370480) (135472 370480) len gates 1
+[dataflow] [info] Grouping state (192496 374800) (192496 374800) len gates 1
+[dataflow] [info] Grouping state (349744 366160) (349744 366160) len gates 1
+[dataflow] [info] Grouping state (370480 405040) (370480 405040) len gates 1
+[dataflow] [info] Grouping state (367024 361840) (367024 361840) len gates 1
+[dataflow] [info] Grouping state (360112 400720) (360112 400720) len gates 1
+[dataflow] [info] Grouping state (353200 413680) (353200 413680) len gates 1
+[dataflow] [info] Grouping state (375664 383440) (375664 383440) len gates 1
+[dataflow] [info] Grouping state (353200 405040) (353200 405040) len gates 1
+[dataflow] [info] Grouping state (363568 374800) (363568 374800) len gates 1
+[dataflow] [info] Grouping state (426640 370480) (426640 370480) len gates 1
+[dataflow] [info] Grouping state (427504 383440) (427504 383440) len gates 1
+[dataflow] [info] Grouping state (427504 366160) (427504 366160) len gates 1
+[dataflow] [info] Grouping state (427504 396400) (427504 396400) len gates 1
+[dataflow] [info] Grouping state (427504 413680) (427504 413680) len gates 1
+[dataflow] [info] Grouping state (426640 435280) (426640 435280) len gates 1
+[dataflow] [info] Grouping state (423184 405040) (423184 405040) len gates 1
+[dataflow] [info] Grouping state (427504 422320) (427504 422320) len gates 1
+[dataflow] [info] Grouping state (456016 297040) (456016 297040) len gates 1
+[dataflow] [info] Grouping state (64624 452560) (64624 452560) len gates 1
+[dataflow] [info] Grouping state (56848 513040) (56848 513040) len gates 1
+[dataflow] [info] Grouping state (64624 435280) (64624 435280) len gates 1
+[dataflow] [info] Grouping state (64624 495760) (64624 495760) len gates 1
+[dataflow] [info] Grouping state (58576 526000) (58576 526000) len gates 1
+[dataflow] [info] Grouping state (64624 482800) (64624 482800) len gates 1
+[dataflow] [info] Grouping state (52528 538960) (52528 538960) len gates 1
+[dataflow] [info] Grouping state (64624 474160) (64624 474160) len gates 1
+[dataflow] [info] Grouping state (247792 474160) (247792 474160) len gates 1
+[dataflow] [info] Grouping state (252112 517360) (252112 517360) len gates 1
+[dataflow] [info] Grouping state (241744 469840) (241744 469840) len gates 1
+[dataflow] [info] Grouping state (247792 534640) (247792 534640) len gates 1
+[dataflow] [info] Grouping state (138928 521680) (138928 521680) len gates 1
+[dataflow] [info] Grouping state (249520 491440) (249520 491440) len gates 1
+[dataflow] [info] Grouping state (135472 526000) (135472 526000) len gates 1
+[dataflow] [info] Grouping state (246928 513040) (246928 513040) len gates 1
+[dataflow] [info] Grouping state (342832 474160) (342832 474160) len gates 1
+[dataflow] [info] Grouping state (352336 530320) (352336 530320) len gates 1
+[dataflow] [info] Grouping state (342832 487120) (342832 487120) len gates 1
+[dataflow] [info] Grouping state (352336 538960) (352336 538960) len gates 1
+[dataflow] [info] Grouping state (342832 534640) (342832 534640) len gates 1
+[dataflow] [info] Grouping state (358384 513040) (358384 513040) len gates 1
+[dataflow] [info] Grouping state (342832 508720) (342832 508720) len gates 1
+[dataflow] [info] Grouping state (360112 495760) (360112 495760) len gates 1
+[dataflow] [info] Grouping state (421456 491440) (421456 491440) len gates 1
+[dataflow] [info] Grouping state (415408 534640) (415408 534640) len gates 1
+[dataflow] [info] Grouping state (409360 504400) (409360 504400) len gates 1
+[dataflow] [info] Grouping state (405040 521680) (405040 521680) len gates 1
+[dataflow] [info] Grouping state (416272 513040) (416272 513040) len gates 1
+[dataflow] [info] Grouping state (419728 469840) (419728 469840) len gates 1
+[dataflow] [info] Grouping state (369616 392080) (369616 392080) len gates 1
+[dataflow] [info] Grouping state (356656 426640) (356656 426640) len gates 1
+[dataflow] [info] Grouping state (394672 392080) (394672 392080) len gates 1
+[dataflow] [info] Grouping state (365296 422320) (365296 422320) len gates 1
+[dataflow] [info] Grouping state (375664 379120) (375664 379120) len gates 1
+[dataflow] [info] Grouping state (446512 370480) (446512 370480) len gates 1
+[dataflow] [info] Grouping state (449104 383440) (449104 383440) len gates 1
+[dataflow] [info] Grouping state (446512 361840) (446512 361840) len gates 1
+[dataflow] [info] Grouping state (449968 400720) (449968 400720) len gates 1
+[dataflow] [info] Grouping state (447376 418000) (447376 418000) len gates 1
+[dataflow] [info] Grouping state (446512 435280) (446512 435280) len gates 1
+[dataflow] [info] Grouping state (450832 405040) (450832 405040) len gates 1
+[dataflow] [info] Grouping state (450832 422320) (450832 422320) len gates 1
+[dataflow] [info] Grouping state (446512 275440) (446512 275440) len gates 1
+[dataflow] [info] Grouping state (513040 297040) (513040 297040) len gates 1
+[dataflow] [info] Grouping state (474160 245200) (474160 245200) len gates 1
+[dataflow] [info] Grouping state (394672 322960) (394672 322960) len gates 1
+[dataflow] [info] Grouping state (135472 94000) (135472 94000) len gates 1
+[dataflow] [info] Grouping state (135472 137200) (135472 137200) len gates 1
+[dataflow] [info] Grouping state (135472 145840) (135472 145840) len gates 1
+[dataflow] [info] Grouping state (163120 154480) (163120 154480) len gates 1
+[dataflow] [info] Grouping state (41296 405040) (41296 405040) len gates 1
+[dataflow] [info] Grouping state (42160 353200) (42160 353200) len gates 1
+[dataflow] [info] Grouping state (42160 422320) (42160 422320) len gates 1
+[dataflow] [info] Grouping state (42160 374800) (42160 374800) len gates 1
+[dataflow] [info] Grouping state (43888 344560) (43888 344560) len gates 1
+[dataflow] [info] Grouping state (44752 383440) (44752 383440) len gates 1
+[dataflow] [info] Grouping state (43888 331600) (43888 331600) len gates 1
+[dataflow] [info] Grouping state (40432 400720) (40432 400720) len gates 1
+[dataflow] [info] Grouping state (213232 322960) (213232 322960) len gates 1
+[dataflow] [info] Grouping state (168304 344560) (168304 344560) len gates 1
+[dataflow] [info] Grouping state (212368 344560) (212368 344560) len gates 1
+[dataflow] [info] Grouping state (163120 348880) (163120 348880) len gates 1
+[dataflow] [info] Grouping state (152752 322960) (152752 322960) len gates 1
+[dataflow] [info] Grouping state (191632 310000) (191632 310000) len gates 1
+[dataflow] [info] Grouping state (156208 310000) (156208 310000) len gates 1
+[dataflow] [info] Grouping state (199408 318640) (199408 318640) len gates 1
+[dataflow] [info] Grouping state (314320 353200) (314320 353200) len gates 1
+[dataflow] [info] Grouping state (312592 400720) (312592 400720) len gates 1
+[dataflow] [info] Grouping state (310864 361840) (310864 361840) len gates 1
+[dataflow] [info] Grouping state (311728 387760) (311728 387760) len gates 1
+[dataflow] [info] Grouping state (312592 418000) (312592 418000) len gates 1
+[dataflow] [info] Grouping state (189040 266800) (189040 266800) len gates 1
+[dataflow] [info] Grouping state (239152 236560) (239152 236560) len gates 1
+[dataflow] [info] Grouping state (240016 275440) (240016 275440) len gates 1
+[dataflow] [info] Grouping state (207184 227920) (207184 227920) len gates 1
+[dataflow] [info] Grouping state (295312 167440) (295312 167440) len gates 1
+[dataflow] [info] Grouping state (348016 59440) (348016 59440) len gates 1
+[dataflow] [info] Grouping state (310000 68080) (310000 68080) len gates 1
+[dataflow] [info] Grouping state (163120 98320) (163120 98320) len gates 1
+[dataflow] [info] Grouping state (163120 102640) (163120 102640) len gates 1
+[dataflow] [info] Grouping state (348016 137200) (348016 137200) len gates 1
+[dataflow] [info] Grouping state (140656 106960) (140656 106960) len gates 1
+[dataflow] [info] Grouping state (163120 145840) (163120 145840) len gates 1
+[dataflow] [info] Grouping state (135472 81040) (135472 81040) len gates 1
+[dataflow] [info] Grouping state (201136 137200) (201136 137200) len gates 1
+[dataflow] [info] Grouping state (358384 72400) (358384 72400) len gates 1
+[dataflow] [info] Grouping state (163120 111280) (163120 111280) len gates 1
+[dataflow] [info] Grouping state (408496 262480) (408496 262480) len gates 1
+[dataflow] [info] Grouping state (196816 115600) (196816 115600) len gates 1
+[dataflow] [info] Grouping state (342832 68080) (342832 68080) len gates 1
+[dataflow] [info] Grouping state (202000 128560) (202000 128560) len gates 1
+[dataflow] [info] Grouping state (86224 76720) (86224 76720) len gates 1
+[dataflow] [info] Grouping state (317776 63760) (317776 63760) len gates 1
+[dataflow] [info] Grouping state (310000 76720) (310000 76720) len gates 1
+[dataflow] [info] Grouping state (399856 193360) (399856 193360) len gates 1
+[dataflow] [info] Grouping state (395536 197680) (395536 197680) len gates 1
+[dataflow] [info] Grouping state (410224 418000) (410224 418000) len gates 1
+[dataflow] [info] Grouping state (394672 400720) (394672 400720) len gates 1
+[dataflow] [info] Grouping state (401584 426640) (401584 426640) len gates 1
+[dataflow] [info] Grouping state (394672 413680) (394672 413680) len gates 1
+[dataflow] [info] Grouping state (398992 396400) (398992 396400) len gates 1
+[dataflow] [info] Grouping state (394672 361840) (394672 361840) len gates 1
+[dataflow] [info] Grouping state (402448 383440) (402448 383440) len gates 1
+[dataflow] [info] Grouping state (395536 374800) (395536 374800) len gates 1
+[dataflow] [info] Grouping state (311728 374800) (311728 374800) len gates 1
+[dataflow] [info] Grouping state (294448 413680) (294448 413680) len gates 1
+[dataflow] [info] Grouping state (303088 379120) (303088 379120) len gates 1
+[dataflow] [info] Grouping state (373072 366160) (373072 366160) len gates 1
+[dataflow] [info] Grouping state (371344 409360) (371344 409360) len gates 1
+[dataflow] [info] Grouping state (366160 357520) (366160 357520) len gates 1
+[dataflow] [info] Grouping state (187312 392080) (187312 392080) len gates 1
+[dataflow] [info] Grouping state (138928 392080) (138928 392080) len gates 1
+[dataflow] [info] Grouping state (168304 387760) (168304 387760) len gates 1
+[dataflow] [info] Grouping state (135472 387760) (135472 387760) len gates 1
+[dataflow] [info] Grouping state (157936 396400) (157936 396400) len gates 1
+[dataflow] [info] Grouping state (212368 370480) (212368 370480) len gates 1
+[dataflow] [info] Grouping state (156208 392080) (156208 392080) len gates 1
+[dataflow] [info] Grouping state (209776 374800) (209776 374800) len gates 1
+[dataflow] [info] Grouping state (112144 396400) (112144 396400) len gates 1
+[dataflow] [info] Grouping state (112144 327280) (112144 327280) len gates 1
+[dataflow] [info] Grouping state (116464 392080) (116464 392080) len gates 1
+[dataflow] [info] Grouping state (108688 322960) (108688 322960) len gates 1
+[dataflow] [info] Grouping state (116464 366160) (116464 366160) len gates 1
+[dataflow] [info] Grouping state (116464 413680) (116464 413680) len gates 1
+[dataflow] [info] Grouping state (116464 357520) (116464 357520) len gates 1
+[dataflow] [info] Grouping state (116464 409360) (116464 409360) len gates 1
+[dataflow] [info] Grouping state (398128 266800) (398128 266800) len gates 1
+[dataflow] [info] Grouping state (451696 482800) (451696 482800) len gates 1
+[dataflow] [info] Grouping state (449104 521680) (449104 521680) len gates 1
+[dataflow] [info] Grouping state (448240 474160) (448240 474160) len gates 1
+[dataflow] [info] Grouping state (449104 508720) (449104 508720) len gates 1
+[dataflow] [info] Grouping state (448240 538960) (448240 538960) len gates 1
+[dataflow] [info] Grouping state (450832 500080) (450832 500080) len gates 1
+[dataflow] [info] Grouping state (451696 530320) (451696 530320) len gates 1
+[dataflow] [info] Grouping state (450832 487120) (450832 487120) len gates 1
+[dataflow] [info] Grouping state (322960 487120) (322960 487120) len gates 1
+[dataflow] [info] Grouping state (323824 513040) (323824 513040) len gates 1
+[dataflow] [info] Grouping state (323824 500080) (323824 500080) len gates 1
+[dataflow] [info] Grouping state (323824 504400) (323824 504400) len gates 1
+[dataflow] [info] Grouping state (323824 534640) (323824 534640) len gates 1
+[dataflow] [info] Grouping state (323824 482800) (323824 482800) len gates 1
+[dataflow] [info] Grouping state (323824 526000) (323824 526000) len gates 1
+[dataflow] [info] Grouping state (323824 474160) (323824 474160) len gates 1
+[dataflow] [info] Grouping state (214960 504400) (214960 504400) len gates 1
+[dataflow] [info] Grouping state (156208 521680) (156208 521680) len gates 1
+[dataflow] [info] Grouping state (220144 487120) (220144 487120) len gates 1
+[dataflow] [info] Grouping state (168304 526000) (168304 526000) len gates 1
+[dataflow] [info] Grouping state (214960 530320) (214960 530320) len gates 1
+[dataflow] [info] Grouping state (220144 465520) (220144 465520) len gates 1
+[dataflow] [info] Grouping state (220144 526000) (220144 526000) len gates 1
+[dataflow] [info] Grouping state (214960 469840) (214960 469840) len gates 1
+[dataflow] [info] Grouping state (83632 469840) (83632 469840) len gates 1
+[dataflow] [info] Grouping state (83632 534640) (83632 534640) len gates 1
+[dataflow] [info] Grouping state (83632 482800) (83632 482800) len gates 1
+[dataflow] [info] Grouping state (83632 530320) (83632 530320) len gates 1
+[dataflow] [info] Grouping state (64624 504400) (64624 504400) len gates 1
+[dataflow] [info] Grouping state (83632 439600) (83632 439600) len gates 1
+[dataflow] [info] Grouping state (83632 504400) (83632 504400) len gates 1
+[dataflow] [info] Grouping state (83632 456880) (83632 456880) len gates 1
+[dataflow] [info] Grouping state (418864 426640) (418864 426640) len gates 1
+[dataflow] [info] Grouping state (405040 405040) (405040 405040) len gates 1
+[dataflow] [info] Grouping state (418864 430960) (418864 430960) len gates 1
+[dataflow] [info] Grouping state (408496 409360) (408496 409360) len gates 1
+[dataflow] [info] Grouping state (417136 400720) (417136 400720) len gates 1
+[dataflow] [info] Grouping state (410224 366160) (410224 366160) len gates 1
+[dataflow] [info] Grouping state (417136 387760) (417136 387760) len gates 1
+[dataflow] [info] Grouping state (412816 374800) (412816 374800) len gates 1
+[dataflow] [info] Grouping state (345424 374800) (345424 374800) len gates 1
+[dataflow] [info] Grouping state (342832 409360) (342832 409360) len gates 1
+[dataflow] [info] Grouping state (345424 387760) (345424 387760) len gates 1
+[dataflow] [info] Grouping state (323824 413680) (323824 413680) len gates 1
+[dataflow] [info] Grouping state (342832 396400) (342832 396400) len gates 1
+[dataflow] [info] Grouping state (342832 361840) (342832 361840) len gates 1
+[dataflow] [info] Grouping state (342832 400720) (342832 400720) len gates 1
+[dataflow] [info] Grouping state (342832 353200) (342832 353200) len gates 1
+[dataflow] [info] Grouping state (192496 370480) (192496 370480) len gates 1
+[dataflow] [info] Grouping state (135472 366160) (135472 366160) len gates 1
+[dataflow] [info] Grouping state (187312 379120) (187312 379120) len gates 1
+[dataflow] [info] Grouping state (135472 357520) (135472 357520) len gates 1
+[dataflow] [info] Grouping state (164848 374800) (164848 374800) len gates 1
+[dataflow] [info] Grouping state (219280 366160) (219280 366160) len gates 1
+[dataflow] [info] Grouping state (147568 374800) (147568 374800) len gates 1
+[dataflow] [info] Grouping state (205456 361840) (205456 361840) len gates 1
+[dataflow] [info] Grouping state (103504 387760) (103504 387760) len gates 1
+[dataflow] [info] Grouping state (105232 331600) (105232 331600) len gates 1
+[dataflow] [info] Grouping state (106096 374800) (106096 374800) len gates 1
+[dataflow] [info] Grouping state (113872 344560) (113872 344560) len gates 1
+[dataflow] [info] Grouping state (99184 357520) (99184 357520) len gates 1
+[dataflow] [info] Grouping state (99184 413680) (99184 413680) len gates 1
+[dataflow] [info] Grouping state (110416 348880) (110416 348880) len gates 1
+[dataflow] [info] Grouping state (103504 400720) (103504 400720) len gates 1
+[dataflow] [info] Grouping state (397264 279760) (397264 279760) len gates 1
+[dataflow] [info] Grouping state (399856 340240) (399856 340240) len gates 1
+[dataflow] [info] Grouping state (421456 482800) (421456 482800) len gates 1
+[dataflow] [info] Grouping state (414544 517360) (414544 517360) len gates 1
+[dataflow] [info] Grouping state (375664 474160) (375664 474160) len gates 1
+[dataflow] [info] Grouping state (254704 456880) (254704 456880) len gates 1
+[dataflow] [info] Grouping state (290992 422320) (290992 422320) len gates 1
+[dataflow] [info] Grouping state (259024 461200) (259024 461200) len gates 1
+[dataflow] [info] Grouping state (290992 426640) (290992 426640) len gates 1
+[dataflow] [info] Grouping state (299632 456880) (299632 456880) len gates 1
+[dataflow] [info] Grouping state (258160 426640) (258160 426640) len gates 1
+[dataflow] [info] Grouping state (296176 443920) (296176 443920) len gates 1
+[dataflow] [info] Grouping state (271120 430960) (271120 430960) len gates 1
+[dataflow] [info] Grouping state (220144 435280) (220144 435280) len gates 1
+[dataflow] [info] Grouping state (163120 430960) (163120 430960) len gates 1
+[dataflow] [info] Grouping state (216688 426640) (216688 426640) len gates 1
+[dataflow] [info] Grouping state (163120 422320) (163120 422320) len gates 1
+[dataflow] [info] Grouping state (195952 448240) (195952 448240) len gates 1
+[dataflow] [info] Grouping state (205456 418000) (205456 418000) len gates 1
+[dataflow] [info] Grouping state (187312 439600) (187312 439600) len gates 1
+[dataflow] [info] Grouping state (204592 400720) (204592 400720) len gates 1
+[dataflow] [info] Grouping state (135472 461200) (135472 461200) len gates 1
+[dataflow] [info] Grouping state (157936 400720) (157936 400720) len gates 1
+[dataflow] [info] Grouping state (140656 456880) (140656 456880) len gates 1
+[dataflow] [info] Grouping state (135472 400720) (135472 400720) len gates 1
+[dataflow] [info] Grouping state (168304 452560) (168304 452560) len gates 1
+[dataflow] [info] Grouping state (108688 430960) (108688 430960) len gates 1
+[dataflow] [info] Grouping state (152752 443920) (152752 443920) len gates 1
+[dataflow] [info] Grouping state (106096 422320) (106096 422320) len gates 1
+[dataflow] [info] Grouping state (474160 258160) (474160 258160) len gates 1
+[dataflow] [info] Grouping state (510448 430960) (510448 430960) len gates 1
+[dataflow] [info] Grouping state (511312 413680) (511312 413680) len gates 1
+[dataflow] [info] Grouping state (503536 443920) (503536 443920) len gates 1
+[dataflow] [info] Grouping state (498352 426640) (498352 426640) len gates 1
+[dataflow] [info] Grouping state (511312 400720) (511312 400720) len gates 1
+[dataflow] [info] Grouping state (479344 374800) (479344 374800) len gates 1
+[dataflow] [info] Grouping state (511312 396400) (511312 396400) len gates 1
+[dataflow] [info] Grouping state (510448 387760) (510448 387760) len gates 1
+[dataflow] [info] Grouping state (266800 387760) (266800 387760) len gates 1
+[dataflow] [info] Grouping state (271984 413680) (271984 413680) len gates 1
+[dataflow] [info] Grouping state (271984 400720) (271984 400720) len gates 1
+[dataflow] [info] Grouping state (271984 418000) (271984 418000) len gates 1
+[dataflow] [info] Grouping state (301360 405040) (301360 405040) len gates 1
+[dataflow] [info] Grouping state (293584 361840) (293584 361840) len gates 1
+[dataflow] [info] Grouping state (296176 409360) (296176 409360) len gates 1
+[dataflow] [info] Grouping state (296176 353200) (296176 353200) len gates 1
+[dataflow] [info] Grouping state (191632 348880) (191632 348880) len gates 1
+[dataflow] [info] Grouping state (135472 331600) (135472 331600) len gates 1
+[dataflow] [info] Grouping state (187312 335920) (187312 335920) len gates 1
+[dataflow] [info] Grouping state (135472 335920) (135472 335920) len gates 1
+[dataflow] [info] Grouping state (152752 357520) (152752 357520) len gates 1
+[dataflow] [info] Grouping state (220144 348880) (220144 348880) len gates 1
+[dataflow] [info] Grouping state (152752 340240) (152752 340240) len gates 1
+[dataflow] [info] Grouping state (195088 344560) (195088 344560) len gates 1
+[dataflow] [info] Grouping state (54256 392080) (54256 392080) len gates 1
+[dataflow] [info] Grouping state (64624 327280) (64624 327280) len gates 1
+[dataflow] [info] Grouping state (62032 387760) (62032 387760) len gates 1
+[dataflow] [info] Grouping state (62032 344560) (62032 344560) len gates 1
+[dataflow] [info] Grouping state (62896 357520) (62896 357520) len gates 1
+[dataflow] [info] Grouping state (62896 418000) (62896 418000) len gates 1
+[dataflow] [info] Grouping state (59440 348880) (59440 348880) len gates 1
+[dataflow] [info] Grouping state (58576 405040) (58576 405040) len gates 1
+[dataflow] [info] Grouping state (505264 245200) (505264 245200) len gates 1
+[dataflow] [info] Grouping state (506128 478480) (506128 478480) len gates 1
+[dataflow] [info] Grouping state (512176 513040) (512176 513040) len gates 1
+[dataflow] [info] Grouping state (505264 461200) (505264 461200) len gates 1
+[dataflow] [info] Grouping state (509584 500080) (509584 500080) len gates 1
+[dataflow] [info] Grouping state (506128 521680) (506128 521680) len gates 1
+[dataflow] [info] Grouping state (498352 482800) (498352 482800) len gates 1
+[dataflow] [info] Grouping state (508720 526000) (508720 526000) len gates 1
+[dataflow] [info] Grouping state (479344 478480) (479344 478480) len gates 1
+[dataflow] [info] Grouping state (271984 495760) (271984 495760) len gates 1
+[dataflow] [info] Grouping state (266800 513040) (266800 513040) len gates 1
+[dataflow] [info] Grouping state (271984 508720) (271984 508720) len gates 1
+[dataflow] [info] Grouping state (271984 534640) (271984 534640) len gates 1
+[dataflow] [info] Grouping state (290992 530320) (290992 530320) len gates 1
+[dataflow] [info] Grouping state (271984 469840) (271984 469840) len gates 1
+[dataflow] [info] Grouping state (290992 508720) (290992 508720) len gates 1
+[dataflow] [info] Grouping state (271984 487120) (271984 487120) len gates 1
+[dataflow] [info] Grouping state (187312 500080) (187312 500080) len gates 1
+[dataflow] [info] Grouping state (140656 495760) (140656 495760) len gates 1
+[dataflow] [info] Grouping state (187312 495760) (187312 495760) len gates 1
+[dataflow] [info] Grouping state (147568 504400) (147568 504400) len gates 1
+[dataflow] [info] Grouping state (187312 534640) (187312 534640) len gates 1
+[dataflow] [info] Grouping state (187312 461200) (187312 461200) len gates 1
+[dataflow] [info] Grouping state (187312 513040) (187312 513040) len gates 1
+[dataflow] [info] Grouping state (189904 465520) (189904 465520) len gates 1
+[dataflow] [info] Grouping state (113872 469840) (113872 469840) len gates 1
+[dataflow] [info] Grouping state (116464 534640) (116464 534640) len gates 1
+[dataflow] [info] Grouping state (116464 478480) (116464 478480) len gates 1
+[dataflow] [info] Grouping state (116464 526000) (116464 526000) len gates 1
+[dataflow] [info] Grouping state (116464 504400) (116464 504400) len gates 1
+[dataflow] [info] Grouping state (116464 448240) (116464 448240) len gates 1
+[dataflow] [info] Grouping state (116464 508720) (116464 508720) len gates 1
+[dataflow] [info] Grouping state (114736 461200) (114736 461200) len gates 1
+[dataflow] [info] Grouping state (507856 249520) (507856 249520) len gates 1
+[dataflow] [info] Grouping state (469840 443920) (469840 443920) len gates 1
+[dataflow] [info] Grouping state (375664 426640) (375664 426640) len gates 1
+[dataflow] [info] Grouping state (479344 448240) (479344 448240) len gates 1
+[dataflow] [info] Grouping state (373072 435280) (373072 435280) len gates 1
+[dataflow] [info] Grouping state (427504 456880) (427504 456880) len gates 1
+[dataflow] [info] Grouping state (375664 482800) (375664 482800) len gates 1
+[dataflow] [info] Grouping state (416272 443920) (416272 443920) len gates 1
+[dataflow] [info] Grouping state (373936 478480) (373936 478480) len gates 1
+[dataflow] [info] Grouping state (271984 452560) (271984 452560) len gates 1
+[dataflow] [info] Grouping state (295312 418000) (295312 418000) len gates 1
+[dataflow] [info] Grouping state (271984 456880) (271984 456880) len gates 1
+[dataflow] [info] Grouping state (301360 430960) (301360 430960) len gates 1
+[dataflow] [info] Grouping state (297904 465520) (297904 465520) len gates 1
+[dataflow] [info] Grouping state (271984 435280) (271984 435280) len gates 1
+[dataflow] [info] Grouping state (290992 452560) (290992 452560) len gates 1
+[dataflow] [info] Grouping state (266800 443920) (266800 443920) len gates 1
+[dataflow] [info] Grouping state (239152 426640) (239152 426640) len gates 1
+[dataflow] [info] Grouping state (168304 409360) (168304 409360) len gates 1
+[dataflow] [info] Grouping state (244336 422320) (244336 422320) len gates 1
+[dataflow] [info] Grouping state (165712 405040) (165712 405040) len gates 1
+[dataflow] [info] Grouping state (197680 422320) (197680 422320) len gates 1
+[dataflow] [info] Grouping state (214960 422320) (214960 422320) len gates 1
+[dataflow] [info] Grouping state (188176 426640) (188176 426640) len gates 1
+[dataflow] [info] Grouping state (220144 396400) (220144 396400) len gates 1
+[dataflow] [info] Grouping state (135472 465520) (135472 465520) len gates 1
+[dataflow] [info] Grouping state (153616 413680) (153616 413680) len gates 1
+[dataflow] [info] Grouping state (140656 469840) (140656 469840) len gates 1
+[dataflow] [info] Grouping state (145840 409360) (145840 409360) len gates 1
+[dataflow] [info] Grouping state (168304 469840) (168304 469840) len gates 1
+[dataflow] [info] Grouping state (108688 426640) (108688 426640) len gates 1
+[dataflow] [info] Grouping state (154480 474160) (154480 474160) len gates 1
+[dataflow] [info] Grouping state (111280 435280) (111280 435280) len gates 1
+[dataflow] [info] Grouping state (512176 271120) (512176 271120) len gates 1
+[dataflow] [info] Grouping state (479344 435280) (479344 435280) len gates 1
+[dataflow] [info] Grouping state (479344 413680) (479344 413680) len gates 1
+[dataflow] [info] Grouping state (479344 439600) (479344 439600) len gates 1
+[dataflow] [info] Grouping state (479344 422320) (479344 422320) len gates 1
+[dataflow] [info] Grouping state (479344 405040) (479344 405040) len gates 1
+[dataflow] [info] Grouping state (474160 370480) (474160 370480) len gates 1
+[dataflow] [info] Grouping state (479344 387760) (479344 387760) len gates 1
+[dataflow] [info] Grouping state (478480 379120) (478480 379120) len gates 1
+[dataflow] [info] Grouping state (248656 383440) (248656 383440) len gates 1
+[dataflow] [info] Grouping state (249520 405040) (249520 405040) len gates 1
+[dataflow] [info] Grouping state (245200 392080) (245200 392080) len gates 1
+[dataflow] [info] Grouping state (249520 413680) (249520 413680) len gates 1
+[dataflow] [info] Grouping state (271984 396400) (271984 396400) len gates 1
+[dataflow] [info] Grouping state (271984 379120) (271984 379120) len gates 1
+[dataflow] [info] Grouping state (271984 405040) (271984 405040) len gates 1
+[dataflow] [info] Grouping state (267664 374800) (267664 374800) len gates 1
+[dataflow] [info] Grouping state (187312 314320) (187312 314320) len gates 1
+[dataflow] [info] Grouping state (137200 310000) (137200 310000) len gates 1
+[dataflow] [info] Grouping state (163120 314320) (163120 314320) len gates 1
+[dataflow] [info] Grouping state (135472 318640) (135472 318640) len gates 1
+[dataflow] [info] Grouping state (168304 353200) (168304 353200) len gates 1
+[dataflow] [info] Grouping state (212368 331600) (212368 331600) len gates 1
+[dataflow] [info] Grouping state (168304 331600) (168304 331600) len gates 1
+[dataflow] [info] Grouping state (204592 314320) (204592 314320) len gates 1
+[dataflow] [info] Grouping state (36976 392080) (36976 392080) len gates 1
+[dataflow] [info] Grouping state (43888 322960) (43888 322960) len gates 1
+[dataflow] [info] Grouping state (34384 387760) (34384 387760) len gates 1
+[dataflow] [info] Grouping state (43024 335920) (43024 335920) len gates 1
+[dataflow] [info] Grouping state (43888 361840) (43888 361840) len gates 1
+[dataflow] [info] Grouping state (47344 430960) (47344 430960) len gates 1
+[dataflow] [info] Grouping state (43024 357520) (43024 357520) len gates 1
+[dataflow] [info] Grouping state (43024 418000) (43024 418000) len gates 1
+[dataflow] [info] Grouping state (508720 258160) (508720 258160) len gates 1
+[dataflow] [info] Grouping state (479344 469840) (479344 469840) len gates 1
+[dataflow] [info] Grouping state (479344 521680) (479344 521680) len gates 1
+[dataflow] [info] Grouping state (478480 461200) (478480 461200) len gates 1
+[dataflow] [info] Grouping state (479344 513040) (479344 513040) len gates 1
+[dataflow] [info] Grouping state (474160 526000) (474160 526000) len gates 1
+[dataflow] [info] Grouping state (479344 504400) (479344 504400) len gates 1
+[dataflow] [info] Grouping state (479344 534640) (479344 534640) len gates 1
+[dataflow] [info] Grouping state (479344 482800) (479344 482800) len gates 1
+[dataflow] [info] Grouping state (291856 487120) (291856 487120) len gates 1
+[dataflow] [info] Grouping state (302224 517360) (302224 517360) len gates 1
+[dataflow] [info] Grouping state (294448 504400) (294448 504400) len gates 1
+[dataflow] [info] Grouping state (294448 513040) (294448 513040) len gates 1
+[dataflow] [info] Grouping state (301360 538960) (301360 538960) len gates 1
+[dataflow] [info] Grouping state (295312 469840) (295312 469840) len gates 1
+[dataflow] [info] Grouping state (308272 530320) (308272 530320) len gates 1
+[dataflow] [info] Grouping state (290992 478480) (290992 478480) len gates 1
+[dataflow] [info] Grouping state (204592 508720) (204592 508720) len gates 1
+[dataflow] [info] Grouping state (140656 508720) (140656 508720) len gates 1
+[dataflow] [info] Grouping state (192496 482800) (192496 482800) len gates 1
+[dataflow] [info] Grouping state (152752 513040) (152752 513040) len gates 1
+[dataflow] [info] Grouping state (197680 530320) (197680 530320) len gates 1
+[dataflow] [info] Grouping state (192496 469840) (192496 469840) len gates 1
+[dataflow] [info] Grouping state (214960 513040) (214960 513040) len gates 1
+[dataflow] [info] Grouping state (190768 474160) (190768 474160) len gates 1
+[dataflow] [info] Grouping state (104368 474160) (104368 474160) len gates 1
+[dataflow] [info] Grouping state (114736 538960) (114736 538960) len gates 1
+[dataflow] [info] Grouping state (113008 491440) (113008 491440) len gates 1
+[dataflow] [info] Grouping state (111280 530320) (111280 530320) len gates 1
+[dataflow] [info] Grouping state (111280 500080) (111280 500080) len gates 1
+[dataflow] [info] Grouping state (99184 448240) (99184 448240) len gates 1
+[dataflow] [info] Grouping state (111280 513040) (111280 513040) len gates 1
+[dataflow] [info] Grouping state (111280 465520) (111280 465520) len gates 1
+[dataflow] [info] Grouping state (513904 284080) (513904 284080) len gates 1
+[dataflow] [info] Grouping state (462064 456880) (462064 456880) len gates 1
+[dataflow] [info] Grouping state (395536 435280) (395536 435280) len gates 1
+[dataflow] [info] Grouping state (479344 456880) (479344 456880) len gates 1
+[dataflow] [info] Grouping state (398128 443920) (398128 443920) len gates 1
+[dataflow] [info] Grouping state (422320 452560) (422320 452560) len gates 1
+[dataflow] [info] Grouping state (394672 478480) (394672 478480) len gates 1
+[dataflow] [info] Grouping state (410224 465520) (410224 465520) len gates 1
+[dataflow] [info] Grouping state (394672 469840) (394672 469840) len gates 1
+[dataflow] [info] Grouping state (315184 465520) (315184 465520) len gates 1
+[dataflow] [info] Grouping state (342832 422320) (342832 422320) len gates 1
+[dataflow] [info] Grouping state (317776 461200) (317776 461200) len gates 1
+[dataflow] [info] Grouping state (323824 435280) (323824 435280) len gates 1
+[dataflow] [info] Grouping state (317776 469840) (317776 469840) len gates 1
+[dataflow] [info] Grouping state (313456 426640) (313456 426640) len gates 1
+[dataflow] [info] Grouping state (323824 443920) (323824 443920) len gates 1
+[dataflow] [info] Grouping state (296176 435280) (296176 435280) len gates 1
+[dataflow] [info] Grouping state (241744 448240) (241744 448240) len gates 1
+[dataflow] [info] Grouping state (163120 435280) (163120 435280) len gates 1
+[dataflow] [info] Grouping state (244336 435280) (244336 435280) len gates 1
+[dataflow] [info] Grouping state (168304 439600) (168304 439600) len gates 1
+[dataflow] [info] Grouping state (202864 435280) (202864 435280) len gates 1
+[dataflow] [info] Grouping state (220144 409360) (220144 409360) len gates 1
+[dataflow] [info] Grouping state (189904 430960) (189904 430960) len gates 1
+[dataflow] [info] Grouping state (220144 405040) (220144 405040) len gates 1
+[dataflow] [info] Grouping state (135472 478480) (135472 478480) len gates 1
+[dataflow] [info] Grouping state (141520 426640) (141520 426640) len gates 1
+[dataflow] [info] Grouping state (139792 487120) (139792 487120) len gates 1
+[dataflow] [info] Grouping state (140656 422320) (140656 422320) len gates 1
+[dataflow] [info] Grouping state (164848 482800) (164848 482800) len gates 1
+[dataflow] [info] Grouping state (135472 430960) (135472 430960) len gates 1
+[dataflow] [info] Grouping state (147568 482800) (147568 482800) len gates 1
+[dataflow] [info] Grouping state (135472 443920) (135472 443920) len gates 1
+[dataflow] [info] Grouping state (513040 279760) (513040 279760) len gates 1
+[dataflow] [info] Grouping state (504400 439600) (504400 439600) len gates 1
+[dataflow] [info] Grouping state (508720 422320) (508720 422320) len gates 1
+[dataflow] [info] Grouping state (505264 448240) (505264 448240) len gates 1
+[dataflow] [info] Grouping state (503536 418000) (503536 418000) len gates 1
+[dataflow] [info] Grouping state (508720 409360) (508720 409360) len gates 1
+[dataflow] [info] Grouping state (499216 374800) (499216 374800) len gates 1
+[dataflow] [info] Grouping state (511312 392080) (511312 392080) len gates 1
+[dataflow] [info] Grouping state (508720 379120) (508720 379120) len gates 1
+[dataflow] [info] Grouping state (323824 370480) (323824 370480) len gates 1
+[dataflow] [info] Grouping state (313456 409360) (313456 409360) len gates 1
+[dataflow] [info] Grouping state (323824 383440) (323824 383440) len gates 1
+[dataflow] [info] Grouping state (322096 422320) (322096 422320) len gates 1
+[dataflow] [info] Grouping state (323824 396400) (323824 396400) len gates 1
+[dataflow] [info] Grouping state (323824 366160) (323824 366160) len gates 1
+[dataflow] [info] Grouping state (323824 405040) (323824 405040) len gates 1
+[dataflow] [info] Grouping state (323824 357520) (323824 357520) len gates 1
+[dataflow] [info] Grouping state (188176 361840) (188176 361840) len gates 1
+[dataflow] [info] Grouping state (135472 344560) (135472 344560) len gates 1
+[dataflow] [info] Grouping state (168304 361840) (168304 361840) len gates 1
+[dataflow] [info] Grouping state (140656 353200) (140656 353200) len gates 1
+[dataflow] [info] Grouping state (158800 366160) (158800 366160) len gates 1
+[dataflow] [info] Grouping state (218416 353200) (218416 353200) len gates 1
+[dataflow] [info] Grouping state (145840 361840) (145840 361840) len gates 1
+[dataflow] [info] Grouping state (201136 353200) (201136 353200) len gates 1
+[dataflow] [info] Grouping state (83632 392080) (83632 392080) len gates 1
+[dataflow] [info] Grouping state (87952 322960) (87952 322960) len gates 1
+[dataflow] [info] Grouping state (85360 387760) (85360 387760) len gates 1
+[dataflow] [info] Grouping state (84496 335920) (84496 335920) len gates 1
+[dataflow] [info] Grouping state (87952 366160) (87952 366160) len gates 1
+[dataflow] [info] Grouping state (83632 422320) (83632 422320) len gates 1
+[dataflow] [info] Grouping state (90544 348880) (90544 348880) len gates 1
+[dataflow] [info] Grouping state (83632 409360) (83632 409360) len gates 1
+[dataflow] [info] Grouping state (505264 465520) (505264 465520) len gates 1
+[dataflow] [info] Grouping state (498352 517360) (498352 517360) len gates 1
+[dataflow] [info] Grouping state (504400 452560) (504400 452560) len gates 1
+[dataflow] [info] Grouping state (511312 508720) (511312 508720) len gates 1
+[dataflow] [info] Grouping state (479344 538960) (479344 538960) len gates 1
+[dataflow] [info] Grouping state (510448 495760) (510448 495760) len gates 1
+[dataflow] [info] Grouping state (506992 538960) (506992 538960) len gates 1
+[dataflow] [info] Grouping state (506992 491440) (506992 491440) len gates 1
+[dataflow] [info] Grouping state (306544 482800) (306544 482800) len gates 1
+[dataflow] [info] Grouping state (313456 508720) (313456 508720) len gates 1
+[dataflow] [info] Grouping state (305680 495760) (305680 495760) len gates 1
+[dataflow] [info] Grouping state (306544 500080) (306544 500080) len gates 1
+[dataflow] [info] Grouping state (318640 538960) (318640 538960) len gates 1
+[dataflow] [info] Grouping state (314320 478480) (314320 478480) len gates 1
+[dataflow] [info] Grouping state (314320 521680) (314320 521680) len gates 1
+[dataflow] [info] Grouping state (295312 474160) (295312 474160) len gates 1
+[dataflow] [info] Grouping state (192496 504400) (192496 504400) len gates 1
+[dataflow] [info] Grouping state (168304 534640) (168304 534640) len gates 1
+[dataflow] [info] Grouping state (209776 491440) (209776 491440) len gates 1
+[dataflow] [info] Grouping state (168304 517360) (168304 517360) len gates 1
+[dataflow] [info] Grouping state (202864 538960) (202864 538960) len gates 1
+[dataflow] [info] Grouping state (214960 461200) (214960 461200) len gates 1
+[dataflow] [info] Grouping state (209776 534640) (209776 534640) len gates 1
+[dataflow] [info] Grouping state (210640 478480) (210640 478480) len gates 1
+[dataflow] [info] Grouping state (87088 474160) (87088 474160) len gates 1
+[dataflow] [info] Grouping state (88816 526000) (88816 526000) len gates 1
+[dataflow] [info] Grouping state (89680 487120) (89680 487120) len gates 1
+[dataflow] [info] Grouping state (88816 517360) (88816 517360) len gates 1
+[dataflow] [info] Grouping state (94000 500080) (94000 500080) len gates 1
+[dataflow] [info] Grouping state (88816 430960) (88816 430960) len gates 1
+[dataflow] [info] Grouping state (83632 513040) (83632 513040) len gates 1
+[dataflow] [info] Grouping state (93136 443920) (93136 443920) len gates 1
+[dataflow] [info] Grouping state (449104 452560) (449104 452560) len gates 1
+[dataflow] [info] Grouping state (367024 430960) (367024 430960) len gates 1
+[dataflow] [info] Grouping state (452560 443920) (452560 443920) len gates 1
+[dataflow] [info] Grouping state (358384 439600) (358384 439600) len gates 1
+[dataflow] [info] Grouping state (427504 439600) (427504 439600) len gates 1
+[dataflow] [info] Grouping state (365296 452560) (365296 452560) len gates 1
+[dataflow] [info] Grouping state (409360 439600) (409360 439600) len gates 1
+[dataflow] [info] Grouping state (360112 461200) (360112 461200) len gates 1
+[dataflow] [info] Grouping state (310864 448240) (310864 448240) len gates 1
+[dataflow] [info] Grouping state (349744 430960) (349744 430960) len gates 1
+[dataflow] [info] Grouping state (323824 456880) (323824 456880) len gates 1
+[dataflow] [info] Grouping state (342832 435280) (342832 435280) len gates 1
+[dataflow] [info] Grouping state (342832 461200) (342832 461200) len gates 1
+[dataflow] [info] Grouping state (323824 439600) (323824 439600) len gates 1
+[dataflow] [info] Grouping state (348016 452560) (348016 452560) len gates 1
+[dataflow] [info] Grouping state (348880 456880) (348880 456880) len gates 1
+[dataflow] [info] Grouping state (220144 448240) (220144 448240) len gates 1
+[dataflow] [info] Grouping state (168304 448240) (168304 448240) len gates 1
+[dataflow] [info] Grouping state (209776 443920) (209776 443920) len gates 1
+[dataflow] [info] Grouping state (187312 400720) (187312 400720) len gates 1
+[dataflow] [info] Grouping state (213232 452560) (213232 452560) len gates 1
+[dataflow] [info] Grouping state (188176 418000) (188176 418000) len gates 1
+[dataflow] [info] Grouping state (187312 452560) (187312 452560) len gates 1
+[dataflow] [info] Grouping state (189904 409360) (189904 409360) len gates 1
+[dataflow] [info] Grouping state (135472 448240) (135472 448240) len gates 1
+[dataflow] [info] Grouping state (151024 439600) (151024 439600) len gates 1
+[dataflow] [info] Grouping state (140656 452560) (140656 452560) len gates 1
+[dataflow] [info] Grouping state (135472 396400) (135472 396400) len gates 1
+[dataflow] [info] Grouping state (168304 465520) (168304 465520) len gates 1
+[dataflow] [info] Grouping state (135472 405040) (135472 405040) len gates 1
+[dataflow] [info] Grouping state (157936 461200) (157936 461200) len gates 1
+[dataflow] [info] Grouping state (135472 418000) (135472 418000) len gates 1
+[dataflow] [info] Grouping state (427504 478480) (427504 478480) len gates 1
+[dataflow] [info] Grouping state (427504 521680) (427504 521680) len gates 1
+[dataflow] [info] Grouping state (427504 465520) (427504 465520) len gates 1
+[dataflow] [info] Grouping state (427504 508720) (427504 508720) len gates 1
+[dataflow] [info] Grouping state (427504 538960) (427504 538960) len gates 1
+[dataflow] [info] Grouping state (427504 500080) (427504 500080) len gates 1
+[dataflow] [info] Grouping state (427504 526000) (427504 526000) len gates 1
+[dataflow] [info] Grouping state (427504 487120) (427504 487120) len gates 1
+[dataflow] [info] Grouping state (373072 487120) (373072 487120) len gates 1
+[dataflow] [info] Grouping state (348880 517360) (348880 517360) len gates 1
+[dataflow] [info] Grouping state (375664 513040) (375664 513040) len gates 1
+[dataflow] [info] Grouping state (342832 521680) (342832 521680) len gates 1
+[dataflow] [info] Grouping state (370480 530320) (370480 530320) len gates 1
+[dataflow] [info] Grouping state (358384 482800) (358384 482800) len gates 1
+[dataflow] [info] Grouping state (366160 517360) (366160 517360) len gates 1
+[dataflow] [info] Grouping state (359248 469840) (359248 469840) len gates 1
+[dataflow] [info] Grouping state (240880 500080) (240880 500080) len gates 1
+[dataflow] [info] Grouping state (149296 534640) (149296 534640) len gates 1
+[dataflow] [info] Grouping state (239152 495760) (239152 495760) len gates 1
+[dataflow] [info] Grouping state (155344 530320) (155344 530320) len gates 1
+[dataflow] [info] Grouping state (239152 538960) (239152 538960) len gates 1
+[dataflow] [info] Grouping state (240880 452560) (240880 452560) len gates 1
+[dataflow] [info] Grouping state (242608 526000) (242608 526000) len gates 1
+[dataflow] [info] Grouping state (244336 482800) (244336 482800) len gates 1
+[dataflow] [info] Grouping state (41296 469840) (41296 469840) len gates 1
+[dataflow] [info] Grouping state (41296 534640) (41296 534640) len gates 1
+[dataflow] [info] Grouping state (38704 487120) (38704 487120) len gates 1
+[dataflow] [info] Grouping state (41296 526000) (41296 526000) len gates 1
+[dataflow] [info] Grouping state (41296 504400) (41296 504400) len gates 1
+[dataflow] [info] Grouping state (45616 435280) (45616 435280) len gates 1
+[dataflow] [info] Grouping state (42160 508720) (42160 508720) len gates 1
+[dataflow] [info] Grouping state (43024 448240) (43024 448240) len gates 1
+[dataflow] [info] Grouping state (457744 98320) (457744 98320) len gates 1
+[dataflow] [info] Grouping state (239152 219280) (239152 219280) len gates 1
+[dataflow] [info] Grouping state (140656 111280) (140656 111280) len gates 1
+[dataflow] [info] Grouping state (398128 223600) (398128 223600) len gates 1
+[dataflow] [info] Grouping state (33520 176080) (33520 176080) len gates 1
+[dataflow] [info] Grouping state (187312 284080) (187312 284080) len gates 1
+[dataflow] [info] Grouping state (245200 163120) (245200 163120) len gates 1
+[dataflow] [info] Grouping state (58576 297040) (58576 297040) len gates 1
+[dataflow] [info] Grouping state (58576 292720) (58576 292720) len gates 1
+[dataflow] [info] Grouping state (248656 137200) (248656 137200) len gates 1
+[dataflow] [info] Grouping state (246064 154480) (246064 154480) len gates 1
+[dataflow] [info] Grouping state (246928 158800) (246928 158800) len gates 1
+[dataflow] [info] Grouping state (33520 292720) (33520 292720) len gates 1
+[dataflow] [info] Grouping state (33520 297040) (33520 297040) len gates 1
+[dataflow] [info] Grouping state (246928 132880) (246928 132880) len gates 1
+[dataflow] [info] Grouping state (241744 150160) (241744 150160) len gates 1
+[dataflow] [info] Grouping state (241744 145840) (241744 145840) len gates 1
+[dataflow] [info] Grouping state (246928 141520) (246928 141520) len gates 1
+[dataflow] [info] Grouping state (163120 227920) (163120 227920) len gates 1
+[dataflow] [info] Grouping state (163120 240880) (163120 240880) len gates 1
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.09s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 7 new unique results
+[dataflow] [info]   total: 7 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.26s, processed 63 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 13 new unique results
+[dataflow] [info]   total: 20 unique states
+[dataflow] [info] got 1378 voting groups
+[dataflow] [info] majority voting took 0.14s
+[dataflow] [info] iteration 1
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info]   total: 4 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.01s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 10 new unique results
+[dataflow] [info]   total: 14 unique states
+[dataflow] [info] got 283 voting groups
+[dataflow] [info] majority voting took 0.06s
+[dataflow] [info] iteration 2
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info]   total: 4 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.01s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 10 new unique results
+[dataflow] [info]   total: 14 unique states
+[dataflow] [info] got 246 voting groups
+[dataflow] [info] majority voting took 0.09s
+[dataflow] [info] result does not improve anymore
+[dataflow] [info] voting done
+[dataflow] [info] got final result
+[dataflow] [info] dataflow processing finished in 1.37s
+[dataflow] [info] writing dataflow graph to 'dana_results/graph.dot' ...
+[dataflow] [info] successfully written dataflow graph to 'dana_results/graph.dot'.
+[dataflow] [info] writing dataflow gate groups to 'dana_results/groups.txt' ...
+[dataflow] [info] successfully written dataflow gate groups to 'dana_results/groups.txt'.
+[netlist_persistent] [info] serialized netlist in 0.18 seconds
+[core] [info] unloading plugin 'dataflow'...
+[core] [info] unloading plugin 'hgl_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default HGL Parser' for file extension '.hgl'.
+[core] [info] unloading plugin 'hgl_writer'...
+[gate_library_writer] [info] unregistered gate library writer 'Default HGL Writer' for file extension '.hgl'.
+[core] [info] unloading plugin 'liberty_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default Liberty Parser' for file extension '.lib'.
+[core] [info] unloading plugin 'verilog_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default Verilog Parser' which was registered for file type '.v'
+[core] [info] unloading plugin 'verilog_writer'...
+[netlist_writer] [info] unregistered netlist writer 'Default Verilog Writer' for file extension '.v'.
+[core] [info] unloading plugin 'vhdl_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
+[core] [info] unloaded all 7 plugins
+[netlist_persistent] [info] deserialized '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/resynth-benchmarks/ae18/ae18_core.toolB.new.fast/ae18_core.toolB.new.fast.hal' in 0.07 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[core] [info]   '--layout-dir': ../ff_coords/
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 1094 layout coordinate entries from '../ff_coords/ae18_core.toolB.new.fast_v21.def_dff_coords.csv'.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 5828
+[dataflow] [info]   #target gates: 1094
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.05s
+[dataflow] [info] pre-processing took 0.16s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.08s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 7 new unique results
+[dataflow] [info]   total: 7 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.20s, processed 63 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 13 new unique results
+[dataflow] [info]   total: 20 unique states
+[dataflow] [info] got 1378 voting groups
+[dataflow] [info] majority voting took 1.26s
+[dataflow] [info] Grouping state false
+[dataflow] [info] Grouping state (265936 284080) (265936 284080) len gates 1
+[dataflow] [info] Grouping state (239152 266800) (239152 266800) len gates 1
+[dataflow] [info] Grouping state (498352 227920) (498352 227920) len gates 1
+[dataflow] [info] Grouping state (449968 214960) (449968 214960) len gates 1
+[dataflow] [info] Grouping state (448240 197680) (448240 197680) len gates 1
+[dataflow] [info] Grouping state (399856 253840) (399856 253840) len gates 1
+[dataflow] [info] Grouping state (474160 193360) (474160 193360) len gates 1
+[dataflow] [info] Grouping state (446512 219280) (446512 219280) len gates 1
+[dataflow] [info] Grouping state (474160 227920) (474160 227920) len gates 1
+[dataflow] [info] Grouping state (418864 249520) (418864 249520) len gates 1
+[dataflow] [info] Grouping state (468112 189040) (468112 189040) len gates 1
+[dataflow] [info] Grouping state (422320 202000) (422320 202000) len gates 1
+[dataflow] [info] Grouping state (469840 236560) (469840 236560) len gates 1
+[dataflow] [info] Grouping state (449104 193360) (449104 193360) len gates 1
+[dataflow] [info] Grouping state (214960 145840) (214960 145840) len gates 1
+[dataflow] [info] Grouping state (214960 102640) (214960 102640) len gates 1
+[dataflow] [info] Grouping state (214960 124240) (214960 124240) len gates 1
+[dataflow] [info] Grouping state (468976 232240) (468976 232240) len gates 1
+[dataflow] [info] Grouping state (239152 279760) (239152 279760) len gates 1
+[dataflow] [info] Grouping state (197680 180400) (197680 180400) len gates 1
+[dataflow] [info] Grouping state (243472 353200) (243472 353200) len gates 1
+[dataflow] [info] Grouping state (239152 340240) (239152 340240) len gates 1
+[dataflow] [info] Grouping state (405040 219280) (405040 219280) len gates 1
+[dataflow] [info] Grouping state (292720 258160) (292720 258160) len gates 35
+[dataflow] [info] Grouping state (462928 180400) (462928 180400) len gates 12
+[dataflow] [info] Grouping state (417136 176080) (417136 176080) len gates 700
+[dataflow] [info] Grouping state (365296 322960) (365296 322960) len gates 19
+[dataflow] [info] Grouping state (140656 119920) (140656 119920) len gates 253
+[dataflow] [info] Grouping state (296176 154480) (296176 154480) len gates 1
+[dataflow] [info] Grouping state (296176 322960) (296176 322960) len gates 1
+[dataflow] [info] Grouping state (212368 305680) (212368 305680) len gates 1
+[dataflow] [info] Grouping state (474160 184720) (474160 184720) len gates 1
+[dataflow] [info] Grouping state (244336 322960) (244336 322960) len gates 1
+[dataflow] [info] Grouping state (213232 288400) (213232 288400) len gates 1
+[dataflow] [info] Grouping state (417136 258160) (417136 258160) len gates 1
+[dataflow] [info] Grouping state (244336 327280) (244336 327280) len gates 1
+[dataflow] [info] Grouping state (418000 197680) (418000 197680) len gates 1
+[dataflow] [info] Grouping state (239152 331600) (239152 331600) len gates 1
+[dataflow] [info] Grouping state (239152 81040) (239152 81040) len gates 1
+[dataflow] [info] Grouping state (250384 89680) (250384 89680) len gates 1
+[dataflow] [info] Grouping state (295312 167440) (295312 167440) len gates 1
+[dataflow] [info] Grouping state (474160 171760) (474160 171760) len gates 1
+[dataflow] [info] Grouping state (253840 119920) (253840 119920) len gates 1
+[dataflow] [info] Grouping state (250384 85360) (250384 85360) len gates 1
+[dataflow] [info] Grouping state (214960 119920) (214960 119920) len gates 1
+[dataflow] [info] Grouping state (239152 318640) (239152 318640) len gates 1
+[dataflow] [info] Grouping state (239152 348880) (239152 348880) len gates 1
+[dataflow] [info] Grouping state (342832 50800) (342832 50800) len gates 1
+[dataflow] [info] Grouping state (422320 119920) (422320 119920) len gates 1
+[dataflow] [info] Grouping state (411952 137200) (411952 137200) len gates 1
+[dataflow] [info] Grouping state (405904 145840) (405904 145840) len gates 1
+[dataflow] [info] Grouping state (422320 37840) (422320 37840) len gates 1
+[dataflow] [info] Grouping state (417136 33520) (417136 33520) len gates 1
+[dataflow] [info] Grouping state (411088 46480) (411088 46480) len gates 1
+[dataflow] [info] Grouping state (354064 33520) (354064 33520) len gates 1
+[dataflow] [info] Grouping state (310864 50800) (310864 50800) len gates 1
+[dataflow] [info] Grouping state (318640 29200) (318640 29200) len gates 1
+[dataflow] [info] Grouping state (310864 42160) (310864 42160) len gates 1
+[dataflow] [info] Grouping state (318640 33520) (318640 33520) len gates 1
+[dataflow] [info] Grouping state (348880 29200) (348880 29200) len gates 1
+[dataflow] [info] Grouping state (365296 37840) (365296 37840) len gates 1
+[dataflow] [info] Grouping state (297040 37840) (297040 37840) len gates 1
+[dataflow] [info] Grouping state (446512 37840) (446512 37840) len gates 1
+[dataflow] [info] Grouping state (449104 42160) (449104 42160) len gates 1
+[dataflow] [info] Grouping state (471568 42160) (471568 42160) len gates 1
+[dataflow] [info] Grouping state (290992 29200) (290992 29200) len gates 1
+[dataflow] [info] Grouping state (250384 63760) (250384 63760) len gates 1
+[dataflow] [info] Grouping state (290992 33520) (290992 33520) len gates 1
+[dataflow] [info] Grouping state (250384 76720) (250384 76720) len gates 1
+[dataflow] [info] Grouping state (355792 55120) (355792 55120) len gates 1
+[dataflow] [info] Grouping state (315184 141520) (315184 141520) len gates 1
+[dataflow] [info] Grouping state (260752 42160) (260752 42160) len gates 1
+[dataflow] [info] Grouping state (266800 33520) (266800 33520) len gates 1
+[dataflow] [info] Grouping state (359248 158800) (359248 158800) len gates 1
+[dataflow] [info] Grouping state (365296 145840) (365296 145840) len gates 1
+[dataflow] [info] Grouping state (295312 150160) (295312 150160) len gates 1
+[dataflow] [info] Grouping state (303088 145840) (303088 145840) len gates 1
+[dataflow] [info] Grouping state (318640 137200) (318640 137200) len gates 1
+[dataflow] [info] Grouping state (342832 141520) (342832 141520) len gates 1
+[dataflow] [info] Grouping state (342832 145840) (342832 145840) len gates 1
+[dataflow] [info] iteration 1
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info]   total: 4 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.02s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 10 new unique results
+[dataflow] [info]   total: 14 unique states
+[dataflow] [info] got 283 voting groups
+[dataflow] [info] majority voting took 1.03s
+[dataflow] [info] Grouping state false
+[dataflow] [info] Grouping state (411952 137200) (411952 137200) len gates 1
+[dataflow] [info] Grouping state (354064 33520) (354064 33520) len gates 1
+[dataflow] [info] Grouping state (342832 50800) (342832 50800) len gates 1
+[dataflow] [info] Grouping state (411088 46480) (411088 46480) len gates 1
+[dataflow] [info] Grouping state (422320 119920) (422320 119920) len gates 1
+[dataflow] [info] Grouping state (417136 33520) (417136 33520) len gates 1
+[dataflow] [info] Grouping state (310864 50800) (310864 50800) len gates 1
+[dataflow] [info] Grouping state (422320 37840) (422320 37840) len gates 1
+[dataflow] [info] Grouping state (318640 29200) (318640 29200) len gates 1
+[dataflow] [info] Grouping state (405904 145840) (405904 145840) len gates 1
+[dataflow] [info] Grouping state (471568 42160) (471568 42160) len gates 1
+[dataflow] [info] Grouping state (449104 42160) (449104 42160) len gates 1
+[dataflow] [info] Grouping state (446512 37840) (446512 37840) len gates 1
+[dataflow] [info] Grouping state (290992 29200) (290992 29200) len gates 1
+[dataflow] [info] Grouping state (297040 37840) (297040 37840) len gates 1
+[dataflow] [info] Grouping state (250384 63760) (250384 63760) len gates 1
+[dataflow] [info] Grouping state (290992 33520) (290992 33520) len gates 1
+[dataflow] [info] Grouping state (250384 76720) (250384 76720) len gates 1
+[dataflow] [info] Grouping state (355792 55120) (355792 55120) len gates 1
+[dataflow] [info] Grouping state (315184 141520) (315184 141520) len gates 1
+[dataflow] [info] Grouping state (260752 42160) (260752 42160) len gates 1
+[dataflow] [info] Grouping state (303088 145840) (303088 145840) len gates 1
+[dataflow] [info] Grouping state (265936 284080) (265936 284080) len gates 1
+[dataflow] [info] Grouping state (266800 33520) (266800 33520) len gates 1
+[dataflow] [info] Grouping state (365296 37840) (365296 37840) len gates 1
+[dataflow] [info] Grouping state (348880 29200) (348880 29200) len gates 1
+[dataflow] [info] Grouping state (318640 33520) (318640 33520) len gates 1
+[dataflow] [info] Grouping state (359248 158800) (359248 158800) len gates 1
+[dataflow] [info] Grouping state (365296 145840) (365296 145840) len gates 1
+[dataflow] [info] Grouping state (295312 150160) (295312 150160) len gates 1
+[dataflow] [info] Grouping state (310864 42160) (310864 42160) len gates 1
+[dataflow] [info] Grouping state (318640 137200) (318640 137200) len gates 1
+[dataflow] [info] Grouping state (342832 141520) (342832 141520) len gates 1
+[dataflow] [info] Grouping state (342832 145840) (342832 145840) len gates 1
+[dataflow] [info] Grouping state (239152 266800) (239152 266800) len gates 1
+[dataflow] [info] Grouping state (197680 180400) (197680 180400) len gates 1
+[dataflow] [info] Grouping state (468112 189040) (468112 189040) len gates 1
+[dataflow] [info] Grouping state (448240 197680) (448240 197680) len gates 1
+[dataflow] [info] Grouping state (449104 193360) (449104 193360) len gates 1
+[dataflow] [info] Grouping state (446512 219280) (446512 219280) len gates 1
+[dataflow] [info] Grouping state (296176 322960) (296176 322960) len gates 1
+[dataflow] [info] Grouping state (474160 184720) (474160 184720) len gates 1
+[dataflow] [info] Grouping state (244336 322960) (244336 322960) len gates 1
+[dataflow] [info] Grouping state (212368 305680) (212368 305680) len gates 1
+[dataflow] [info] Grouping state (295312 167440) (295312 167440) len gates 1
+[dataflow] [info] Grouping state (449968 214960) (449968 214960) len gates 1
+[dataflow] [info] Grouping state (405040 219280) (405040 219280) len gates 1
+[dataflow] [info] Grouping state (365296 322960) (365296 322960) len gates 19
+[dataflow] [info] Grouping state (140656 119920) (140656 119920) len gates 253
+[dataflow] [info] Grouping state (417136 176080) (417136 176080) len gates 700
+[dataflow] [info] Grouping state (292720 258160) (292720 258160) len gates 35
+[dataflow] [info] Grouping state (462928 180400) (462928 180400) len gates 12
+[dataflow] [info] Grouping state (214960 124240) (214960 124240) len gates 8
+[dataflow] [info] Grouping state (417136 258160) (417136 258160) len gates 1
+[dataflow] [info] Grouping state (296176 154480) (296176 154480) len gates 1
+[dataflow] [info] Grouping state (213232 288400) (213232 288400) len gates 1
+[dataflow] [info] Grouping state (244336 327280) (244336 327280) len gates 1
+[dataflow] [info] Grouping state (418000 197680) (418000 197680) len gates 1
+[dataflow] [info] Grouping state (239152 331600) (239152 331600) len gates 1
+[dataflow] [info] Grouping state (239152 340240) (239152 340240) len gates 1
+[dataflow] [info] Grouping state (239152 318640) (239152 318640) len gates 1
+[dataflow] [info] Grouping state (243472 353200) (243472 353200) len gates 1
+[dataflow] [info] Grouping state (239152 348880) (239152 348880) len gates 1
+[dataflow] [info] Grouping state (418864 249520) (418864 249520) len gates 1
+[dataflow] [info] Grouping state (474160 227920) (474160 227920) len gates 1
+[dataflow] [info] Grouping state (474160 171760) (474160 171760) len gates 1
+[dataflow] [info] Grouping state (474160 193360) (474160 193360) len gates 1
+[dataflow] [info] Grouping state (399856 253840) (399856 253840) len gates 1
+[dataflow] [info] Grouping state (469840 236560) (469840 236560) len gates 1
+[dataflow] [info] Grouping state (498352 227920) (498352 227920) len gates 1
+[dataflow] [info] Grouping state (239152 279760) (239152 279760) len gates 1
+[dataflow] [info] Grouping state (468976 232240) (468976 232240) len gates 1
+[dataflow] [info] Grouping state (422320 202000) (422320 202000) len gates 1
+[dataflow] [info] iteration 2
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.02s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info]   total: 4 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.01s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 10 new unique results
+[dataflow] [info]   total: 14 unique states
+[dataflow] [info] got 246 voting groups
+[dataflow] [info] majority voting took 0.60s
+[dataflow] [info] result does not improve anymore
+[dataflow] [info] voting done
+[dataflow] [info] got final result
+[dataflow] [info] dataflow processing finished in 3.55s
+[dataflow] [info] writing dataflow graph to 'dana_results/graph.dot' ...
+[dataflow] [info] successfully written dataflow graph to 'dana_results/graph.dot'.
+[dataflow] [info] writing dataflow gate groups to 'dana_results/groups.txt' ...
+[dataflow] [info] successfully written dataflow gate groups to 'dana_results/groups.txt'.
+[netlist_persistent] [info] serialized netlist in 0.25 seconds
+[core] [info] unloading plugin 'dataflow'...
+[core] [info] unloading plugin 'hgl_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default HGL Parser' for file extension '.hgl'.
+[core] [info] unloading plugin 'hgl_writer'...
+[gate_library_writer] [info] unregistered gate library writer 'Default HGL Writer' for file extension '.hgl'.
+[core] [info] unloading plugin 'liberty_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default Liberty Parser' for file extension '.lib'.
+[core] [info] unloading plugin 'verilog_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default Verilog Parser' which was registered for file type '.v'
+[core] [info] unloading plugin 'verilog_writer'...
+[netlist_writer] [info] unregistered netlist writer 'Default Verilog Writer' for file extension '.v'.
+[core] [info] unloading plugin 'vhdl_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
+[core] [info] unloaded all 7 plugins
+[netlist_persistent] [info] deserialized '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/resynth-benchmarks/ae18/ae18_core.toolB.new.fast/ae18_core.toolB.new.fast.hal' in 0.07 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[core] [info]   '--layout-dir': ../ff_coords/
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 1094 layout coordinate entries from '../ff_coords/ae18_core.toolB.new.fast_v21.def_dff_coords.csv'.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 5828
+[dataflow] [info]   #target gates: 1094
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.05s
+[dataflow] [info] pre-processing took 0.20s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 1.09s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 7 new unique results
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info]   total: 7 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.32s, processed 63 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 13 new unique results
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info]   total: 20 unique states
+[dataflow] [info] got 1378 voting groups
+[dataflow] [info] majority voting took 1.35s
+[dataflow] [info] Grouping state false
+[dataflow] [info] iteration 1
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info]   total: 4 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.01s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 10 new unique results
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info]   total: 14 unique states
+[dataflow] [info] got 283 voting groups
+[dataflow] [info] majority voting took 0.04s
+[dataflow] [info] Grouping state false
+[dataflow] [info] iteration 2
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info] First pass? false
+[dataflow] [info]   total: 4 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.01s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 10 new unique results
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info] First pass? true
+[dataflow] [info]   total: 14 unique states
+[dataflow] [info] got 246 voting groups
+[dataflow] [info] majority voting took 0.06s
+[dataflow] [info] result does not improve anymore
+[dataflow] [info] voting done
+[dataflow] [info] got final result
+[dataflow] [info] dataflow processing finished in 3.16s
+[dataflow] [info] writing dataflow graph to 'dana_results/graph.dot' ...
+[dataflow] [info] successfully written dataflow graph to 'dana_results/graph.dot'.
+[dataflow] [info] writing dataflow gate groups to 'dana_results/groups.txt' ...
+[dataflow] [info] successfully written dataflow gate groups to 'dana_results/groups.txt'.
+[netlist_persistent] [info] serialized netlist in 0.33 seconds
+[core] [info] unloading plugin 'dataflow'...
+[core] [info] unloading plugin 'hgl_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default HGL Parser' for file extension '.hgl'.
+[core] [info] unloading plugin 'hgl_writer'...
+[gate_library_writer] [info] unregistered gate library writer 'Default HGL Writer' for file extension '.hgl'.
+[core] [info] unloading plugin 'liberty_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default Liberty Parser' for file extension '.lib'.
+[core] [info] unloading plugin 'verilog_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default Verilog Parser' which was registered for file type '.v'
+[core] [info] unloading plugin 'verilog_writer'...
+[netlist_writer] [info] unregistered netlist writer 'Default Verilog Writer' for file extension '.v'.
+[core] [info] unloading plugin 'vhdl_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
+[core] [info] unloaded all 7 plugins
