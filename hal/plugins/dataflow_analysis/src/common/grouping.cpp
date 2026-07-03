@@ -5,12 +5,15 @@
 #include "hal_core/netlist/netlist.h"
 #include "hal_core/utilities/log.h"
 
+#include "dataflow_analysis/layout/BoundingBox.h"
+
 namespace hal
 {
     namespace dataflow
     {
         Grouping::Grouping(const NetlistAbstraction& na) : netlist_abstr(na)
         {
+            
         }
 
         Grouping::Grouping(const NetlistAbstraction& na, const std::vector<std::vector<Gate*>>& groups) : Grouping(na)
@@ -77,6 +80,8 @@ namespace hal
             group_control_fingerprint_map = other.group_control_fingerprint_map;
             gates_of_group                = other.gates_of_group;
             parent_group_of_gate          = other.parent_group_of_gate;
+
+            completedFirstPass = other.completedFirstPass;
         }
 
         const std::set<std::set<u32>>& Grouping::get_comparison_data() const
@@ -296,6 +301,8 @@ namespace hal
 
         bool Grouping::are_groups_allowed_to_merge(u32 group_1_id, u32 group_2_id, bool enforce_type_consistency) const
         {
+            // Check if registers have same clock and control signals (must be part of same clock gating branch)
+            // Also check if registers are in the same register stage
             if (this->group_control_fingerprint_map.at(group_1_id) != this->group_control_fingerprint_map.at(group_2_id))
             {
                 return false;
@@ -322,6 +329,32 @@ namespace hal
                     break;
                 }
             }
+
+            // DANA modification
+            // First condition:
+            // Don't do layout filtering on the first pass (when all groups are just the individual FFs)
+            // It doesn't make sense because all groups would have size of 1 (i.e., the FF), and then there's no bounding box
+            // Second condition:
+            // After first pass, though, there still might be groups which contain only one FF
+            // If just one of the groups has size of 1, and the other one has multiple FFs, a bounding box could still be formed
+            // If both groups have size 1, no bounding box comparison is possible
+            if (completedFirstPass && (gates_of_group[group_1_id].size() > 1 ^ gates_of_group[group_2_id].size() > 1)) {
+                // Check if bounding box doesn't become excessively large after potential merger
+                // Also toggle on last boolean to log the bounding box areas and ratio (hard-coded unfortunately)
+                if (!isNewAreaReasonable(groupToBox[group_1_id], groupToBox[group_2_id], true)) {
+                    return false;
+                }
+            }           
+
+            // Make a bounding box for the first group of the merge groups
+            
+            // If its len is empty, make a new one or if it's pre-existing, just use that one
+            // For subsequent groups, compare their added gates to the bounding box from initial one (which will serve as new group's bounding box)
+
+
+            // Find a way to call new area check on every gate that gets added, reject those that don't pass 
+            // Maybe skip the filtering step for when all groups are size 1 (aka the FFs are their own group), feels like that would filter too harshly
+
             return merged_allowed_register_stage;
         }
 

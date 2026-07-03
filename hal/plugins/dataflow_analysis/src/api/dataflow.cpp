@@ -69,6 +69,13 @@ namespace hal
                 }
 
                 initial_grouping = eval_result.merged_result;
+                
+                // log_info("dataflow", "Grouping state {}", initial_grouping->completedFirstPass);
+                // for (const auto& [group_id, gates] : initial_grouping->gates_of_group)
+                // {                    
+                //     initial_grouping->groupToBox[group_id] = BoundingBox(netlist_abstr.gateIdToCoord[*gates.begin()]);
+                //     log_info("dataflow", "Grouping state {} len gates {}", initial_grouping->groupToBox[group_id].toString(), gates.size());
+                // }
 
                 iteration++;
             }

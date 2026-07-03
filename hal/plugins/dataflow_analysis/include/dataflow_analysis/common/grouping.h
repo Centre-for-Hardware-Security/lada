@@ -33,6 +33,8 @@
 #include "dataflow_analysis/common/netlist_abstraction.h"
 #include "hal_core/defines.h"
 
+#include "dataflow_analysis/layout/BoundingBox.h"
+
 #include <map>
 #include <set>
 #include <shared_mutex>
@@ -191,7 +193,8 @@ namespace hal
             // DANA modification
             std::unordered_set<u32> getNearestGroupsMean(u32 group_id) const;
             std::unordered_set<u32> getNearestGroupsMedian(u32 group_id) const;
-
+            bool completedFirstPass = false;
+            std::unordered_map<u32, BoundingBox> groupToBox;
         private:
             /* caches */
             mutable struct

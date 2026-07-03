@@ -16,6 +16,7 @@
 
 #include "dataflow_analysis/layout/LayoutData.h"
 #include "dataflow_analysis/layout/SpatialHashGrid.h"
+#include "dataflow_analysis/layout/BoundingBox.h"
 
 #include <algorithm>
 #include <chrono>
@@ -449,6 +450,13 @@ namespace hal
                 }               
 
                 initial_grouping = std::make_shared<dataflow::Grouping>(netlist_abstr, known_target_groups);
+
+                // Another new preprocessing method? 
+                // Initialize a bounding box for every FF, though in this case both the corners of box are just the coordinate
+                for (const auto& [group_id, gates] : initial_grouping->gates_of_group)
+                {                    
+                    initial_grouping->groupToBox[group_id] = BoundingBox(netlist_abstr.gateIdToCoord[*gates.begin()]);
+                }
 
                 return netlist_abstr;
             }
