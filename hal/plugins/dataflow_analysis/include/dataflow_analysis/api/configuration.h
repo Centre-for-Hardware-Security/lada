@@ -321,7 +321,7 @@ namespace hal
 
             // DANA modification
             std::string csvPath;
-            float thresholdDivisor;
+            float thresholdDivisor = 2.0;
         };
 
     }    // namespace dataflow

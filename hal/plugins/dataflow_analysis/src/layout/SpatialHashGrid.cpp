@@ -19,10 +19,12 @@ namespace hal::dataflow {
         // And if it's too large, then that reduces the number of cells, which would make the spatial hashing grid inefficient
         cellWidth = distanceThreshold / thresholdDivisor;
         gridSize = std::ceil(static_cast<float>(maxCoord) / cellWidth); 
+        uniformGrid.resize(gridSize * gridSize);
         
         // Sort the FFs into the cell to which their coordinate belongs
         for (Gate* gate : netlist_abstr.target_gates) {
             const LayoutCoord& gateCoord = netlist_abstr.gateIdToCoord[gate->get_id()];
+  
             uniformGrid[coordToCellId(gateCoord)].push_back(gate->get_id());
         }
 
@@ -53,7 +55,7 @@ namespace hal::dataflow {
 
             // If FF's current cell is on the edge of the grid system, then it's possible that the translation to an "adjacent cell" 
             // will actually return an invalid value by going "outside" the grid system
-            if (currCellPos < 0) {
+            if (currCellPos < 0 || currCellPos >= uniformGrid.size()) {
                 continue;
             }
 
@@ -70,6 +72,7 @@ namespace hal::dataflow {
             }
         }
         
+        return nearestFFs;
     }
 }
 

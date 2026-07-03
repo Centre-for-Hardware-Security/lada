@@ -12,6 +12,9 @@ namespace hal::dataflow
         int x;
         int y;
         std::string toString();
+        LayoutCoord(int xIn, int yIn) : x(xIn), y(yIn) {};
+        LayoutCoord(const LayoutCoord& coordIn);
+        LayoutCoord() = default;
     }; // Could add in the cell type to the first element if you wish 
 
     // Related static methods that don't belong to any particular object but are related to the project 

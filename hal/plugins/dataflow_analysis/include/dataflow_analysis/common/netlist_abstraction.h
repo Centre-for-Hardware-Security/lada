@@ -87,7 +87,6 @@ namespace hal
             std::unordered_map<u32, std::vector<std::vector<u32>>> gate_to_output_shape;
             std::unordered_map<u32, std::vector<std::vector<u32>>> gate_to_input_shape;
 
-            
             // Map the FF to other FFs that are determined to be nearby, using a distance threshold based on the mean or median of connected FF distances
             std::unordered_map<u32, std::unordered_set<u32>> gateToNbsMean;
             std::unordered_map<u32, std::unordered_set<u32>> gateToNbsMedian;

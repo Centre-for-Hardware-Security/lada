@@ -22,6 +22,17 @@ namespace hal::dataflow {
         }
     }
 
+    LayoutCoord::LayoutCoord(const LayoutCoord& coordIn) {
+        this->x = coordIn.x;
+        this->y = coordIn.y;
+    }
+
+    std::string LayoutCoord::toString() {
+        std::ostringstream oss;
+        oss << "(" << this->x << " " << this->y << ")";
+        return oss.str();
+    }
+
     // Compute Euclidean distance between coordinates
     float coordDistance(const LayoutCoord& coord1, const LayoutCoord& coord2) {        
         float dx = static_cast<float>(coord1.x - coord2.x);
@@ -85,7 +96,7 @@ namespace hal::dataflow {
             trim(strY);
 
             // Store mapping of gate name to the layout coordinate
-            gateNameToCoord[gateNameToId[instanceName]] = LayoutCoord{std::stoi(strX), std::stoi(strY)};
+            gateNameToCoord[gateNameToId[instanceName]] = LayoutCoord(std::stoi(strX), std::stoi(strY));
         }
 
         log_info("dataflow", "loaded {} layout coordinate entries from '{}'.", gateNameToCoord.size(), csvPath.string());
