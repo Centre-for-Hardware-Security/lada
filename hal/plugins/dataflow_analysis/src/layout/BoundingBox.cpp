@@ -24,8 +24,9 @@ namespace hal::dataflow {
         // BoundingBox testBox = BoundingBox(testLowerLeft, testUpperRight);
 
         // Merge given bounding boxes into a "test" bounding box 
-        BoundingBox testBox = BoundingBox(box1.lowerLeft, box2.upperRight);
+        BoundingBox testBox = BoundingBox(box1.lowerLeft, box1.upperRight);
         testBox.addBox(box2);
+        testBox.calculateArea();
 
         // Calculate the change in size after potentially merging the two register groups 
         float areaRatio1 = testBox.area / box1.area;
@@ -64,7 +65,13 @@ namespace hal::dataflow {
     }
 
     void BoundingBox::calculateArea() {
-        area = (upperRight.x - lowerLeft.x) * (upperRight.y - lowerLeft.y);
+        // Edge case to handle when bounding box is just for 1 FF
+        if (upperRight.x == lowerLeft.x && upperRight.y == lowerLeft.y) {
+            area = -1.0;
+        }
+        else {
+            area = static_cast<float>(upperRight.x - lowerLeft.x) * static_cast<float>(upperRight.y - lowerLeft.y);
+        }
     }
 
     void BoundingBox::addBox(const BoundingBox& otherBox) {

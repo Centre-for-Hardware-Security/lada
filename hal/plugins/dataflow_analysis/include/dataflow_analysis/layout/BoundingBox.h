@@ -13,7 +13,7 @@ namespace hal::dataflow
 {
     class BoundingBox {
         public:
-            BoundingBox(std::unordered_set<u32>& group1, std::unordered_set<u32>& group2, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord);
+            // BoundingBox(std::unordered_set<u32>& group1, std::unordered_set<u32>& group2, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord);
             BoundingBox(const LayoutCoord& lowerLeftCoord, const LayoutCoord& upperRightCoord);
             BoundingBox(const LayoutCoord& firstCoord);
             BoundingBox() = default;
@@ -27,7 +27,7 @@ namespace hal::dataflow
             // Fields
             LayoutCoord lowerLeft;
             LayoutCoord upperRight;
-            int area;
+            float area;
         private:           
             
             

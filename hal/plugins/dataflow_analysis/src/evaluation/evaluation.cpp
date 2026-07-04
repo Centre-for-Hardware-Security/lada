@@ -272,6 +272,20 @@ namespace hal
                         output->parent_group_of_gate[g] = new_group_id;
                     }
 
+                    // Copy over the bounding box values from previous iteration to this one
+                    for (const auto& [group_id, gates] : output->gates_of_group) {
+                        auto it = gates.begin();
+
+                        output->groupToBox[group_id] = BoundingBox(netlist_abstr.gateIdToCoord.at(*it));
+
+                        ++it;
+                        for (; it != gates.end(); ++it) {
+                            output->groupToBox[group_id].addCoord(netlist_abstr.gateIdToCoord.at(*it));
+                        }
+
+                        output->groupToBox[group_id].calculateArea();
+                    }
+
                     return output;
                 }
 
