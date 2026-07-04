@@ -195,6 +195,7 @@ namespace hal
             std::unordered_set<u32> getNearestGroupsMedian(u32 group_id) const;
             bool completedFirstPass = false;
             std::unordered_map<u32, BoundingBox> groupToBox;
+            float boundingBoxThreshold = 5.0;
         private:
             /* caches */
             mutable struct

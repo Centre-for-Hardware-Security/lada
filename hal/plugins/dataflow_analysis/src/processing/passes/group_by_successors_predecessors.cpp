@@ -76,7 +76,7 @@ namespace hal
                     u32 new_group_id = ++id_counter;
 
                     // Create a new bounding box with the first FF in the new group
-                    new_state->groupToBox[new_group_id] = BoundingBox(new_state->netlist_abstr.gateIdToCoord[groups_to_merge[0]]);
+                    new_state->groupToBox[new_group_id] = state->groupToBox.at(groups_to_merge[0]);
                     // This will be used to gradually expand the size of the bounding box as new groups are merged with it
                     
                     // Combine gates from the groups within a given set
@@ -93,8 +93,10 @@ namespace hal
                         }
 
                         // Adjust size of new group's bounding box after adding the current iteration's box coordinates to it
-                        new_state->groupToBox[new_group_id].addBox(state.groupToBox.at(old_group));
+                        new_state->groupToBox[new_group_id].addBox(state->groupToBox.at(old_group));
                     }
+
+                    new_state->groupToBox[new_group_id].calculateArea();
                 }
 
                 return new_state;

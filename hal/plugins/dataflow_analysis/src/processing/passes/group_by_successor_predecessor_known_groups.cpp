@@ -88,6 +88,10 @@ namespace hal
                 {
                     u32 new_group_id = ++id_counter;
 
+                    // Create a new bounding box with the first FF in the new group
+                    new_state->groupToBox[new_group_id] = state->groupToBox.at(groups_to_merge[0]);
+                    // This will be used to gradually expand the size of the bounding box as new groups are merged with it
+
                     for (const auto& old_group : groups_to_merge)
                     {
                         auto gates                                             = state->gates_of_group.at(old_group);
@@ -98,7 +102,12 @@ namespace hal
                         {
                             new_state->parent_group_of_gate[sg] = new_group_id;
                         }
+
+                        // Adjust size of new group's bounding box after adding the current iteration's box coordinates to it
+                        new_state->groupToBox[new_group_id].addBox(state->groupToBox.at(old_group));
                     }
+
+                    new_state->groupToBox[new_group_id].calculateArea();
                 }
 
                 return new_state;

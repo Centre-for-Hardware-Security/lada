@@ -24,6 +24,10 @@ namespace hal
                     {
                         u32 new_group_id = ++id_counter;
 
+                        // Create a new bounding box with the first FF in the new group
+                        new_state->groupToBox[new_group_id] = state->groupToBox.at(group_id);
+                        // This will be used to gradually expand the size of the bounding box as new groups are merged with it
+
                         new_state->group_control_fingerprint_map[new_group_id] = state->netlist_abstr.gate_to_fingerprint.at(*gates.begin());
                         new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(group_id);
 
@@ -62,6 +66,10 @@ namespace hal
                         {
                             u32 new_group_id = ++id_counter;
 
+                            // Create a new bounding box with the first FF in the new group
+                            new_state->groupToBox[new_group_id] = BoundingBox(state->netlist_abstr.gateIdToCoord.at(*gates_to_merge.second.begin()));
+                            // This will be used to gradually expand the size of the bounding box as new groups are merged with it
+
                             new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*gates_to_merge.second.begin());
                             new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(group_id);
 
@@ -69,7 +77,12 @@ namespace hal
                             for (const auto& sg : gates_to_merge.second)
                             {
                                 new_state->parent_group_of_gate[sg] = new_group_id;
+
+                                // Adjust size of new group's bounding box after adding the current iteration's box coordinates to it
+                                new_state->groupToBox[new_group_id].addCoord(state->netlist_abstr.gateIdToCoord.at(sg));
                             }
+
+                            new_state->groupToBox[new_group_id].calculateArea();
                         }
                     }
                 }

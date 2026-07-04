@@ -7,30 +7,32 @@
 #include <filesystem>
 #include <string>
 #include <unordered_map>
+#include <unordered_set>
 
 namespace hal::dataflow
 {
-    // Static method
-    bool isNewAreaReasonable(BoundingBox box1, BoundingBox box2, bool debugMode);
-
     class BoundingBox {
         public:
             BoundingBox(std::unordered_set<u32>& group1, std::unordered_set<u32>& group2, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord);
-            BoundingBox(LayoutCoord& lowerLeftCoord, LayoutCoord& upperRightCoord);
-            BoundingBox(LayoutCoord& firstCoord);
+            BoundingBox(const LayoutCoord& lowerLeftCoord, const LayoutCoord& upperRightCoord);
+            BoundingBox(const LayoutCoord& firstCoord);
             BoundingBox() = default;
 
             // Methods
-            std::string toString();
+            std::string toString() const;
             void calculateArea();
             void addBox(const BoundingBox& otherBox);
+            void addCoord(const LayoutCoord& newCoord);
 
             // Fields
             LayoutCoord lowerLeft;
             LayoutCoord upperRight;
             int area;
         private:           
-            float threshold = 5.0;
+            
             
     }; 
+
+    // Static method
+    bool isNewAreaReasonable(const BoundingBox& box1, const BoundingBox& box2, bool debugMode, float threshold);
 }
