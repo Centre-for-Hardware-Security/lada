@@ -1,0 +1,74 @@
+[netlist_parser] [info] selected parser: Default Verilog Parser
+[gate_library_manager] [info] file 'lsi_10k.hgl' does not exist, searching for 'lsi_10k.hgl' in the default gate library directories...
+[gate_library_parser] [info] selected gate library parser 'Default HGL Parser'.
+[gate_library_parser] [info] parsed gate library 'lsi_10k' from file '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/build/share/hal/gate_libraries/lsi_10k.hgl' in 0.01 seconds.
+[gate_library_manager] [info] gate library did not contain a GND gate, auto-generated type 'HAL_GND'.
+[gate_library_manager] [info] gate library did not contain a VDD gate, auto-generated type 'HAL_VDD'.
+[netlist_parser] [info] selected parser: Default Verilog Parser
+[netlist_parser] [info] parsing 'hal-benchmarks/crypto/tiny_aes/tiny_aes_hsing_lsi_10k_synopsys.v'...
+[netlist_parser] [info] finished parsing in 2.87 seconds.
+[netlist_parser] [info] instantiating 'hal-benchmarks/crypto/tiny_aes/tiny_aes_hsing_lsi_10k_synopsys.v' with gate library 'lsi_10k'...
+[netlist] [warning] [/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/src/netlist/netlist.cpp:904] failed to load locations of 154477 gates.
+[netlist_parser] [info] instantiated 'hal-benchmarks/crypto/tiny_aes/tiny_aes_hsing_lsi_10k_synopsys.v' in 4.49 seconds.
+[netlist_persistent] [info] serialized netlist in 2.14 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 0 layout coordinate entries from ''.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 154477
+[dataflow] [info]   #target gates: 6720
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.02s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 1.45s
+[dataflow] [info] pre-processing took 1.65s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 56 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.63s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 6 new unique results
+[dataflow] [info]   total: 6 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.65s, processed 54 passes, filtering results...
+[dataflow] [info]   filtered results in 0.04s, got 21 new unique results
+[dataflow] [info]   total: 27 unique states
+[dataflow] [info] got 7528 voting groups
+[dataflow] [info] majority voting took 0.35s
+[dataflow] [info] iteration 1
+[dataflow] [info] starting pipeline with 56 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.02s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.01s, got 4 new unique results
+[dataflow] [info]   total: 4 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.06s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.03s, got 11 new unique results
+[dataflow] [info]   total: 15 unique states
+[dataflow] [info] got 34 voting groups
+[dataflow] [info] majority voting took 0.19s
+[dataflow] [info] result does not improve anymore
+[dataflow] [info] voting done
+[dataflow] [info] got final result
+[dataflow] [info] dataflow processing finished in 3.94s
+[dataflow] [info] writing dataflow graph to 'dana_results/graph.dot' ...
+[dataflow] [info] successfully written dataflow graph to 'dana_results/graph.dot'.
+[dataflow] [info] writing dataflow gate groups to 'dana_results/groups.txt' ...
+[dataflow] [info] successfully written dataflow gate groups to 'dana_results/groups.txt'.
+[netlist_persistent] [info] serialized netlist in 2.59 seconds
+[core] [info] unloading plugin 'dataflow'...
+[core] [info] unloading plugin 'hgl_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default HGL Parser' for file extension '.hgl'.
+[core] [info] unloading plugin 'hgl_writer'...
+[gate_library_writer] [info] unregistered gate library writer 'Default HGL Writer' for file extension '.hgl'.
+[core] [info] unloading plugin 'liberty_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default Liberty Parser' for file extension '.lib'.
+[core] [info] unloading plugin 'verilog_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default Verilog Parser' which was registered for file type '.v'
+[core] [info] unloading plugin 'verilog_writer'...
+[netlist_writer] [info] unregistered netlist writer 'Default Verilog Writer' for file extension '.v'.
+[core] [info] unloading plugin 'vhdl_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
+[core] [info] unloaded all 7 plugins

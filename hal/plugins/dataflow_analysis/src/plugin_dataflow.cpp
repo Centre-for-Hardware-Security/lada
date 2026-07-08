@@ -111,7 +111,8 @@ namespace hal
         {
             // Build path from expected filename format
             const auto netlistStem = nl->get_input_filename().stem().string();
-            const auto csvPath = std::filesystem::path(args.get_parameter("--layout-dir")) / (netlistStem + "_v21.def_dff_coords.csv");
+            const auto csvPath = (netlistStem.compare(netlistStem.size() - 4, 4, "_v21") == 0) ? std::filesystem::path(args.get_parameter("--layout-dir")) / (netlistStem + ".def_dff_coords.csv") :
+                std::filesystem::path(args.get_parameter("--layout-dir")) / (netlistStem + "_v21.def_dff_coords.csv") ;
             config.csvPath = csvPath;
             config.enableLayoutAnalysis = true;
         }
