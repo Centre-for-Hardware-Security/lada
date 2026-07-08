@@ -180,7 +180,7 @@ namespace hal
              * @param[in] enforce_type_consistency - Set `true` to enforce that the gates of both groups must be of the same type, `false` otherwise.
              * @returns `true` if the groups are allowed to be joined, `false` otherwise.
              */
-            bool are_groups_allowed_to_merge(u32 group_1_id, u32 group_2_id, bool enforce_type_consistency) const;
+            bool are_groups_allowed_to_merge(u32 group_1_id, u32 group_2_id, bool enforce_type_consistency, bool enableLayoutAnalysis) const;
 
             /** 
              * @brief Check if the group is allowed to be split.
@@ -194,6 +194,7 @@ namespace hal
             std::unordered_set<u32> getNearestGroupsMean(u32 group_id) const;
             std::unordered_set<u32> getNearestGroupsMedian(u32 group_id) const;
             bool completedFirstPass = false;
+            bool printBoxLogs = true;
             std::unordered_map<u32, BoundingBox> groupToBox;
             float boundingBoxThreshold = 5.0;
         private:

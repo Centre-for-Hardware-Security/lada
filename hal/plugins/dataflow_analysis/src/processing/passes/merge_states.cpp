@@ -18,22 +18,42 @@ namespace hal
 
                 u32 id_counter = -1;
 
-                for (const auto& state : {state1, state2})
-                {
-                    for (const auto& [group_id, gates] : state->gates_of_group)
+                if (config.enableLayoutAnalysis) {
+                    for (const auto& state : {state1, state2})
                     {
-                        u32 new_group_id = ++id_counter;
-
-                        // Copy over bounding box
-                        new_state->groupToBox[new_group_id] = state->groupToBox.at(group_id);
-
-                        new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*gates.begin());
-                        new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(group_id);
-
-                        new_state->gates_of_group[new_group_id].insert(gates.begin(), gates.end());
-                        for (const auto& sg : gates)
+                        for (const auto& [group_id, gates] : state->gates_of_group)
                         {
-                            new_state->parent_group_of_gate[sg] = new_group_id;
+                            u32 new_group_id = ++id_counter;
+
+                            // Copy over bounding box
+                            new_state->groupToBox[new_group_id] = state->groupToBox.at(group_id);
+
+                            new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*gates.begin());
+                            new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(group_id);
+
+                            new_state->gates_of_group[new_group_id].insert(gates.begin(), gates.end());
+                            for (const auto& sg : gates)
+                            {
+                                new_state->parent_group_of_gate[sg] = new_group_id;
+                            }
+                        }
+                    }
+                }
+                else {
+                    for (const auto& state : {state1, state2})
+                    {
+                        for (const auto& [group_id, gates] : state->gates_of_group)
+                        {
+                            u32 new_group_id = ++id_counter;
+
+                            new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*gates.begin());
+                            new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(group_id);
+
+                            new_state->gates_of_group[new_group_id].insert(gates.begin(), gates.end());
+                            for (const auto& sg : gates)
+                            {
+                                new_state->parent_group_of_gate[sg] = new_group_id;
+                            }
                         }
                     }
                 }

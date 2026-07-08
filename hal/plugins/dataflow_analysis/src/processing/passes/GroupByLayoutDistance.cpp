@@ -57,7 +57,7 @@ namespace hal
                         {
                             auto test_group_id = *it;
 
-                            if (!state->are_groups_allowed_to_merge(group_id, test_group_id, config.enforce_type_consistency))
+                            if (!state->are_groups_allowed_to_merge(group_id, test_group_id, config.enforce_type_consistency, config.enableLayoutAnalysis))
                             {
                                 ++it;
                                 continue;

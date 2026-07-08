@@ -113,6 +113,7 @@ namespace hal
             const auto netlistStem = nl->get_input_filename().stem().string();
             const auto csvPath = std::filesystem::path(args.get_parameter("--layout-dir")) / (netlistStem + "_v21.def_dff_coords.csv");
             config.csvPath = csvPath;
+            config.enableLayoutAnalysis = true;
         }
 
         auto grouping_res = dataflow::analyze(config);

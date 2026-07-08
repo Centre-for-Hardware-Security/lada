@@ -439,10 +439,7 @@ namespace hal
                 identify_all_target_gates(config, netlist_abstr);
                 identify_all_control_signals(config, netlist_abstr);
                 identify_known_groups(config, netlist_abstr, known_target_groups);
-                identify_successors_predecessors(config, netlist_abstr);
-                
-                // Modified DANA preprocessing that finds the closest FFs for every FF
-                identifyNearbyFFs(config, netlist_abstr);
+                identify_successors_predecessors(config, netlist_abstr);                
 
                 if (config.enable_stages)
                 {
@@ -451,12 +448,17 @@ namespace hal
 
                 initial_grouping = std::make_shared<dataflow::Grouping>(netlist_abstr, known_target_groups);
 
-                // Another new preprocessing method? 
-                // Initialize a bounding box for every FF, though in this case both the corners of box are just the coordinate
-                for (const auto& [group_id, gates] : initial_grouping->gates_of_group)
-                {                    
-                    initial_grouping->groupToBox[group_id] = BoundingBox(netlist_abstr.gateIdToCoord[*gates.begin()]);
-                }
+                if (config.enableLayoutAnalysis) {
+                    // Modified DANA preprocessing that finds the closest FFs for every FF
+                    identifyNearbyFFs(config, netlist_abstr);
+
+                    // Another new preprocessing method? 
+                    // Initialize a bounding box for every FF, though in this case both the corners of box are just the coordinate
+                    for (const auto& [group_id, gates] : initial_grouping->gates_of_group)
+                    {                    
+                        initial_grouping->groupToBox[group_id] = BoundingBox(netlist_abstr.gateIdToCoord[*gates.begin()]);
+                    }
+                }                
 
                 return netlist_abstr;
             }

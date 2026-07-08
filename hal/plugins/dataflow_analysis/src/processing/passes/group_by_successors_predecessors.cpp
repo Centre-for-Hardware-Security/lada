@@ -55,7 +55,7 @@ namespace hal
                         {
                             auto test_group_id = *it;
 
-                            if (!state->are_groups_allowed_to_merge(group_id, test_group_id, config.enforce_type_consistency))
+                            if (!state->are_groups_allowed_to_merge(group_id, test_group_id, config.enforce_type_consistency, config.enableLayoutAnalysis))
                             {
                                 ++it;
                                 continue;
@@ -70,33 +70,53 @@ namespace hal
 
                 /* merge groups */
                 u32 id_counter = -1;
-                // Each set consists of multiple groups that will be merged
-                for (const auto& groups_to_merge : merge_sets)
-                {
-                    u32 new_group_id = ++id_counter;
-
-                    // Create a new bounding box with the first FF in the new group
-                    new_state->groupToBox[new_group_id] = state->groupToBox.at(groups_to_merge[0]);
-                    // This will be used to gradually expand the size of the bounding box as new groups are merged with it
-                    
-                    // Combine gates from the groups within a given set
-                    for (const auto& old_group : groups_to_merge)
+                if (config.enableLayoutAnalysis) {
+                    // Each set consists of multiple groups that will be merged
+                    for (const auto& groups_to_merge : merge_sets)
                     {
-                        auto gates                                             = state->gates_of_group.at(old_group);
-                        new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*gates.begin());
-                        new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(old_group);
+                        u32 new_group_id = ++id_counter;
 
-                        new_state->gates_of_group[new_group_id].insert(gates.begin(), gates.end());
-                        for (const auto& sg : gates)
+                        // Create a new bounding box with the first FF in the new group
+                        new_state->groupToBox[new_group_id] = state->groupToBox.at(groups_to_merge[0]);
+                        // This will be used to gradually expand the size of the bounding box as new groups are merged with it
+                        
+                        // Combine gates from the groups within a given set
+                        for (const auto& old_group : groups_to_merge)
                         {
-                            new_state->parent_group_of_gate[sg] = new_group_id;
+                            auto gates                                             = state->gates_of_group.at(old_group);
+                            new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*gates.begin());
+                            new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(old_group);
+
+                            new_state->gates_of_group[new_group_id].insert(gates.begin(), gates.end());
+                            for (const auto& sg : gates)
+                            {
+                                new_state->parent_group_of_gate[sg] = new_group_id;
+                            }
+
+                            // Adjust size of new group's bounding box after adding the current iteration's box coordinates to it
+                            new_state->groupToBox[new_group_id].addBox(state->groupToBox.at(old_group));
                         }
 
-                        // Adjust size of new group's bounding box after adding the current iteration's box coordinates to it
-                        new_state->groupToBox[new_group_id].addBox(state->groupToBox.at(old_group));
+                        new_state->groupToBox[new_group_id].calculateArea();
                     }
+                }
+                else {
+                    for (const auto& groups_to_merge : merge_sets)
+                    {
+                        u32 new_group_id = ++id_counter;
 
-                    new_state->groupToBox[new_group_id].calculateArea();
+                        for (const auto& old_group : groups_to_merge)
+                        {
+                            auto gates                                             = state->gates_of_group.at(old_group);
+                            new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*gates.begin());
+                            new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(old_group);
+                            new_state->gates_of_group[new_group_id].insert(gates.begin(), gates.end());
+                            for (const auto& sg : gates)
+                            {
+                                new_state->parent_group_of_gate[sg] = new_group_id;
+                            }
+                        }
+                    }
                 }
 
                 return new_state;

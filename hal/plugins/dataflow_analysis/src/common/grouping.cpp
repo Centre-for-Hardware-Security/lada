@@ -299,7 +299,7 @@ namespace hal
             return predecessors;
         }
 
-        bool Grouping::are_groups_allowed_to_merge(u32 group_1_id, u32 group_2_id, bool enforce_type_consistency) const
+        bool Grouping::are_groups_allowed_to_merge(u32 group_1_id, u32 group_2_id, bool enforce_type_consistency, bool enableLayoutAnalysis) const
         {
             // Check if registers have same clock and control signals (must be part of same clock gating branch)
             // Also check if registers are in the same register stage
@@ -326,10 +326,10 @@ namespace hal
             // After first pass, though, there still might be groups which contain only one FF
             // If just one of the groups has size of 1, and the other one has multiple FFs, a bounding box could still be formed
             // If both groups have size 1, no bounding box comparison is possible
-            if (completedFirstPass && (gates_of_group.at(group_1_id).size() > 1 ^ gates_of_group.at(group_2_id).size() > 1)) {
+            if (enableLayoutAnalysis && completedFirstPass && (gates_of_group.at(group_1_id).size() > 1 ^ gates_of_group.at(group_2_id).size() > 1)) {
                 // Check if bounding box doesn't become excessively large after potential merger
                 // Also toggle on last boolean to log the bounding box areas and ratio (hard-coded unfortunately)
-                if (!isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), true, boundingBoxThreshold)) {
+                if (!isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, boundingBoxThreshold)) {
                     return false;
                 }
             } 

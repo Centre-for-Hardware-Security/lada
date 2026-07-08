@@ -12,7 +12,7 @@
 
 namespace {
   void commandLine() {
-      std::cerr << "find_def_ff_coords design.v" << std::endl;
+      std::cerr << "find_def_ff_coords design.def" << std::endl;
   }
 }
 
