@@ -64,9 +64,3 @@ DANA
 
 ./build/bin/hal -p asap7-dana-benchmarks/des/des.toolB.new.fast_v21.v --dataflow --path dana_results --gate-library plugins/gate_libraries/definitions/asap7sc7p5t_LVT_TT_nldm_merged.lib
 ./build/bin/hal -p asap7-dana-benchmarks/des/des.toolB.new.fast_v21.v --dataflow --path dana_results --gate-library plugins/gate_libraries/definitions/asap7sc7p5t_LVT_TT_nldm_merged.lib --layout-dir ../ff_coords/
-
-
-
-
-
- 

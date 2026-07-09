@@ -93,7 +93,7 @@ def guess_top_module(design):
         "open8": "Open8_CPU", # Open8
         "present": "PresentEnc",
         "sha3": "keccak",
-
+        "basicrsa": "RSACypher" # rsa_top
     }
     return top_overrides.get(design, design)
 
@@ -118,9 +118,12 @@ for design in designs:
         for (tool_path, tcl_script, tool_name, version_name) in tools:
             netlist_name = f"{design}.{tool_name}.{version_name}.{speed}.v"
             netlist_path = os.path.join(netlists_dir, netlist_name)
+            netlist_gz_path = netlist_path + ".gz"
             expected_netlists.append((netlist_name, netlist_path))
 
-            if os.path.exists(netlist_path):
+            print(netlist_path)
+
+            if os.path.exists(netlist_path) or os.path.exists(netlist_gz_path):
                 print(f"Skipping '{design}' at speed '{speed}': netlist already exists.")
                 continue
 

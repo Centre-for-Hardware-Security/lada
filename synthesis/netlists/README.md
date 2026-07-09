@@ -7,7 +7,8 @@ The netlist files have been parsed to extract statistics for each combination of
 | Design Name | Tool | Age | Speed | Gate Count | Flop Count | Total Area (µm²) |
 |-------------|------|-----|-------|------------|------------|------------------|
 | aes | toolB | new | fast | 163575 | 6720 | 225547.86 |
-| des | toolB | new | fast | 1564 | 64 | 2230.85 |
+| basicrsa | toolB | new | fast | 53560 | 8723 | 106256.70 |
+| des | toolB | new | fast | 15670 | 1984 | 27491.82 |
 | edge | toolB | new | fast | 18510 | 3003 | 40258.09 |
 | ibex | toolB | new | fast | 11508 | 2028 | 25882.58 |
 | open8 | toolB | new | fast | 2116 | 225 | 3968.31 |
@@ -16,13 +17,13 @@ The netlist files have been parsed to extract statistics for each combination of
 
 ### Summary Statistics
 
-- **Total Netlists Processed:** 7
-- **Average Gate Count:** 29763.71
-- **Average Flop Count:** 2062.86
-- **Average Total Area:** 46596.33 µm²
+- **Total Netlists Processed:** 8
+- **Average Gate Count:** 34501.50
+- **Average Flop Count:** 3135.38
+- **Average Total Area:** 57211.50 µm²
 - **Biggest Netlist (Gates):** aes.toolB.new.fast (163575 gates)
 - **Smallest Netlist (Gates):** present.toolB.new.fast (642 gates)
-- **Biggest Netlist (Flops):** aes.toolB.new.fast (6720 flops)
-- **Smallest Netlist (Flops):** des.toolB.new.fast (64 flops)
+- **Biggest Netlist (Flops):** basicrsa.toolB.new.fast (8723 flops)
+- **Smallest Netlist (Flops):** present.toolB.new.fast (152 flops)
 - **Biggest Netlist (Area):** aes.toolB.new.fast (225547.86 µm²)
 - **Smallest Netlist (Area):** present.toolB.new.fast (1806.75 µm²)

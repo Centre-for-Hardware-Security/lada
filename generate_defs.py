@@ -272,7 +272,7 @@ def extract_features(netlists, folder_path):
         PI_dim = math.ceil(PI_dim / (cellhgrid * fp_multiply * 2.0))
         PO_dim = math.ceil(PO_dim / (cellhgrid * fp_multiply * 2.0))
         layout_dim = max([PI_dim, PO_dim, density_dim])
-        pin_overflow = (PI_dim > density_dim or PO_dim > density_dim)
+        pin_overflow = (PI_dim * 2.0 > density_dim or PO_dim * 2.0 > density_dim)
         print(PI_dim)
         print(PO_dim)
         print(density_dim)

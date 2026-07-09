@@ -1,0 +1,280 @@
+#!/usr/bin/env python3
+
+import argparse
+import re
+import shutil
+import subprocess
+from pathlib import Path
+import csv
+import json
+
+def evaluate_groups_file(results_file, netlist_path, design_name, args):
+    evaluator = Path("../evaluate_dana_groups.py")
+
+    if not evaluator.is_file():
+        raise FileNotFoundError(f"Could not find evaluator script: {evaluator}")
+
+    cmd = [
+        "python3",
+        str(evaluator),
+        str(results_file),
+        "--json",
+    ]
+
+    print("Running evaluator:")
+    print(" ".join(cmd))
+
+    completed = subprocess.run(
+        cmd,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        text=True,
+    )
+
+    if completed.returncode != 0:
+        print(f"WARNING: Evaluation failed for {results_file}")
+        print(completed.stderr)
+        return None
+
+    metrics = json.loads(completed.stdout)
+
+    row = {
+        "design": design_name,
+        "netlist": str(netlist_path),
+        "results_file": str(results_file),
+        "library": args.library,
+        "layout": "layout" if args.layout_analysis else "nolayout",
+        "num_ffs": metrics["num_ffs"],
+        "nmi": metrics["nmi"],
+        "purity": metrics["purity"],
+        "predicted_groups": metrics["predicted"]["num_clusters"],
+        "ground_truth_regs": metrics["ground_truth"]["num_clusters"],
+        "predicted_min_size": metrics["predicted"]["min_size"],
+        "predicted_max_size": metrics["predicted"]["max_size"],
+        "ground_truth_min_size": metrics["ground_truth"]["min_size"],
+        "ground_truth_max_size": metrics["ground_truth"]["max_size"],
+    }
+
+    return row
+
+def parse_args():
+    parser = argparse.ArgumentParser(
+        description="Run HAL/DANA on all Verilog/VHDL netlists under a benchmark folder."
+    )
+
+    parser.add_argument(
+        "folder",
+        help="Benchmark folder under hal/, e.g., resynth-benchmarks or asap7-dana-benchmarks",
+    )
+
+    parser.add_argument(
+        "--layout-analysis",
+        "--layout",
+        action="store_true",
+        dest="layout_analysis",
+        help="Enable layout-aware DANA analysis using --layout-dir ../ff_coords/",
+    )
+
+    parser.add_argument(
+        "--library",
+        required=True,
+        choices=["lsi", "asap7"],
+        help="Gate library to use: lsi or asap7",
+    )
+
+    return parser.parse_args()
+
+
+def get_gate_library_arg(library_name):
+    if library_name == "lsi":
+        return "lsi_10k.hgl"
+    if library_name == "asap7":
+        return "plugins/gate_libraries/definitions/asap7sc7p5t.hgl"
+
+    raise ValueError(f"Unsupported library: {library_name}")
+
+
+def discover_netlists(search_root):
+    """
+    Find .v/.vhd files under search_root.
+    Returns a sorted list of netlist paths relative to hal/.
+    """
+    netlists = []
+
+    for path in search_root.rglob("*"):
+        if path.is_file() and path.suffix.lower() in [".v", ".vhd", ".vhdl"]:
+            netlists.append(path)
+
+    return sorted(netlists)
+
+
+def has_hal_project_for_netlist(netlist_path):
+    """
+    Checks whether a HAL project folder exists next to the netlist.
+
+    Example:
+        ae18_core.toolB.new.fast.v
+
+    Project folder:
+        ae18_core.toolB.new.fast/
+            ae18_core.toolB.new.fast.project.json
+    """
+    netlist_stem = netlist_path.stem
+    project_dir = netlist_path.parent / netlist_stem
+    project_json = project_dir / f"{netlist_stem}.project.json"
+
+    return project_dir.is_dir() and project_json.is_file(), project_dir
+
+
+def extract_design_name(netlist_path):
+    """
+    Examples:
+        des.toolB.new.fast_v21.v      -> des
+        edge_lsi_10k_synopsys.v       -> edge
+        ae18_core.toolB.new.fast.v    -> ae18
+    """
+    stem = netlist_path.stem
+
+    # First split at dot, then split at underscore.
+    first_dot_part = stem.split(".")[0]
+    design_name = first_dot_part.split("_")[0]
+
+    return design_name
+
+
+def get_initial_result_number(results_dir):
+    """
+    Finds the highest leading number among files like:
+        5_des_asap7_layout.txt
+    and returns highest + 1.
+    """
+    max_num = 0
+
+    if not results_dir.exists():
+        return 1
+
+    pattern = re.compile(r"^(\d+)_.*\.txt$")
+
+    for path in results_dir.iterdir():
+        if not path.is_file():
+            continue
+
+        match = pattern.match(path.name)
+        if match:
+            max_num = max(max_num, int(match.group(1)))
+
+    return max_num + 1
+
+
+def run_dana(netlist_path, args, result_number):
+    gate_library = get_gate_library_arg(args.library)
+
+    has_project, project_dir = has_hal_project_for_netlist(netlist_path)
+
+    cmd = ["./build/bin/hal"]
+
+    if has_project:
+        cmd.extend(["-p", str(project_dir)])
+    else:
+        cmd.extend(["-i", str(netlist_path)])
+
+    cmd.extend([
+        "--dataflow",
+        "--path",
+        "dana_results",
+        "--gate-library",
+        gate_library,
+    ])
+
+    if args.layout_analysis:
+        cmd.extend(["--layout-dir", "../ff_coords/"])
+
+    print("\nRunning command:")
+    print(" ".join(cmd))
+
+    completed = subprocess.run(cmd)
+
+    if completed.returncode != 0:
+        print(f"WARNING: DANA failed for {netlist_path}")
+        return False
+
+    results_dir = Path("dana_results")
+    groups_file = results_dir / "groups.txt"
+
+    if not groups_file.is_file():
+        print(f"WARNING: DANA finished but groups.txt was not found for {netlist_path}")
+        return False
+
+    design_name = extract_design_name(netlist_path)
+    layout_tag = "layout" if args.layout_analysis else "nolayout"
+
+    new_name = f"{result_number}_{design_name}_{args.library}_{layout_tag}.txt"
+    new_path = results_dir / new_name
+
+    shutil.move(str(groups_file), str(new_path))
+
+    print(f"Saved result: {new_path}")
+
+    eval_row = evaluate_groups_file(
+        results_file=new_path,
+        netlist_path=netlist_path,
+        design_name=design_name,
+        args=args,
+    )
+
+    return eval_row
+
+
+def main():
+    args = parse_args()
+
+    project_root = Path.cwd()
+    hal_root = project_root / "hal"
+
+    if not hal_root.is_dir():
+        raise FileNotFoundError(f"Could not find hal directory at: {hal_root}")
+
+    # Treat hal/ as the root from here on out.
+    import os
+    os.chdir(hal_root)
+
+    search_root = Path(args.folder)
+
+    if not search_root.is_dir():
+        raise FileNotFoundError(f"Could not find benchmark folder under hal/: {search_root}")
+
+    results_dir = Path("dana_results")
+    results_dir.mkdir(exist_ok=True)
+
+    netlists = discover_netlists(search_root)
+
+    if not netlists:
+        print(f"No .v/.vhd/.vhdl files found under {search_root}")
+        return
+
+    print(f"Found {len(netlists)} netlist(s).")
+
+    next_result_number = get_initial_result_number(results_dir)
+
+        all_eval_rows = []
+
+    for netlist_path in netlists:
+        eval_row = run_dana(netlist_path, args, next_result_number)
+
+        if eval_row is not None:
+            all_eval_rows.append(eval_row)
+            next_result_number += 1
+
+    if all_eval_rows:
+        summary_csv = results_dir / f"summary_{args.library}_{'layout' if args.layout_analysis else 'nolayout'}.csv"
+
+        with summary_csv.open("w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=list(all_eval_rows[0].keys()))
+            writer.writeheader()
+            writer.writerows(all_eval_rows)
+
+        print(f"\nSaved evaluation summary: {summary_csv}")
+
+
+if __name__ == "__main__":
+    main()
