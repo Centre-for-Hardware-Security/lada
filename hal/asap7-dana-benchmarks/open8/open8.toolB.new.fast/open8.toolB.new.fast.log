@@ -1,0 +1,457 @@
+[netlist_parser] [info] selected parser: Default Verilog Parser
+[gate_library_parser] [info] selected gate library parser 'Default HGL Parser'.
+[gate_library_parser] [info] parsed gate library 'asap7sc7p5t' from file '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/plugins/gate_libraries/definitions/asap7sc7p5t.hgl' in 0.06 seconds.
+[gate_library_manager] [info] gate library did not contain a GND gate, auto-generated type 'HAL_GND'.
+[gate_library_manager] [info] gate library did not contain a VDD gate, auto-generated type 'HAL_VDD'.
+[netlist_parser] [info] selected parser: Default Verilog Parser
+[netlist_parser] [info] parsing 'asap7-dana-benchmarks/open8/open8.toolB.new.fast.v'...
+[netlist_parser] [info] finished parsing in 0.07 seconds.
+[netlist_parser] [info] instantiating 'asap7-dana-benchmarks/open8/open8.toolB.new.fast.v' with gate library 'asap7sc7p5t'...
+[netlist] [warning] [/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/src/netlist/netlist.cpp:904] failed to load locations of 2341 gates.
+[netlist_parser] [info] instantiated 'asap7-dana-benchmarks/open8/open8.toolB.new.fast.v' in 0.07 seconds.
+[netlist_persistent] [info] serialized netlist in 0.07 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 0 layout coordinate entries from ''.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 2341
+[dataflow] [info]   #target gates: 208
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.06s
+[dataflow] [info] pre-processing took 0.06s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 56 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.03s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 7 new unique results
+[dataflow] [info]   total: 7 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.03s, processed 63 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 23 new unique results
+[dataflow] [info]   total: 30 unique states
+[dataflow] [info] got 288 voting groups
+[dataflow] [info] majority voting took 0.01s
+[dataflow] [info] iteration 1
+[dataflow] [info] starting pipeline with 56 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 5 new unique results
+[dataflow] [info]   total: 5 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.01s, processed 45 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 10 new unique results
+[dataflow] [info]   total: 15 unique states
+[dataflow] [info] got 155 voting groups
+[dataflow] [info] majority voting took 0.01s
+[dataflow] [info] iteration 2
+[dataflow] [info] starting pipeline with 56 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info]   total: 4 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.01s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info]   total: 8 unique states
+[dataflow] [info] got 117 voting groups
+[dataflow] [info] majority voting took 0.01s
+[dataflow] [info] result does not improve anymore
+[dataflow] [info] voting done
+[dataflow] [info] got final result
+[dataflow] [info] dataflow processing finished in 0.20s
+[dataflow] [info] writing dataflow graph to 'dana_results/graph.dot' ...
+[dataflow] [info] successfully written dataflow graph to 'dana_results/graph.dot'.
+[dataflow] [info] writing dataflow gate groups to 'dana_results/groups.txt' ...
+[dataflow] [info] successfully written dataflow gate groups to 'dana_results/groups.txt'.
+[netlist_persistent] [info] serialized netlist in 0.04 seconds
+[core] [info] unloading plugin 'dataflow'...
+[core] [info] unloading plugin 'hgl_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default HGL Parser' for file extension '.hgl'.
+[core] [info] unloading plugin 'hgl_writer'...
+[gate_library_writer] [info] unregistered gate library writer 'Default HGL Writer' for file extension '.hgl'.
+[core] [info] unloading plugin 'liberty_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default Liberty Parser' for file extension '.lib'.
+[core] [info] unloading plugin 'verilog_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default Verilog Parser' which was registered for file type '.v'
+[core] [info] unloading plugin 'verilog_writer'...
+[netlist_writer] [info] unregistered netlist writer 'Default Verilog Writer' for file extension '.v'.
+[core] [info] unloading plugin 'vhdl_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
+[core] [info] unloaded all 7 plugins
+[netlist_persistent] [info] deserialized '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/asap7-dana-benchmarks/open8/open8.toolB.new.fast/open8.toolB.new.fast.hal' in 0.04 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[core] [info]   '--layout-dir': ../ff_coords/
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 208 layout coordinate entries from '../ff_coords/open8.toolB.new.fast_v21.def_dff_coords.csv'.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 2341
+[dataflow] [info]   #target gates: 208
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.06s
+[dataflow] [info] pre-processing took 0.07s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 56 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.03s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 7 new unique results
+[dataflow] [info]   total: 7 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info] Box 1: (168304 33520) (168304 33520). Box 2: (135472 46480) (152752 63760). New Box: (135472 33520) (168304 63760)
+[dataflow] [info] Area 1: -1. Area 2: 298598400. New Area: 992839700
+[dataflow] [info] Area Ratio 1: -992839700. Area Ratio 2: 3.325.
+[dataflow] [info] Box 1: (87952 68080) (87952 68080). Box 2: (135472 46480) (152752 63760). New Box: (87952 46480) (152752 68080)
+[dataflow] [info] Area 1: -1. Area 2: 298598400. New Area: 1399680000
+[dataflow] [info] Area Ratio 1: -1399680000. Area Ratio 2: 4.6875.
+[dataflow] [info] Box 1: (36976 310000) (36976 310000). Box 2: (43888 81040) (290992 258160). New Box: (36976 81040) (290992 310000)
+[dataflow] [info] Area 1: -1. Area 2: 43767063000. New Area: 58159505000
+[dataflow] [info] Area Ratio 1: -58159505000. Area Ratio 2: 1.3288419.
+[dataflow] [info] Box 1: (36976 310000) (36976 310000). Box 2: (43024 262480) (59440 318640). New Box: (36976 262480) (59440 318640)
+[dataflow] [info] Area 1: -1. Area 2: 921922560. New Area: 1261578200
+[dataflow] [info] Area Ratio 1: -1261578200. Area Ratio 2: 1.3684211.
+[dataflow] [info] Box 1: (36976 310000) (36976 310000). Box 2: (59440 310000) (59440 322960). New Box: (36976 310000) (59440 322960)
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 291133440
+[dataflow] [info] Area Ratio 1: -291133440. Area Ratio 2: inf.
+[dataflow] [info] Box 1: (56848 202000) (59440 240880). Box 2: (59440 193360) (59440 193360). New Box: (56848 193360) (59440 240880)
+[dataflow] [info] Area 1: 100776960. Area 2: -1. New Area: 123171840
+[dataflow] [info] Area Ratio 1: 1.2222222. Area Ratio 2: -123171840.
+[dataflow] [info] Box 1: (56848 202000) (59440 240880). Box 2: (56848 197680) (56848 197680). New Box: (56848 197680) (59440 240880)
+[dataflow] [info] Box 1: (163120 193360) (163120 193360). Box 2: (163120 176080) (187312 189040). New Box: (163120 176080) (187312 193360)
+[dataflow] [info] Area 1: -1. Area 2: 313528320. New Area: 418037760
+[dataflow] [info] Area Ratio 1: -418037760. Area Ratio 2: 1.3333334.
+[dataflow] [info] Area 1: 100776960. Area 2: -1. New Area: 111974400
+[dataflow] [info] Area Ratio 1: 1.1111112. Area Ratio 2: -111974400.
+[dataflow] [info] Box 1: (212368 227920) (212368 227920). Box 2: (163120 176080) (187312 189040). New Box: (163120 176080) (212368 227920)
+[dataflow] [info] Area 1: -1. Area 2: 313528320. New Area: 2553016300
+[dataflow] [info] Area Ratio 1: -2553016300. Area Ratio 2: 8.142858.
+[dataflow] [info] Box 1: (88816 98320) (88816 98320). Box 2: (94864 102640) (96592 106960). New Box: (88816 98320) (96592 106960)
+[dataflow] [info] Area 1: -1. Area 2: 7464960. New Area: 67184640
+[dataflow] [info] Area Ratio 1: -67184640. Area Ratio 2: 9.
+[dataflow] [info] Box 1: (108688 318640) (160528 322960). Box 2: (163120 262480) (163120 262480). New Box: (108688 262480) (163120 322960)
+[dataflow] [info] Area 1: 223948800. Area 2: -1. New Area: 3292047400
+[dataflow] [info] Area Ratio 1: 14.7. Area Ratio 2: -3292047400.
+[dataflow] [info] Box 1: (34384 206320) (34384 206320). Box 2: (31792 214960) (56848 232240). New Box: (31792 206320) (56848 232240)
+[dataflow] [info] Area 1: -1. Area 2: 432967680. New Area: 649451500
+[dataflow] [info] Area Ratio 1: -649451500. Area Ratio 2: 1.5.
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (103504 214960) (103504 214960). New Box: (103504 197680) (111280 214960)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 134369280
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -134369280.
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (88816 206320) (88816 206320). New Box: (88816 197680) (111280 206320)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 194088960
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -194088960.
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (135472 223600) (135472 223600). New Box: (111280 197680) (135472 223600)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 627056640
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -627056640.
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (135472 214960) (135472 214960). New Box: (111280 197680) (135472 214960)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 418037760
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -418037760.
+[dataflow] [info] Box 1: (56848 223600) (59440 240880). Box 2: (59440 206320) (59440 206320). New Box: (56848 206320) (59440 240880)
+[dataflow] [info] Area 1: 44789760. Area 2: -1. New Area: 89579520
+[dataflow] [info] Area Ratio 1: 2. Area Ratio 2: -89579520.
+[dataflow] [info] Box 1: (59440 310000) (59440 310000). Box 2: (290992 68080) (290992 128560). New Box: (59440 68080) (290992 310000)
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 56017060000
+[dataflow] [info] Area Ratio 1: -56017060000. Area Ratio 2: inf.
+[dataflow] [info] Box 1: (59440 310000) (59440 310000). Box 2: (59440 318640) (59440 322960). New Box: (59440 310000) (59440 322960)
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 0
+[dataflow] [info] Area Ratio 1: -0. Area Ratio 2: -nan.
+[dataflow] [info] Box 1: (56848 193360) (59440 210640). Box 2: (59440 206320) (59440 206320). New Box: (56848 193360) (59440 210640)
+[dataflow] [info] Area 1: 44789760. Area 2: -1. New Area: 44789760
+[dataflow] [info] Area Ratio 1: 1. Area Ratio 2: -44789760.
+[dataflow] [info] Box 1: (135472 214960) (135472 214960). Box 2: (93136 202000) (111280 223600). New Box: (93136 202000) (135472 223600)
+[dataflow] [info] Area 1: -1. Area 2: 391910400. New Area: 914457600
+[dataflow] [info] Area Ratio 1: -914457600. Area Ratio 2: 2.3333333.
+[dataflow] [info] Box 1: (135472 214960) (135472 214960). Box 2: (111280 197680) (111280 206320). New Box: (111280 197680) (135472 214960)
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 418037760
+[dataflow] [info] Area Ratio 1: -418037760. Area Ratio 2: inf.
+[dataflow] [info] Box 1: (31792 210640) (31792 210640). Box 2: (31792 214960) (56848 232240). New Box: (31792 210640) (56848 232240)
+[dataflow] [info] Area 1: -1. Area 2: 432967680. New Area: 541209600
+[dataflow] [info] Area Ratio 1: -541209600. Area Ratio 2: 1.25.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (290992 180400) (290992 180400). New Box: (156208 176080) (290992 227920)
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 6987202600
+[dataflow] [info] Area Ratio 1: 4.3333335. Area Ratio 2: -6987202600.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (290992 197680) (290992 197680). New Box: (156208 176080) (290992 227920)
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 6987202600
+[dataflow] [info] Area Ratio 1: 4.3333335. Area Ratio 2: -6987202600.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (290992 202000) (290992 202000). New Box: (156208 176080) (290992 227920)
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 6987202600
+[dataflow] [info] Area Ratio 1: 4.3333335. Area Ratio 2: -6987202600.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (214960 223600) (214960 223600). New Box: (156208 176080) (214960 227920)
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 3045703700
+[dataflow] [info] Area Ratio 1: 1.8888888. Area Ratio 2: -3045703700.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (266800 210640) (266800 210640). New Box: (156208 176080) (266800 227920)
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 5733089300
+[dataflow] [info] Area Ratio 1: 3.5555556. Area Ratio 2: -5733089300.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (192496 223600) (192496 223600). New Box: (156208 176080) (192496 227920)
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 1881169900
+[dataflow] [info] Area Ratio 1: 1.1666666. Area Ratio 2: -1881169900.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (290992 184720) (290992 184720). New Box: (156208 176080) (290992 227920)
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 6987202600
+[dataflow] [info] Area Ratio 1: 4.3333335. Area Ratio 2: -6987202600.
+[dataflow] [info] Box 1: (56848 223600) (59440 240880). Box 2: (59440 206320) (59440 206320). New Box: (56848 206320) (59440 240880)
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (146704 180400) (146704 180400). New Box: (146704 176080) (187312 227920)
+[dataflow] [info] Area 1: 44789760. Area 2: -1. New Area: 89579520
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 2105118700
+[dataflow] [info] Area Ratio 1: 1.3055556. Area Ratio 2: -2105118700.
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (59440 301360) (59440 301360). New Box: (59440 68080) (290992 301360)
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (265936 206320) (265936 206320). New Box: (156208 176080) (265936 227920)
+[dataflow] [info] Area Ratio 1: 2. Area Ratio 2: -89579520.
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 54016450000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -54016450000.
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 5688299500
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (59440 322960) (59440 322960). New Box: (59440 68080) (290992 322960)
+[dataflow] [info] Area Ratio 1: 3.5277777. Area Ratio 2: -5688299500.
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 59017974000
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (187312 219280) (187312 219280). New Box: (156208 176080) (187312 227920)
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -59017974000.
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 1612431400
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (43024 292720) (43024 292720). New Box: (43024 68080) (290992 292720)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 55703530000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -55703530000.
+[dataflow] [info] Area Ratio 1: 1. Area Ratio 2: -1612431400.
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (59440 318640) (59440 318640). New Box: (59440 68080) (290992 318640)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 58017670000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -58017670000.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (290992 193360) (290992 193360). New Box: (156208 176080) (290992 227920)
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (43024 262480) (43024 262480). New Box: (43024 68080) (290992 262480)
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 6987202600
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 48204980000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -48204980000.
+[dataflow] [info] Area Ratio 1: 4.3333335. Area Ratio 2: -6987202600.
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (56848 314320) (56848 314320). New Box: (56848 68080) (290992 314320)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 57655620000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -57655620000.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (243472 219280) (243472 219280). New Box: (156208 176080) (243472 227920)
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (36976 310000) (36976 310000). New Box: (36976 68080) (290992 310000)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 61451550000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -61451550000.
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 4523766000
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (36976 322960) (36976 322960). New Box: (36976 68080) (290992 322960)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 64743596000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -64743596000.
+[dataflow] [info] Area Ratio 1: 2.8055556. Area Ratio 2: -4523766000.
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (49072 297040) (49072 297040). New Box: (49072 68080) (290992 297040)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 55390003000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -55390003000.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (239152 223600) (239152 223600). New Box: (156208 176080) (239152 227920)
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 4299817000
+[dataflow] [info] Box 1: (108688 68080) (108688 68080). Box 2: (135472 46480) (152752 63760). New Box: (108688 46480) (152752 68080)
+[dataflow] [info] Box 1: (56848 240880) (56848 240880). Box 2: (59440 210640) (59440 219280). New Box: (56848 210640) (59440 240880)
+[dataflow] [info] Box 1: (168304 33520) (168304 33520). Box 2: (135472 46480) (152752 63760). New Box: (135472 33520) (168304 63760)
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 78382080
+[dataflow] [info] Area 1: -1. Area 2: 298598400. New Area: 951782400
+[dataflow] [info] Area Ratio 1: 2.6666667. Area Ratio 2: -4299817000.
+[dataflow] [info] Area 1: -1. Area 2: 298598400. New Area: 992839700
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (36976 318640) (36976 318640). New Box: (36976 68080) (290992 318640)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 63646250000
+[dataflow] [info] Area Ratio 1: -78382080. Area Ratio 2: inf.
+[dataflow] [info] Area Ratio 1: -951782400. Area Ratio 2: 3.1875.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (252112 214960) (252112 214960). New Box: (156208 176080) (252112 227920)
+[dataflow] [info] Box 1: (56848 202000) (56848 202000). Box 2: (59440 210640) (59440 219280). New Box: (56848 202000) (59440 219280)
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 44789760
+[dataflow] [info] Area Ratio 1: -44789760. Area Ratio 2: inf.
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 4971663400
+[dataflow] [info] Area Ratio 1: 3.0833333. Area Ratio 2: -4971663400.
+[dataflow] [info] Area Ratio 1: -992839700. Area Ratio 2: 3.325.
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -63646250000.
+[dataflow] [info] Box 1: (156208 176080) (187312 227920). Box 2: (163120 223600) (163120 223600). New Box: (156208 176080) (187312 227920)
+[dataflow] [info] Area 1: 1612431400. Area 2: -1. New Area: 1612431400
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (42160 275440) (42160 275440). New Box: (42160 68080) (290992 275440)
+[dataflow] [info] Area Ratio 1: 1. Area Ratio 2: -1612431400.
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 51597804000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -51597804000.
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (59440 310000) (59440 310000). New Box: (59440 68080) (290992 310000)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 56017060000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -56017060000.
+[dataflow] [info] Box 1: (290992 68080) (290992 128560). Box 2: (43888 258160) (43888 258160). New Box: (43888 68080) (290992 258160)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 46969530000
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -46969530000.
+[dataflow] [info] Box 1: (59440 206320) (59440 206320). Box 2: (56848 202000) (59440 219280). New Box: (56848 202000) (59440 219280)
+[dataflow] [info] Box 1: (163120 262480) (163120 262480). Box 2: (88816 310000) (160528 322960). New Box: (88816 262480) (163120 322960)
+[dataflow] [info] Area 1: -1. Area 2: 44789760. New Area: 44789760
+[dataflow] [info] Area 1: -1. Area 2: 929387500. New Area: 4493906000
+[dataflow] [info] Area Ratio 1: -44789760. Area Ratio 2: 1.
+[dataflow] [info] Area Ratio 1: -4493906000. Area Ratio 2: 4.8353415.
+[dataflow] [info] Box 1: (59440 206320) (59440 206320). Box 2: (56848 193360) (59440 210640). New Box: (56848 193360) (59440 210640)
+[dataflow] [info] Area 1: -1. Area 2: 44789760. New Area: 44789760
+[dataflow] [info] Area Ratio 1: -44789760. Area Ratio 2: 1.
+[dataflow] [info] Box 1: (59440 206320) (59440 206320). Box 2: (56848 223600) (59440 240880). New Box: (56848 206320) (59440 240880)
+[dataflow] [info] Area 1: -1. Area 2: 44789760. New Area: 89579520
+[dataflow] [info] Area Ratio 1: -89579520. Area Ratio 2: 2.
+[dataflow] [info] Box 1: (108688 318640) (160528 322960). Box 2: (163120 262480) (163120 262480). New Box: (108688 262480) (163120 322960)
+[dataflow] [info] Area 1: 223948800. Area 2: -1. New Area: 3292047400
+[dataflow] [info] Area Ratio 1: 14.7. Area Ratio 2: -3292047400.
+[dataflow] [info] Box 1: (163120 262480) (163120 262480). Box 2: (88816 310000) (160528 322960). New Box: (88816 262480) (163120 322960)
+[dataflow] [info] Area 1: -1. Area 2: 929387500. New Area: 4493906000
+[dataflow] [info] Area Ratio 1: -4493906000. Area Ratio 2: 4.8353415.
+[dataflow] [info] Box 1: (31792 214960) (56848 232240). Box 2: (34384 214960) (34384 214960). New Box: (31792 214960) (56848 232240)
+[dataflow] [info] Box 1: (59440 310000) (59440 310000). Box 2: (290992 68080) (290992 128560). New Box: (59440 68080) (290992 310000)
+[dataflow] [info] Area 1: 432967680. Area 2: -1. New Area: 432967680
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 56017060000
+[dataflow] [info] Area Ratio 1: -56017060000. Area Ratio 2: inf.
+[dataflow] [info] Area Ratio 1: 1. Area Ratio 2: -432967680.
+[dataflow] [info] Box 1: (56848 193360) (59440 210640). Box 2: (59440 206320) (59440 206320). New Box: (56848 193360) (59440 210640)
+[dataflow] [info] Area 1: 44789760. Area 2: -1. New Area: 44789760
+[dataflow] [info] Area Ratio 1: 1. Area Ratio 2: -44789760.
+[dataflow] [info] Box 1: (34384 214960) (34384 214960). Box 2: (31792 214960) (56848 232240). New Box: (31792 214960) (56848 232240)
+[dataflow] [info] Area 1: -1. Area 2: 432967680. New Area: 432967680
+[dataflow] [info] Area Ratio 1: -432967680. Area Ratio 2: 1.
+[dataflow] [info] Box 1: (59440 206320) (59440 206320). Box 2: (56848 202000) (59440 219280). New Box: (56848 202000) (59440 219280)
+[dataflow] [info] Box 1: (34384 214960) (34384 214960). Box 2: (31792 206320) (34384 210640). New Box: (31792 206320) (34384 214960)
+[dataflow] [info] Area 1: -1. Area 2: 11197440. New Area: 22394880
+[dataflow] [info] Area Ratio 1: -22394880. Area Ratio 2: 2.
+[dataflow] [info] Area 1: -1. Area 2: 44789760. New Area: 44789760
+[dataflow] [info] Area Ratio 1: -44789760. Area Ratio 2: 1.
+[dataflow] [info] Box 1: (59440 206320) (59440 206320). Box 2: (56848 223600) (59440 240880). New Box: (56848 206320) (59440 240880)
+[dataflow] [info] Area 1: -1. Area 2: 44789760. New Area: 89579520
+[dataflow] [info] Area Ratio 1: -89579520. Area Ratio 2: 2.
+[dataflow] [info] Box 1: (88816 310000) (160528 322960). Box 2: (163120 262480) (163120 262480). New Box: (88816 262480) (163120 322960)
+[dataflow] [info] Area 1: 929387500. Area 2: -1. New Area: 4493906000
+[dataflow] [info] Area Ratio 1: 4.8353415. Area Ratio 2: -4493906000.
+[dataflow] [info] Box 1: (116464 63760) (116464 63760). Box 2: (135472 46480) (152752 63760). New Box: (116464 46480) (152752 63760)
+[dataflow] [info] Area 1: -1. Area 2: 298598400. New Area: 627056640
+[dataflow] [info] Box 1: (113008 72400) (113008 72400). Box 2: (135472 46480) (152752 63760). New Box: (113008 46480) (152752 72400)
+[dataflow] [info] Area Ratio 1: -627056640. Area Ratio 2: 2.1.
+[dataflow] [info] Area 1: -1. Area 2: 298598400. New Area: 1030164500
+[dataflow] [info] Area Ratio 1: -1030164500. Area Ratio 2: 3.45.
+[dataflow] [info] Box 1: (88816 310000) (100912 322960). Box 2: (163120 262480) (163120 262480). New Box: (88816 262480) (163120 322960)
+[dataflow] [info] Area 1: 156764160. Area 2: -1. New Area: 4493906000
+[dataflow] [info] Area Ratio 1: 28.666666. Area Ratio 2: -4493906000.
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (103504 214960) (103504 214960). New Box: (103504 197680) (111280 214960)
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (103504 214960) (103504 214960). New Box: (103504 197680) (111280 214960)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 134369280
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -134369280.
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 134369280
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (88816 206320) (88816 206320). New Box: (88816 197680) (111280 206320)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 194088960
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -194088960.
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -134369280.
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (135472 223600) (135472 223600). New Box: (111280 197680) (135472 223600)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 627056640
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -627056640.
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (88816 206320) (88816 206320). New Box: (88816 197680) (111280 206320)
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (135472 214960) (135472 214960). New Box: (111280 197680) (135472 214960)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 418037760
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -418037760.
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 194088960
+[dataflow] [info] Box 1: (34384 206320) (34384 206320). Box 2: (31792 214960) (56848 232240). New Box: (31792 206320) (56848 232240)
+[dataflow] [info] Area 1: -1. Area 2: 432967680. New Area: 649451500
+[dataflow] [info] Area Ratio 1: -649451500. Area Ratio 2: 1.5.
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -194088960.
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (135472 223600) (135472 223600). New Box: (111280 197680) (135472 223600)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 627056640
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -627056640.
+[dataflow] [info] Box 1: (111280 197680) (111280 206320). Box 2: (135472 214960) (135472 214960). New Box: (111280 197680) (135472 214960)
+[dataflow] [info] Area 1: 0. Area 2: -1. New Area: 418037760
+[dataflow] [info] Area Ratio 1: inf. Area Ratio 2: -418037760.
+[dataflow] [info] Box 1: (34384 206320) (34384 206320). Box 2: (31792 214960) (56848 232240). New Box: (31792 206320) (56848 232240)
+[dataflow] [info] Area 1: -1. Area 2: 432967680. New Area: 649451500
+[dataflow] [info] Box 1: (59440 193360) (59440 193360). Box 2: (56848 202000) (59440 240880). New Box: (56848 193360) (59440 240880)
+[dataflow] [info] Area Ratio 1: -649451500. Area Ratio 2: 1.5.
+[dataflow] [info] Box 1: (59440 193360) (59440 193360). Box 2: (56848 202000) (59440 240880). New Box: (56848 193360) (59440 240880)
+[dataflow] [info] Area 1: -1. Area 2: 100776960. New Area: 123171840
+[dataflow] [info] Area 1: -1. Area 2: 100776960. New Area: 123171840
+[dataflow] [info] Area Ratio 1: -123171840. Area Ratio 2: 1.2222222.
+[dataflow] [info] Area Ratio 1: -123171840. Area Ratio 2: 1.2222222.
+[dataflow] [info] Box 1: (31792 214960) (56848 232240). Box 2: (34384 214960) (34384 214960). New Box: (31792 214960) (56848 232240)
+[dataflow] [info] Area 1: 432967680. Area 2: -1. New Area: 432967680
+[dataflow] [info] Area Ratio 1: 1. Area Ratio 2: -432967680.
+[dataflow] [info] Box 1: (31792 214960) (56848 232240). Box 2: (34384 214960) (34384 214960). New Box: (31792 214960) (56848 232240)
+[dataflow] [info] Area 1: 432967680. Area 2: -1. New Area: 432967680
+[dataflow] [info] Area Ratio 1: 1. Area Ratio 2: -432967680.
+[dataflow] [info] Box 1: (56848 202000) (56848 202000). Box 2: (59440 210640) (59440 219280). New Box: (56848 202000) (59440 219280)
+[dataflow] [info] Box 1: (56848 202000) (56848 202000). Box 2: (59440 210640) (59440 219280). New Box: (56848 202000) (59440 219280)
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 44789760
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 44789760
+[dataflow] [info] Area Ratio 1: -44789760. Area Ratio 2: inf.
+[dataflow] [info] Area Ratio 1: -44789760. Area Ratio 2: inf.
+[dataflow] [info] Box 1: (56848 240880) (56848 240880). Box 2: (59440 210640) (59440 219280). New Box: (56848 210640) (59440 240880)
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 78382080
+[dataflow] [info] Area Ratio 1: -78382080. Area Ratio 2: inf.
+[dataflow] [info] Box 1: (56848 240880) (56848 240880). Box 2: (59440 210640) (59440 219280). New Box: (56848 210640) (59440 240880)
+[dataflow] [info] Area 1: -1. Area 2: 0. New Area: 78382080
+[dataflow] [info] Area Ratio 1: -78382080. Area Ratio 2: inf.
+[dataflow] [info]   finished in 0.03s, processed 63 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 31 new unique results
+[dataflow] [info]   total: 38 unique states
+[dataflow] [info] got 297 voting groups
+[dataflow] [info] majority voting took 0.01s
+[dataflow] [info] iteration 1
+[dataflow] [info] starting pipeline with 56 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info]   total: 4 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info] Box 1: (88816 310000) (160528 322960). Box 2: (163120 262480) (163120 262480). New Box: (88816 262480) (163120 322960)
+[dataflow] [info] Area 1: 929387500. Area 2: -1. New Area: 4493906000
+[dataflow] [info] Area Ratio 1: 4.8353415. Area Ratio 2: -4493906000.
+[dataflow] [info] Box 1: (163120 262480) (163120 262480). Box 2: (88816 310000) (160528 322960). New Box: (88816 262480) (163120 322960)
+[dataflow] [info] Area 1: -1. Area 2: 929387500. New Area: 4493906000
+[dataflow] [info] Area Ratio 1: -4493906000. Area Ratio 2: 4.8353415.
+[dataflow] [info] Box 1: (54256 171760) (91408 189040). Box 2: (59440 184720) (59440 184720). New Box: (54256 171760) (91408 189040)
+[dataflow] [info] Box 1: (59440 184720) (59440 184720). Box 2: (54256 171760) (91408 189040). New Box: (54256 171760) (91408 189040)
+[dataflow] [info] Area 1: 641986560. Area 2: -1. New Area: 641986560
+[dataflow] [info] Area 1: -1. Area 2: 641986560. New Area: 641986560
+[dataflow] [info] Area Ratio 1: -641986560. Area Ratio 2: 1.
+[dataflow] [info] Area Ratio 1: 1. Area Ratio 2: -641986560.
+[dataflow] [info] Box 1: (163120 262480) (163120 262480). Box 2: (88816 310000) (160528 322960). New Box: (88816 262480) (163120 322960)
+[dataflow] [info] Area 1: -1. Area 2: 929387500. New Area: 4493906000
+[dataflow] [info] Area Ratio 1: -4493906000. Area Ratio 2: 4.8353415.
+[dataflow] [info] Box 1: (54256 171760) (91408 189040). Box 2: (59440 184720) (59440 184720). New Box: (54256 171760) (91408 189040)
+[dataflow] [info] Box 1: (54256 171760) (91408 189040). Box 2: (59440 184720) (59440 184720). New Box: (54256 171760) (91408 189040)
+[dataflow] [info] Area 1: 641986560. Area 2: -1. New Area: 641986560
+[dataflow] [info] Area 1: 641986560. Area 2: -1. New Area: 641986560
+[dataflow] [info] Area Ratio 1: 1. Area Ratio 2: -641986560.
+[dataflow] [info] Area Ratio 1: 1. Area Ratio 2: -641986560.
+[dataflow] [info]   finished in 0.01s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 8 new unique results
+[dataflow] [info]   total: 12 unique states
+[dataflow] [info] got 150 voting groups
+[dataflow] [info] majority voting took 0.01s
+[dataflow] [info] iteration 2
+[dataflow] [info] starting pipeline with 56 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 2 new unique results
+[dataflow] [info]   total: 2 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info] Box 1: (88816 310000) (160528 322960). Box 2: (163120 262480) (163120 262480). New Box: (88816 262480) (163120 322960)
+[dataflow] [info] Area 1: 929387500. Area 2: -1. New Area: 4493906000
+[dataflow] [info] Area Ratio 1: 4.8353415. Area Ratio 2: -4493906000.
+[dataflow] [info]   finished in 0.01s, processed 18 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info]   total: 6 unique states
+[dataflow] [info] got 112 voting groups
+[dataflow] [info] majority voting took 0.01s
+[dataflow] [info] result does not improve anymore
+[dataflow] [info] voting done
+[dataflow] [info] got final result
+[dataflow] [info] dataflow processing finished in 0.22s
+[dataflow] [info] writing dataflow graph to 'dana_results/graph.dot' ...
+[dataflow] [info] successfully written dataflow graph to 'dana_results/graph.dot'.
+[dataflow] [info] writing dataflow gate groups to 'dana_results/groups.txt' ...
+[dataflow] [info] successfully written dataflow gate groups to 'dana_results/groups.txt'.
+[netlist_persistent] [info] serialized netlist in 0.04 seconds
+[core] [info] unloading plugin 'dataflow'...
+[core] [info] unloading plugin 'hgl_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default HGL Parser' for file extension '.hgl'.
+[core] [info] unloading plugin 'hgl_writer'...
+[gate_library_writer] [info] unregistered gate library writer 'Default HGL Writer' for file extension '.hgl'.
+[core] [info] unloading plugin 'liberty_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default Liberty Parser' for file extension '.lib'.
+[core] [info] unloading plugin 'verilog_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default Verilog Parser' which was registered for file type '.v'
+[core] [info] unloading plugin 'verilog_writer'...
+[netlist_writer] [info] unregistered netlist writer 'Default Verilog Writer' for file extension '.v'.
+[core] [info] unloading plugin 'vhdl_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
+[core] [info] unloaded all 7 plugins
