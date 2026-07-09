@@ -1,0 +1,330 @@
+State:
+
+ID:15, Size:8, CLK: {313}, EN: {}, R: {88}, S: {}
+  Successors:   {5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 18, 20, 27, 28}
+  Predecessors: {4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23}
+Regfile_reg_0__0_, type: FD2, id: 400, RS: 
+Regfile_reg_0__7_, type: FD2, id: 401, RS: 
+Regfile_reg_0__6_, type: FD2, id: 402, RS: 
+Regfile_reg_0__5_, type: FD2, id: 403, RS: 
+Regfile_reg_0__4_, type: FD2, id: 404, RS: 
+Regfile_reg_0__3_, type: FD2, id: 405, RS: 
+Regfile_reg_0__2_, type: FD2, id: 406, RS: 
+Regfile_reg_0__1_, type: FD2, id: 407, RS: 
+
+ID:14, Size:8, CLK: {314}, EN: {}, R: {88}, S: {}
+  Successors:   {5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 20, 27, 28}
+  Predecessors: {4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23}
+Regfile_reg_1__2_, type: FD2, id: 344, RS: 
+Regfile_reg_1__3_, type: FD2, id: 351, RS: 
+Regfile_reg_1__4_, type: FD2, id: 358, RS: 
+Regfile_reg_1__5_, type: FD2, id: 365, RS: 
+Regfile_reg_1__6_, type: FD2, id: 372, RS: 
+Regfile_reg_1__7_, type: FD2, id: 379, RS: 
+Regfile_reg_1__1_, type: FD2, id: 386, RS: 
+Regfile_reg_1__0_, type: FD2, id: 393, RS: 
+
+ID:13, Size:8, CLK: {316}, EN: {}, R: {88}, S: {}
+  Successors:   {5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 20, 27, 28}
+  Predecessors: {4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23}
+Regfile_reg_3__2_, type: FD2, id: 343, RS: 
+Regfile_reg_3__3_, type: FD2, id: 350, RS: 
+Regfile_reg_3__4_, type: FD2, id: 357, RS: 
+Regfile_reg_3__5_, type: FD2, id: 364, RS: 
+Regfile_reg_3__6_, type: FD2, id: 371, RS: 
+Regfile_reg_3__7_, type: FD2, id: 378, RS: 
+Regfile_reg_3__1_, type: FD2, id: 385, RS: 
+Regfile_reg_3__0_, type: FD2, id: 392, RS: 
+
+ID:12, Size:8, CLK: {318}, EN: {}, R: {88}, S: {}
+  Successors:   {5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 20, 27, 28}
+  Predecessors: {4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23}
+Regfile_reg_5__2_, type: FD2, id: 342, RS: 
+Regfile_reg_5__3_, type: FD2, id: 349, RS: 
+Regfile_reg_5__4_, type: FD2, id: 356, RS: 
+Regfile_reg_5__5_, type: FD2, id: 363, RS: 
+Regfile_reg_5__6_, type: FD2, id: 370, RS: 
+Regfile_reg_5__7_, type: FD2, id: 377, RS: 
+Regfile_reg_5__1_, type: FD2, id: 384, RS: 
+Regfile_reg_5__0_, type: FD2, id: 391, RS: 
+
+ID:11, Size:8, CLK: {320}, EN: {}, R: {88}, S: {}
+  Successors:   {5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 20, 27, 28}
+  Predecessors: {4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23}
+Regfile_reg_7__2_, type: FD2, id: 341, RS: 
+Regfile_reg_7__3_, type: FD2, id: 348, RS: 
+Regfile_reg_7__4_, type: FD2, id: 355, RS: 
+Regfile_reg_7__5_, type: FD2, id: 362, RS: 
+Regfile_reg_7__6_, type: FD2, id: 369, RS: 
+Regfile_reg_7__7_, type: FD2, id: 376, RS: 
+Regfile_reg_7__1_, type: FD2, id: 383, RS: 
+Regfile_reg_7__0_, type: FD2, id: 390, RS: 
+
+ID:10, Size:8, CLK: {319}, EN: {}, R: {88}, S: {}
+  Successors:   {5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 20, 27, 28}
+  Predecessors: {4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23}
+Regfile_reg_6__2_, type: FD2, id: 340, RS: 
+Regfile_reg_6__3_, type: FD2, id: 347, RS: 
+Regfile_reg_6__4_, type: FD2, id: 354, RS: 
+Regfile_reg_6__5_, type: FD2, id: 361, RS: 
+Regfile_reg_6__6_, type: FD2, id: 368, RS: 
+Regfile_reg_6__7_, type: FD2, id: 375, RS: 
+Regfile_reg_6__1_, type: FD2, id: 382, RS: 
+Regfile_reg_6__0_, type: FD2, id: 389, RS: 
+
+ID:9, Size:21, CLK: {309}, EN: {}, R: {88}, S: {}
+  Successors:   {1, 4, 6, 9, 16, 23}
+  Predecessors: {1, 4, 6, 9, 17, 18, 19, 20, 21, 23, 26, 27, 28}
+Instr_Prefetch_reg,  type: FD2, id: 222, RS: 
+Program_Ctr_reg_0_,  type: FD2, id: 254, RS: 
+Program_Ctr_reg_1_,  type: FD2, id: 255, RS: 
+Program_Ctr_reg_2_,  type: FD2, id: 256, RS: 
+Program_Ctr_reg_3_,  type: FD2, id: 257, RS: 
+Program_Ctr_reg_4_,  type: FD2, id: 258, RS: 
+Program_Ctr_reg_5_,  type: FD2, id: 259, RS: 
+Program_Ctr_reg_6_,  type: FD2, id: 260, RS: 
+Program_Ctr_reg_7_,  type: FD2, id: 261, RS: 
+Program_Ctr_reg_8_,  type: FD2, id: 262, RS: 
+Program_Ctr_reg_9_,  type: FD2, id: 263, RS: 
+Program_Ctr_reg_10_, type: FD2, id: 264, RS: 
+Program_Ctr_reg_11_, type: FD2, id: 265, RS: 
+Program_Ctr_reg_12_, type: FD2, id: 266, RS: 
+Program_Ctr_reg_13_, type: FD2, id: 267, RS: 
+Program_Ctr_reg_14_, type: FD2, id: 268, RS: 
+Program_Ctr_reg_15_, type: FD2, id: 269, RS: 
+Flags_reg_7_,        type: FD2, id: 306, RS: 
+Flags_reg_6_,        type: FD2, id: 307, RS: 
+Flags_reg_5_,        type: FD2, id: 308, RS: 
+Flags_reg_4_,        type: FD2, id: 309, RS: 
+
+ID:8, Size:8, CLK: {315}, EN: {}, R: {88}, S: {}
+  Successors:   {5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 20, 27, 28}
+  Predecessors: {4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23}
+Regfile_reg_2__2_, type: FD2, id: 338, RS: 
+Regfile_reg_2__3_, type: FD2, id: 345, RS: 
+Regfile_reg_2__4_, type: FD2, id: 352, RS: 
+Regfile_reg_2__5_, type: FD2, id: 359, RS: 
+Regfile_reg_2__6_, type: FD2, id: 366, RS: 
+Regfile_reg_2__7_, type: FD2, id: 373, RS: 
+Regfile_reg_2__1_, type: FD2, id: 380, RS: 
+Regfile_reg_2__0_, type: FD2, id: 387, RS: 
+
+ID:7, Size:8, CLK: {317}, EN: {}, R: {88}, S: {}
+  Successors:   {5, 7, 8, 10, 11, 12, 13, 14, 15, 16, 20, 27, 28}
+  Predecessors: {4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 23}
+Regfile_reg_4__2_, type: FD2, id: 339, RS: 
+Regfile_reg_4__3_, type: FD2, id: 346, RS: 
+Regfile_reg_4__4_, type: FD2, id: 353, RS: 
+Regfile_reg_4__5_, type: FD2, id: 360, RS: 
+Regfile_reg_4__6_, type: FD2, id: 367, RS: 
+Regfile_reg_4__7_, type: FD2, id: 374, RS: 
+Regfile_reg_4__1_, type: FD2, id: 381, RS: 
+Regfile_reg_4__0_, type: FD2, id: 388, RS: 
+
+ID:6, Size:11, CLK: {305}, EN: {}, R: {88}, S: {}
+  Successors:   {0, 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 26, 27, 28}
+  Predecessors: {0, 6, 9, 17, 19, 20, 21, 23, 26, 27, 28}
+Opcode_reg_0_,   type: FD2, id: 223, RS: 
+Opcode_reg_4_,   type: FD2, id: 230, RS: 
+Opcode_reg_3_,   type: FD2, id: 231, RS: 
+Opcode_reg_2_,   type: FD2, id: 232, RS: 
+Opcode_reg_1_,   type: FD2, id: 233, RS: 
+SubOp_reg_2_,    type: FD2, id: 395, RS: 
+SubOp_reg_1_,    type: FD2, id: 396, RS: 
+SubOp_p1_reg_2_, type: FD2, id: 397, RS: 
+SubOp_p1_reg_1_, type: FD2, id: 398, RS: 
+SubOp_p1_reg_0_, type: FD2, id: 408, RS: 
+SubOp_reg_0_,    type: FD2, id: 409, RS: 
+
+ID:1, Size:8, CLK: {307}, EN: {}, R: {88}, S: {}
+  Successors:   {9}
+  Predecessors: {6, 9, 17, 19, 20, 21, 23, 26, 27, 28}
+Operand2_reg_7_, type: FD2, id: 238, RS: 
+Operand2_reg_6_, type: FD2, id: 239, RS: 
+Operand2_reg_5_, type: FD2, id: 240, RS: 
+Operand2_reg_4_, type: FD2, id: 241, RS: 
+Operand2_reg_3_, type: FD2, id: 242, RS: 
+Operand2_reg_2_, type: FD2, id: 243, RS: 
+Operand2_reg_1_, type: FD2, id: 244, RS: 
+Operand2_reg_0_, type: FD2, id: 245, RS: 
+
+ID:0, Size:8, CLK: {308}, EN: {}, R: {88}, S: {}
+  Successors:   {6}
+  Predecessors: {6, 17, 19, 21, 23}
+Prefetch_reg_2_, type: FD2, id: 234, RS: 
+Prefetch_reg_1_, type: FD2, id: 235, RS: 
+Prefetch_reg_0_, type: FD2, id: 236, RS: 
+Prefetch_reg_7_, type: FD2, id: 300, RS: 
+Prefetch_reg_6_, type: FD2, id: 301, RS: 
+Prefetch_reg_5_, type: FD2, id: 302, RS: 
+Prefetch_reg_4_, type: FD2, id: 303, RS: 
+Prefetch_reg_3_, type: FD2, id: 304, RS: 
+
+ID:2, Size:16, CLK: {310}, EN: {}, R: {88}, S: {}
+  Successors:   {2}
+  Predecessors: {2, 6, 17, 19, 23}
+Stack_Ptr_reg_1_,  type: FD4, id: 290, RS: 
+Stack_Ptr_reg_2_,  type: FD4, id: 291, RS: 
+Stack_Ptr_reg_3_,  type: FD4, id: 292, RS: 
+Stack_Ptr_reg_4_,  type: FD4, id: 293, RS: 
+Stack_Ptr_reg_5_,  type: FD4, id: 294, RS: 
+Stack_Ptr_reg_6_,  type: FD4, id: 295, RS: 
+Stack_Ptr_reg_7_,  type: FD4, id: 296, RS: 
+Stack_Ptr_reg_8_,  type: FD4, id: 312, RS: 
+Stack_Ptr_reg_9_,  type: FD4, id: 313, RS: 
+Stack_Ptr_reg_10_, type: FD2, id: 322, RS: 
+Stack_Ptr_reg_11_, type: FD2, id: 323, RS: 
+Stack_Ptr_reg_12_, type: FD2, id: 324, RS: 
+Stack_Ptr_reg_13_, type: FD2, id: 325, RS: 
+Stack_Ptr_reg_14_, type: FD2, id: 326, RS: 
+Stack_Ptr_reg_15_, type: FD2, id: 327, RS: 
+Stack_Ptr_reg_0_,  type: FD4, id: 394, RS: 
+
+ID:3, Size:16, CLK: {312}, EN: {}, R: {88}, S: {}
+  Successors:   {3}
+  Predecessors: {3, 17, 19, 22, 23}
+ISR_Addr_reg_8_,  type: FD4, id: 314, RS: 
+ISR_Addr_reg_9_,  type: FD4, id: 315, RS: 
+ISR_Addr_reg_10_, type: FD4, id: 316, RS: 
+ISR_Addr_reg_11_, type: FD4, id: 317, RS: 
+ISR_Addr_reg_12_, type: FD4, id: 318, RS: 
+ISR_Addr_reg_13_, type: FD4, id: 319, RS: 
+ISR_Addr_reg_14_, type: FD4, id: 320, RS: 
+ISR_Addr_reg_15_, type: FD4, id: 321, RS: 
+ISR_Addr_reg_4_,  type: FD4, id: 328, RS: 
+ISR_Addr_reg_5_,  type: FD4, id: 329, RS: 
+ISR_Addr_reg_6_,  type: FD4, id: 330, RS: 
+ISR_Addr_reg_7_,  type: FD4, id: 331, RS: 
+ISR_Addr_reg_1_,  type: FD2, id: 332, RS: 
+ISR_Addr_reg_2_,  type: FD2, id: 333, RS: 
+ISR_Addr_reg_3_,  type: FD2, id: 334, RS: 
+ISR_Addr_reg_0_,  type: FD2, id: 399, RS: 
+
+ID:24, Size:1, CLK: {87}, EN: {}, R: {88}, S: {}
+  Successors:   {29}
+  Predecessors: {17, 19, 23}
+Ack_Q_reg, type: FD2, id: 418, RS: 
+
+ID:25, Size:1, CLK: {87}, EN: {}, R: {88}, S: {}
+  Successors:   {21, 22}
+  Predecessors: {29}
+Int_Ack_reg, type: FD2, id: 229, RS: 
+
+ID:26, Size:1, CLK: {1713}, EN: {}, R: {88}, S: {}
+  Successors:   {1, 4, 6, 9, 16, 23, 26}
+  Predecessors: {4, 6, 17, 18, 19, 21, 23, 26}
+Flags_reg_3_, type: FD2, id: 310, RS: 
+
+ID:27, Size:1, CLK: {1713}, EN: {}, R: {88}, S: {}
+  Successors:   {1, 4, 6, 9, 16, 23, 27}
+  Predecessors: {4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 19, 20, 21, 23, 27}
+Flags_reg_0_, type: FD2, id: 298, RS: 
+
+ID:29, Size:1, CLK: {87}, EN: {}, R: {88}, S: {}
+  Successors:   {25}
+  Predecessors: {24}
+Ack_Q1_reg, type: FD2, id: 421, RS: 
+
+ID:28, Size:1, CLK: {1713}, EN: {}, R: {88}, S: {}
+  Successors:   {1, 4, 6, 9, 16, 23, 28}
+  Predecessors: {4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 23, 28}
+Flags_reg_2_, type: FD2, id: 305, RS: 
+
+ID:23, Size:2, CLK: {87}, EN: {}, R: {88}, S: {}
+  Successors:   {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 27, 28}
+  Predecessors: {6, 9, 17, 19, 20, 21, 23, 26, 27, 28}
+CPU_State_reg_0_, type: FD2, id: 214, RS: 
+CPU_State_reg_1_, type: FD2, id: 224, RS: 
+
+ID:22, Size:1, CLK: {87}, EN: {}, R: {88}, S: {}
+  Successors:   {3, 17, 21, 22}
+  Predecessors: {17, 22, 25}
+Wait_for_FSM_reg, type: FD2, id: 221, RS: 
+
+ID:5, Size:16, CLK: {87}, EN: {}, R: {}, S: {}
+  Successors:   {14, 15, 27}
+  Predecessors: {6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 19, 23}
+Mult_reg_1_,  type: FD1, id: 271, RS: 
+Mult_reg_3_,  type: FD1, id: 272, RS: 
+Mult_reg_4_,  type: FD1, id: 273, RS: 
+Mult_reg_5_,  type: FD1, id: 274, RS: 
+Mult_reg_6_,  type: FD1, id: 275, RS: 
+Mult_reg_8_,  type: FD1, id: 276, RS: 
+Mult_reg_9_,  type: FD1, id: 277, RS: 
+Mult_reg_10_, type: FD1, id: 278, RS: 
+Mult_reg_11_, type: FD1, id: 279, RS: 
+Mult_reg_12_, type: FD1, id: 280, RS: 
+Mult_reg_13_, type: FD1, id: 281, RS: 
+Mult_reg_14_, type: FD1, id: 282, RS: 
+Mult_reg_15_, type: FD1, id: 283, RS: 
+Mult_reg_7_,  type: FD1, id: 297, RS: 
+Mult_reg_0_,  type: FD1, id: 335, RS: 
+Mult_reg_2_,  type: FD1, id: 336, RS: 
+
+ID:21, Size:1, CLK: {87}, EN: {}, R: {88}, S: {}
+  Successors:   {0, 1, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 23, 26, 27}
+  Predecessors: {22, 25}
+Int_Req_reg, type: FD2, id: 299, RS: 
+
+ID:4, Size:8, CLK: {306}, EN: {}, R: {88}, S: {}
+  Successors:   {7, 8, 9, 10, 11, 12, 13, 14, 15, 20, 26, 27, 28}
+  Predecessors: {6, 9, 17, 19, 20, 21, 23, 26, 27, 28}
+Operand1_reg_7_, type: FD2, id: 246, RS: 
+Operand1_reg_6_, type: FD2, id: 247, RS: 
+Operand1_reg_5_, type: FD2, id: 248, RS: 
+Operand1_reg_4_, type: FD2, id: 249, RS: 
+Operand1_reg_3_, type: FD2, id: 250, RS: 
+Operand1_reg_2_, type: FD2, id: 251, RS: 
+Operand1_reg_1_, type: FD2, id: 252, RS: 
+Operand1_reg_0_, type: FD2, id: 253, RS: 
+
+ID:20, Size:1, CLK: {1713}, EN: {}, R: {88}, S: {}
+  Successors:   {1, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 23, 27, 28}
+  Predecessors: {4, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 23}
+Flags_reg_1_, type: FD2, id: 337, RS: 
+
+ID:19, Size:3, CLK: {1713}, EN: {}, R: {88}, S: {}
+  Successors:   {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 23, 24, 26, 27, 28}
+  Predecessors: {6, 17, 19, 21, 23}
+CPU_State_reg_5_, type: FD2, id: 225, RS: 
+CPU_State_reg_2_, type: FD2, id: 226, RS: 
+CPU_State_reg_3_, type: FD2, id: 228, RS: 
+
+ID:18, Size:7, CLK: {311}, EN: {}, R: {88}, S: {}
+  Successors:   {7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 20, 26, 28}
+  Predecessors: {6, 15, 17, 19, 23}
+Int_Mask_reg_1_, type: FD4, id: 284, RS: 
+Int_Mask_reg_7_, type: FD4, id: 285, RS: 
+Int_Mask_reg_6_, type: FD4, id: 286, RS: 
+Int_Mask_reg_5_, type: FD4, id: 287, RS: 
+Int_Mask_reg_4_, type: FD4, id: 288, RS: 
+Int_Mask_reg_3_, type: FD4, id: 289, RS: 
+Int_Mask_reg_2_, type: FD4, id: 311, RS: 
+
+ID:17, Size:9, CLK: {87}, EN: {}, R: {88}, S: {}
+  Successors:   {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 26, 27, 28}
+  Predecessors: {6, 17, 18, 19, 21, 22, 23}
+Pending_reg_1_,   type: FD2, id: 215, RS: 
+Pending_reg_2_,   type: FD2, id: 216, RS: 
+Pending_reg_3_,   type: FD2, id: 217, RS: 
+Pending_reg_4_,   type: FD2, id: 218, RS: 
+Pending_reg_6_,   type: FD2, id: 219, RS: 
+Pending_reg_7_,   type: FD2, id: 220, RS: 
+CPU_State_reg_4_, type: FD2, id: 227, RS: 
+Pending_reg_5_,   type: FD2, id: 237, RS: 
+Pending_reg_0_,   type: FD2, id: 270, RS: 
+
+ID:16, Size:10, CLK: {87}, EN: {}, R: {88}, S: {}
+  Successors:   {}
+  Predecessors: {6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 19, 20, 21, 23, 26, 27, 28}
+Wr_Data_reg_2_, type: FD2, id: 410, RS: 
+Wr_Data_reg_7_, type: FD2, id: 411, RS: 
+Wr_Data_reg_6_, type: FD2, id: 412, RS: 
+Wr_Data_reg_5_, type: FD2, id: 413, RS: 
+Wr_Data_reg_4_, type: FD2, id: 414, RS: 
+Wr_Data_reg_3_, type: FD2, id: 415, RS: 
+Wr_Data_reg_1_, type: FD2, id: 416, RS: 
+Wr_Data_reg_0_, type: FD2, id: 417, RS: 
+Wr_Enable_reg,  type: FD2, id: 419, RS: 
+Rd_Enable_reg,  type: FD4, id: 420, RS: 
+

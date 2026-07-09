@@ -72,3 +72,65 @@
 [netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
 [netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
 [core] [info] unloaded all 7 plugins
+[netlist_persistent] [info] deserialized '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/hal-benchmarks/crypto/des/des_lsi_10k_synopsys/des_lsi_10k_synopsys.hal' in 0.26 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 0 layout coordinate entries from ''.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 19976
+[dataflow] [info]   #target gates: 1976
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.08s
+[dataflow] [info] pre-processing took 0.09s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 56 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.27s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 6 new unique results
+[dataflow] [info]   total: 6 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.20s, processed 54 passes, filtering results...
+[dataflow] [info]   filtered results in 0.01s, got 14 new unique results
+[dataflow] [info]   total: 20 unique states
+[dataflow] [info] got 2076 voting groups
+[dataflow] [info] majority voting took 0.06s
+[dataflow] [info] iteration 1
+[dataflow] [info] starting pipeline with 56 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 7 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 4 new unique results
+[dataflow] [info]   total: 4 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.01s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 3 new unique results
+[dataflow] [info]   total: 7 unique states
+[dataflow] [info] got 23 voting groups
+[dataflow] [info] majority voting took 0.04s
+[dataflow] [info] result does not improve anymore
+[dataflow] [info] voting done
+[dataflow] [info] got final result
+[dataflow] [info] dataflow processing finished in 0.76s
+[dataflow] [info] writing dataflow graph to 'dana_results/graph.dot' ...
+[dataflow] [info] successfully written dataflow graph to 'dana_results/graph.dot'.
+[dataflow] [info] writing dataflow gate groups to 'dana_results/groups.txt' ...
+[dataflow] [info] successfully written dataflow gate groups to 'dana_results/groups.txt'.
+[netlist_persistent] [info] serialized netlist in 0.44 seconds
+[core] [info] unloading plugin 'dataflow'...
+[core] [info] unloading plugin 'hgl_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default HGL Parser' for file extension '.hgl'.
+[core] [info] unloading plugin 'hgl_writer'...
+[gate_library_writer] [info] unregistered gate library writer 'Default HGL Writer' for file extension '.hgl'.
+[core] [info] unloading plugin 'liberty_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default Liberty Parser' for file extension '.lib'.
+[core] [info] unloading plugin 'verilog_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default Verilog Parser' which was registered for file type '.v'
+[core] [info] unloading plugin 'verilog_writer'...
+[netlist_writer] [info] unregistered netlist writer 'Default Verilog Writer' for file extension '.v'.
+[core] [info] unloading plugin 'vhdl_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
+[core] [info] unloaded all 7 plugins

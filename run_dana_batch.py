@@ -7,6 +7,7 @@ import subprocess
 from pathlib import Path
 import csv
 import json
+import os
 
 def evaluate_groups_file(results_file, netlist_path, design_name, args):
     evaluator = Path("../evaluate_dana_groups.py")
@@ -28,7 +29,7 @@ def evaluate_groups_file(results_file, netlist_path, design_name, args):
         cmd,
         stdout=subprocess.PIPE,
         stderr=subprocess.PIPE,
-        text=True,
+        universal_newlines=True,
     )
 
     if completed.returncode != 0:
@@ -96,17 +97,26 @@ def get_gate_library_arg(library_name):
 
 def discover_netlists(search_root):
     """
-    Find .v/.vhd files under search_root.
+    Find .v/.vhd/.vhdl files under search_root while skipping certain
+    subdirectories.
+
     Returns a sorted list of netlist paths relative to hal/.
     """
+
+    ignored_dirs = {"soc", "simple_circuits"}
     netlists = []
 
-    for path in search_root.rglob("*"):
-        if path.is_file() and path.suffix.lower() in [".v", ".vhd", ".vhdl"]:
-            netlists.append(path)
+    for root, dirs, files in os.walk(search_root):
+        # Prevent os.walk from descending into ignored directories.
+        dirs[:] = [d for d in dirs if d not in ignored_dirs]
+
+        root = Path(root)
+
+        for filename in files:
+            if Path(filename).suffix.lower() == ".v": # in [".v", ".vhd", ".vhdl"]:
+                netlists.append(root / filename)
 
     return sorted(netlists)
-
 
 def has_hal_project_for_netlist(netlist_path):
     """
@@ -121,7 +131,8 @@ def has_hal_project_for_netlist(netlist_path):
     """
     netlist_stem = netlist_path.stem
     project_dir = netlist_path.parent / netlist_stem
-    project_json = project_dir / f"{netlist_stem}.project.json"
+    project_json = project_dir / ".project.json"
+    # project_json = project_dir / f"{netlist_stem}.project.json"
 
     return project_dir.is_dir() and project_json.is_file(), project_dir
 
@@ -141,19 +152,15 @@ def extract_design_name(netlist_path):
 
     return design_name
 
-
 def get_initial_result_number(results_dir):
     """
     Finds the highest leading number among files like:
         5_des_asap7_layout.txt
     and returns highest + 1.
     """
-    max_num = 0
+    max_num = -1
 
-    if not results_dir.exists():
-        return 1
-
-    pattern = re.compile(r"^(\d+)_.*\.txt$")
+    pattern = re.compile(r"^(\d+)_.*_(lsi|asap7)_(layout|nolayout)\.txt$")
 
     for path in results_dir.iterdir():
         if not path.is_file():
@@ -161,7 +168,8 @@ def get_initial_result_number(results_dir):
 
         match = pattern.match(path.name)
         if match:
-            max_num = max(max_num, int(match.group(1)))
+            num = int(match.group(1))
+            max_num = max(max_num, num)
 
     return max_num + 1
 
@@ -174,7 +182,8 @@ def run_dana(netlist_path, args, result_number):
     cmd = ["./build/bin/hal"]
 
     if has_project:
-        cmd.extend(["-p", str(project_dir)])
+        cmd.extend(["-p", str(netlist_path)])
+        # cmd.extend(["-p", str(project_dir)])
     else:
         cmd.extend(["-i", str(netlist_path)])
 
@@ -196,14 +205,16 @@ def run_dana(netlist_path, args, result_number):
 
     if completed.returncode != 0:
         print(f"WARNING: DANA failed for {netlist_path}")
-        return False
+        return None
+        # return False
 
     results_dir = Path("dana_results")
     groups_file = results_dir / "groups.txt"
 
     if not groups_file.is_file():
         print(f"WARNING: DANA finished but groups.txt was not found for {netlist_path}")
-        return False
+        return None
+        # return False
 
     design_name = extract_design_name(netlist_path)
     layout_tag = "layout" if args.layout_analysis else "nolayout"
@@ -256,7 +267,7 @@ def main():
 
     next_result_number = get_initial_result_number(results_dir)
 
-        all_eval_rows = []
+    all_eval_rows = []
 
     for netlist_path in netlists:
         eval_row = run_dana(netlist_path, args, next_result_number)
