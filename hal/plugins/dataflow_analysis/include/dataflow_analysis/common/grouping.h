@@ -197,6 +197,10 @@ namespace hal
             bool printBoxLogs = true;
             std::unordered_map<u32, BoundingBox> groupToBox;
             float boundingBoxThreshold = 5.0;
+            float splitBoxThreshold = 0.51;
+            // No magic values 
+            const bool mergeMode = true;
+            const bool splitMode = false;
         private:
             /* caches */
             mutable struct

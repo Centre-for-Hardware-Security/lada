@@ -16,6 +16,7 @@ namespace hal::dataflow
             // BoundingBox(std::unordered_set<u32>& group1, std::unordered_set<u32>& group2, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord);
             BoundingBox(const LayoutCoord& lowerLeftCoord, const LayoutCoord& upperRightCoord);
             BoundingBox(const LayoutCoord& firstCoord);
+            BoundingBox(const unordered_set<u32>& gateList, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord);
             BoundingBox() = default;
 
             // Methods
@@ -35,4 +36,5 @@ namespace hal::dataflow
 
     // Static method
     bool isNewAreaReasonable(const BoundingBox& box1, const BoundingBox& box2, bool debugMode, float threshold);
+    bool isNewAreaReasonableSplit(const BoundingBox& split1, const BoundingBox& split2, const BoundingBox& originalBox, bool debugMode, float threshold);
 }

@@ -34,13 +34,37 @@ namespace hal::dataflow {
 
         // Log coordinates and areas 
         if (debugMode) {
-            log_info("dataflow", "Box 1: {}. Box 2: {}. New Box: {}", box1.toString(), box2.toString(), testBox.toString());
-            log_info("dataflow", "Area 1: {}. Area 2: {}. New Area: {}", box1.area, box2.area, testBox.area);
-            log_info("dataflow", "Area Ratio 1: {}. Area Ratio 2: {}.", areaRatio1, areaRatio2);
+            log_info("dataflow", "Box 1: {}. Box 2: {}. New Box: {}\nArea 1: {}. Area 2: {}. New Area: {}\nArea Ratio 1: {}. Area Ratio 2: {}.", 
+                box1.toString(), box2.toString(), testBox.toString(),
+                box1.area, box2.area, testBox.area, 
+                areaRatio1, areaRatio2);
         }
 
-        // Threshold is hard-coded unfortunately 
         return !(areaRatio1 > threshold || areaRatio2 > threshold);
+    }
+
+    // Static Method
+    // Filter the split pass
+    // Determine if area of the two split groups are BOTH much smaller than the original area, which in that case would mean they're really far apart from each other
+    bool isNewAreaReasonableSplit(const BoundingBox& split1, const BoundingBox& split2, const BoundingBox& originalBox, bool debugMode, float threshold) {
+        float areaRatio1 = split1.area / originalBox.area;
+        float areaRatio2 = split2.area / originalBox.area;
+
+        // Log coordinates and areas 
+        if (debugMode)
+        {
+            log_info(
+                "dataflow",
+                "Split 1: {}. Other splits: {}. Original: {}\n"
+                "Split 1 area: {}. Other splits area: {}. Original area: {}\n"
+                "Area ratio 1: {}. Area ratio 2: {}.",
+                split1.toString(), split2.toString(), originalBox.toString(), 
+                split1.area, split2.area, originalBox.area,
+                areaRatio1, areaRatio2
+            );
+        }
+
+        return (areaRatio1 < threshold && areaRatio2 < threshold);
     }
 
     // Constructors
@@ -55,6 +79,15 @@ namespace hal::dataflow {
         lowerLeft = LayoutCoord(firstCoord);
         upperRight = LayoutCoord(firstCoord);
         area = -1; // Single point will have invalid area 
+    }
+    // Constructor that iterates over a vector of gate coordinates
+    BoundingBox::BoundingBox(const unordered_set<u32>& gateList, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord) {
+        const LayoutCoord& firstCoord = gateIdToCoord.at(*gateList.begin());
+        lowerLeft = LayoutCoord(firstCoord);
+        upperRight = LayoutCoord(firstCoord);
+        for (u32 gate : gateList) {
+            addCoord(gateIdToCoord.at(gate));
+        }
     }
 
     // Object Methods
