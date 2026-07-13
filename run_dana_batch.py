@@ -9,7 +9,35 @@ import csv
 import json
 import os
 
-def evaluate_groups_file(results_file, netlist_path, design_name, args):
+def get_next_available_csv_path(results_dir, base_filename):
+    """
+    Returns the first available numbered CSV path.
+
+    Example:
+        base_filename = "summary_asap7_layout.csv"
+
+        Existing:
+            summary_asap7_layout_0.csv
+            summary_asap7_layout_1.csv
+
+        Returns:
+            summary_asap7_layout_2.csv
+    """
+    base_path = Path(base_filename)
+    stem = base_path.stem
+    suffix = base_path.suffix
+
+    number = 0
+
+    while True:
+        candidate = results_dir / f"{stem}_{number}{suffix}"
+
+        if not candidate.exists():
+            return candidate
+
+        number += 1
+
+def evaluate_groups_file(results_file, netlist_path, design_name, result_number, args):
     evaluator = Path("../evaluate_dana_groups.py")
 
     if not evaluator.is_file():
@@ -40,6 +68,7 @@ def evaluate_groups_file(results_file, netlist_path, design_name, args):
     metrics = json.loads(completed.stdout)
 
     row = {
+        "result_number": result_number,
         "design": design_name,
         "netlist": str(netlist_path),
         "results_file": str(results_file),
@@ -230,6 +259,7 @@ def run_dana(netlist_path, args, result_number):
         results_file=new_path,
         netlist_path=netlist_path,
         design_name=design_name,
+        result_number = result_number,
         args=args,
     )
 
@@ -277,7 +307,15 @@ def main():
             next_result_number += 1
 
     if all_eval_rows:
-        summary_csv = results_dir / f"summary_{args.library}_{'layout' if args.layout_analysis else 'nolayout'}.csv"
+        base_summary_filename = (
+            f"summary_{args.library}_"
+            f"{'layout' if args.layout_analysis else 'nolayout'}.csv"
+        )
+
+        summary_csv = get_next_available_csv_path(
+            results_dir,
+            base_summary_filename,
+        )
 
         with summary_csv.open("w", newline="", encoding="utf-8") as f:
             writer = csv.DictWriter(f, fieldnames=list(all_eval_rows[0].keys()))

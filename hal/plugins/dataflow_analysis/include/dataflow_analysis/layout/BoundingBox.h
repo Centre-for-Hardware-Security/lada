@@ -16,7 +16,8 @@ namespace hal::dataflow
             // BoundingBox(std::unordered_set<u32>& group1, std::unordered_set<u32>& group2, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord);
             BoundingBox(const LayoutCoord& lowerLeftCoord, const LayoutCoord& upperRightCoord);
             BoundingBox(const LayoutCoord& firstCoord);
-            BoundingBox(const unordered_set<u32>& gateList, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord);
+            BoundingBox(const std::unordered_set<u32>& gateList, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord);
+            BoundingBox(const BoundingBox& box1, const BoundingBox& box2);
             BoundingBox() = default;
 
             // Methods

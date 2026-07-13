@@ -18,7 +18,7 @@ namespace hal
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
 
                 u32 id_counter = -1;
-                if (config.enableLayoutAnalysis) {
+                if (config.enableLayoutAnalysis && state->completedFirstPass) {
                     for (const auto& [group_id, gates] : state->gates_of_group)
                     {
                         if (!state->is_group_allowed_to_split(group_id))
@@ -62,16 +62,76 @@ namespace hal
                                 characteristics_map[characteristics_of_gate].insert(gate);
                             }
 
+                            // Precompute the bounding boxes for the split groups
+                            std::vector<BoundingBox> groupBoxes; 
+                            std::vector<BoundingBox> prefixes;
+                            std::vector<BoundingBox> suffixes;
+                            std::vector<BoundingBox> allButOneBoxes;
+                            for (auto gates_to_merge : characteristics_map) {
+                                groupBoxes.push_back(BoundingBox(gates_to_merge.second, state->netlist_abstr.gateIdToCoord));
+                            }
+                            // Precompute the bounding box for every group that is NOT the current group 
+                            // First, compute the prefixes: bounding box formed by gradually increasing index from the beginning of vector
+                            BoundingBox prefixBox = groupBoxes[0]; 
+                            prefixes.push_back(prefixBox);
+                            for (int i = 1; i < groupBoxes.size(); i++) {
+                                prefixBox.addBox(groupBoxes[i]);
+                                prefixBox.calculateArea();
+                                prefixes.push_back(prefixBox);
+                            }
+                            // Second, compute the suffixes: bounding box formed by gradually decreasing index from the end of vector
+                            BoundingBox suffixBox = groupBoxes[groupBoxes.size()-1]; 
+                            suffixes.push_back(suffixBox);
+                            for (int i = groupBoxes.size() - 2; i >= 0; i--) {
+                                suffixBox.addBox(groupBoxes[i]);
+                                prefixBox.calculateArea();
+                                suffixes.push_back(suffixBox);
+                            }
+                            // Third, combine the precomputed prefix and suffix information to form the bounding box that, for every group, encapsulates
+                            // the coordinates from all groups that are NOT the current group  
+                            // This allows O(N) computation rather than a naive O(N^2) scheme; idea from ChatGPT, implementation is mine 
+                            for (int i = 0; i < groupBoxes.size(); i++) {
+                                if (i == 0) {
+                                    allButOneBoxes.push_back(suffixes[groupBoxes.size()-2]);
+                                }
+                                else if (i == groupBoxes.size() - 1) {
+                                    allButOneBoxes.push_back(prefixes[groupBoxes.size()-2]);
+                                }
+                                else {
+                                    allButOneBoxes.push_back(BoundingBox(prefixes[i-1], suffixes[groupBoxes.size()-2-i]));
+                                    allButOneBoxes[allButOneBoxes.size()-1].calculateArea();
+                                }
+                            }
+
+                            // Reserve a group id for the "old group," the group where all the unsplit groups are placed
+                            u32 oldGroupId = ++id_counter;
+                            int counter = 0;
+                            bool hasOldGroupBeenSet = false;
+
                             /* merge gates */
-                            for (auto gates_to_merge : characteristics_map)
+                            for (const auto& gates_to_merge : characteristics_map)
                             {
                                 u32 new_group_id = ++id_counter;
 
+                                // If the groups is really far away from other potential groups, allow the split to go on 
+                                new_group_id = (isNewAreaReasonableSplit(groupBoxes[counter], allButOneBoxes[counter], state->groupToBox.at(group_id), state->printBoxLogs, state->splitBoxThreshold)) 
+                                                    ? new_group_id : oldGroupId; 
+                                counter++;
+
                                 // Create a new bounding box with the first FF in the new group
-                                new_state->groupToBox[new_group_id] = BoundingBox(state->netlist_abstr.gateIdToCoord.at(*gates_to_merge.second.begin()));
+                                if ((new_group_id == oldGroupId && !hasOldGroupBeenSet) || new_group_id == id_counter) {
+                                    new_state->groupToBox[new_group_id] = BoundingBox(state->netlist_abstr.gateIdToCoord.at(*gates_to_merge.second.begin()));
+                                    if (new_group_id == oldGroupId) hasOldGroupBeenSet = true;
+                                }
                                 // This will be used to gradually expand the size of the bounding box as new groups are merged with it
 
-                                new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*gates_to_merge.second.begin());
+                                // Don't override fingerprint (control signal) on every iteration with the current gate's control signal, reuse the one from the old group
+                                if (new_group_id == oldGroupId) {
+                                    new_state->group_control_fingerprint_map[new_group_id] = state->group_control_fingerprint_map.at(group_id);
+                                }
+                                else {
+                                    new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*gates_to_merge.second.begin());
+                                }
                                 new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(group_id);
 
                                 new_state->gates_of_group[new_group_id].insert(gates_to_merge.second.begin(), gates_to_merge.second.end());

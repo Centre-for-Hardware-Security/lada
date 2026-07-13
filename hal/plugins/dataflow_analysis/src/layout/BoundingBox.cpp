@@ -33,12 +33,12 @@ namespace hal::dataflow {
         float areaRatio2 = testBox.area / box2.area;
 
         // Log coordinates and areas 
-        if (debugMode) {
-            log_info("dataflow", "Box 1: {}. Box 2: {}. New Box: {}\nArea 1: {}. Area 2: {}. New Area: {}\nArea Ratio 1: {}. Area Ratio 2: {}.", 
-                box1.toString(), box2.toString(), testBox.toString(),
-                box1.area, box2.area, testBox.area, 
-                areaRatio1, areaRatio2);
-        }
+        // if (debugMode) {
+        //     log_info("dataflow", "Box 1: {}. Box 2: {}. New Box: {}\nArea 1: {}. Area 2: {}. New Area: {}\nArea Ratio 1: {}. Area Ratio 2: {}.", 
+        //         box1.toString(), box2.toString(), testBox.toString(),
+        //         box1.area, box2.area, testBox.area, 
+        //         areaRatio1, areaRatio2);
+        // }
 
         return !(areaRatio1 > threshold || areaRatio2 > threshold);
     }
@@ -50,44 +50,50 @@ namespace hal::dataflow {
         float areaRatio1 = split1.area / originalBox.area;
         float areaRatio2 = split2.area / originalBox.area;
 
-        // Log coordinates and areas 
-        if (debugMode)
-        {
-            log_info(
-                "dataflow",
-                "Split 1: {}. Other splits: {}. Original: {}\n"
-                "Split 1 area: {}. Other splits area: {}. Original area: {}\n"
-                "Area ratio 1: {}. Area ratio 2: {}.",
-                split1.toString(), split2.toString(), originalBox.toString(), 
-                split1.area, split2.area, originalBox.area,
-                areaRatio1, areaRatio2
-            );
-        }
+        // // Log coordinates and areas 
+        // if (debugMode)
+        // {
+        //     log_info(
+        //         "dataflow",
+        //         "Split 1: {}. Other splits: {}. Original: {}\n"
+        //         "Split 1 area: {}. Other splits area: {}. Original area: {}\n"
+        //         "Area ratio 1: {}. Area ratio 2: {}.",
+        //         split1.toString(), split2.toString(), originalBox.toString(), 
+        //         split1.area, split2.area, originalBox.area,
+        //         areaRatio1, areaRatio2
+        //     );
+        // }
 
         return (areaRatio1 < threshold && areaRatio2 < threshold);
     }
 
     // Constructors
-    // Constructor that creates bounding box from two coords, assumed to be the lower left and upper right (in that sequences)
+    // Create bounding box from two coords, assumed to be the lower left and upper right (in that sequences)
     BoundingBox::BoundingBox(const LayoutCoord& lowerLeftCoord, const LayoutCoord& upperRightCoord) {
         lowerLeft = LayoutCoord(lowerLeftCoord);
         upperRight = LayoutCoord(upperRightCoord);
         calculateArea();
     }
-    // Constructor that creates bounding box from just one coord
+    // Create bounding box from just one coord
     BoundingBox::BoundingBox(const LayoutCoord& firstCoord) {
         lowerLeft = LayoutCoord(firstCoord);
         upperRight = LayoutCoord(firstCoord);
         area = -1; // Single point will have invalid area 
     }
-    // Constructor that iterates over a vector of gate coordinates
-    BoundingBox::BoundingBox(const unordered_set<u32>& gateList, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord) {
+    // Iterate over a vector of gate coordinates
+    BoundingBox::BoundingBox(const std::unordered_set<u32>& gateList, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord) {
         const LayoutCoord& firstCoord = gateIdToCoord.at(*gateList.begin());
         lowerLeft = LayoutCoord(firstCoord);
         upperRight = LayoutCoord(firstCoord);
         for (u32 gate : gateList) {
             addCoord(gateIdToCoord.at(gate));
         }
+    }
+    // Combine two bounding boxes 
+    BoundingBox::BoundingBox(const BoundingBox& box1, const BoundingBox& box2) {
+        lowerLeft = box1.lowerLeft;
+        upperRight = box1.upperRight;
+        addBox(box2);
     }
 
     // Object Methods
