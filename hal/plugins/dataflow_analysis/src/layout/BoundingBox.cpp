@@ -50,19 +50,19 @@ namespace hal::dataflow {
         float areaRatio1 = split1.area / originalBox.area;
         float areaRatio2 = split2.area / originalBox.area;
 
-        // // Log coordinates and areas 
-        // if (debugMode)
-        // {
-        //     log_info(
-        //         "dataflow",
-        //         "Split 1: {}. Other splits: {}. Original: {}\n"
-        //         "Split 1 area: {}. Other splits area: {}. Original area: {}\n"
-        //         "Area ratio 1: {}. Area ratio 2: {}.",
-        //         split1.toString(), split2.toString(), originalBox.toString(), 
-        //         split1.area, split2.area, originalBox.area,
-        //         areaRatio1, areaRatio2
-        //     );
-        // }
+        // Log coordinates and areas 
+        if (debugMode)
+        {
+            log_info(
+                "dataflow",
+                "Split 1: {}. Other splits: {}. Original: {}\n"
+                "Split 1 area: {}. Other splits area: {}. Original area: {}\n"
+                "Area ratio 1: {}. Area ratio 2: {}.",
+                split1.toString(), split2.toString(), originalBox.toString(), 
+                split1.area, split2.area, originalBox.area,
+                areaRatio1, areaRatio2
+            );
+        }
 
         return (areaRatio1 < threshold && areaRatio2 < threshold);
     }
