@@ -41,7 +41,7 @@ namespace hal
 
         namespace group_by_control_signals
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state);
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool enableLayoutFilter);
         }    // namespace group_by_control_signals
     }    // namespace dataflow
 }    // namespace hal

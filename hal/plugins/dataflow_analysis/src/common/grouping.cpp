@@ -305,32 +305,17 @@ namespace hal
             // Also check if registers are in the same register stage
             if (this->group_control_fingerprint_map.at(group_1_id) != this->group_control_fingerprint_map.at(group_2_id))
             {
-                if (gates_of_group.at(group_1_id).size() > 1 && gates_of_group.at(group_2_id).size() > 1) {
-                    return isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, 2);
-                }
-                else {
-                    return false;
-                }
+                return false;
             }
             if (enforce_type_consistency
                 && (this->netlist_abstr.nl->get_gate_by_id(*gates_of_group.at(group_1_id).begin())->get_type()
                     != this->netlist_abstr.nl->get_gate_by_id(*gates_of_group.at(group_2_id).begin())->get_type()))
             {
-                if (gates_of_group.at(group_1_id).size() > 1 && gates_of_group.at(group_2_id).size() > 1) {
-                    return isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, 2);
-                }
-                else {
-                    return false;
-                }
+                return false;
             }
             if (!(this->operations_on_group_allowed.at(group_1_id) && this->operations_on_group_allowed.at(group_2_id)))
             {
-                if (gates_of_group.at(group_1_id).size() > 1 && gates_of_group.at(group_2_id).size() > 1) {
-                    return isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, 2);
-                }
-                else {
-                    return false;
-                }
+                return false;
             }
 
             // DANA modification

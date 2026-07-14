@@ -41,7 +41,7 @@ namespace hal
 
         namespace split_by_successor_predecessor_known_groups
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors);
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors, bool enableLayoutFilter);
 
         }    // namespace split_by_successor_predecessor_known_groups
     }    // namespace dataflow

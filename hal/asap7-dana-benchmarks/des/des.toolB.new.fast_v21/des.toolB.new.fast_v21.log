@@ -175407,3 +175407,1271 @@ Area ratio 1: 0. Area ratio 2: 1.
 [netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
 [netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
 [core] [info] unloaded all 7 plugins
+[netlist_persistent] [info] deserialized '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/asap7-dana-benchmarks/des/des.toolB.new.fast_v21/des.toolB.new.fast_v21.hal' in 0.11 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[core] [info]   '--layout-dir': ../ff_coords/
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 1984 layout coordinate entries from '../ff_coords/des.toolB.new.fast_v21.def_dff_coords.csv'.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 17774
+[dataflow] [info]   #target gates: 1984
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.12s
+[dataflow] [info] pre-processing took 0.27s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info]   finished in 0.20s, processed 16 passes, filtering results...
+[dataflow] [info]   filtered results in 0.02s, got 8 new unique results
+[dataflow] [info]   total: 8 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] Split 1: (790384 577840) (790384 577840). Other splits: (778288 556240) (790384 616720). Original: (778288 556240) (790384 616720)
+Split 1 area: -1. Other splits area: 731566100. Original area: 731566100
+Area ratio 1: -1.3669306e-09. Area ratio 2: 1.
+[dataflow] [info] Split 1: (790384 556240) (790384 556240). Other splits: (778288 577840) (790384 616720). Original: (778288 556240) (790384 616720)
+Split 1 area: -1. Other splits area: 470292480. Original area: 731566100
+Area ratio 1: -1.3669306e-09. Area ratio 2: 0.64285713.
+[dataflow] [info] Split 1: (778288 616720) (778288 616720). Other splits: (790384 556240) (790384 577840). Original: (778288 556240) (790384 616720)
+Split 1 area: -1. Other splits area: 0. Original area: 731566100
+Area ratio 1: -1.3669306e-09. Area ratio 2: 0.
+[dataflow] [info] Split 1: (189040 430960) (217552 461200). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 862202900. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.093522266. Area ratio 2: 1.
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] Split 1: (789520 698800) (790384 703120). Other splits: (770512 668560) (790384 754960). Original: (770512 668560) (790384 754960)
+Split 1 area: 3732480. Other splits area: 1716940800. Original area: 1716940800
+Area ratio 1: 0.002173913. Area ratio 2: 1.
+[dataflow] [info] Split 1: (138928 495760) (189040 495760). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 0. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] Split 1: (165712 400720) (165712 400720). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: -1. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: -1.0846898e-10. Area ratio 2: 1.
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] Split 1: (705712 681520) (705712 681520). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (138928 413680) (214096 495760). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 6169789400. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.66923076. Area ratio 2: 1.
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] Split 1: (633136 690160) (722992 763600). Other splits: (613264 668560) (767920 698800). Original: (613264 668560) (767920 763600)
+Split 1 area: 6599024600. Other splits area: 4676797400. Original area: 14698506000
+Area ratio 1: 0.44895887. Area ratio 2: 0.3181818.
+[dataflow] [info] DDDDDDDDD
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] Split 1: (770512 681520) (790384 707440). Other splits: (774832 668560) (790384 754960). Original: (770512 668560) (790384 754960)
+Split 1 area: 515082240. Other splits area: 1343692800. Original area: 1716940800
+Area ratio 1: 0.3. Area ratio 2: 0.7826087.
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] Split 1: (135472 392080) (168304 482800). Other splits: (135472 400720) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 2978519000. Other splits area: 8510054400. Original area: 9219226000
+Area ratio 1: 0.32307693. Area ratio 2: 0.9230769.
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] Split 1: (767920 694480) (767920 694480). Other splits: (613264 668560) (757552 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 13713132000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 0.93296087.
+[dataflow] [info] Split 1: (683248 681520) (757552 694480). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: 962979840. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: 0.06551549. Area ratio 2: 1.
+[dataflow] [info] Split 1: (614128 677200) (614128 677200). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (790384 668560) (790384 668560). Other splits: (770512 681520) (790384 754960). Original: (770512 668560) (790384 754960)
+Split 1 area: -1. Other splits area: 1459399700. Original area: 1716940800
+Area ratio 1: -5.8243127e-10. Area ratio 2: 0.85.
+[dataflow] [info] Split 1: (216688 469840) (216688 469840). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: -1. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: -1.0846898e-10. Area ratio 2: 1.
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] Split 1: (774832 716080) (789520 754960). Other splits: (770512 668560) (790384 707440). Original: (770512 668560) (790384 754960)
+Split 1 area: 571069440. Other splits area: 772623360. Original area: 1716940800
+Area ratio 1: 0.3326087. Area ratio 2: 0.45.
+[dataflow] [info] Split 1: (633136 698800) (633136 698800). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 405040) (209776 504400). Other splits: (135472 392080) (217552 495760). Original: (135472 392080) (217552 504400)
+Split 1 area: 7382845400. Other splits area: 8510054400. Original area: 9219226000
+Area ratio 1: 0.80080974. Area ratio 2: 0.9230769.
+[dataflow] [info] Split 1: (634864 668560) (634864 668560). Other splits: (613264 677200) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 13362278000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 0.90909094.
+[dataflow] [info] Split 1: (613264 681520) (613264 681520). Other splits: (614128 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14616392000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 0.99441344.
+[dataflow] [info] Split 1: (217552 482800) (217552 487120). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 0. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (790384 262480) (790384 262480). Other splits: (684976 271120) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 16393052000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 0.94736844.
+[dataflow] [info] Split 1: (104368 85360) (104368 85360). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (87952 94000) (87952 94000). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (113872 115600) (113872 115600). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 59440) (31792 59440). Other splits: (31792 68080) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 8957952000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 0.90909094.
+[dataflow] [info] Split 1: (790384 305680) (790384 314320). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: 0. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] BBBBBBBBBBBB
+[dataflow] [info] Split 1: (790384 318640) (790384 370480). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: 0. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (138064 430960) (217552 491440). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 4807434000. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.5214575. Area ratio 2: 1.
+[dataflow] [info] Split 1: (722992 318640) (722992 331600). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: 0. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 68080) (31792 68080). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (733360 310000) (757552 327280). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: 418037760. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: 0.024158757. Area ratio 2: 1.
+[dataflow] [info] Split 1: (684976 335920) (684976 335920). Other splits: (722992 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 11063071000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 0.6393443.
+[dataflow] [info] Split 1: (31792 81040) (31792 81040). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (790384 271120) (790384 348880). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: 0. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 89680) (31792 89680). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (790384 327280) (790384 327280). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (790384 426640) (790384 426640). Other splits: (684976 262480) (790384 422320). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 16848415000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 0.9736842.
+[dataflow] [info] Split 1: (116464 132880) (135472 154480). Other splits: (31792 59440) (135472 150160). Original: (31792 59440) (135472 154480)
+Split 1 area: 410572800. Other splits area: 9405850000. Original area: 9853747000
+Area ratio 1: 0.041666668. Area ratio 2: 0.95454544.
+[dataflow] [info] Split 1: (790384 292720) (790384 413680). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: 0. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (790384 422320) (790384 422320). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 141520) (116464 141520). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (790384 409360) (790384 409360). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 137200) (116464 137200). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 124240) (135472 150160). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: 492687360. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: 0.05. Area ratio 2: 1.
+[dataflow] [info] Split 1: (608080 556240) (608080 556240). Other splits: (553648 452560) (619312 551920). Original: (553648 452560) (619312 556240)
+Split 1 area: -1. Other splits area: 6524375000. Original area: 6808043500
+Area ratio 1: -1.4688507e-10. Area ratio 2: 0.9583333.
+[dataflow] [info] Split 1: (619312 551920) (619312 551920). Other splits: (553648 452560) (608080 556240). Original: (553648 452560) (619312 556240)
+Split 1 area: -1. Other splits area: 5643510000. Original area: 6808043500
+Area ratio 1: -1.4688507e-10. Area ratio 2: 0.82894737.
+[dataflow] [info] Split 1: (553648 452560) (553648 452560). Other splits: (608080 551920) (619312 556240). Original: (553648 452560) (619312 556240)
+Split 1 area: -1. Other splits area: 48522240. Original area: 6808043500
+Area ratio 1: -1.4688507e-10. Area ratio 2: 0.007127193.
+[dataflow] [info] Split 1: (202864 508720) (220144 508720). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 0. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (220144 608080) (220144 616720). Other splits: (239152 737680) (241744 759280). Original: (220144 608080) (241744 759280)
+Split 1 area: 0. Other splits area: 55987200. Original area: 3265920000
+Area ratio 1: 0. Area ratio 2: 0.017142856.
+[dataflow] [info] Split 1: (91408 491440) (94000 513040). Other splits: (31792 495760) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 55987200. Other splits area: 21155697000. Original area: 21969377000
+Area ratio 1: 0.0025484199. Area ratio 2: 0.962963.
+[dataflow] [info] Split 1: (34384 409360) (34384 409360). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 530320) (116464 530320). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 413680) (64624 413680). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (34384 586480) (34384 586480). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 430960) (64624 430960). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (239152 759280) (239152 759280). Other splits: (220144 608080) (241744 737680). Original: (220144 608080) (241744 759280)
+Split 1 area: -1. Other splits area: 2799360000. Original area: 3265920000
+Area ratio 1: -3.0619243e-10. Area ratio 2: 0.85714287.
+[dataflow] [info] Split 1: (108688 482800) (108688 482800). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (32656 590800) (33520 603760). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 11197440. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.000509684. Area ratio 2: 1.
+[dataflow] [info] Split 1: (241744 737680) (241744 737680). Other splits: (220144 608080) (239152 759280). Original: (220144 608080) (241744 759280)
+Split 1 area: -1. Other splits area: 2874009600. Original area: 3265920000
+Area ratio 1: -3.0619243e-10. Area ratio 2: 0.88.
+[dataflow] [info] Split 1: (113008 374800) (113008 374800). Other splits: (31792 392080) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 8778793000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 0.85714287.
+[dataflow] [info] Split 1: (83632 538960) (99184 586480). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 739031040. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.033639144. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 405040) (91408 482800). Other splits: (64624 400720) (64624 413680). Original: (64624 400720) (91408 482800)
+Split 1 area: 2082723800. Other splits area: 0. Original area: 2198430700
+Area ratio 1: 0.94736844. Area ratio 2: 0.
+[dataflow] [info] Split 1: (83632 508720) (135472 608080). Other splits: (31792 491440) (220144 603760). Original: (31792 491440) (220144 608080)
+Split 1 area: 5150822400. Other splits area: 21155697000. Original area: 21969377000
+Area ratio 1: 0.23445463. Area ratio 2: 0.962963.
+[dataflow] [info] Split 1: (64624 400720) (64624 413680). Other splits: (64624 405040) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: 0. Other splits area: 2082723800. Original area: 2198430700
+Area ratio 1: 0. Area ratio 2: 0.94736844.
+[dataflow] [info] Split 1: (93136 517360) (154480 603760). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 5300121600. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.24125043. Area ratio 2: 1.
+[dataflow] [info] Split 1: (83632 504400) (83632 508720). Other splits: (93136 517360) (154480 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: 0. Other splits area: 5565127700. Original area: 7345520600
+Area ratio 1: 0. Area ratio 2: 0.75762194.
+[dataflow] [info] Split 1: (90544 551920) (90544 551920). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (94000 392080) (94000 392080). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 608080) (135472 608080). Other splits: (83632 504400) (154480 599440). Original: (83632 504400) (154480 608080)
+Split 1 area: -1. Other splits area: 6733394000. Original area: 7345520600
+Area ratio 1: -1.3613739e-10. Area ratio 2: 0.9166667.
+[dataflow] [info] Split 1: (31792 495760) (31792 495760). Other splits: (34384 374800) (116464 491440). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 9573811000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 0.93476677.
+[dataflow] [info] Split 1: (62896 504400) (96592 603760). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 3348034600. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.15239552. Area ratio 2: 1.
+[dataflow] [info] Split 1: (93136 517360) (154480 595120). Other splits: (83632 504400) (135472 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: 4770109400. Other splits area: 5374771000. Original area: 7345520600
+Area ratio 1: 0.6493902. Area ratio 2: 0.73170733.
+[dataflow] [info] Split 1: (154480 517360) (154480 517360). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 426640) (64624 426640). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 599440) (135472 599440). Other splits: (83632 504400) (154480 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: -1. Other splits area: 7345520600. Original area: 7345520600
+Area ratio 1: -1.3613739e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 556240) (33520 595120). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 67184640. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.003058104. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 491440) (116464 491440). Other splits: (31792 374800) (113008 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 9823887000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 0.9591837.
+[dataflow] [info] Split 1: (87088 616720) (87088 616720). Other splits: (50800 629680) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 16243753000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 0.9142857.
+[dataflow] [info] Split 1: (100912 500080) (168304 534640). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 2329067500. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.106014274. Area ratio 2: 1.
+[dataflow] [info] EEEEEEEEEEEE
+[dataflow] [info] Split 1: (113008 392080) (113008 392080). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 681520) (159664 767920). Other splits: (50800 616720) (168304 724720). Original: (50800 616720) (168304 767920)
+Split 1 area: 9405850000. Other splits area: 12690432000. Original area: 17766605000
+Area ratio 1: 0.5294118. Area ratio 2: 0.71428573.
+[dataflow] [info] Split 1: (168304 508720) (210640 513040). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 182891520. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.008324838. Area ratio 2: 1.
+[dataflow] [info] Split 1: (113008 396400) (113008 396400). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 664240) (168304 724720). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: 7106642000. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: 0.4. Area ratio 2: 1.
+[dataflow] [info] Split 1: (210640 582160) (210640 582160). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (104368 629680) (168304 690160). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: 3866849300. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: 0.21764706. Area ratio 2: 1.
+[dataflow] [info] Split 1: (202864 560560) (220144 595120). Other splits: (31792 491440) (220144 6080[netlist_persistent] [info] deserialized '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/asap7-dana-benchmarks/des/des.toolB.new.fast_v21/des.toolB.new.fast_v21.hal' in 0.11 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[core] [info]   '--layout-dir': ../ff_coords/
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 1984 layout coordinate entries from '../ff_coords/des.toolB.new.fast_v21.def_dff_coords.csv'.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 17774
+[dataflow] [info]   #target gates: 1984
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.06s
+[dataflow] [info] pre-processing took 0.10s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info]   finished in 0.19s, processed 16 passes, filtering results...
+[dataflow] [info]   filtered results in 0.02s, got 8 new unique results
+[dataflow] [info]   total: 8 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] Split 1: (479344 746320) (479344 746320). Other splits: (531184 642640) (531184 642640). Original: (479344 642640) (531184 746320)
+Split 1 area: -1. Other splits area: -1. Original area: 5374771000
+Area ratio 1: -1.8605444e-10. Area ratio 2: -1.8605444e-10.
+[dataflow] [info] Split 1: (531184 642640) (531184 642640). Other splits: (479344 746320) (479344 746320). Original: (479344 642640) (531184 746320)
+Split 1 area: -1. Other splits area: -1. Original area: 5374771000
+Area ratio 1: -1.8605444e-10. Area ratio 2: -1.8605444e-10.
+[dataflow] [info] Split 1: (790384 262480) (790384 426640). Other splits: (684976 310000) (757552 335920). Original: (684976 262480) (790384 426640)
+Split 1 area: 0. Other splits area: 1881169900. Original area: 17303777000
+Area ratio 1: 0. Area ratio 2: 0.10871441.
+[dataflow] [info] Split 1: (722992 331600) (722992 331600). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (684976 335920) (684976 335920). Other splits: (722992 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 11063071000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 0.6393443.
+[dataflow] [info] Split 1: (733360 327280) (733360 327280). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (757552 310000) (757552 310000). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (722992 318640) (722992 318640). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (619312 551920) (619312 551920). Other splits: (553648 452560) (608080 556240). Original: (553648 452560) (619312 556240)
+Split 1 area: -1. Other splits area: 5643510000. Original area: 6808043500
+Area ratio 1: -1.4688507e-10. Area ratio 2: 0.82894737.
+[dataflow] [info] Split 1: (553648 452560) (553648 452560). Other splits: (608080 551920) (619312 556240). Original: (553648 452560) (619312 556240)
+Split 1 area: -1. Other splits area: 48522240. Original area: 6808043500
+Area ratio 1: -1.4688507e-10. Area ratio 2: 0.007127193.
+[dataflow] [info] Split 1: (686704 763600) (686704 763600). Other splits: (613264 668560) (767920 754960). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 13362278000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 0.90909094.
+[dataflow] [info] Split 1: (608080 556240) (608080 556240). Other splits: (553648 452560) (619312 551920). Original: (553648 452560) (619312 556240)
+Split 1 area: -1. Other splits area: 6524375000. Original area: 6808043500
+Area ratio 1: -1.4688507e-10. Area ratio 2: 0.9583333.
+[dataflow] [info] Split 1: (613264 681520) (613264 681520). Other splits: (614128 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14616392000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 0.99441344.
+[dataflow] [info] Split 1: (614128 677200) (614128 677200). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (633136 668560) (634864 698800). Other splits: (613264 677200) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: 52254720. Other splits area: 13362278000. Original area: 14698506000
+Area ratio 1: 0.0035551041. Area ratio 2: 0.90909094.
+[dataflow] [info] Split 1: (239152 759280) (239152 759280). Other splits: (220144 608080) (241744 737680). Original: (220144 608080) (241744 759280)
+Split 1 area: -1. Other splits area: 2799360000. Original area: 3265920000
+Area ratio 1: -3.0619243e-10. Area ratio 2: 0.85714287.
+[dataflow] [info] Split 1: (633136 711760) (633136 711760). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (241744 737680) (241744 737680). Other splits: (220144 608080) (239152 759280). Original: (220144 608080) (241744 759280)
+Split 1 area: -1. Other splits area: 2874009600. Original area: 3265920000
+Area ratio 1: -3.0619243e-10. Area ratio 2: 0.88.
+[dataflow] [info] Split 1: (683248 694480) (683248 694480). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] Split 1: (220144 608080) (220144 608080). Other splits: (220144 616720) (241744 759280). Original: (220144 608080) (241744 759280)
+Split 1 area: -1. Other splits area: 3079296000. Original area: 3265920000
+Area ratio 1: -3.0619243e-10. Area ratio 2: 0.94285715.
+[dataflow] [info] Split 1: (684112 681520) (684112 681520). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (220144 616720) (220144 616720). Other splits: (220144 608080) (241744 759280). Original: (220144 608080) (241744 759280)
+Split 1 area: -1. Other splits area: 3265920000. Original area: 3265920000
+Area ratio 1: -3.0619243e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (189040 430960) (217552 461200). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 862202900. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.093522266. Area ratio 2: 1.
+[dataflow] [info] Split 1: (684112 690160) (684112 690160). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (138928 495760) (189040 495760). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 0. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (91408 478480) (91408 478480). Other splits: (64624 400720) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2198430700. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (767920 694480) (767920 694480). Other splits: (613264 668560) (757552 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 13713132000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 0.93296087.
+[dataflow] [info] Split 1: (165712 400720) (165712 400720). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: -1. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: -1.0846898e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (722992 754960) (722992 754960). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 430960) (64624 430960). Other splits: (64624 400720) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2198430700. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (705712 681520) (757552 685840). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: 223948800. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: 0.015236161. Area ratio 2: 1.
+[dataflow] [info] Split 1: (138928 413680) (214096 495760). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 6169789400. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.66923076. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 413680) (64624 413680). Other splits: (64624 400720) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2198430700. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 392080) (168304 482800). Other splits: (135472 400720) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 2978519000. Other splits area: 8510054400. Original area: 9219226000
+Area ratio 1: 0.32307693. Area ratio 2: 0.9230769.
+[dataflow] [info] Split 1: (91408 482800) (91408 482800). Other splits: (64624 400720) (91408 478480). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2082723800. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 0.94736844.
+[dataflow] [info] Split 1: (216688 469840) (216688 469840). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: -1. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: -1.0846898e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 59440) (31792 89680). Other splits: (87952 85360) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: 0. Other splits area: 3284582400. Original area: 9853747000
+Area ratio 1: 0. Area ratio 2: 0.33333334.
+[dataflow] [info] Split 1: (64624 426640) (64624 426640). Other splits: (64624 400720) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2198430700. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 405040) (209776 504400). Other splits: (135472 392080) (217552 495760). Original: (135472 392080) (217552 504400)
+Split 1 area: 7382845400. Other splits area: 8510054400. Original area: 9219226000
+Area ratio 1: 0.80080974. Area ratio 2: 0.9230769.
+[dataflow] [info] Split 1: (104368 85360) (104368 85360). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 405040) (64624 405040). Other splits: (64624 400720) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2198430700. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (217552 482800) (217552 487120). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 0. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (87952 94000) (87952 94000). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 400720) (64624 400720). Other splits: (64624 405040) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2082723800. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 0.94736844.
+[dataflow] [info] Split 1: (138064 430960) (217552 491440). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 4807434000. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.5214575. Area ratio 2: 1.
+[dataflow] [info] Split 1: (113872 115600) (113872 115600). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 137200) (116464 137200). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (83632 508720) (135472 595120). Other splits: (83632 504400) (154480 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: 4478976000. Other splits area: 7345520600. Original area: 7345520600
+Area ratio 1: 0.6097561. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 124240) (135472 154480). Other splits: (31792 59440) (116464 137200). Original: (31792 59440) (135472 154480)
+Split 1 area: 574801900. Other splits area: 6584094700. Original area: 9853747000
+Area ratio 1: 0.058333334. Area ratio 2: 0.66818184.
+[dataflow] [info] Split 1: (154480 517360) (154480 517360). Other splits: (83632 504400) (135472 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: -1. Other splits area: 5374771000. Original area: 7345520600
+Area ratio 1: -1.3613739e-10. Area ratio 2: 0.73170733.
+[dataflow] [info] Split 1: (83632 504400) (83632 504400). Other splits: (83632 508720) (154480 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: -1. Other splits area: 7039457300. Original area: 7345520600
+Area ratio 1: -1.3613739e-10. Area ratio 2: 0.9583333.
+[dataflow] [info] Split 1: (135472 599440) (135472 608080). Other splits: (83632 504400) (154480 595120). Original: (83632 504400) (154480 608080)
+Split 1 area: 0. Other splits area: 6427330600. Original area: 7345520600
+Area ratio 1: 0. Area ratio 2: 0.875.
+[dataflow] [info] Split 1: (101776 547600) (101776 547600). Other splits: (83632 504400) (154480 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: -1. Other splits area: 7345520600. Original area: 7345520600
+Area ratio 1: -1.3613739e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (93136 517360) (93136 517360). Other splits: (83632 504400) (154480 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: -1. Other splits area: 7345520600. Original area: 7345520600
+Area ratio 1: -1.3613739e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 409360) (34384 495760). Other splits: (64624 374800) (116464 491440). Original: (31792 374800) (116464 495760)
+Split 1 area: 223948800. Other splits area: 6046617600. Original area: 10241925000
+Area ratio 1: 0.02186589. Area ratio 2: 0.590379.
+[dataflow] [info] Split 1: (168304 724720) (168304 724720). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] Split 1: (108688 482800) (108688 482800). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (159664 767920) (159664 767920). Other splits: (50800 616720) (168304 724720). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 12690432000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 0.71428573.
+[dataflow] [info] Split 1: (64624 426640) (64624 430960). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: 0. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (165712 716080) (165712 716080). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 413680) (64624 413680). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (202864 508720) (220144 508720). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 0. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (94000 392080) (94000 392080). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 664240) (50800 664240). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (91408 491440) (94000 513040). Other splits: (31792 495760) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 55987200. Other splits area: 21155697000. Original area: 21969377000
+Area ratio 1: 0.0025484199. Area ratio 2: 0.962963.
+[dataflow] [info] Split 1: (113008 374800) (113008 374800). Other splits: (31792 392080) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 8778793000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 0.85714287.
+[dataflow] [info] Split 1: (116464 530320) (116464 530320). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (113008 392080) (113008 392080). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 642640) (114736 685840). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: 2762035200. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: 0.15546219. Area ratio 2: 1.
+[dataflow] [info] Split 1: (34384 586480) (34384 586480). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (87088 616720) (87088 616720). Other splits: (50800 629680) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 16243753000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 0.9142857.
+[dataflow] [info] Split 1: (32656 590800) (33520 603760). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 11197440. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.000509684. Area ratio 2: 1.
+[dataflow] [info] Split 1: (113008 396400) (113008 396400). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (104368 629680) (104368 629680). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 491440) (116464 491440). Other splits: (31792 374800) (113008 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 9823887000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 0.9591837.
+[dataflow] [info] Split 1: (83632 538960) (99184 586480). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 739031040. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.033639144. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 668560) (50800 668560). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (83632 508720) (135472 608080). Other splits: (31792 491440) (220144 603760). Original: (31792 491440) (220144 608080)
+Split 1 area: 5150822400. Other splits area: 21155697000. Original area: 21969377000
+Area ratio 1: 0.23445463. Area ratio 2: 0.962963.
+[dataflow] [info] Split 1: (168304 690160) (168304 690160). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (157936 707440) (157936 707440). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (93136 517360) (154480 603760). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 5300121600. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.24125043. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 681520) (50800 681520). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (90544 551920) (90544 551920). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (62896 504400) (96592 603760). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 3348034600. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.15239552. Area ratio 2: 1.
+[dataflow] [info] Split 1: (154480 517360) (154480 517360). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (531184 439600) (531184 439600). Other splits: (500944 292720) (656464 430960). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 21499085000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 0.9411765.
+[dataflow] [info] Split 1: (96592 322960) (96592 322960). Other splits: (52528 335920) (52528 335920). Original: (52528 322960) (96592 335920)
+Split 1 area: -1. Other splits area: -1. Original area: 571069440
+Area ratio 1: -1.7511005e-09. Area ratio 2: -1.7511005e-09.
+[dataflow] [info] Split 1: (31792 556240) (33520 595120). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 67184640. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.003058104. Area ratio 2: 1.
+[dataflow] [info] Split 1: (530320 370480) (530320 370480). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (52528 335920) (52528 335920). Other splits: (96592 322960) (96592 322960). Original: (52528 322960) (96592 335920)
+Split 1 area: -1. Other splits area: -1. Original area: 571069440
+Area ratio 1: -1.7511005e-09. Area ratio 2: -1.7511005e-09.
+[dataflow] [info] Split 1: (100912 500080) (168304 534640). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 2329067500. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.106014274. Area ratio 2: 1.
+[dataflow] [info] Split 1: (506128 426640) (506128 426640). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (168304 508720) (210640 513040). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 182891520. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.008324838. Area ratio 2: 1.
+[dataflow] [info] Split 1: (220144 379120) (220144 379120). Other splits: (271120 448240) (271984 452560). Original: (220144 379120) (271984 452560)
+Split 1 area: -1. Other splits area: 3732480. Original area: 3807129600
+Area ratio 1: -2.6266508e-10. Area ratio 2: 0.0009803922.
+[dataflow] [info] Split 1: (210640 582160) (210640 582160). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (271120 448240) (271120 448240). Other splits: (220144 379120) (271984 452560). Original: (220144 379120) (271984 452560)
+Split 1 area: -1. Other splits area: 3807129600. Original area: 3807129600
+Area ratio 1: -2.6266508e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (528592 322960) (528592 322960). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (202864 560560) (220144 595120). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 597196800. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.027183147. Area ratio 2: 1.
+[dataflow] [info] Split 1: (271984 452560) (271984 452560). Other splits: (220144 379120) (271120 448240). Original: (220144 379120) (271984 452560)
+Split 1 area: -1. Other splits area: 3523461000. Original area: 3807129600
+Area ratio 1: -2.6266508e-10. Area ratio 2: 0.9254902.
+[dataflow] [info] Split 1: (101776 547600) (101776 547600). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (531184 422320) (531184 422320). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (93136 517360) (93136 517360). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (202864 193360) (202864 193360). Other splits: (166576 102640) (258160 214960). Original: (166576 102640) (258160 214960)
+Split 1 area: -1. Other splits area: 10286715000. Original area: 10286715000
+Area ratio 1: -9.7212766e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (583024 357520) (583024 357520). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (94864 521680) (214096 564880). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 5150822400. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.23445463. Area ratio 2: 1.
+[dataflow] [info] Split 1: (197680 163120) (197680 163120). Other splits: (166576 102640) (258160 214960). Original: (166576 102640) (258160 214960)
+Split 1 area: -1. Other splits area: 10286715000. Original area: 10286715000
+Area ratio 1: -9.7212766e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (567472 374800) (567472 374800). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (62032 577840) (62032 577840). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (212368 176080) (220144 193360). Other splits: (166576 102640) (258160 214960). Original: (166576 102640) (258160 214960)
+Split 1 area: 134369280. Other splits area: 10286715000. Original area: 10286715000
+Area ratio 1: 0.013062409. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 564880) (110416 599440). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 2717245400. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.12368332. Area ratio 2: 1.
+[dataflow] [info] Split 1: (531184 314320) (531184 314320). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (208048 176080) (253840 214960). Other splits: (166576 102640) (258160 193360). Original: (166576 102640) (258160 214960)
+Split 1 area: 1780393000. Other splits area: 8308500500. Original area: 10286715000
+Area ratio 1: 0.17307693. Area ratio 2: 0.8076923.
+[dataflow] [info] Split 1: (31792 573520) (49072 599440). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 447897600. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.020387359. Area ratio 2: 1.
+[dataflow] [info] Split 1: (550192 305680) (550192 305680). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (33520 564880) (34384 582160). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 14929920. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.0006795787. Area ratio 2: 1.
+[dataflow] [info] Split 1: (258160 119920) (258160 119920). Other splits: (166576 102640) (253840 214960). Original: (166576 102640) (258160 214960)
+Split 1 area: -1. Other splits area: 9801492000. Original area: 10286715000
+Area ratio 1: -9.7212766e-11. Area ratio 2: 0.9528302.
+[dataflow] [info] Split 1: (653872 310000) (653872 310000). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (34384 495760) (212368 577840). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 14608927000. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.6649677. Area ratio 2: 1.
+[dataflow] [info] Split 1: (166576 102640) (166576 102640). Other splits: (197680 119920) (258160 214960). Original: (166576 102640) (258160 214960)
+Split 1 area: -1. Other splits area: 5748019000. Original area: 10286715000
+Area ratio 1: -9.7212766e-11. Area ratio 2: 0.55878085.
+[dataflow] [info] Split 1: (567472 297040) (567472 297040). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (90544 495760) (116464 513040). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 447897600. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.020387359. Area ratio 2: 1.
+[dataflow] [info] Split 1: (239152 163120) (239152 163120). Other splits: (166576 102640) (258160 214960). Original: (166576 102640) (258160 214960)
+Split 1 area: -1. Other splits area: 10286715000. Original area: 10286715000
+Area ratio 1: -9.7212766e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (583024 292720) (583024 292720). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (551920 292720) (551920 292720). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (634864 327280) (634864 327280). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (321232 171760) (321232 171760). Other splits: (271984 94000) (424048 236560). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 21678244000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (555376 318640) (555376 318640). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (363568 158800) (363568 158800). Other splits: (271984 94000) (424048 236560). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 21678244000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (531184 430960) (531184 430960). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (369616 163120) (369616 163120). Other splits: (271984 94000) (424048 236560). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 21678244000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (500944 348880) (500944 348880). Other splits: (506128 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22081352000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 0.96666664.
+[dataflow] [info] Split 1: (31792 742000) (31792 742000). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: -1. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: -4.0373475e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (321232 236560) (321232 236560). Other splits: (271984 94000) (424048 206320). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 17079828000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 0.7878788.
+[dataflow] [info] Split 1: (510448 357520) (510448 357520). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (318640 206320) (318640 206320). Other splits: (271984 94000) (424048 236560). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 21678244000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (654736 353200) (654736 353200). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (424048 202000) (424048 202000). Other splits: (271984 94000) (369616 236560). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 13918418000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 0.64204544.
+[dataflow] [info] Split 1: (653872 292720) (654736 331600). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: 33592320. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: 0.0014705883. Area ratio 2: 1.
+[dataflow] [info] Split 1: (350608 94000) (350608 94000). Other splits: (271984 150160) (424048 236560). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 13138330000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 0.6060606.
+[dataflow] [info] Split 1: (656464 305680) (656464 305680). Other splits: (500944 292720) (654736 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22588969000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 0.98888886.
+[dataflow] [info] Split 1: (271984 193360) (271984 193360). Other splits: (314320 94000) (424048 236560). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 15642824000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 0.72159094.
+[dataflow] [info] Split 1: (31792 698800) (31792 698800). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: -1. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: -4.0373475e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (317776 197680) (317776 197680). Other splits: (271984 94000) (424048 236560). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 21678244000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 694480) (34384 780880). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: 223948800. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: 0.009041592. Area ratio 2: 1.
+[dataflow] [info] Split 1: (314320 150160) (314320 150160). Other splits: (271984 94000) (424048 236560). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 21678244000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (323824 785200) (416272 811120). Other splits: (319504 569200) (456880 763600). Original: (319504 569200) (456880 811120)
+Split 1 area: 2396252200. Other splits area: 26705895000. Original area: 33234002000
+Area ratio 1: 0.07210243. Area ratio 2: 0.80357146.
+[dataflow] [info] Split 1: (157936 703120) (168304 754960). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: 537477100. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: 0.02169982. Area ratio 2: 1.
+[dataflow] [info] Split 1: (315184 154480) (315184 154480). Other splits: (271984 94000) (424048 236560). Original: (271984 94000) (424048 236560)
+Split 1 area: -1. Other splits area: 21678244000. Original area: 21678244000
+Area ratio 1: -4.6129198e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (452560 612400) (452560 612400). Other splits: (319504 569200) (456880 811120). Original: (319504 569200) (456880 811120)
+Split 1 area: -1. Other splits area: 33234002000. Original area: 33234002000
+Area ratio 1: -3.0089667e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 664240) (50800 664240). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: -1. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: -4.0373475e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (427504 720400) (427504 720400). Other splits: (319504 569200) (456880 811120). Original: (319504 569200) (456880 811120)
+Split 1 area: -1. Other splits area: 33234002000. Original area: 33234002000
+Area ratio 1: -3.0089667e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 616720) (135472 638320). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: 410572800. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: 0.016576251. Area ratio 2: 1.
+[dataflow] [info] Split 1: (448240 746320) (448240 746320). Other splits: (319504 569200) (456880 811120). Original: (319504 569200) (456880 811120)
+Split 1 area: -1. Other splits area: 33234002000. Original area: 33234002000
+Area ratio 1: -3.0089667e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 612400) (138928 646960). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: 119439360. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: 0.004822182. Area ratio 2: 1.
+[dataflow] [info] Split 1: (528592 322960) (528592 322960). Other splits: (510448 284080) (602032 430960). Original: (510448 284080) (602032 430960)
+Split 1 area: -1. Other splits area: 13451858000. Original area: 13451858000
+Area ratio 1: -7.4339174e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (446512 763600) (446512 763600). Other splits: (319504 569200) (456880 811120). Original: (319504 569200) (456880 811120)
+Split 1 area: -1. Other splits area: 33234002000. Original area: 33234002000
+Area ratio 1: -3.0089667e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 681520) (50800 681520). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: -1. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: -4.0373475e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (531184 430960) (531184 430960). Other splits: (510448 284080) (602032 422320). Original: (510448 284080) (602032 430960)
+Split 1 area: -1. Other splits area: 12660572000. Original area: 13451858000
+Area ratio 1: -7.4339174e-11. Area ratio 2: 0.9411765.
+[dataflow] [info] Split 1: (323824 724720) (323824 724720). Other splits: (319504 569200) (456880 811120). Original: (319504 569200) (456880 811120)
+Split 1 area: -1. Other splits area: 33234002000. Original area: 33234002000
+Area ratio 1: -3.0089667e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 608080) (116464 789520). Other splits: (31792 612400) (168304 785200). Original: (31792 608080) (168304 789520)
+Split 1 area: 15362888000. Other splits area: 23589274000. Original area: 24768737000
+Area ratio 1: 0.62025315. Area ratio 2: 0.95238096.
+[dataflow] [info] Split 1: (531184 413680) (531184 413680). Other splits: (510448 284080) (602032 430960). Original: (510448 284080) (602032 430960)
+Split 1 area: -1. Other splits area: 13451858000. Original area: 13451858000
+Area ratio 1: -7.4339174e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (321232 716080) (321232 716080). Other splits: (319504 569200) (456880 811120). Original: (319504 569200) (456880 811120)
+Split 1 area: -1. Other splits area: 33234002000. Original area: 33234002000
+Area ratio 1: -3.0089667e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (113872 621040) (113872 621040). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: -1. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: -4.0373475e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (565744 301360) (565744 301360). Other splits: (510448 284080) (602032 430960). Original: (510448 284080) (602032 430960)
+Split 1 area: -1. Other splits area: 13451858000. Original area: 13451858000
+Area ratio 1: -7.4339174e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (160528 690160) (168304 763600). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: 571069440. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: 0.023056058. Area ratio 2: 1.
+[dataflow] [info] Split 1: (602032 322960) (602032 322960). Other splits: (510448 284080) (583024 430960). Original: (510448 284080) (602032 430960)
+Split 1 area: -1. Other splits area: 10659963000. Original area: 13451858000
+Area ratio 1: -7.4339174e-11. Area ratio 2: 0.7924528.
+[dataflow] [info] Split 1: (31792 621040) (31792 621040). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: -1. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: -4.0373475e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (531184 422320) (531184 422320). Other splits: (510448 284080) (602032 430960). Original: (510448 284080) (602032 430960)
+Split 1 area: -1. Other splits area: 13451858000. Original area: 13451858000
+Area ratio 1: -7.4339174e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (151024 677200) (168304 746320). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: 1194393600. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: 0.04822182. Area ratio 2: 1.
+[dataflow] [info] Split 1: (510448 357520) (510448 357520). Other splits: (528592 284080) (602032 430960). Original: (510448 284080) (602032 430960)
+Split 1 area: -1. Other splits area: 10786867000. Original area: 13451858000
+Area ratio 1: -7.4339174e-11. Area ratio 2: 0.8018868.
+[dataflow] [info] Split 1: (157936 707440) (168304 742000). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: 358318080. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: 0.0144665465. Area ratio 2: 1.
+[dataflow] [info] Split 1: (567472 297040) (567472 297040). Other splits: (510448 284080) (602032 430960). Original: (510448 284080) (602032 430960)
+Split 1 area: -1. Other splits area: 13451858000. Original area: 13451858000
+Area ratio 1: -7.4339174e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (453424 608080) (453424 608080). Other splits: (319504 569200) (456880 811120). Original: (319504 569200) (456880 811120)
+Split 1 area: -1. Other splits area: 33234002000. Original area: 33234002000
+Area ratio 1: -3.0089667e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (84496 621040) (168304 772240). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: 12671770000. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: 0.51160336. Area ratio 2: 1.
+[dataflow] [info] Split 1: (575248 310000) (575248 310000). Other splits: (510448 284080) (602032 430960). Original: (510448 284080) (602032 430960)
+Split 1 area: -1. Other splits area:[netlist_persistent] [info] deserialized '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/asap7-dana-benchmarks/des/des.toolB.new.fast_v21/des.toolB.new.fast_v21.hal' in 0.11 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[core] [info]   '--layout-dir': ../ff_coords/
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 1984 layout coordinate entries from '../ff_coords/des.toolB.new.fast_v21.def_dff_coords.csv'.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 17774
+[dataflow] [info]   #target gates: 1984
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.06s
+[dataflow] [info] pre-processing took 0.10s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info]   finished in 0.15s, processed 16 passes, filtering results...
+[dataflow] [info]   filtered results in 0.01s, got 8 new unique results
+[dataflow] [info]   total: 8 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] Split 1: (705712 681520) (705712 681520). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (633136 690160) (722992 763600). Other splits: (613264 668560) (767920 698800). Original: (613264 668560) (767920 763600)
+Split 1 area: 6599024600. Other splits area: 4676797400. Original area: 14698506000
+Area ratio 1: 0.44895887. Area ratio 2: 0.3181818.
+[dataflow] [info] Split 1: (168304 430960) (217552 474160). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 2127513600. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.23076923. Area ratio 2: 1.
+[dataflow] [info] Split 1: (767920 694480) (767920 694480). Other splits: (613264 668560) (757552 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 13713132000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 0.93296087.
+[dataflow] [info] Split 1: (165712 400720) (165712 400720). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: -1. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: -1.0846898e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (683248 681520) (757552 694480). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: 962979840. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: 0.06551549. Area ratio 2: 1.
+[dataflow] [info] Split 1: (138928 495760) (138928 495760). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: -1. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: -1.0846898e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (614128 677200) (614128 677200). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (189040 495760) (189040 495760). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: -1. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: -1.0846898e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (633136 698800) (633136 698800). Other splits: (613264 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14698506000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (189904 422320) (217552 469840). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 1313833000. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.14251012. Area ratio 2: 1.
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] Split 1: (479344 746320) (479344 746320). Other splits: (531184 642640) (531184 642640). Original: (479344 642640) (531184 746320)
+Split 1 area: -1. Other splits area: -1. Original area: 5374771000
+Area ratio 1: -1.8605444e-10. Area ratio 2: -1.8605444e-10.
+[dataflow] [info] Split 1: (634864 668560) (634864 668560). Other splits: (613264 677200) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 13362278000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 0.90909094.
+[dataflow] [info] Split 1: (189040 430960) (189040 430960). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: -1. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: -1.0846898e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (531184 642640) (531184 642640). Other splits: (479344 746320) (479344 746320). Original: (479344 642640) (531184 746320)
+Split 1 area: -1. Other splits area: -1. Original area: 5374771000
+Area ratio 1: -1.8605444e-10. Area ratio 2: -1.8605444e-10.
+[dataflow] [info] Split 1: (613264 681520) (613264 681520). Other splits: (614128 668560) (767920 763600). Original: (613264 668560) (767920 763600)
+Split 1 area: -1. Other splits area: 14616392000. Original area: 14698506000
+Area ratio 1: -6.803413e-11. Area ratio 2: 0.99441344.
+[dataflow] [info] Split 1: (168304 413680) (209776 504400). Other splits: (135472 392080) (217552 495760). Original: (135472 392080) (217552 504400)
+Split 1 area: 3762339800. Other splits area: 8510054400. Original area: 9219226000
+Area ratio 1: 0.40809718. Area ratio 2: 0.9230769.
+[dataflow] [info] Split 1: (790384 262480) (790384 426640). Other splits: (684976 310000) (757552 335920). Original: (684976 262480) (790384 426640)
+Split 1 area: 0. Other splits area: 1881169900. Original area: 17303777000
+Area ratio 1: 0. Area ratio 2: 0.10871441.
+[dataflow] [info] Split 1: (214096 487120) (217552 491440). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 14929920. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.0016194332. Area ratio 2: 1.
+[dataflow] [info] Split 1: (722992 331600) (722992 331600). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 418000) (187312 491440). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 3807129600. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.41295546. Area ratio 2: 1.
+[dataflow] [info] Split 1: (684976 335920) (684976 335920). Other splits: (722992 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 11063071000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 0.6393443.
+[dataflow] [info] Split 1: (104368 85360) (104368 85360). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (733360 327280) (733360 327280). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 392080) (217552 495760). Other splits: (135472 400720) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 8510054400. Other splits area: 8510054400. Original area: 9219226000
+Area ratio 1: 0.9230769. Area ratio 2: 0.9230769.
+[dataflow] [info] Split 1: (87952 94000) (87952 94000). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (757552 310000) (757552 310000). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (113872 115600) (113872 115600). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (152752 409360) (196816 495760). Other splits: (135472 392080) (217552 504400). Original: (135472 392080) (217552 504400)
+Split 1 area: 3807129600. Other splits area: 9219226000. Original area: 9219226000
+Area ratio 1: 0.41295546. Area ratio 2: 1.
+[dataflow] [info] Split 1: (722992 318640) (722992 318640). Other splits: (684976 262480) (790384 426640). Original: (684976 262480) (790384 426640)
+Split 1 area: -1. Other splits area: 17303777000. Original area: 17303777000
+Area ratio 1: -5.779085e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 59440) (31792 59440). Other splits: (31792 68080) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 8957952000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 0.90909094.
+[dataflow] [info] Split 1: (619312 551920) (619312 551920). Other splits: (553648 452560) (608080 556240). Original: (553648 452560) (619312 556240)
+Split 1 area: -1. Other splits area: 5643510000. Original area: 6808043500
+Area ratio 1: -1.4688507e-10. Area ratio 2: 0.82894737.
+[dataflow] [info] Split 1: (31792 68080) (31792 68080). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (553648 452560) (553648 452560). Other splits: (608080 551920) (619312 556240). Original: (553648 452560) (619312 556240)
+Split 1 area: -1. Other splits area: 48522240. Original area: 6808043500
+Area ratio 1: -1.4688507e-10. Area ratio 2: 0.007127193.
+[dataflow] [info] AAAAAAAAAAAA
+[dataflow] [info] Split 1: (31792 81040) (31792 81040). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (608080 556240) (608080 556240). Other splits: (553648 452560) (619312 551920). Original: (553648 452560) (619312 556240)
+Split 1 area: -1. Other splits area: 6524375000. Original area: 6808043500
+Area ratio 1: -1.4688507e-10. Area ratio 2: 0.9583333.
+[dataflow] [info] Split 1: (31792 556240) (62032 603760). Other splits: (62896 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 1437004800. Other splits area: 18341407000. Original area: 21969377000
+Area ratio 1: 0.065409444. Area ratio 2: 0.8348624.
+[dataflow] [info] Split 1: (31792 89680) (31792 89680). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (90544 500080) (135472 569200). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 3105423400. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.14135236. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 132880) (135472 154480). Other splits: (31792 59440) (135472 150160). Original: (31792 59440) (135472 154480)
+Split 1 area: 410572800. Other splits area: 9405850000. Original area: 9853747000
+Area ratio 1: 0.041666668. Area ratio 2: 0.95454544.
+[dataflow] [info] Split 1: (83632 504400) (83632 508720). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 0. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 141520) (116464 141520). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 599440) (135472 599440). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 137200) (116464 137200). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: -1. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: -1.0148424e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (93136 517360) (154480 595120). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 4770109400. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.21712539. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 124240) (135472 150160). Other splits: (31792 59440) (135472 154480). Original: (31792 59440) (135472 154480)
+Split 1 area: 492687360. Other splits area: 9853747000. Original area: 9853747000
+Area ratio 1: 0.05. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 534640) (135472 534640). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (146704 500080) (214096 603760). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 6987202600. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.3180428. Area ratio 2: 1.
+[dataflow] [info] Split 1: (239152 759280) (239152 759280). Other splits: (220144 608080) (241744 737680). Original: (220144 608080) (241744 759280)
+Split 1 area: -1. Other splits area: 2799360000. Original area: 3265920000
+Area ratio 1: -3.0619243e-10. Area ratio 2: 0.85714287.
+[dataflow] [info] Split 1: (116464 530320) (137200 543280). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 268738560. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.012232416. Area ratio 2: 1.
+[dataflow] [info] Split 1: (34384 409360) (34384 409360). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (241744 737680) (241744 737680). Other splits: (220144 608080) (239152 759280). Original: (220144 608080) (241744 759280)
+Split 1 area: -1. Other splits area: 2874009600. Original area: 3265920000
+Area ratio 1: -3.0619243e-10. Area ratio 2: 0.88.
+[dataflow] [info] Split 1: (64624 413680) (64624 413680). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (220144 608080) (220144 608080). Other splits: (220144 616720) (241744 759280). Original: (220144 608080) (241744 759280)
+Split 1 area: -1. Other splits area: 3079296000. Original area: 3265920000
+Area ratio 1: -3.0619243e-10. Area ratio 2: 0.94285715.
+[dataflow] [info] Split 1: (64624 430960) (64624 430960). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (220144 616720) (220144 616720). Other splits: (220144 608080) (241744 759280). Original: (220144 608080) (241744 759280)
+Split 1 area: -1. Other splits area: 3265920000. Original area: 3265920000
+Area ratio 1: -3.0619243e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (108688 482800) (108688 482800). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (116464 551920) (116464 551920). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (113008 374800) (113008 374800). Other splits: (31792 392080) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 8778793000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 0.85714287.
+[dataflow] [info] Split 1: (135472 608080) (135472 608080). Other splits: (31792 491440) (220144 603760). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21155697000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 0.962963.
+[dataflow] [info] Split 1: (91408 478480) (91408 478480). Other splits: (64624 400720) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2198430700. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (94000 392080) (94000 392080). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 430960) (64624 430960). Other splits: (64624 400720) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2198430700. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 495760) (31792 495760). Other splits: (34384 374800) (116464 491440). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 9573811000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 0.93476677.
+[dataflow] [info] Split 1: (84496 495760) (220144 595120). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 13477985000. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.6134896. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 413680) (64624 413680). Other splits: (64624 400720) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2198430700. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 426640) (64624 426640). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (91408 482800) (91408 482800). Other splits: (64624 400720) (91408 478480). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2082723800. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 0.94736844.
+[dataflow] [info] Split 1: (116464 491440) (116464 491440). Other splits: (31792 374800) (113008 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 9823887000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 0.9591837.
+[dataflow] [info] Split 1: (91408 491440) (211504 577840). Other splits: (31792 495760) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 10376294000. Other splits area: 21155697000. Original area: 21969377000
+Area ratio 1: 0.47230718. Area ratio 2: 0.962963.
+[dataflow] [info] Split 1: (64624 426640) (64624 426640). Other splits: (64624 400720) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2198430700. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (113008 392080) (113008 392080). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (213232 560560) (213232 560560). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 405040) (64624 405040). Other splits: (64624 400720) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2198430700. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (113008 396400) (113008 396400). Other splits: (31792 374800) (116464 495760). Original: (31792 374800) (116464 495760)
+Split 1 area: -1. Other splits area: 10241925000. Original area: 10241925000
+Area ratio 1: -9.763789e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (64624 400720) (64624 400720). Other splits: (64624 405040) (91408 482800). Original: (64624 400720) (91408 482800)
+Split 1 area: -1. Other splits area: 2082723800. Original area: 2198430700
+Area ratio 1: -4.5486992e-10. Area ratio 2: 0.94736844.
+[dataflow] [info] Split 1: (210640 582160) (210640 582160). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (202864 508720) (202864 508720). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (220144 508720) (220144 508720). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: -1. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: -4.5517905e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (83632 508720) (135472 595120). Other splits: (83632 504400) (154480 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: 4478976000. Other splits area: 7345520600. Original area: 7345520600
+Area ratio 1: 0.6097561. Area ratio 2: 1.
+[dataflow] [info] Split 1: (95728 538960) (167440 595120). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 4027346000. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.18331635. Area ratio 2: 1.
+[dataflow] [info] Split 1: (154480 517360) (154480 517360). Other splits: (83632 504400) (135472 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: -1. Other splits area: 5374771000. Original area: 7345520600
+Area ratio 1: -1.3613739e-10. Area ratio 2: 0.73170733.
+[dataflow] [info] Split 1: (83632 508720) (154480 603760). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 6733394000. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.30648997. Area ratio 2: 1.
+[dataflow] [info] Split 1: (83632 504400) (83632 504400). Other splits: (83632 508720) (154480 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: -1. Other splits area: 7039457300. Original area: 7345520600
+Area ratio 1: -1.3613739e-10. Area ratio 2: 0.9583333.
+[dataflow] [info] Split 1: (531184 439600) (531184 439600). Other splits: (500944 292720) (656464 430960). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 21499085000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 0.9411765.
+[dataflow] [info] Split 1: (62896 500080) (212368 599440). Other splits: (31792 491440) (220144 608080). Original: (31792 491440) (220144 608080)
+Split 1 area: 14851538000. Other splits area: 21969377000. Original area: 21969377000
+Area ratio 1: 0.67601085. Area ratio 2: 1.
+[dataflow] [info] Split 1: (135472 599440) (135472 608080). Other splits: (83632 504400) (154480 595120). Original: (83632 504400) (154480 608080)
+Split 1 area: 0. Other splits area: 6427330600. Original area: 7345520600
+Area ratio 1: 0. Area ratio 2: 0.875.
+[dataflow] [info] Split 1: (634864 327280) (634864 327280). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (101776 547600) (101776 547600). Other splits: (83632 504400) (154480 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: -1. Other splits area: 7345520600. Original area: 7345520600
+Area ratio 1: -1.3613739e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (528592 322960) (528592 322960). Other splits: (500944 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22842778000. Original area: 22842778000
+Area ratio 1: -4.3777513e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (93136 517360) (93136 517360). Other splits: (83632 504400) (154480 608080). Original: (83632 504400) (154480 608080)
+Split 1 area: -1. Other splits area: 7345520600. Original area: 7345520600
+Area ratio 1: -1.3613739e-10. Area ratio 2: 1.
+[dataflow] [info] Split 1: (168304 724720) (168304 724720). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (31792 616720) (85360 789520). Other splits: (50800 608080) (168304 772240). Original: (31792 608080) (168304 789520)
+Split 1 area: 9256550000. Other splits area: 19289457000. Original area: 24768737000
+Area ratio 1: 0.3737191. Area ratio 2: 0.7787824.
+[dataflow] [info] Split 1: (159664 767920) (159664 767920). Other splits: (50800 616720) (168304 724720). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 12690432000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 0.71428573.
+[dataflow] [info] Split 1: (165712 716080) (165712 716080). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (165712 664240) (168304 720400). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: 145566720. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: 0.0058770343. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 664240) (50800 664240). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: -1. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: -5.6285376e-11. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 681520) (159664 767920). Other splits: (31792 608080) (168304 789520). Original: (31792 608080) (168304 789520)
+Split 1 area: 9405850000. Other splits area: 24768737000. Original area: 24768737000
+Area ratio 1: 0.37974682. Area ratio 2: 1.
+[dataflow] [info] Split 1: (50800 642640) (114736 685840). Other splits: (50800 616720) (168304 767920). Original: (50800 616720) (168304 767920)
+Split 1 area: 2762035200. Other splits area: 17766605000. Original area: 17766605000
+Area ratio 1: 0.15546219. Area ratio 2: 1.
+[dataflow] [info] Split 1: (500944 348880) (500944 348880). Other splits: (506128 292720) (656464 439600). Original: (500944 292720) (656464 439600)
+Split 1 area: -1. Other splits area: 22081352000. Original area: 22842778000
+Area ratio 1: -4.377

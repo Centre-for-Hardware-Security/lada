@@ -54,36 +54,57 @@ namespace hal
                     PassConfiguration split_by_successor_known_groups;
                     PassConfiguration split_by_predecessor_known_groups;
 
-                    // // DANA modification
-                    // PassConfiguration groupByLayoutDistanceMean;
-                    // PassConfiguration groupByLayoutDistanceMedian;
+                    // DANA modification
+
+                    PassConfiguration group_by_ctrl_sigs_layout;
+
+                    PassConfiguration group_by_output_size_layout;
+                    PassConfiguration group_by_input_size_layout;
+
+                    PassConfiguration group_by_successors_layout;
+                    PassConfiguration group_by_predecessors_layout;
+
+                    PassConfiguration group_by_successor_known_groups_layout;
+                    PassConfiguration group_by_predecessor_known_groups_layout;
+
+                    PassConfiguration group_by_successors_iteratively_layout;
+                    PassConfiguration group_by_predecessors_iteratively_layout;
+
+                    PassConfiguration split_by_successors_layout;
+                    PassConfiguration split_by_predecessors_layout;
+
+                    PassConfiguration split_by_successor_known_groups_layout;
+                    PassConfiguration split_by_predecessor_known_groups_layout;
 
                     void initialize(const Configuration& config)
                     {
                         using namespace std::placeholders;
 
+                        // Created this var just to show this is a default pass parameter
+                        bool disableLayoutAnalysis = false; 
+
                         // start passes
 
-                        group_by_ctrl_sigs = m_all_passes.emplace_back(std::bind(&group_by_control_signals::process, config, _1));
+                        group_by_ctrl_sigs = m_all_passes.emplace_back(std::bind(&group_by_control_signals::process, config, _1, disableLayoutAnalysis));
 
-                        group_by_output_size = m_all_passes.emplace_back(std::bind(&group_by_input_output_size::process, config, _1, false));
-                        group_by_input_size  = m_all_passes.emplace_back(std::bind(&group_by_input_output_size::process, config, _1, true));
+                        group_by_output_size = m_all_passes.emplace_back(std::bind(&group_by_input_output_size::process, config, _1, false, disableLayoutAnalysis));
+                        group_by_input_size  = m_all_passes.emplace_back(std::bind(&group_by_input_output_size::process, config, _1, true, disableLayoutAnalysis));
 
-                        group_by_successors   = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors::process, config, _1, true));
-                        group_by_predecessors = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors::process, config, _1, false));
+                        group_by_successors   = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors::process, config, _1, true, disableLayoutAnalysis));
+                        group_by_predecessors = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors::process, config, _1, false, disableLayoutAnalysis));
 
-                        group_by_successors_iteratively   = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors_iteratively::process, config, _1, true));
-                        group_by_predecessors_iteratively = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors_iteratively::process, config, _1, false));
+                        group_by_successors_iteratively   = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors_iteratively::process, config, _1, true, disableLayoutAnalysis));
+                        group_by_predecessors_iteratively = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors_iteratively::process, config, _1, false, disableLayoutAnalysis));
 
-                        split_by_successors   = m_all_passes.emplace_back(std::bind(&split_by_successors_predecessors::process, config, _1, true));
-                        split_by_predecessors = m_all_passes.emplace_back(std::bind(&split_by_successors_predecessors::process, config, _1, false));
+                        split_by_successors   = m_all_passes.emplace_back(std::bind(&split_by_successors_predecessors::process, config, _1, true, disableLayoutAnalysis));
+                        split_by_predecessors = m_all_passes.emplace_back(std::bind(&split_by_successors_predecessors::process, config, _1, false, disableLayoutAnalysis));
 
                         if (config.has_known_groups)
                         {
-                            group_by_successor_known_groups   = m_all_passes.emplace_back(std::bind(&group_by_successor_predecessor_known_groups::process, config, _1, true));
-                            group_by_predecessor_known_groups = m_all_passes.emplace_back(std::bind(&group_by_successor_predecessor_known_groups::process, config, _1, false));
-                            split_by_successor_known_groups   = m_all_passes.emplace_back(std::bind(&split_by_successor_predecessor_known_groups::process, config, _1, true));
-                            split_by_predecessor_known_groups = m_all_passes.emplace_back(std::bind(&split_by_successor_predecessor_known_groups::process, config, _1, false));
+                            group_by_successor_known_groups   = m_all_passes.emplace_back(std::bind(&group_by_successor_predecessor_known_groups::process, config, _1, true, disableLayoutAnalysis));
+                            group_by_predecessor_known_groups = m_all_passes.emplace_back(std::bind(&group_by_successor_predecessor_known_groups::process, config, _1, false, disableLayoutAnalysis));
+                            split_by_successor_known_groups   = m_all_passes.emplace_back(std::bind(&split_by_successor_predecessor_known_groups::process, config, _1, true, disableLayoutAnalysis));
+                            split_by_predecessor_known_groups = m_all_passes.emplace_back(std::bind(&split_by_successor_predecessor_known_groups::process, config, _1, false, disableLayoutAnalysis));
                         }
 
                         m_useless_follow_ups[group_by_successors.id].insert(split_by_successors.id);
@@ -92,6 +113,39 @@ namespace hal
                         m_useless_follow_ups[group_by_predecessors_iteratively.id].insert(group_by_predecessors.id);
                         m_useless_follow_ups[group_by_successor_known_groups.id].insert(split_by_successor_known_groups.id);
                         m_useless_follow_ups[group_by_predecessor_known_groups.id].insert(split_by_predecessor_known_groups.id);
+
+                        if (config.enableLayoutAnalysis) {
+                            bool enableLayoutAnalysis = true;
+
+                            group_by_ctrl_sigs_layout = m_all_passes.emplace_back(std::bind(&group_by_control_signals::process, config, _1, enableLayoutAnalysis));
+
+                            group_by_output_size_layout = m_all_passes.emplace_back(std::bind(&group_by_input_output_size::process, config, _1, false, enableLayoutAnalysis));
+                            group_by_input_size_layout  = m_all_passes.emplace_back(std::bind(&group_by_input_output_size::process, config, _1, true, enableLayoutAnalysis));
+
+                            group_by_successors_layout   = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors::process, config, _1, true, enableLayoutAnalysis));
+                            group_by_predecessors_layout = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors::process, config, _1, false, enableLayoutAnalysis));
+
+                            group_by_successors_iteratively_layout   = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors_iteratively::process, config, _1, true, enableLayoutAnalysis));
+                            group_by_predecessors_iteratively_layout = m_all_passes.emplace_back(std::bind(&group_by_successors_predecessors_iteratively::process, config, _1, false, enableLayoutAnalysis));
+
+                            split_by_successors_layout   = m_all_passes.emplace_back(std::bind(&split_by_successors_predecessors::process, config, _1, true, enableLayoutAnalysis));
+                            split_by_predecessors_layout = m_all_passes.emplace_back(std::bind(&split_by_successors_predecessors::process, config, _1, false, enableLayoutAnalysis));
+
+                            if (config.has_known_groups)
+                            {
+                                group_by_successor_known_groups_layout   = m_all_passes.emplace_back(std::bind(&group_by_successor_predecessor_known_groups::process, config, _1, true, enableLayoutAnalysis));
+                                group_by_predecessor_known_groups_layout = m_all_passes.emplace_back(std::bind(&group_by_successor_predecessor_known_groups::process, config, _1, false, enableLayoutAnalysis));
+                                split_by_successor_known_groups_layout   = m_all_passes.emplace_back(std::bind(&split_by_successor_predecessor_known_groups::process, config, _1, true, enableLayoutAnalysis));
+                                split_by_predecessor_known_groups_layout = m_all_passes.emplace_back(std::bind(&split_by_successor_predecessor_known_groups::process, config, _1, false, enableLayoutAnalysis));
+                            }
+
+                            m_useless_follow_ups[group_by_successors_layout.id].insert(split_by_successors_layout.id);
+                            m_useless_follow_ups[group_by_predecessors_layout.id].insert(split_by_predecessors_layout.id);
+                            m_useless_follow_ups[group_by_successors_iteratively_layout.id].insert(group_by_successors_layout.id);
+                            m_useless_follow_ups[group_by_predecessors_iteratively_layout.id].insert(group_by_predecessors_layout.id);
+                            m_useless_follow_ups[group_by_successor_known_groups_layout.id].insert(split_by_successor_known_groups_layout.id);
+                            m_useless_follow_ups[group_by_predecessor_known_groups_layout.id].insert(split_by_predecessor_known_groups_layout.id);
+                        }
 
                         m_initialized = true;
                     }

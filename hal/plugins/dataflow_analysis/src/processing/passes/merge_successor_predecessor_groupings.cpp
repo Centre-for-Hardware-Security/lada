@@ -5,18 +5,20 @@
 #include "dataflow_analysis/processing/passes/group_by_successors_predecessors.h"
 #include "dataflow_analysis/processing/passes/merge_states.h"
 
+#include "hal_core/utilities/log.h"
+
 namespace hal
 {
     namespace dataflow
     {
         namespace merge_successor_predecessor_groupings
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool delete_from_smaller)
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool delete_from_smaller, bool enableLayoutFilter)
             {
-                auto new_state1 = group_by_successors_predecessors::process(config, state, true);
-                auto new_state2 = group_by_successors_predecessors::process(config, state, false);
+                auto new_state1 = group_by_successors_predecessors::process(config, state, true, enableLayoutFilter);
+                auto new_state2 = group_by_successors_predecessors::process(config, state, false, enableLayoutFilter);
 
-                auto merged_state = merge_states::process(config, new_state1, new_state2, delete_from_smaller);
+                auto merged_state = merge_states::process(config, new_state1, new_state2, delete_from_smaller, enableLayoutFilter);
 
                 return merged_state;
             }

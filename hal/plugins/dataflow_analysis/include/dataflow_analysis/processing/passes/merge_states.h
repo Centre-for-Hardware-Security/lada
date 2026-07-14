@@ -42,7 +42,7 @@ namespace hal
         namespace merge_states
         {
             std::shared_ptr<Grouping>
-                process(const processing::Configuration& config, const std::shared_ptr<const Grouping>& state1, const std::shared_ptr<const Grouping>& state2, bool delete_from_smaller);
+                process(const processing::Configuration& config, const std::shared_ptr<const Grouping>& state1, const std::shared_ptr<const Grouping>& state2, bool delete_from_smaller, bool enableLayoutFilter);
 
         }    // namespace merge_states
     }    // namespace dataflow

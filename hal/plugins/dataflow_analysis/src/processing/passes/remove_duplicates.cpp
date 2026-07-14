@@ -14,9 +14,9 @@ namespace hal
     {
         namespace remove_duplicates
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool delete_from_smaller)
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool delete_from_smaller, bool enableLayoutFilter)
             {
-                UNUSED(config);
+                // UNUSED(config);
 
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
 
@@ -28,94 +28,210 @@ namespace hal
 
                 u32 id_counter = -1;
                 std::unordered_set<u32> merged_gates;
-                if (delete_from_smaller)
-                {
-                    /* iterate from smallest to largest group */
-                    for (auto it = size_group_map.rbegin(); it != size_group_map.rend(); it++)
+                if (config.enableLayoutAnalysis) {
+                    if (delete_from_smaller)
                     {
-                        /* iterate through same sized groups */
-                        for (const auto& group_id : it->second)
+                        /* iterate from smallest to largest group */
+                        for (auto it = size_group_map.rbegin(); it != size_group_map.rend(); it++)
                         {
-                            std::unordered_set<u32> new_group;
-
-                            for (auto gate_id : state->gates_of_group.at(group_id))
+                            /* iterate through same sized groups */
+                            for (const auto& group_id : it->second)
                             {
-                                if (merged_gates.find(gate_id) == merged_gates.end())
+                                std::unordered_set<u32> new_group;
+
+                                for (auto gate_id : state->gates_of_group.at(group_id))
                                 {
-                                    new_group.insert(gate_id);
-                                    merged_gates.insert(gate_id);
+                                    if (merged_gates.find(gate_id) == merged_gates.end())
+                                    {
+                                        new_group.insert(gate_id);
+                                        merged_gates.insert(gate_id);
+                                    }
+                                }
+
+                                if (new_group.size() > 0)
+                                {
+                                    u32 new_group_id = ++id_counter;
+
+                                    // Create a new bounding box 
+                                    new_state->groupToBox[new_group_id] = BoundingBox(state->netlist_abstr.gateIdToCoord.at(*new_group.begin()));
+
+                                    new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*new_group.begin());
+                                    new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(group_id);
+                                    new_state->gates_of_group[new_group_id].insert(new_group.begin(), new_group.end());
+                                    for (const auto& sg : new_group)
+                                    {
+                                        new_state->parent_group_of_gate[sg] = new_group_id;
+
+                                        // Adjust size of new group's bounding box after adding the current iteration's box coordinates to it
+                                        new_state->groupToBox[new_group_id].addCoord(state->netlist_abstr.gateIdToCoord.at(sg));
+                                    }
+
+                                    new_state->groupToBox[new_group_id].calculateArea();
                                 }
                             }
+                        }
+                    }
+                    else
+                    {
+                        /* remove dublicates from smallest groups */
+                        for (auto it = size_group_map.begin(); it != size_group_map.end(); it++)
+                        {
+                            /* ignore single gates */
+                            if (it->first == 1)
+                            {
+                                continue;
+                            }
 
-                            if (new_group.size() > 0)
+                            /* iterate through same sized groups */
+                            for (const auto& group_id : it->second)
+                            {
+                                std::unordered_set<u32> new_group;
+
+                                for (auto gate_id : state->gates_of_group.at(group_id))
+                                {
+                                    if (merged_gates.find(gate_id) == merged_gates.end())
+                                    {
+                                        new_group.insert(gate_id);
+                                        merged_gates.insert(gate_id);
+                                    }
+                                }
+
+                                if (new_group.size() > 0)
+                                {
+                                    u32 new_group_id = ++id_counter;
+
+                                    // Create a new bounding box 
+                                    new_state->groupToBox[new_group_id] = BoundingBox(state->netlist_abstr.gateIdToCoord.at(*new_group.begin()));
+
+                                    new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*new_group.begin());
+                                    new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed[group_id];
+
+                                    new_state->gates_of_group[new_group_id].insert(new_group.begin(), new_group.end());
+                                    for (const auto& sg : new_group)
+                                    {
+                                        new_state->parent_group_of_gate[sg] = new_group_id;
+
+                                        // Adjust size of new group's bounding box after adding the current iteration's box coordinates to it
+                                        new_state->groupToBox[new_group_id].addCoord(state->netlist_abstr.gateIdToCoord.at(sg));
+                                    }
+
+                                    new_state->groupToBox[new_group_id].calculateArea();
+                                }
+                            }
+                        }
+
+                        /* insert missing gates */
+                        for (auto gate : state->netlist_abstr.target_gates)
+                        {
+                            u32 gate_id = gate->get_id();
+                            if (merged_gates.find(gate_id) == merged_gates.end())
                             {
                                 u32 new_group_id = ++id_counter;
 
-                                new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*new_group.begin());
-                                new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(group_id);
-                                new_state->gates_of_group[new_group_id].insert(new_group.begin(), new_group.end());
-                                for (const auto& sg : new_group)
-                                {
-                                    new_state->parent_group_of_gate[sg] = new_group_id;
-                                }
+                                // Create a new bounding box 
+                                new_state->groupToBox[new_group_id] = BoundingBox(state->netlist_abstr.gateIdToCoord.at(gate_id));
+                                new_state->groupToBox[new_group_id].calculateArea();
+
+                                new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(gate_id);
+                                new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed[state->parent_group_of_gate[gate_id]];
+
+                                new_state->gates_of_group[new_group_id].insert(gate_id);
+                                new_state->parent_group_of_gate[gate_id] = new_group_id;
                             }
                         }
                     }
                 }
-                else
-                {
-                    /* remove dublicates from smallest groups */
-                    for (auto it = size_group_map.begin(); it != size_group_map.end(); it++)
+                // Not doing any form of layout analysis 
+                else {
+                    if (delete_from_smaller)
                     {
-                        /* ignore single gates */
-                        if (it->first == 1)
+                        /* iterate from smallest to largest group */
+                        for (auto it = size_group_map.rbegin(); it != size_group_map.rend(); it++)
                         {
-                            continue;
-                        }
-
-                        /* iterate through same sized groups */
-                        for (const auto& group_id : it->second)
-                        {
-                            std::unordered_set<u32> new_group;
-
-                            for (auto gate_id : state->gates_of_group.at(group_id))
+                            /* iterate through same sized groups */
+                            for (const auto& group_id : it->second)
                             {
-                                if (merged_gates.find(gate_id) == merged_gates.end())
+                                std::unordered_set<u32> new_group;
+
+                                for (auto gate_id : state->gates_of_group.at(group_id))
                                 {
-                                    new_group.insert(gate_id);
-                                    merged_gates.insert(gate_id);
+                                    if (merged_gates.find(gate_id) == merged_gates.end())
+                                    {
+                                        new_group.insert(gate_id);
+                                        merged_gates.insert(gate_id);
+                                    }
                                 }
-                            }
 
-                            if (new_group.size() > 0)
-                            {
-                                u32 new_group_id = ++id_counter;
-
-                                new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*new_group.begin());
-                                new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed[group_id];
-
-                                new_state->gates_of_group[new_group_id].insert(new_group.begin(), new_group.end());
-                                for (const auto& sg : new_group)
+                                if (new_group.size() > 0)
                                 {
-                                    new_state->parent_group_of_gate[sg] = new_group_id;
+                                    u32 new_group_id = ++id_counter;
+
+                                    new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*new_group.begin());
+                                    new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed.at(group_id);
+                                    new_state->gates_of_group[new_group_id].insert(new_group.begin(), new_group.end());
+                                    for (const auto& sg : new_group)
+                                    {
+                                        new_state->parent_group_of_gate[sg] = new_group_id;
+                                    }
                                 }
                             }
                         }
                     }
-
-                    /* insert missing gates */
-                    for (auto gate : state->netlist_abstr.target_gates)
+                    else
                     {
-                        u32 gate_id = gate->get_id();
-                        if (merged_gates.find(gate_id) == merged_gates.end())
+                        /* remove dublicates from smallest groups */
+                        for (auto it = size_group_map.begin(); it != size_group_map.end(); it++)
                         {
-                            u32 new_group_id = ++id_counter;
+                            /* ignore single gates */
+                            if (it->first == 1)
+                            {
+                                continue;
+                            }
 
-                            new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(gate_id);
-                            new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed[state->parent_group_of_gate[gate_id]];
+                            /* iterate through same sized groups */
+                            for (const auto& group_id : it->second)
+                            {
+                                std::unordered_set<u32> new_group;
 
-                            new_state->gates_of_group[new_group_id].insert(gate_id);
-                            new_state->parent_group_of_gate[gate_id] = new_group_id;
+                                for (auto gate_id : state->gates_of_group.at(group_id))
+                                {
+                                    if (merged_gates.find(gate_id) == merged_gates.end())
+                                    {
+                                        new_group.insert(gate_id);
+                                        merged_gates.insert(gate_id);
+                                    }
+                                }
+
+                                if (new_group.size() > 0)
+                                {
+                                    u32 new_group_id = ++id_counter;
+
+                                    new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(*new_group.begin());
+                                    new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed[group_id];
+
+                                    new_state->gates_of_group[new_group_id].insert(new_group.begin(), new_group.end());
+                                    for (const auto& sg : new_group)
+                                    {
+                                        new_state->parent_group_of_gate[sg] = new_group_id;
+                                    }
+                                }
+                            }
+                        }
+
+                        /* insert missing gates */
+                        for (auto gate : state->netlist_abstr.target_gates)
+                        {
+                            u32 gate_id = gate->get_id();
+                            if (merged_gates.find(gate_id) == merged_gates.end())
+                            {
+                                u32 new_group_id = ++id_counter;
+
+                                new_state->group_control_fingerprint_map[new_group_id] = new_state->netlist_abstr.gate_to_fingerprint.at(gate_id);
+                                new_state->operations_on_group_allowed[new_group_id]   = state->operations_on_group_allowed[state->parent_group_of_gate[gate_id]];
+
+                                new_state->gates_of_group[new_group_id].insert(gate_id);
+                                new_state->parent_group_of_gate[gate_id] = new_group_id;
+                            }
                         }
                     }
                 }

@@ -4,6 +4,8 @@
 #include "dataflow_analysis/common/netlist_abstraction.h"
 #include "dataflow_analysis/processing/configuration.h"
 
+#include "hal_core/utilities/log.h"
+
 #include <list>
 #include <map>
 #include <set>
@@ -14,7 +16,7 @@ namespace hal
     {
         namespace group_by_input_output_size
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors)
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors, bool enableLayoutFilter)
             {
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
 
@@ -69,7 +71,7 @@ namespace hal
                         {
                             auto test_group_id = *it;
 
-                            if (!state->are_groups_allowed_to_merge(group_id, test_group_id, config.enforce_type_consistency, config.enableLayoutAnalysis))
+                            if (!state->are_groups_allowed_to_merge(group_id, test_group_id, config.enforce_type_consistency, enableLayoutFilter))
                             {
                                 ++it;
                                 continue;

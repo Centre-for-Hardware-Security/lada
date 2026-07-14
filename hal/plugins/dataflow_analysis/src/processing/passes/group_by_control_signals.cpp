@@ -13,7 +13,7 @@ namespace hal
     {
         namespace group_by_control_signals
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state)
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool enableLayoutFilter)
             {
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
 
@@ -46,7 +46,7 @@ namespace hal
                         {
                             auto test_group_id = *it;
 
-                            if (!state->are_groups_allowed_to_merge(group_id, test_group_id, config.enforce_type_consistency, config.enableLayoutAnalysis))
+                            if (!state->are_groups_allowed_to_merge(group_id, test_group_id, config.enforce_type_consistency, enableLayoutFilter))
                             {
                                 ++it;
                                 continue;

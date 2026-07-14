@@ -41,7 +41,7 @@ namespace hal
 
         namespace group_by_input_output_size
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors);
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors, bool enableLayoutFilter);
 
         }    // namespace group_by_input_output_size
     }    // namespace dataflow

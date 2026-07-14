@@ -40,6 +40,7 @@ namespace hal
 
                 bool enforce_type_consistency;
                 bool has_known_groups = false;
+
                 bool enableLayoutAnalysis = false;
             };
 
