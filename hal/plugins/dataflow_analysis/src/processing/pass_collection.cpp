@@ -184,6 +184,16 @@ namespace hal
                         {
                             passes.erase(it);
                         }
+                        if (config.enableLayoutAnalysis) {
+                            if (auto it = std::find_if(passes.begin(), passes.end(), [](auto& p) { return p.id == split_by_successors_layout.id; }); it != passes.end())
+                            {
+                                passes.erase(it);
+                            }
+                            if (auto it = std::find_if(passes.begin(), passes.end(), [](auto& p) { return p.id == split_by_predecessors_layout.id; }); it != passes.end())
+                            {
+                                passes.erase(it);
+                            }
+                        }
                     }
 
                     return passes;

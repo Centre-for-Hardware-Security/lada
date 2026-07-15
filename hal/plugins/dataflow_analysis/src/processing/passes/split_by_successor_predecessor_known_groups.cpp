@@ -13,7 +13,7 @@ namespace hal
     {
         namespace split_by_successor_predecessor_known_groups
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors)
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors, bool enableLayoutFilter)
             {
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
 
@@ -68,10 +68,12 @@ namespace hal
                             std::vector<BoundingBox> suffixes;
                             std::vector<BoundingBox> allButOneBoxes;
 
-                            if (groupBoxes.size() > 1) {
-                                for (auto gates_to_merge : characteristics_map) {
-                                    groupBoxes.push_back(BoundingBox(gates_to_merge.second, state->netlist_abstr.gateIdToCoord));
-                                }
+                            for (auto gates_to_merge : characteristics_map) {
+                                groupBoxes.push_back(BoundingBox(gates_to_merge.second, state->netlist_abstr.gateIdToCoord));
+                                groupBoxes[groupBoxes.size() - 1].calculateArea();
+                            }
+
+                            if (groupBoxes.size() > 1) {                                
                                 // Precompute the bounding box for every group that is NOT the current group 
                                 // First, compute the prefixes: bounding box formed by gradually increasing index from the beginning of vector
                                 BoundingBox prefixBox = groupBoxes[0]; 
@@ -122,11 +124,15 @@ namespace hal
                                 if (groupBoxes.size() > 1) {
                                     new_group_id = ++id_counter;
                                     
-                                    // If the groups is really far away from other potential groups, allow the split to go on 
-                                    new_group_id = (isNewAreaReasonableSplit(groupBoxes[counter], allButOneBoxes[counter], state->groupToBox.at(group_id), state->printBoxLogs, state->splitBoxThreshold)) 
+                                    // If this pass is specifically configured to include the layout coordinates in its analysis 
+                                    if (enableLayoutFilter) {
+                                        // And if the group is really far away from other potential groups, allow the split to proceed
+                                        new_group_id = (isNewAreaReasonableSplit(groupBoxes[counter], allButOneBoxes[counter], state->groupToBox.at(group_id), state->printBoxLogs, state->splitBoxThreshold)) 
                                                         ? new_group_id : oldGroupId; 
-                                    counter++;
+                                        counter++;
+                                    }
                                 }
+                                // Edge case: if group size is only 1, then only 1 ID is needed 
                                 else {
                                     new_group_id = oldGroupId;
                                 }

@@ -16,7 +16,7 @@ namespace hal
     {
         namespace split_by_successors_predecessors
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors)
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors, bool enableLayoutFilter)
             {
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
 
@@ -142,10 +142,13 @@ namespace hal
                                 if (groupBoxes.size() > 1) {
                                     new_group_id = ++id_counter;
 
-                                    // If the groups is really far away from other potential groups, allow the split to go on 
-                                    new_group_id = (isNewAreaReasonableSplit(groupBoxes[counter], allButOneBoxes[counter], state->groupToBox.at(group_id), state->printBoxLogs, state->splitBoxThreshold)) 
-                                                        ? new_group_id : oldGroupId; 
-                                    counter++;
+                                    // If this pass is specifically configured to include the layout coordinates in its analysis 
+                                    if (enableLayoutFilter) {
+                                        // And if the group is really far away from other potential groups, allow the split to proceed
+                                        new_group_id = (isNewAreaReasonableSplit(groupBoxes[counter], allButOneBoxes[counter], state->groupToBox.at(group_id), state->printBoxLogs, state->splitBoxThreshold)) 
+                                                            ? new_group_id : oldGroupId; 
+                                        counter++;
+                                    }
                                 }
                                 else {
                                     new_group_id = oldGroupId;
