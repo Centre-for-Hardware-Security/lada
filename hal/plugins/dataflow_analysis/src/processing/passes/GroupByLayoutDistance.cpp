@@ -4,8 +4,6 @@
 #include "dataflow_analysis/common/netlist_abstraction.h"
 #include "dataflow_analysis/processing/configuration.h"
 
-
-
 #include <list>
 #include <map>
 #include <set>
@@ -16,7 +14,7 @@ namespace hal
     {
         namespace GroupByLayoutDistance
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool thresholdType)
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, int thresholdAxis, bool enableLayoutAnalysis)
             {
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
 
