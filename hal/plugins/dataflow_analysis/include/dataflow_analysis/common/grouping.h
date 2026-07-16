@@ -193,7 +193,10 @@ namespace hal
             // DANA modification
             std::unordered_set<u32> getNearestGroupsMean(u32 group_id) const;
             std::unordered_set<u32> getNearestGroupsMedian(u32 group_id) const;
+            
             bool completedFirstPass = false;
+            u32 pass_depth = 0;
+            
             bool printBoxLogs = true;
             std::unordered_map<u32, BoundingBox> groupToBox;
             float boundingBoxThreshold = 5.0;

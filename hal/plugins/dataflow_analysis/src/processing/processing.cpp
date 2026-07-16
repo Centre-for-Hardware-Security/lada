@@ -166,14 +166,6 @@ namespace hal
                     // get all pass combinations of layer
                     ctx.current_passes = generate_pass_combinations(ctx, config, (layer == 0) ? initial_grouping : nullptr);
 
-                    // If it's first pass, layout coordinate bounding box filtering is skipped                    
-                    if (layer > 0) {
-                        for (auto& [state, pass] : ctx.current_passes)
-                        {
-                            state->completedFirstPass = true;
-                        }
-                    }
-
                     // preparations
                     ctx.done            = false;
                     ctx.pass_counter    = 0;

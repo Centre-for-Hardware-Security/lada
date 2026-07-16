@@ -17,6 +17,14 @@ namespace hal
             std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, int thresholdAxis, bool enableLayoutAnalysis)
             {
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
+                new_state->pass_depth = state->pass_depth + 1;
+
+                // // Create spatial hash grid for the 
+                // std::vector<BoundingBox*> 
+                // for (const auto& [group_id, group] : state->gates_of_group)
+                // {
+                    
+                // }
 
                 /* check characteristics */
                 std::map<std::set<u32>, std::list<u32>> characteristics_map;
@@ -24,16 +32,16 @@ namespace hal
                 {
                     std::set<u32> characteristics_of_group;
 
-                    if (thresholdType)
-                    {
-                        auto meanGroup = state->getNearestGroupsMean(group_id);
-                        characteristics_of_group.insert(meanGroup.begin(), meanGroup.end());
-                    }
-                    else
-                    {
-                        auto medianGroup = state->getNearestGroupsMedian(group_id);
-                        characteristics_of_group.insert(medianGroup.begin(), medianGroup.end());
-                    }
+                    // if (thresholdType)
+                    // {
+                    //     auto meanGroup = state->getNearestGroupsMean(group_id);
+                    //     characteristics_of_group.insert(meanGroup.begin(), meanGroup.end());
+                    // }
+                    // else
+                    // {
+                    //     auto medianGroup = state->getNearestGroupsMedian(group_id);
+                    //     characteristics_of_group.insert(medianGroup.begin(), medianGroup.end());
+                    // }
 
                     characteristics_map[characteristics_of_group].push_back(group_id);
                 }
