@@ -235915,3 +235915,90 @@ Area ratio 1: 0.22826087. Area ratio 2: 1.
 [netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
 [netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
 [core] [info] unloaded all 7 plugins
+[netlist_persistent] [info] deserialized '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/asap7-dana-benchmarks/sha3/sha3.toolB.new.fast/sha3.toolB.new.fast.hal' in 0.08 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[core] [info]   '--layout-dir': ../ff_coords/
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 2245 layout coordinate entries from '../ff_coords/sha3.toolB.new.fast_v21.def_dff_coords.csv'.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 12679
+[dataflow] [info]   #target gates: 2245
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.17s
+[dataflow] [info] pre-processing took 0.28s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 1.13s, processed 14 passes, filtering results...
+[dataflow] [info]   filtered results in 0.02s, got 7 new unique results
+[dataflow] [info]   total: 7 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 2.10s, processed 126 passes, filtering results...
+[dataflow] [info]   filtered results in 0.04s, got 33 new unique results
+[dataflow] [info]   total: 40 unique states
+[dataflow] [info] start processing layer 2
+[dataflow] [info]   finished in 2.70s, processed 720 passes, filtering results...
+[dataflow] [info]   filtered results in 0.07s, got 160 new unique results
+[dataflow] [info]   total: 200 unique states
+[dataflow] [info] got 3639 voting groups
+[dataflow] [info] majority voting took 0.03s
+[dataflow] [info] iteration 1
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.06s, processed 14 passes, filtering results...
+[dataflow] [info]   filtered results in 0.01s, got 3 new unique results
+[dataflow] [info]   total: 3 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.03s, processed 54 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 8 new unique results
+[dataflow] [info]   total: 11 unique states
+[dataflow] [info] start processing layer 2
+[dataflow] [info]   finished in 0.05s, processed 198 passes, filtering results...
+[dataflow] [info]   filtered results in 0.01s, got 45 new unique results
+[dataflow] [info]   total: 56 unique states
+[dataflow] [info] got 181 voting groups
+[dataflow] [info] majority voting took 0.01s
+[dataflow] [info] iteration 2
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.03s, processed 14 passes, filtering results...
+[dataflow] [info]   filtered results in 0.01s, got 2 new unique results
+[dataflow] [info]   total: 2 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.02s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 5 new unique results
+[dataflow] [info]   total: 7 unique states
+[dataflow] [info] start processing layer 2
+[dataflow] [info]   finished in 0.03s, processed 126 passes, filtering results...
+[dataflow] [info]   filtered results in 0.01s, got 27 new unique results
+[dataflow] [info]   total: 34 unique states
+[dataflow] [info] got 103 voting groups
+[dataflow] [info] majority voting took 0.01s
+[dataflow] [info] result does not improve anymore
+[dataflow] [info] voting done
+[dataflow] [info] got final result
+[dataflow] [info] dataflow processing finished in 7.35s
+[dataflow] [info] writing dataflow graph to 'dana_results/graph.dot' ...
+[dataflow] [info] successfully written dataflow graph to 'dana_results/graph.dot'.
+[dataflow] [info] writing dataflow gate groups to 'dana_results/groups.txt' ...
+[dataflow] [info] successfully written dataflow gate groups to 'dana_results/groups.txt'.
+[netlist_persistent] [info] serialized netlist in 0.17 seconds
+[core] [info] unloading plugin 'dataflow'...
+[core] [info] unloading plugin 'hgl_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default HGL Parser' for file extension '.hgl'.
+[core] [info] unloading plugin 'hgl_writer'...
+[gate_library_writer] [info] unregistered gate library writer 'Default HGL Writer' for file extension '.hgl'.
+[core] [info] unloading plugin 'liberty_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default Liberty Parser' for file extension '.lib'.
+[core] [info] unloading plugin 'verilog_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default Verilog Parser' which was registered for file type '.v'
+[core] [info] unloading plugin 'verilog_writer'...
+[netlist_writer] [info] unregistered netlist writer 'Default Verilog Writer' for file extension '.v'.
+[core] [info] unloading plugin 'vhdl_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
+[core] [info] unloaded all 7 plugins

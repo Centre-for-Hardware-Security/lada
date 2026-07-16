@@ -34,14 +34,28 @@ def parse_filename(fname):
             return None
 
 coords_folder = "ff_coords/"
-coord_file_list = [ os.path.abspath(os.path.join(coords_folder, d)) for d in os.listdir(coords_folder) if d.endswith('csv')]
-for d in coord_file_list:
-    df = pd.read_csv(d)
+output_folder = "ff_pictures"
 
+coord_file_list = [
+    os.path.abspath(os.path.join(coords_folder, d))
+    for d in os.listdir(coords_folder)
+    if d.endswith("csv")
+]
+
+for d in coord_file_list:
     filename = os.path.basename(d)
     filename = os.path.splitext(os.path.splitext(filename)[0])[0]
+
+    output_path = os.path.join(output_folder, f"{filename}.png")
+
+    # Skip if this picture already exists
+    if os.path.exists(output_path):
+        print(f"Skipping {filename} (picture already exists)")
+        continue
+
     print(filename)
 
+    df = pd.read_csv(d)
     df["base_reg"] = df["instance_name"].apply(base_reg_name)
 
     plt.figure(figsize=(10, 10))
@@ -95,5 +109,7 @@ for d in coord_file_list:
     # )
 
     plt.tight_layout()
-    plt.savefig(f"ff_pictures/{filename}.png", dpi=300)
+    # plt.savefig(f"ff_pictures/{filename}.png", dpi=300)
+    plt.savefig(output_path, dpi=300)
+    plt.close()
     # plt.show()

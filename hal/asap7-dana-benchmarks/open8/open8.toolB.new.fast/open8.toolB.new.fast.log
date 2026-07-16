@@ -39734,3 +39734,74 @@ Area ratio 1: 0. Area ratio 2: 0.8333333.
 [netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
 [netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
 [core] [info] unloaded all 7 plugins
+[netlist_persistent] [info] deserialized '/afs/ece.cmu.edu/usr/kx2/Public/re_registers/hal/asap7-dana-benchmarks/open8/open8.toolB.new.fast/open8.toolB.new.fast.hal' in 0.01 seconds
+[core] [info] executing 'dataflow' with
+[core] [info]   '--dataflow': 
+[core] [info]   '--path': dana_results
+[core] [info]   '--layout-dir': ../ff_coords/
+[dataflow] [info] pre-processing netlist...
+[dataflow] [info] loaded 208 layout coordinate entries from '../ff_coords/open8.toolB.new.fast_v21.def_dff_coords.csv'.
+[dataflow] [info] identifying target gates
+[dataflow] [info]   #gates: 2341
+[dataflow] [info]   #target gates: 208
+[dataflow] [info] identifying control signals
+[dataflow] [info]   done after 0.00s
+[dataflow] [info] identifying successors and predecessors of sequential gates...
+[dataflow] [info] identifying successors and predecessors of sequential gates took 0.02s
+[dataflow] [info] pre-processing took 0.03s
+[dataflow] [info] iteration 0
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.04s, processed 14 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 7 new unique results
+[dataflow] [info]   total: 7 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.03s, processed 126 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 43 new unique results
+[dataflow] [info]   total: 50 unique states
+[dataflow] [info] start processing layer 2
+[dataflow] [info]   finished in 0.10s, processed 900 passes, filtering results...
+[dataflow] [info]   filtered results in 0.02s, got 212 new unique results
+[dataflow] [info]   total: 262 unique states
+[dataflow] [info] got 444 voting groups
+[dataflow] [info] majority voting took 0.01s
+[dataflow] [info] iteration 1
+[dataflow] [info] starting pipeline with 32 threads
+[dataflow] [info] start processing layer 0
+[dataflow] [info]   finished in 0.01s, processed 14 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 2 new unique results
+[dataflow] [info]   total: 2 unique states
+[dataflow] [info] start processing layer 1
+[dataflow] [info]   finished in 0.01s, processed 36 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 8 new unique results
+[dataflow] [info]   total: 10 unique states
+[dataflow] [info] start processing layer 2
+[dataflow] [info]   finished in 0.01s, processed 180 passes, filtering results...
+[dataflow] [info]   filtered results in 0.00s, got 58 new unique results
+[dataflow] [info]   total: 68 unique states
+[dataflow] [info] got 262 voting groups
+[dataflow] [info] majority voting took 0.01s
+[dataflow] [info] result does not improve anymore
+[dataflow] [info] voting done
+[dataflow] [info] got final result
+[dataflow] [info] dataflow processing finished in 0.40s
+[dataflow] [info] writing dataflow graph to 'dana_results/graph.dot' ...
+[dataflow] [info] successfully written dataflow graph to 'dana_results/graph.dot'.
+[dataflow] [info] writing dataflow gate groups to 'dana_results/groups.txt' ...
+[dataflow] [info] successfully written dataflow gate groups to 'dana_results/groups.txt'.
+[netlist_persistent] [info] serialized netlist in 0.03 seconds
+[core] [info] unloading plugin 'dataflow'...
+[core] [info] unloading plugin 'hgl_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default HGL Parser' for file extension '.hgl'.
+[core] [info] unloading plugin 'hgl_writer'...
+[gate_library_writer] [info] unregistered gate library writer 'Default HGL Writer' for file extension '.hgl'.
+[core] [info] unloading plugin 'liberty_parser'...
+[gate_library_parser] [info] unregistered gate library parser 'Default Liberty Parser' for file extension '.lib'.
+[core] [info] unloading plugin 'verilog_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default Verilog Parser' which was registered for file type '.v'
+[core] [info] unloading plugin 'verilog_writer'...
+[netlist_writer] [info] unregistered netlist writer 'Default Verilog Writer' for file extension '.v'.
+[core] [info] unloading plugin 'vhdl_parser'...
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhd'
+[netlist_parser] [info] unregistered netlist parser 'Default VHDL Parser' which was registered for file type '.vhdl'
+[core] [info] unloaded all 7 plugins
