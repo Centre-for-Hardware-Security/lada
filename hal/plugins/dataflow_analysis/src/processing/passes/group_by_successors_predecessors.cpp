@@ -21,7 +21,8 @@ namespace hal
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
                 new_state->pass_depth = state->pass_depth + 1;
 
-                log_info("dataflow", "completed first pass? {} # of FFs {} groups in the pass {}", state->completedFirstPass, state->netlist_abstr.target_gates.size(), state->gates_of_group.size());
+                // log_info("dataflow", "completed first pass? {} # of FFs {} groups in the pass {}", state->completedFirstPass, state->netlist_abstr.target_gates.size(), state->gates_of_group.size());
+                // log_info("dataflow", "gates of group {} group to box {}", state->gates_of_group.size(), state->groupToBox.size());
 
                 /* check characteristics */
                 std::map<std::set<u32>, std::list<u32>> characteristics_map;

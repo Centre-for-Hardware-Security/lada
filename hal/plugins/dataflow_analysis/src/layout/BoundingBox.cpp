@@ -50,35 +50,38 @@ namespace hal::dataflow {
         float areaRatio1 = split1.area / originalBox.area;
         float areaRatio2 = split2.area / originalBox.area;
 
-        // Log coordinates and areas 
-        if (debugMode)
-        {
-            log_info(
-                "dataflow",
-                "Split 1: {}. Other splits: {}. Original: {}\n"
-                "Split 1 area: {}. Other splits area: {}. Original area: {}\n"
-                "Area ratio 1: {}. Area ratio 2: {}.",
-                split1.toString(), split2.toString(), originalBox.toString(), 
-                split1.area, split2.area, originalBox.area,
-                areaRatio1, areaRatio2
-            );
-        }
+        // // Log coordinates and areas 
+        // if (debugMode)
+        // {
+        //     log_info(
+        //         "dataflow",
+        //         "Split 1: {}. Other splits: {}. Original: {}\n"
+        //         "Split 1 area: {}. Other splits area: {}. Original area: {}\n"
+        //         "Area ratio 1: {}. Area ratio 2: {}.",
+        //         split1.toString(), split2.toString(), originalBox.toString(), 
+        //         split1.area, split2.area, originalBox.area,
+        //         areaRatio1, areaRatio2
+        //     );
+        // }
 
         return (areaRatio1 < threshold && areaRatio2 < threshold);
     }
 
     // Constructors
+    //====================================================================================
     // Create bounding box from two coords, assumed to be the lower left and upper right (in that sequences)
     BoundingBox::BoundingBox(const LayoutCoord& lowerLeftCoord, const LayoutCoord& upperRightCoord) {
         lowerLeft = LayoutCoord(lowerLeftCoord);
         upperRight = LayoutCoord(upperRightCoord);
         calculateArea();
+        calculateCentroid();
     }
     // Create bounding box from just one coord
     BoundingBox::BoundingBox(const LayoutCoord& firstCoord) {
         lowerLeft = LayoutCoord(firstCoord);
         upperRight = LayoutCoord(firstCoord);
         area = -1; // Single point will have invalid area 
+        centroid = firstCoord;
     }
     // Iterate over a vector of gate coordinates
     BoundingBox::BoundingBox(const std::unordered_set<u32>& gateList, const std::unordered_map<u32, LayoutCoord>& gateIdToCoord) {
@@ -97,6 +100,7 @@ namespace hal::dataflow {
     }
 
     // Object Methods
+    //====================================================================================
     std::string BoundingBox::toString() const {
         std::ostringstream oss;
         oss << "(" << lowerLeft.x << " " << lowerLeft.y << ") " << "(" << upperRight.x << " " << upperRight.y << ")";
@@ -113,14 +117,25 @@ namespace hal::dataflow {
         }
     }
 
+    void BoundingBox::calculateCentroid() {
+        if (upperRight.x == lowerLeft.x && upperRight.y == lowerLeft.y) {
+            centroid = upperRight;
+        }
+        else {
+            centroid = LayoutCoord((upperRight.x + lowerLeft.x) / 2, (upperRight.y + lowerLeft.y) / 2);
+        }
+    }
+
     void BoundingBox::addBox(const BoundingBox& otherBox) {
         lowerLeft = LayoutCoord(std::min(lowerLeft.x, otherBox.lowerLeft.x), std::min(lowerLeft.y, otherBox.lowerLeft.y));
         upperRight = LayoutCoord(std::max(upperRight.x, otherBox.upperRight.x), std::max(upperRight.y, otherBox.upperRight.y));
+        calculateCentroid();
     }
 
     void BoundingBox::addCoord(const LayoutCoord& newCoord) {
         lowerLeft = LayoutCoord(std::min(lowerLeft.x, newCoord.x), std::min(lowerLeft.y, newCoord.y));
-        upperRight = LayoutCoord(std::max(upperRight.x, newCoord.x), std::max(upperRight.y, newCoord.y));            
+        upperRight = LayoutCoord(std::max(upperRight.x, newCoord.x), std::max(upperRight.y, newCoord.y));    
+        calculateCentroid();        
     }
 }
 

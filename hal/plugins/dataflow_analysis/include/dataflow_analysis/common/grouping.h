@@ -34,6 +34,7 @@
 #include "hal_core/defines.h"
 
 #include "dataflow_analysis/layout/BoundingBox.h"
+#include "dataflow_analysis/layout/SpatialHashGrid.h"
 
 #include <map>
 #include <set>
@@ -191,19 +192,27 @@ namespace hal
             bool is_group_allowed_to_split(u32 group_id) const;
 
             // DANA modification
-            std::unordered_set<u32> getNearestGroupsMean(u32 group_id) const;
-            std::unordered_set<u32> getNearestGroupsMedian(u32 group_id) const;
+            std::unordered_set<u32> getNearestGroups(u32 group_id, int maxCoord, int thresholdAxis) const;
+            // Deprecated methods for layout analysis for an independent pass
+            // std::unordered_set<u32> getNearestGroupsMean(u32 group_id) const;
+            // std::unordered_set<u32> getNearestGroupsMedian(u32 group_id) const;
             
+            // Old variable for marking whether we're on the first pass of a sequence or not
             bool completedFirstPass = false;
+            // New variable for it
             u32 pass_depth = 0;
             
+            // Hard coded vars to prevent magic values
             bool printBoxLogs = true;
+            // const bool mergeMode = true;
+            // const bool splitMode = false;
+
+            // Map group ID to the bounding box of its constituent FFs 
             std::unordered_map<u32, BoundingBox> groupToBox;
-            float boundingBoxThreshold = 5.0;
-            float splitBoxThreshold = 0.51;
-            // No magic values 
-            const bool mergeMode = true;
-            const bool splitMode = false;
+
+            // Hard coded thresholds for the passes with layout analysis as a "filter"
+            float boundingBoxThreshold = 5.0; // Group passes
+            float splitBoxThreshold = 0.51; // Split passes 
         private:
             /* caches */
             mutable struct
@@ -213,8 +222,11 @@ namespace hal
                 std::unordered_map<u32, std::unordered_set<u32>> pred_cache;
                 std::unordered_map<u32, std::unordered_set<u32>> suc_known_group_cache;
                 std::unordered_map<u32, std::unordered_set<u32>> pred_known_group_cache;
-                std::unordered_map<u32, std::unordered_set<u32>> distanceMeanCache;
-                std::unordered_map<u32, std::unordered_set<u32>> distanceMedianCache;
+                std::unordered_map<u32, std::unordered_set<u32>> nearestGroupCache;
+                SpatialHashGrid shGrid;
+                bool spatialGridInitialized = false;
+                // std::unordered_map<u32, std::unordered_set<u32>> distanceMeanCache;
+                // std::unordered_map<u32, std::unordered_set<u32>> distanceMedianCache;
                 std::set<std::set<u32>> comparison_cache;
             } cache;
 

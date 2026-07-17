@@ -41,7 +41,9 @@ namespace hal
                 bool enforce_type_consistency;
                 bool has_known_groups = false;
 
+                // DANA modification
                 bool enableLayoutAnalysis = false;
+                int maxCoord;
             };
 
         }    // namespace processing

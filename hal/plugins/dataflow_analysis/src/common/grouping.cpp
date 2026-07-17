@@ -6,6 +6,7 @@
 #include "hal_core/utilities/log.h"
 
 #include "dataflow_analysis/layout/BoundingBox.h"
+#include "dataflow_analysis/layout/SpatialHashGrid.h"
 
 namespace hal
 {
@@ -359,67 +360,100 @@ namespace hal
         }
 
         // Duplicate of DANA methods for combining groups, reapplied to the maps for netlist layout coordinate data  
-        std::unordered_set<u32> Grouping::getNearestGroupsMean(u32 group_id) const
-        {
+        std::unordered_set<u32> Grouping::getNearestGroups(u32 group_id, int maxCoord, int thresholdAxis) const {
+            // Check cache to see if the nearest groups to current group have already been found 
             {
                 std::shared_lock lock(cache.mutex);
-                if (auto it = cache.distanceMeanCache.find(group_id); it != cache.distanceMeanCache.end())
+                if (auto it = cache.nearestGroupCache.find(group_id); it != cache.nearestGroupCache.end())
                 {
                     return it->second;
                 }
             }
+            // Put an exclusive lock so we can look for the nearest groups on just this thread
             std::unique_lock lock(cache.mutex);
 
             // check again, since another thread might have gotten the unique lock first
-            if (auto it = cache.distanceMeanCache.find(group_id); it != cache.distanceMeanCache.end())
+            if (auto it = cache.nearestGroupCache.find(group_id); it != cache.nearestGroupCache.end())
             {
                 return it->second;
             }
 
-            std::unordered_set<u32> vicinity;
-            for (auto gate : gates_of_group.at(group_id))
+            // Lazily build the grid exactly once
+            if (!cache.spatialGridInitialized)
             {
-                for (auto gate_id : this->netlist_abstr.gateToNbsMean.at(gate))
-                {
-                    vicinity.insert(parent_group_of_gate.at(gate_id));
-                }
+                cache.shGrid = SpatialHashGrid(maxCoord, groupToBox);
+
+                cache.spatialGridInitialized = true;
             }
 
-            cache.distanceMeanCache.emplace(group_id, vicinity);
+            std::unordered_set<u32> nearestGroups = cache.shGrid.findNearestGroups(group_id, groupToBox, thresholdAxis);
 
-            return vicinity;
+            cache.nearestGroupCache.emplace(group_id, nearestGroups);
+
+            return nearestGroups;
         }
 
-        std::unordered_set<u32> Grouping::getNearestGroupsMedian(u32 group_id) const
-        {
-            {
-                std::shared_lock lock(cache.mutex);
-                if (auto it = cache.distanceMedianCache.find(group_id); it != cache.distanceMedianCache.end())
-                {
-                    return it->second;
-                }
-            }
-            std::unique_lock lock(cache.mutex);
+        // std::unordered_set<u32> Grouping::getNearestGroupsMean(u32 group_id) const
+        // {
+        //     {
+        //         std::shared_lock lock(cache.mutex);
+        //         if (auto it = cache.distanceMeanCache.find(group_id); it != cache.distanceMeanCache.end())
+        //         {
+        //             return it->second;
+        //         }
+        //     }
+        //     std::unique_lock lock(cache.mutex);
 
-            // check again, since another thread might have gotten the unique lock first
-            if (auto it = cache.distanceMedianCache.find(group_id); it != cache.distanceMedianCache.end())
-            {
-                return it->second;
-            }
+        //     // check again, since another thread might have gotten the unique lock first
+        //     if (auto it = cache.distanceMeanCache.find(group_id); it != cache.distanceMeanCache.end())
+        //     {
+        //         return it->second;
+        //     }
 
-            std::unordered_set<u32> vicinity;
-            for (auto gate : gates_of_group.at(group_id))
-            {
-                for (auto gate_id : this->netlist_abstr.gateToNbsMedian.at(gate))
-                {
-                    vicinity.insert(parent_group_of_gate.at(gate_id));
-                }
-            }
+        //     std::unordered_set<u32> vicinity;
+        //     for (auto gate : gates_of_group.at(group_id))
+        //     {
+        //         for (auto gate_id : this->netlist_abstr.gateToNbsMean.at(gate))
+        //         {
+        //             vicinity.insert(parent_group_of_gate.at(gate_id));
+        //         }
+        //     }
 
-            cache.distanceMedianCache.emplace(group_id, vicinity);
+        //     cache.distanceMeanCache.emplace(group_id, vicinity);
 
-            return vicinity;
-        }
+        //     return vicinity;
+        // }
+
+        // std::unordered_set<u32> Grouping::getNearestGroupsMedian(u32 group_id) const
+        // {
+        //     {
+        //         std::shared_lock lock(cache.mutex);
+        //         if (auto it = cache.distanceMedianCache.find(group_id); it != cache.distanceMedianCache.end())
+        //         {
+        //             return it->second;
+        //         }
+        //     }
+        //     std::unique_lock lock(cache.mutex);
+
+        //     // check again, since another thread might have gotten the unique lock first
+        //     if (auto it = cache.distanceMedianCache.find(group_id); it != cache.distanceMedianCache.end())
+        //     {
+        //         return it->second;
+        //     }
+
+        //     std::unordered_set<u32> vicinity;
+        //     for (auto gate : gates_of_group.at(group_id))
+        //     {
+        //         for (auto gate_id : this->netlist_abstr.gateToNbsMedian.at(gate))
+        //         {
+        //             vicinity.insert(parent_group_of_gate.at(gate_id));
+        //         }
+        //     }
+
+        //     cache.distanceMedianCache.emplace(group_id, vicinity);
+
+        //     return vicinity;
+        // }
 
     }    // namespace dataflow
 }    // namespace hal

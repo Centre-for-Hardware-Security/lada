@@ -1,0 +1,28 @@
+0 - Initial split draft
+1 - Without split changes (but still layout analysis from the grouping pass)
+2 - With split changes (kind of bugged)
+3 - With split changes (second pass only)
+4 - Fixed edge case in split pass where it didn't consider group size = 1
+5 - Added bounding box area check to the grouping merge method's 3 auto-reject conditions, with threshold 3
+6 - Redid it with threshold 2. Both of these actually decreased performance.
+7 - Separated passes with layout analysis from passes without layout analysis. No change in performance.
+8 - Increased pass layers to 3. Edge slight decrease, no other change
+9 - Distance passes added, in x, y, and xy (normal distance) axes
+10 - For x and y passes, restore threshold distance to from half of cellWidth to cellWidth
+11 - Reversed the previous change, and then removed the x and y passes (so it's just normal distance only, xy)
+12 - x distance only (with threshold = cellWidth)
+13 - x distance only (with threshold = cellWidth/2)
+14 - y distance only (with threshold = cellWidth)
+15 - y distance only (with threshold = cellWidth/2), seems a bit worse
+16 - Restore threshold to cellWidth dependent on threshold axis. Layout filtered passes + xy, x, and y distance passes (aka remove all the DANA passes), a good result
+17 - Layout filtered passes + xy (remove the x and y passes)
+18 - Layout filtered passes + x (remove the xy and y distance passes)
+19 - Layout filtered passes + y (remove the xy and x distance passes)
+20 - Layout filtered passes + y (remove the xy and y distance passes), and distance = cellWidth (not halved)
+21 - Layout filtered passes + x (remove the xy and x distance passes), and distance = cellWidth (not halved), no
+22 - Go back to 16's settings but then change the gridSize parameter for shGrid to 12 (below 16)
+23 - Same thing but with shGrid at 20 (above 16)
+24 - Copy of shGrid 16, to show how the aes result is nondeterministc
+25 - Copy of shGrid 16, a good result
+
+Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 

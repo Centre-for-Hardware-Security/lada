@@ -23,13 +23,15 @@ namespace hal::dataflow
             // Methods
             std::string toString() const;
             void calculateArea();
+            void calculateCentroid();
             void addBox(const BoundingBox& otherBox);
             void addCoord(const LayoutCoord& newCoord);
 
             // Fields
             LayoutCoord lowerLeft;
             LayoutCoord upperRight;
-            float area;
+            LayoutCoord centroid;
+            float area;            
         private:           
             
             

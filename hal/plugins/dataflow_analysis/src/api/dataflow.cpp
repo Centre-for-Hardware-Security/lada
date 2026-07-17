@@ -52,6 +52,14 @@ namespace hal
             auto netlist_abstr                                   = dataflow::pre_processing::run(config, initial_grouping);
             std::shared_ptr<dataflow::Grouping> final_grouping   = nullptr;
 
+            // Approximate the dimension of the floorplan by finding the largest x or y value 
+            int maxCoord = 0;
+            for (const auto& [gateId, coord] : initial_grouping->netlist_abstr.gateIdToCoord) {
+                maxCoord = std::max(maxCoord, std::max(coord.x, coord.y));
+            }
+            // Save this value into config so all passes can see it 
+            proc_config.maxCoord = maxCoord;
+
             u32 iteration = 0;
             while (true)
             {

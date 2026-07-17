@@ -19,8 +19,7 @@ namespace hal
                 auto new_state2 = group_by_successors_predecessors::process(config, state, false, enableLayoutFilter);
 
                 auto merged_state = merge_states::process(config, new_state1, new_state2, delete_from_smaller, enableLayoutFilter);
-                merged_state->pass_depth = state->pass_depth + 1;
-
+                
                 return merged_state;
             }
 

@@ -17,6 +17,8 @@ namespace hal
                 process(const processing::Configuration& config, const std::shared_ptr<const Grouping>& state1, const std::shared_ptr<const Grouping>& state2, bool delete_from_smaller, bool enableLayoutFilter)
             {
                 auto new_state = std::make_shared<Grouping>(state1->netlist_abstr);
+                new_state->pass_depth = state1->pass_depth + 1;
+
 
                 u32 id_counter = -1;
 

@@ -39,9 +39,9 @@ namespace hal
             struct Configuration;
         }
 
-        namespace group_by_successors_predecessors
+        namespace GroupByLayoutDistance
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, int thresholdAxis, bool enableLayoutAnalysis)
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, int thresholdAxis, bool enableLayoutAnalysis);
 
         }    // namespace group_by_successors_predecessors
     }    // namespace dataflow
