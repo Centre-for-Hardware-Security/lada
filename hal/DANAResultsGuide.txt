@@ -24,5 +24,6 @@
 23 - Same thing but with shGrid at 20 (above 16)
 24 - Copy of shGrid 16, to show how the aes result is nondeterministc
 25 - Copy of shGrid 16, a good result
+26 - Non layout filtered passes + xy, x, and y. Results are bad.
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
