@@ -185,6 +185,16 @@ def getprimlist(lines):
 
 #     return priminlist, primoutlist, clk
 
+def format_pin_for_tcl(pin):
+    """
+    Tcl interprets square brackets as command substitution, so bus pins
+    must be enclosed in braces.
+    """
+    if pin.endswith("]"):
+        return f"{{{pin}}}"
+
+    return pin
+
 # Examine every Cadence netlist in the resynth folder and input it to the Innovus script, which generates the layout coordinates for gates/standard cells
 # If it's assumed that the input param is a list every time, then it doesn't matter if the user selects an individual netlist or a folder of netlists
 def extract_features(netlists, folder_path):
@@ -198,9 +208,9 @@ def extract_features(netlists, folder_path):
         # os.path.splitext(os.path.splitext(os.path.basename(netlist))[0])[0]
 
         # Save on time by skipping over netlists that have already been generated
-        if os.path.isfile(f"layout_data/{filename_wo_extension}_v21.def"): # Version of Innovus at end 
-            print(f"Skipping {filename_wo_extension} because its def file already exists.")
-            continue
+        # if os.path.isfile(f"layout_data/{filename_wo_extension}_v21.def"): # Version of Innovus at end 
+        #     print(f"Skipping {filename_wo_extension} because its def file already exists.")
+        #     continue
 
         # Read the content of the netlist (unfortunately, this has to be done in order to extract the primary inputs and outputs/PIs and POs)
         netlist_content = []        
@@ -241,13 +251,24 @@ def extract_features(netlists, folder_path):
         PIlist, POlist, clk = getprimlist(netlist_content)
         print(module_name)
 
-        # Join the PI/PO lists into single strings, while formatting them to fit the "editPin" param requirement 
-        PIstring = ""
-        POstring = ""
-        for PI in PIlist:
-            PIstring = "".join([PIstring, f"{{{PI}}}", " "]) if (PI[-1] == "]") else "".join([PIstring, PI, " "])
-        for PO in POlist:
-            POstring = "".join([POstring, f"{{{PO}}}", " "]) if (PO[-1] == "]") else "".join([POstring, PO, " "])
+        formatted_PIs = [format_pin_for_tcl(pin)for pin in PIlist]
+
+        formatted_POs = [format_pin_for_tcl(pin)for pin in POlist]
+
+        PIstring = " ".join(formatted_PIs)
+        POstring = " ".join(formatted_POs)
+
+        # Combined list used when PI/PO pins must share floorplan sides.
+        all_pin_list = formatted_PIs + formatted_POs
+        ALL_PIN_string = " ".join(all_pin_list)
+
+        # # Join the PI/PO lists into single strings, while formatting them to fit the "editPin" param requirement 
+        # PIstring = ""
+        # POstring = ""
+        # for PI in PIlist:
+        #     PIstring = "".join([PIstring, f"{{{PI}}}", " "]) if (PI[-1] == "]") else "".join([PIstring, PI, " "])
+        # for PO in POlist:
+        #     POstring = "".join([POstring, f"{{{PO}}}", " "]) if (PO[-1] == "]") else "".join([POstring, PO, " "])
 
         # Constants taken from the Innovus script
         cellhgrid = 0.216
@@ -259,6 +280,7 @@ def extract_features(netlists, folder_path):
         area = design_sizes[os.path.basename(netlist)][1]
         # Second, consider area as 75% density and take sqrt of computed area
         density_dim = math.ceil(math.sqrt(area / 0.75 / (cellhgrid * fp_multiply)))
+
         # # First, grab the number of gates 
         # num_gates = design_sizes[os.path.basename(netlist)]
         # # Second, do a ratio calculation based on the relationship between the sha256 netlist and the # of rows in tutorial script
@@ -266,16 +288,70 @@ def extract_features(netlists, folder_path):
 
         # Check for edge case where the PI or PO calculated length exceeds the area calculated dimension
         # This results in an "overflow," with too many pins on a side. In that case, the floorplan side length has to be bumped up 
-        PI_dim = in_spacing * len(PIlist)
-        PO_dim = in_spacing * len(POlist)
-        # Divide by two, because I assume that the pins for all PIs/POs can be distributed over two sides instead of being crammed into just one 
-        PI_dim = math.ceil(PI_dim / (cellhgrid * fp_multiply * 2.0))
-        PO_dim = math.ceil(PO_dim / (cellhgrid * fp_multiply * 2.0))
-        layout_dim = max([PI_dim, PO_dim, density_dim])
-        pin_overflow = (PI_dim * 2.0 > density_dim or PO_dim * 2.0 > density_dim)
-        print(PI_dim)
-        print(PO_dim)
-        print(density_dim)
+        PI_length = in_spacing * len(PIlist)
+        PO_length = in_spacing * len(POlist)
+        # # Divide by two, because I assume that the pins for all PIs/POs can be distributed over two sides instead of being crammed into just one 
+        # PI_dim = math.ceil(PI_dim / (cellhgrid * fp_multiply * 2.0))
+        # PO_dim = math.ceil(PO_dim / (cellhgrid * fp_multiply * 2.0))
+        # layout_dim = max([PI_dim, PO_dim, density_dim])
+        # pin_overflow = (PI_dim * 2.0 > density_dim or PO_dim * 2.0 > density_dim)
+        # print(PI_dim)
+        # print(PO_dim)
+        # print(density_dim)
+
+        # Constants taken from the Innovus script
+        cellhgrid = 0.216
+        fp_multiply = 5.0
+        in_spacing = 2.016
+
+        # Physical length represented by one unit of FP_TARGET.
+        dimension_scale = cellhgrid * fp_multiply
+
+        # Physical side length of the area-based floorplan.
+        density_side_length = density_dim * dimension_scale
+
+        # Estimated pin lengths
+        total_pin_length = PI_length + PO_length
+
+        # Normal mode:
+        #   all inputs on Left
+        #   all outputs on Right
+        #
+        # This arrangement works only when each list fits independently on one side of the area-based floorplan.
+        PI_fits_one_side = PI_length <= density_side_length
+        PO_fits_one_side = PO_length <= density_side_length
+
+        pin_overflow = not (PI_fits_one_side and PO_fits_one_side)
+
+        if not pin_overflow:
+            # The density-based dimension is sufficient, and the original Left/Right pin arrangement can be retained.
+            layout_dim = density_dim
+            pin_distribution_sides = 2
+        else:
+            # Inputs and outputs will be combined and spread around the perimeter. Determine how many sides of the area-based floorplan would be needed.
+            pin_distribution_sides = math.ceil(total_pin_length / density_side_length)
+
+            # Overflow mode should use at least two sides and no more than four.
+            pin_distribution_sides = max(2, min(4, pin_distribution_sides))
+
+            # Compute the minimum floorplan dimension required when all pins can use all four sides.
+            four_side_pin_dim = math.ceil(total_pin_length / (dimension_scale * 4.0))
+
+            # Enlarge the floorplan only if four sides of the density-based
+            # floorplan still cannot accommodate all pins.
+            layout_dim = max(density_dim, four_side_pin_dim)
+
+        print(f"PI count: {len(PIlist)}")
+        print(f"PO count: {len(POlist)}")
+        print(f"Total pin count: {len(PIlist) + len(POlist)}")
+        print(f"PI estimated length: {PI_length}")
+        print(f"PO estimated length: {PO_length}")
+        print(f"Total estimated pin length: {total_pin_length}")
+        print(f"Area-based side length: {density_side_length}")
+        print(f"Density dimension: {density_dim}")
+        print(f"Final layout dimension: {layout_dim}")
+        print(f"Pin overflow: {pin_overflow}")
+        print(f"Pin distribution sides: {pin_distribution_sides}")
 
         # Initialize environment
         env = os.environ.copy()
@@ -284,7 +360,9 @@ def extract_features(netlists, folder_path):
         env["LAYOUT_DIM"] = str(layout_dim)
         env["PIN_OVERFLOW"] = str(pin_overflow)
 
-        # Setup parameter variables for the TCL script        
+        # Setup parameter variables for the TCL script                
+        env["ALL_PINS"] = ALL_PIN_string
+        env["PIN_DISTRIBUTION_SIDES"] = str(pin_distribution_sides)
         env["IN_PINS"] = PIstring
         env["OUT_PINS"] = POstring
         env["CLK_NAME"] = clk
@@ -326,7 +404,8 @@ def main():
     parser = argparse.ArgumentParser(description="Generate layout for netlists and extract the standard cell coordinates as features.")
     parser.add_argument(
         "--folder",
-        default = "netlists",
+        # default = "netlists",
+        default = "synthesis/netlists",
         help="Select a folder of netlists to extract features from (write path)."
     )
     parser.add_argument(
@@ -338,10 +417,10 @@ def main():
 
     netlists = []
 
-    # Prevent user from defining both params at once, which would be contradictory  
-    if (args.folder != "-" and args.file != "-"):
-        print("You can't define a folder and file name at the same time.")
-    elif (args.file != "-"):
+    # # Prevent user from defining both params at once, which would be contradictory  
+    # if (args.folder != "-" and args.file != "-"):
+    #     print("You can't define a folder and file name at the same time.")
+    if (args.file != "-"):
         netlists = [ os.path.abspath(args.file) ]
     else:
         netlists = [ os.path.abspath(os.path.join(args.folder, d)) for d in os.listdir(args.folder) if d.endswith('.v.gz')]
