@@ -41,7 +41,7 @@ namespace hal
 
         namespace SplitByLayoutDistance
         {
-            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors, bool enableLayoutFilter);
+            std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, int thresholdAxis, bool enableLayoutFilter);
 
         }    // namespace SplitByLayoutDistance
     }    // namespace dataflow

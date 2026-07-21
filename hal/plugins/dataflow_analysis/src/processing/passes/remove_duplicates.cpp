@@ -19,7 +19,7 @@ namespace hal
                 // UNUSED(config);
 
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
-                new_state->pass_depth = state->pass_depth + 1;
+                new_state->passDepth = state->passDepth + 1;
 
                 std::map<u32, std::unordered_set<u32>> size_group_map;
                 for (const auto& [group_id, gates] : state->gates_of_group)

@@ -16,7 +16,7 @@ namespace hal
             std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool enableLayoutFilter)
             {
                 auto new_state = std::make_shared<Grouping>(state->netlist_abstr);
-                new_state->pass_depth = state->pass_depth + 1;
+                new_state->passDepth = state->passDepth + 1;
 
                 /* check characteristics */
                 std::map<std::set<u32>, std::unordered_set<u32>> characteristics_map;

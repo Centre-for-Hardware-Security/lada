@@ -10,6 +10,7 @@
 #include "dataflow_analysis/processing/passes/split_by_successors_predecessors.h"
 
 #include "dataflow_analysis/processing/passes/GroupByLayoutDistance.h"
+#include "dataflow_analysis/processing/passes/SplitByLayoutDistance.h"
 
 #include <algorithm>
 
@@ -82,6 +83,10 @@ namespace hal
                     PassConfiguration groupByLayoutDistanceX;
                     PassConfiguration groupByLayoutDistanceY;
 
+                    PassConfiguration splitByLayoutDistance;
+                    PassConfiguration splitByLayoutDistanceX;
+                    PassConfiguration splitByLayoutDistanceY;
+
                     void initialize(const Configuration& config)
                     {
                         using namespace std::placeholders;
@@ -141,6 +146,10 @@ namespace hal
                             groupByLayoutDistanceX = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 1, enableLayoutAnalysis));
                             groupByLayoutDistanceY = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 2, enableLayoutAnalysis));
 
+                            splitByLayoutDistance = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 0, enableLayoutAnalysis));
+                            splitByLayoutDistanceX = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 1, enableLayoutAnalysis));
+                            splitByLayoutDistanceY = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 2, enableLayoutAnalysis));
+
                             if (config.has_known_groups)
                             {
                                 group_by_successor_known_groups_layout   = m_all_passes.emplace_back(std::bind(&group_by_successor_predecessor_known_groups::process, config, _1, true, enableLayoutAnalysis));
@@ -155,6 +164,19 @@ namespace hal
                             m_useless_follow_ups[group_by_predecessors_iteratively_layout.id].insert(group_by_predecessors_layout.id);
                             m_useless_follow_ups[group_by_successor_known_groups_layout.id].insert(split_by_successor_known_groups_layout.id);
                             m_useless_follow_ups[group_by_predecessor_known_groups_layout.id].insert(split_by_predecessor_known_groups_layout.id);
+
+                            m_useless_follow_ups[groupByLayoutDistance.id].insert(splitByLayoutDistance.id);
+                            m_useless_follow_ups[groupByLayoutDistanceX.id].insert(splitByLayoutDistance.id);
+                            m_useless_follow_ups[groupByLayoutDistanceY.id].insert(splitByLayoutDistance.id);
+                            
+                            m_useless_follow_ups[groupByLayoutDistance.id].insert(splitByLayoutDistanceX.id);
+                            m_useless_follow_ups[groupByLayoutDistance.id].insert(splitByLayoutDistanceY.id);
+                            m_useless_follow_ups[groupByLayoutDistanceX.id].insert(splitByLayoutDistanceX.id);
+                            // m_useless_follow_ups[groupByLayoutDistanceX.id].insert(splitByLayoutDistance.id);
+                            // m_useless_follow_ups[groupByLayoutDistanceX.id].insert(splitByLayoutDistanceY.id);
+                            // m_useless_follow_ups[groupByLayoutDistanceY.id].insert(splitByLayoutDistanceY.id);
+                            // m_useless_follow_ups[groupByLayoutDistanceY.id].insert(splitByLayoutDistance.id);
+                            // m_useless_follow_ups[groupByLayoutDistanceY.id].insert(splitByLayoutDistanceY.id);
                         }
 
                         m_initialized = true;

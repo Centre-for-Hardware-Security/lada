@@ -31,9 +31,12 @@ namespace hal::dataflow {
     }
 
     // Search adjacent cells to the cell of given group and locate all groups within a computed distance threshold based on netlist layout coordinates
-    std::unordered_set<u32> SpatialHashGrid::findNearestGroups(u32 groupId, const std::unordered_map<u32, BoundingBox>& groupToBox, int thresholdAxis) {
-        // Initially, get the cell that the current group is located in
-        const LayoutCoord& sourceCentroid = groupToBox.at(groupId).centroid;
+    std::unordered_set<u32> SpatialHashGrid::findNearestGroups(u32 inputId, bool groupOrGateInput, const std::unordered_map<u32, BoundingBox>& groupToBox, 
+        const std::unordered_map<u32, LayoutCoord>& gateIdToCoord, int thresholdAxis) {
+        // Initially, get the cell that the current group or gate is located in
+        // True - group input
+        // False - gate input
+        const LayoutCoord& sourceCentroid = (groupOrGateInput) ? groupToBox.at(inputId).centroid : gateIdToCoord.at(inputId);
         const int cellId = coordToCellId(sourceCentroid);
         // Value to return
         std::unordered_set<u32> nearestGroups;

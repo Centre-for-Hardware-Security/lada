@@ -83,6 +83,7 @@ namespace hal
             parent_group_of_gate          = other.parent_group_of_gate;
 
             completedFirstPass = other.completedFirstPass;
+            // passDepth = other.passDepth;
         }
 
         const std::set<std::set<u32>>& Grouping::get_comparison_data() const
@@ -327,7 +328,7 @@ namespace hal
             // After first pass, though, there still might be groups which contain only one FF
             // If just one of the groups has size of 1, and the other one has multiple FFs, a bounding box could still be formed
             // If both groups have size 1, no bounding box comparison is possible
-            if (enableLayoutAnalysis && completedFirstPass && (gates_of_group.at(group_1_id).size() > 1 ^ gates_of_group.at(group_2_id).size() > 1)) {
+            if (enableLayoutAnalysis && passDepth > 0 && (gates_of_group.at(group_1_id).size() > 1 ^ gates_of_group.at(group_2_id).size() > 1)) {
                 // Check if bounding box doesn't become excessively large after potential merger
                 // Also toggle on last boolean to log the bounding box areas and ratio (hard-coded unfortunately)
                 if (!isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, boundingBoxThreshold)) {
@@ -360,7 +361,7 @@ namespace hal
         }
 
         // Duplicate of DANA methods for combining groups, reapplied to the maps for netlist layout coordinate data  
-        std::unordered_set<u32> Grouping::getNearestGroups(u32 group_id, int maxCoord, int thresholdAxis) const {
+        std::unordered_set<u32> Grouping::getNearestGroups(u32 group_id, int maxCoord, int thresholdAxis, bool groupOrSplit) const {
             // Check cache to see if the nearest groups to current group have already been found 
             {
                 std::shared_lock lock(cache.mutex);
@@ -386,7 +387,7 @@ namespace hal
                 cache.spatialGridInitialized = true;
             }
 
-            std::unordered_set<u32> nearestGroups = cache.shGrid.findNearestGroups(group_id, groupToBox, thresholdAxis);
+            std::unordered_set<u32> nearestGroups = cache.shGrid.findNearestGroups(group_id, groupOrSplit, groupToBox, netlist_abstr.gateIdToCoord, thresholdAxis);
 
             cache.nearestGroupCache.emplace(group_id, nearestGroups);
 

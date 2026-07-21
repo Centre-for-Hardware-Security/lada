@@ -192,7 +192,7 @@ namespace hal
             bool is_group_allowed_to_split(u32 group_id) const;
 
             // DANA modification
-            std::unordered_set<u32> getNearestGroups(u32 group_id, int maxCoord, int thresholdAxis) const;
+            std::unordered_set<u32> getNearestGroups(u32 group_id, int maxCoord, int thresholdAxis, bool groupOrSplit) const;
             // Deprecated methods for layout analysis for an independent pass
             // std::unordered_set<u32> getNearestGroupsMean(u32 group_id) const;
             // std::unordered_set<u32> getNearestGroupsMedian(u32 group_id) const;
@@ -200,7 +200,7 @@ namespace hal
             // Old variable for marking whether we're on the first pass of a sequence or not
             bool completedFirstPass = false;
             // New variable for it
-            u32 pass_depth = 0;
+            u32 passDepth = 0;
             
             // Hard coded vars to prevent magic values
             bool printBoxLogs = true;

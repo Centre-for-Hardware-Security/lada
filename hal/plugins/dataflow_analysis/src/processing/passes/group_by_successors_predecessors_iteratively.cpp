@@ -15,7 +15,7 @@ namespace hal
             std::shared_ptr<Grouping> process(const processing::Configuration& config, const std::shared_ptr<Grouping>& state, bool successors, bool enableLayoutFilter)
             {
                 auto new_state  = group_by_successors_predecessors::process(config, state, successors, enableLayoutFilter);
-                new_state->pass_depth = state->pass_depth + 1;
+                new_state->passDepth = state->passDepth + 1;
                 auto last_state = new_state;
 
                 u32 last_candidate_set_size = state->gates_of_group.size();
