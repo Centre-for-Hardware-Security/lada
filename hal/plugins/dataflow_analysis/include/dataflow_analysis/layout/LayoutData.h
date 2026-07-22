@@ -11,7 +11,7 @@ namespace hal::dataflow
     struct LayoutCoord {
         int x;
         int y;
-        std::string toString();
+        std::string toString() const;
         LayoutCoord(int xIn, int yIn) : x(xIn), y(yIn) {};
         LayoutCoord(const LayoutCoord& coordIn);
         LayoutCoord() = default;

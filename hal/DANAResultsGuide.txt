@@ -34,5 +34,13 @@
 33 - Split pass, with xy, x, and y distances. 3 useless pass filters, one per each configuration. Doing what 27 should have been. aes fine, sha3 slaughtered yet again
 34 - Remove x and y passes, so it's just group xy and split xy, keep the useless pass between them. Meh, aes still bad, rest look normal
 35 - Group and split xy again, but take out all the layout filter passes and restore the non layout filter passes. Nope, just same results as DANA ASAP7 w/o layout filter 
+36 - Replace area layout filters with layout centroid distance based filters, and remove the independent group and split distance passes (so it's just the DANA passes filtered with centroid distance now instead of area). It's okay but not that much better than before (aes still 70s, sha3 high, rest are same)
+37 - Same configuration as 36, but change gridSize from 16 to 12. sha3 gets degraded, rest are same
+38 - Change gridSize to 20. Same thing, sha3 worsens, rest are same
+39 - Remove grouping filter condition that both groups must have group size > 1 (the XOR part). Really bad, this destroys present and sha3 results
+40 - Remove pass depth > 0 condition for grouping pass. Interestingly, aes goes up to 84 but the rest of the designs go down across the board
+
+
+41 - Restore the previous two filter conditions.
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 

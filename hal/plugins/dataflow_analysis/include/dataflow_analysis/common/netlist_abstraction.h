@@ -95,6 +95,7 @@ namespace hal
             // Pre-computed statistics for the mean and median distance between FFs
             float meanDistance;
             float medianDistance;
+            float boundingBoxDistanceThreshold;
             // Together, these map a gate ID or name to the gate's coordinates on layout.
             std::unordered_map<u32, LayoutCoord> gateIdToCoord;
             std::unordered_map<std::string, u32> gateNameToId;

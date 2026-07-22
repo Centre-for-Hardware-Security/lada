@@ -88,6 +88,7 @@ namespace hal::dataflow {
         const LayoutCoord& firstCoord = gateIdToCoord.at(*gateList.begin());
         lowerLeft = LayoutCoord(firstCoord);
         upperRight = LayoutCoord(firstCoord);
+        calculateCentroid();
         for (u32 gate : gateList) {
             addCoord(gateIdToCoord.at(gate));
         }
@@ -136,6 +137,11 @@ namespace hal::dataflow {
         lowerLeft = LayoutCoord(std::min(lowerLeft.x, newCoord.x), std::min(lowerLeft.y, newCoord.y));
         upperRight = LayoutCoord(std::max(upperRight.x, newCoord.x), std::max(upperRight.y, newCoord.y));    
         calculateCentroid();        
+    }
+
+    bool BoundingBox::isCloseTo(const BoundingBox& otherBox, float distanceThreshold) const {
+        // log_info("dataflow", "our center {} other center {} distance {} threshold {}", centroid.toString(), otherBox.centroid.toString(), coordDistance(centroid, otherBox.centroid), distanceThreshold);
+        return (coordDistance(centroid, otherBox.centroid) < distanceThreshold);
     }
 }
 

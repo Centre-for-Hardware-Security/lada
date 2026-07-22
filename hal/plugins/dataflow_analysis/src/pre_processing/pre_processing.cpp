@@ -384,37 +384,35 @@ namespace hal
                     progress_bar.clear();
                 }
 
-                // // Get the FFs that are closest (in terms of netlist layout coordinates) to any given FF
-                // void identifyNearbyFFs(const dataflow::Configuration& config, NetlistAbstraction& netlist_abstr) {
-                //     // // Test code that checks if the gate ID is correlated with increasing layout coordinates 
-                //     // // It's unlikely but done so that we can be sure that the k-d tree is not excessively imbalanced
-                //     // for (auto g : netlist_abstr.target_gates) {
-                //     //     log_info("dataflow", "Gate id: {}   Coordinate: {} {}", g->get_id(), 
-                //     //         netlist_abstr.gateIdToCoord[g->get_id()].x, netlist_abstr.gateIdToCoord[g->get_id()].y);
-                //     // }
+                // Get the FFs that are closest (in terms of netlist layout coordinates) to any given FF
+                void identifyThreshold(const dataflow::Configuration& config, NetlistAbstraction& netlist_abstr) {
+                    // // Test code that checks if the gate ID is correlated with increasing layout coordinates 
+                    // // It's unlikely but done so that we can be sure that the k-d tree is not excessively imbalanced
+                    // for (auto g : netlist_abstr.target_gates) {
+                    //     log_info("dataflow", "Gate id: {}   Coordinate: {} {}", g->get_id(), 
+                    //         netlist_abstr.gateIdToCoord[g->get_id()].x, netlist_abstr.gateIdToCoord[g->get_id()].y);
+                    // }
 
-                //     // Approximate the dimension of the floorplan by finding the largest x or y value 
-                //     int maxCoord = 0;
-                //     for (const auto& [gateId, coord] : netlist_abstr.gateIdToCoord) {
-                //         maxCoord = std::max(maxCoord, std::max(coord.x, coord.y));
-                //     }
+                    // Approximate the dimension of the floorplan by finding the largest x or y value 
+                    int maxCoord = 0;
+                    for (const auto& [gateId, coord] : netlist_abstr.gateIdToCoord) {
+                        maxCoord = std::max(maxCoord, std::max(coord.x, coord.y));
+                    }
 
-                //     // Construct a spatial hashing grid that divides the floorplan coordinates into a grid 
-                //     // and then organizes FFs into the specific 
-                //     SpatialHashGrid meanGrid(maxCoord, netlist_abstr.meanDistance, config.thresholdDivisor, netlist_abstr);
-                //     SpatialHashGrid medianGrid(maxCoord, netlist_abstr.medianDistance, config.thresholdDivisor, netlist_abstr);
+                    netlist_abstr.boundingBoxDistanceThreshold = static_cast<float>(maxCoord) / static_cast<float>(SpatialHashGrid::gridSize);
+                    log_info("dataflow", "{} {} {}", maxCoord, SpatialHashGrid::gridSize, netlist_abstr.boundingBoxDistanceThreshold);
 
-                //     // Iterate over every FF and find the set of FFs that are nearby (within a certain distance threshold)
-                //     for (auto gate : netlist_abstr.target_gates) {
-                //         netlist_abstr.gateToNbsMean[gate->get_id()] = meanGrid.findNearestFFs(gate->get_id(), netlist_abstr);
-                //         netlist_abstr.gateToNbsMedian[gate->get_id()] = medianGrid.findNearestFFs(gate->get_id(), netlist_abstr);
-                //     }
-                // }
+                    // // Construct a spatial hashing grid that divides the floorplan coordinates into a grid 
+                    // // and then organizes FFs into the specific 
+                    // SpatialHashGrid meanGrid(maxCoord, netlist_abstr.meanDistance, config.thresholdDivisor, netlist_abstr);
+                    // SpatialHashGrid medianGrid(maxCoord, netlist_abstr.medianDistance, config.thresholdDivisor, netlist_abstr);
 
-                // // 
-                // void createFFSpatialHashGrid() {
-                                        
-                // }
+                    // // Iterate over every FF and find the set of FFs that are nearby (within a certain distance threshold)
+                    // for (auto gate : netlist_abstr.target_gates) {
+                    //     netlist_abstr.gateToNbsMean[gate->get_id()] = meanGrid.findNearestFFs(gate->get_id(), netlist_abstr);
+                    //     netlist_abstr.gateToNbsMedian[gate->get_id()] = medianGrid.findNearestFFs(gate->get_id(), netlist_abstr);
+                    // }
+                }
 
                 // New 
                 // void 
@@ -456,7 +454,7 @@ namespace hal
                 if (config.enableLayoutAnalysis) {
                     // Modified DANA preprocessing that finds the closest FFs for every FF
 
-                    // identifyNearbyFFs(config, netlist_abstr);
+                    identifyThreshold(config, netlist_abstr);
 
                     // Another new preprocessing method? 
                     // Initialize a bounding box for every FF, though in this case both the corners of box are just the coordinate
@@ -464,6 +462,8 @@ namespace hal
                     {                    
                         initial_grouping->groupToBox[group_id] = BoundingBox(netlist_abstr.gateIdToCoord[*gates.begin()]);
                     }
+
+                    // Find out the 
                 }                
 
                 return netlist_abstr;

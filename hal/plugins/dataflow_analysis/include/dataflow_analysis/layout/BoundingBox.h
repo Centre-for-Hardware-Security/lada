@@ -26,6 +26,7 @@ namespace hal::dataflow
             void calculateCentroid();
             void addBox(const BoundingBox& otherBox);
             void addCoord(const LayoutCoord& newCoord);
+            bool isCloseTo(const BoundingBox& otherBox, float distanceThreshold) const;
 
             // Fields
             LayoutCoord lowerLeft;

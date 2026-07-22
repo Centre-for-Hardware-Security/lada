@@ -331,9 +331,10 @@ namespace hal
             if (enableLayoutAnalysis && passDepth > 0 && (gates_of_group.at(group_1_id).size() > 1 ^ gates_of_group.at(group_2_id).size() > 1)) {
                 // Check if bounding box doesn't become excessively large after potential merger
                 // Also toggle on last boolean to log the bounding box areas and ratio (hard-coded unfortunately)
-                if (!isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, boundingBoxThreshold)) {
-                    return false;
-                }
+                return groupToBox.at(group_1_id).isCloseTo(groupToBox.at(group_2_id), netlist_abstr.boundingBoxDistanceThreshold);
+                // if (!isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, boundingBoxThreshold)) {
+                //     return false;
+                // }
             } 
 
             bool merged_allowed_register_stage = false;

@@ -27,7 +27,7 @@ namespace hal::dataflow {
         this->y = coordIn.y;
     }
 
-    std::string LayoutCoord::toString() {
+    std::string LayoutCoord::toString() const {
         std::ostringstream oss;
         oss << "(" << this->x << " " << this->y << ")";
         return oss.str();

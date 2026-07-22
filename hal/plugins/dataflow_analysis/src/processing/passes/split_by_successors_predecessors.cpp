@@ -22,6 +22,7 @@ namespace hal
                 new_state->passDepth = state->passDepth + 1;
 
                 // log_info("dataflow", "split pass depth {}", state->passDepth);
+                // log_info("dataflow", "threshold {}", state->netlist_abstr.boundingBoxDistanceThreshold);
 
                 u32 id_counter = -1;
                 if (config.enableLayoutAnalysis && state->passDepth > 0) { // && state->completedFirstPass) {
@@ -148,8 +149,9 @@ namespace hal
                                     // If this pass is specifically configured to include the layout coordinates in its analysis 
                                     if (enableLayoutFilter) {
                                         // And if the group is really far away from other potential groups, allow the split to proceed
-                                        new_group_id = (isNewAreaReasonableSplit(groupBoxes[counter], allButOneBoxes[counter], state->groupToBox.at(group_id), state->printBoxLogs, state->splitBoxThreshold)) 
-                                                            ? new_group_id : oldGroupId; 
+                                        new_group_id = (!groupBoxes[counter].isCloseTo(allButOneBoxes[counter], state->netlist_abstr.boundingBoxDistanceThreshold));
+                                        // new_group_id = (isNewAreaReasonableSplit(groupBoxes[counter], allButOneBoxes[counter], state->groupToBox.at(group_id), state->printBoxLogs, state->splitBoxThreshold)) 
+                                        //                     ? new_group_id : oldGroupId; 
                                         counter++;
                                     }
                                 }

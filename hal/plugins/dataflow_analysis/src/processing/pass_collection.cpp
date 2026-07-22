@@ -142,11 +142,11 @@ namespace hal
                             split_by_successors_layout   = m_all_passes.emplace_back(std::bind(&split_by_successors_predecessors::process, config, _1, true, enableLayoutAnalysis));
                             split_by_predecessors_layout = m_all_passes.emplace_back(std::bind(&split_by_successors_predecessors::process, config, _1, false, enableLayoutAnalysis));
 
-                            groupByLayoutDistance = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 0, enableLayoutAnalysis));
+                            // groupByLayoutDistance = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 0, enableLayoutAnalysis));
                             // groupByLayoutDistanceX = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 1, enableLayoutAnalysis));
                             // groupByLayoutDistanceY = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 2, enableLayoutAnalysis));
 
-                            splitByLayoutDistance = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 0, enableLayoutAnalysis));
+                            // splitByLayoutDistance = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 0, enableLayoutAnalysis));
                             // splitByLayoutDistanceX = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 1, enableLayoutAnalysis));
                             // splitByLayoutDistanceY = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 2, enableLayoutAnalysis));
 
@@ -165,7 +165,7 @@ namespace hal
                             m_useless_follow_ups[group_by_successor_known_groups_layout.id].insert(split_by_successor_known_groups_layout.id);
                             m_useless_follow_ups[group_by_predecessor_known_groups_layout.id].insert(split_by_predecessor_known_groups_layout.id);
 
-                            m_useless_follow_ups[groupByLayoutDistance.id].insert(splitByLayoutDistance.id);                            
+                            // m_useless_follow_ups[groupByLayoutDistance.id].insert(splitByLayoutDistance.id);                            
                             // m_useless_follow_ups[groupByLayoutDistance.id].insert(splitByLayoutDistanceX.id);
                             // m_useless_follow_ups[groupByLayoutDistance.id].insert(splitByLayoutDistanceY.id);
 

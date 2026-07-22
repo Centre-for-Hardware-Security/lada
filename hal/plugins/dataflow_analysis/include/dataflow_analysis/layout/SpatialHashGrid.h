@@ -30,6 +30,10 @@ namespace hal::dataflow
 
             int size = 0;
 
+            // Static members
+            // Number of cells on each side 
+            static constexpr int gridSize = 16;
+
         private:
             // Displacements to adjacent cells of current FF's cell
             std::vector<int> findAdjacentCells;
@@ -41,8 +45,6 @@ namespace hal::dataflow
             // Variables describing the grid characteristics:
             // Side length of each cell (in units of the coordinate system)
             float cellWidth;
-            // Number of cells on each side 
-            int gridSize = 16; //16;
 
             // Data structure for the grid 
             std::vector<std::vector<u32>> uniformGrid;

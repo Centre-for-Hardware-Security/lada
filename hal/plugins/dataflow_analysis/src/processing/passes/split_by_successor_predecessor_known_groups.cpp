@@ -128,8 +128,9 @@ namespace hal
                                     // If this pass is specifically configured to include the layout coordinates in its analysis 
                                     if (enableLayoutFilter) {
                                         // And if the group is really far away from other potential groups, allow the split to proceed
-                                        new_group_id = (isNewAreaReasonableSplit(groupBoxes[counter], allButOneBoxes[counter], state->groupToBox.at(group_id), state->printBoxLogs, state->splitBoxThreshold)) 
-                                                        ? new_group_id : oldGroupId; 
+                                        new_group_id = (!groupBoxes[counter].isCloseTo(allButOneBoxes[counter], state->netlist_abstr.boundingBoxDistanceThreshold));
+                                        // new_group_id = (isNewAreaReasonableSplit(groupBoxes[counter], allButOneBoxes[counter], state->groupToBox.at(group_id), state->printBoxLogs, state->splitBoxThreshold)) 
+                                        //                 ? new_group_id : oldGroupId; 
                                         counter++;
                                     }
                                 }
