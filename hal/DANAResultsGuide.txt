@@ -25,14 +25,14 @@
 24 - Copy of shGrid 16, to show how the aes result is nondeterministc
 25 - Copy of shGrid 16, a good result
 26 - Non layout filtered passes + xy, x, and y. Results are bad.
-27 - Split pass, with xy, x, and y distances. Only 3 useless pass filters. sha3 reverts to 0.67, others not bad 
-
-Hold off on these until tomorrow
-28 - Same split pass configuration as before but expand useless pass filters to 9, so it's impossible for any dimension (x, y, or xy) of a split pass to occur after a group pass. Results are really bad.
-29 - Same split pass configuration but remove all the useless pass filters, results are meh
-30 - Just the xy split pass, removed the x and y split passes. Useless pass filter, group xy -> split xy (but x and y could lead to this split)
-31 - Just xy split pass, add 2 more useless pass filters, so the group x and group y passes don't connect to it. Even worse!
-32 - Just xy split pass, no useless pass filters at all. That's even worse
-33 - A repetition of 30 settings, results are worse than 30 somehow. I guess split pass doesn't add anything 
+27 - Added split pass, with xy, x, and y distances. Only 3 useless pass filters. sha3 reverts to 0.67, others not bad. Actually the configuration was completely nonsensical, redo this one
+28 - Same split pass configuration as before but expand useless pass filters to 9, so it's impossible for any dimension (x, y, or xy) of a split pass to occur after a group pass. Results are really bad (much much worse).
+29 - Same split pass configuration but remove all the useless pass filters, results are meh (sha3 72?)
+30 - Just the xy split pass, removed the x and y split passes. Useless pass filter, group xy -> split xy (but x and y could lead to this split). Results not bad but not much better than just grouping's best
+31 - Just xy split pass, add 2 more useless pass filters, so the group x and group y passes don't connect to it. Even worse for aes!
+32 - Just xy split pass, no useless pass filters at all. aes not bad but sha3 decreases
+33 - Split pass, with xy, x, and y distances. 3 useless pass filters, one per each configuration. Doing what 27 should have been. aes fine, sha3 slaughtered yet again
+34 - Remove x and y passes, so it's just group xy and split xy, keep the useless pass between them. Meh, aes still bad, rest look normal
+35 - Group and split xy again, but take out all the layout filter passes and restore the non layout filter passes. Nope, just same results as DANA ASAP7 w/o layout filter 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
