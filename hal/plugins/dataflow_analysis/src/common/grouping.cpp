@@ -331,6 +331,11 @@ namespace hal
             if (enableLayoutAnalysis && passDepth > 0 && (gates_of_group.at(group_1_id).size() > 1 ^ gates_of_group.at(group_2_id).size() > 1)) {
                 // Check if bounding box doesn't become excessively large after potential merger
                 // Also toggle on last boolean to log the bounding box areas and ratio (hard-coded unfortunately)
+                
+                // log_info("dataflow", "group 1 {} group 2 {} threshold {} return value {}", 
+                //     groupToBox.at(group_1_id).centroid.toString(), groupToBox.at(group_2_id).centroid.toString(), netlist_abstr.boundingBoxDistanceThreshold, 
+                //     groupToBox.at(group_1_id).isCloseTo(groupToBox.at(group_2_id), netlist_abstr.boundingBoxDistanceThreshold));
+
                 return groupToBox.at(group_1_id).isCloseTo(groupToBox.at(group_2_id), netlist_abstr.boundingBoxDistanceThreshold);
                 // if (!isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, boundingBoxThreshold)) {
                 //     return false;
@@ -388,7 +393,7 @@ namespace hal
                 cache.spatialGridInitialized = true;
             }
 
-            std::unordered_set<u32> nearestGroups = cache.shGrid.findNearestGroups(group_id, groupOrSplit, groupToBox, netlist_abstr.gateIdToCoord, thresholdAxis);
+            std::unordered_set<u32> nearestGroups = cache.shGrid.findNearestGroups(group_id, groupOrSplit, groupToBox, netlist_abstr, thresholdAxis);
 
             cache.nearestGroupCache.emplace(group_id, nearestGroups);
 

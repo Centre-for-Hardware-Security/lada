@@ -384,6 +384,193 @@ namespace hal
                     progress_bar.clear();
                 }
 
+                struct MstThresholdResult
+                {
+                    float threshold = 0.0f;
+
+                    // Length of each edge selected by the MST.
+                    std::vector<float> mstEdgeLengths;
+
+                    // Optional statistics useful for debugging.
+                    float medianEdgeLength = 0.0f;
+                    float madEdgeLength    = 0.0f;
+                };
+
+                static float euclideanDistance(
+                    const LayoutCoord& first,
+                    const LayoutCoord& second)
+                {
+                    const double dx = static_cast<double>(first.x) - static_cast<double>(second.x);
+
+                    const double dy = static_cast<double>(first.y) - static_cast<double>(second.y);
+
+                    return static_cast<float>(std::sqrt(dx * dx + dy * dy));
+                }
+
+                static float calculateMedian(std::vector<float> values)
+                {
+                    if (values.empty())
+                    {
+                        return 0.0f;
+                    }
+
+                    const std::size_t middle = values.size() / 2;
+
+                    std::nth_element(values.begin(), values.begin() + middle, values.end());
+
+                    const float upperMiddle = values[middle];
+
+                    if ((values.size() % 2) == 1)
+                    {
+                        return upperMiddle;
+                    }
+
+                    // For an even number of elements, find the largest value in
+                    // the lower half. This avoids sorting the entire vector.
+                    const float lowerMiddle = *std::max_element(values.begin(), values.begin() + middle);
+                    return 0.5f * (lowerMiddle + upperMiddle);
+                }
+
+                static float calculateMad(const std::vector<float>& values, float median)
+                {
+                    if (values.empty())
+                    {
+                        return 0.0f;
+                    }
+
+                    std::vector<float> absoluteDeviations;
+                    absoluteDeviations.reserve(values.size());
+
+                    for (const float value : values)
+                    {
+                        absoluteDeviations.push_back(std::fabs(value - median));
+                    }
+
+                    return calculateMedian(std::move(absoluteDeviations));
+                }
+
+                MstThresholdResult calculateMstDistanceThreshold(const std::unordered_map<u32, LayoutCoord>& gateIdToCoord, float madMultiplier = 3.0f)
+                {
+                    MstThresholdResult result;
+
+                    if (gateIdToCoord.size() < 2)
+                    {
+                        return result;
+                    }
+
+                    /*
+                    * Convert the unordered_map into vectors so that Prim's
+                    * algorithm can use integer indices.
+                    */
+                    std::vector<u32> gateIds;
+                    std::vector<LayoutCoord> coordinates;
+
+                    gateIds.reserve(gateIdToCoord.size());
+                    coordinates.reserve(gateIdToCoord.size());
+
+                    for (const auto& [gateId, coordinate] : gateIdToCoord)
+                    {
+                        gateIds.push_back(gateId);
+                        coordinates.push_back(coordinate);
+                    }
+
+                    const std::size_t numberOfVertices = coordinates.size();
+
+                    /*
+                    * minimumDistance[i] is the shortest currently known edge
+                    * connecting vertex i to the existing MST.
+                    */
+                    std::vector<float> minimumDistance(numberOfVertices, std::numeric_limits<float>::infinity());
+                    std::vector<bool> isInTree(numberOfVertices, false);
+
+                    // Start Prim's algorithm from vertex zero.
+                    minimumDistance[0] = 0.0f;
+
+                    result.mstEdgeLengths.reserve(numberOfVertices - 1);
+
+                    for (std::size_t iteration = 0; iteration < numberOfVertices; ++iteration)
+                    {
+                        /*
+                        * Find the vertex outside the tree having the shortest
+                        * connection to the existing tree.
+                        */
+                        std::size_t selectedVertex = numberOfVertices;
+                        float selectedDistance = std::numeric_limits<float>::infinity();
+
+                        for (std::size_t vertex = 0; vertex < numberOfVertices; ++vertex)
+                        {
+                            if (!isInTree[vertex] && minimumDistance[vertex] < selectedDistance)
+                            {
+                                selectedDistance = minimumDistance[vertex];
+                                selectedVertex   = vertex;
+                            }
+                        }
+
+                        if (selectedVertex == numberOfVertices)
+                        {
+                            throw std::runtime_error(
+                                "Could not construct MST from layout coordinates.");
+                        }
+
+                        isInTree[selectedVertex] = true;
+
+                        /*
+                        * The starting vertex has distance zero and does not
+                        * correspond to an MST edge.
+                        */
+                        if (iteration > 0)
+                        {
+                            result.mstEdgeLengths.push_back(selectedDistance);
+                        }
+
+                        /*
+                        * Update the shortest connection for each vertex not
+                        * yet included in the tree.
+                        */
+                        for (std::size_t candidate = 0; candidate < numberOfVertices; ++candidate)
+                        {
+                            if (isInTree[candidate])
+                            {
+                                continue;
+                            }
+
+                            const float distance = euclideanDistance(coordinates[selectedVertex], coordinates[candidate]);
+
+                            if (distance < minimumDistance[candidate])
+                            {
+                                minimumDistance[candidate] = distance;
+                            }
+                        }
+                    }
+
+                    result.medianEdgeLength = calculateMedian(result.mstEdgeLengths);
+
+                    result.madEdgeLength = calculateMad(result.mstEdgeLengths, result.medianEdgeLength);
+
+                    result.threshold = result.medianEdgeLength + madMultiplier * result.madEdgeLength;
+
+                    /*
+                    * MAD can be zero when many FF spacings are identical,
+                    * which is common in row-based standard-cell placement.
+                    *
+                    * In that case, median + k*MAD would equal the median and
+                    * could be too strict. Use a percentile fallback.
+                    */
+                    if (result.madEdgeLength <= std::numeric_limits<float>::epsilon())
+                    {
+                        std::vector<float> sortedEdges = result.mstEdgeLengths;
+
+                        std::sort(sortedEdges.begin(), sortedEdges.end());
+
+                        // Use the 90th percentile as a fallback.
+                        const std::size_t percentileIndex = static_cast<std::size_t>(0.90f * static_cast<float>(sortedEdges.size() - 1));
+
+                        result.threshold = sortedEdges[percentileIndex];
+                    }
+
+                    return result;
+                }
+
                 // Get the FFs that are closest (in terms of netlist layout coordinates) to any given FF
                 void identifyThreshold(const dataflow::Configuration& config, NetlistAbstraction& netlist_abstr) {
                     // // Test code that checks if the gate ID is correlated with increasing layout coordinates 
@@ -399,7 +586,17 @@ namespace hal
                         maxCoord = std::max(maxCoord, std::max(coord.x, coord.y));
                     }
 
+                    const auto mstResult = calculateMstDistanceThreshold(netlist_abstr.gateIdToCoord, 3.0f);
+
                     netlist_abstr.boundingBoxDistanceThreshold = static_cast<float>(maxCoord) / static_cast<float>(SpatialHashGrid::gridSize);
+
+                    log_info("dataflow", "MST threshold: {}, median edge: {}, MAD: {}, edge count: {} bounding box threshold: {}\nMST / bbt ratio: {}", 
+                        mstResult.threshold, mstResult.medianEdgeLength, mstResult.madEdgeLength, mstResult.mstEdgeLengths.size(), 
+                        netlist_abstr.boundingBoxDistanceThreshold, netlist_abstr.boundingBoxDistanceThreshold / mstResult.threshold );
+
+                    netlist_abstr.boundingBoxDistanceThreshold = (netlist_abstr.boundingBoxDistanceThreshold / mstResult.threshold > 8.0) ? 
+                        4.0 * mstResult.threshold : netlist_abstr.boundingBoxDistanceThreshold;
+                        
                     // log_info("dataflow", "{} {} {}", maxCoord, SpatialHashGrid::gridSize, netlist_abstr.boundingBoxDistanceThreshold);
 
                     // // Construct a spatial hashing grid that divides the floorplan coordinates into a grid 
@@ -455,6 +652,8 @@ namespace hal
                     // Modified DANA preprocessing that finds the closest FFs for every FF
 
                     identifyThreshold(config, netlist_abstr);
+
+                    log_info("dataflow", "{}", netlist_abstr.boundingBoxDistanceThreshold);
 
                     // Another new preprocessing method? 
                     // Initialize a bounding box for every FF, though in this case both the corners of box are just the coordinate

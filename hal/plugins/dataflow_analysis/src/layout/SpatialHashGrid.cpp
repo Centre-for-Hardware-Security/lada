@@ -32,17 +32,19 @@ namespace hal::dataflow {
 
     // Search adjacent cells to the cell of given group and locate all groups within a computed distance threshold based on netlist layout coordinates
     std::unordered_set<u32> SpatialHashGrid::findNearestGroups(u32 inputId, bool groupOrGateInput, const std::unordered_map<u32, BoundingBox>& groupToBox, 
-        const std::unordered_map<u32, LayoutCoord>& gateIdToCoord, int thresholdAxis) {
+        const NetlistAbstraction& netlist_abstr, int thresholdAxis) { 
+        // const std::unordered_map<u32, LayoutCoord>& gateIdToCoord, int thresholdAxis) {
         // Initially, get the cell that the current group or gate is located in
         // True - group input
         // False - gate input
-        const LayoutCoord& sourceCentroid = (groupOrGateInput) ? groupToBox.at(inputId).centroid : gateIdToCoord.at(inputId);
+        const LayoutCoord& sourceCentroid = (groupOrGateInput) ? groupToBox.at(inputId).centroid : netlist_abstr.gateIdToCoord.at(inputId);
         const int cellId = coordToCellId(sourceCentroid);
         // Value to return
         std::unordered_set<u32> nearestGroups;
 
         // Halve the threshold when considering only one axis (x or y) in distance
-        const float distanceThreshold = (thresholdAxis > 0) ? cellWidth / 2: cellWidth;
+        const float distanceThreshold = (thresholdAxis > 0) ? netlist_abstr.boundingBoxDistanceThreshold / 2: netlist_abstr.boundingBoxDistanceThreshold ;
+        // const float distanceThreshold = (thresholdAxis > 0) ? cellWidth / 2: cellWidth;
         // const float distanceThreshold = cellWidth;
 
         // Get approximate coordinates of the current cell within gridSize x gridSize coordinate system

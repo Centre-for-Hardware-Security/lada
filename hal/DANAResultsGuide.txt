@@ -42,6 +42,41 @@
 41 - Restore the previous two filter conditions (like it's 36). Then add back the group (xy, x, and y) and split distance passes (just xy), with the 1 useless pass connection of group xy -> split xy. Oh no it's worse
 42 - Take out the split distance pass again. But we still have centroid filter + group xy, x, y. No useless pass needed. Not good, decreases present somehow.
 43 - Take out group x and y, leave just group xy. Results are like same as 36, aes still bad. 
+44 - Add adjustable threshold based on MST, set ratio threshold to 8, scaling factor of MST threshold is 4. Same old results.
+45 - Took out the grouping pass. Not much change. edge is slightly better.
+46 - Restore grouping pass and reduced scaling factor for MST threshold to 1. It's the same as before. 
+47 - Make scaling factor 4 again. Restore the split pass with useless follow up (so it's grouping + split now, xy for both). No change really except for slight decrease in edge.
+48 -  
+
+45 - Set scaling factor of MST to 2. Results still the same. This makes no sense! 
 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
+
+aes 
+[dataflow] [info] MST threshold: 9169.197, median edge: 5532.2993, MAD: 1212.2993, edge count: 6719 bounding box threshold: 142927
+15.6
+
+basicrsa
+[dataflow] [info] MST threshold: 21038.846, median edge: 9305.564, MAD: 3911.0938, edge count: 8714 bounding box threshold: 259945
+12.4
+
+des
+[dataflow] [info] MST threshold: 5651.129, median edge: 4652.782, MAD: 332.78223, edge count: 1983 bounding box threshold: 50695
+9
+
+edge
+[dataflow] [info] MST threshold: 14615.81, median edge: 7432.409, MAD: 2394.4668, edge count: 2928 bounding box threshold: 61495
+4.2
+
+open8
+[dataflow] [info] MST threshold: 14032.223, median edge: 6748.0557, MAD: 2428.0557, edge count: 207 bounding box threshold: 20185
+1.4
+
+present
+[dataflow] [info] MST threshold: 20601.652, median edge: 8640, MAD: 3987.2178, edge count: 150 bounding box threshold: 38545
+1.9
+
+sha3
+[dataflow] [info] MST threshold: 20619.154, median edge: 9305.564, MAD: 3771.1965, edge count: 2244 bounding box threshold: 129913
+6.3

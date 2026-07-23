@@ -22,7 +22,8 @@ namespace hal::dataflow
             int coordToCellId(const LayoutCoord& coord) const;
 
             std::unordered_set<u32> findNearestGroups(u32 groupId, bool groupOrGateInput, const std::unordered_map<u32, BoundingBox>& groupToBox, 
-                const std::unordered_map<u32, LayoutCoord>& gateIdToCoord, int thresholdAxis);
+                const NetlistAbstraction& netlist_abstr, int thresholdAxis);
+                // const std::unordered_map<u32, LayoutCoord>& gateIdToCoord, int thresholdAxis);
 
             // Need a method that will return the set of FFs within vicinity of a given FF to build the FF to neighbors map,
             // Probably don't need params to handle the different median and mean options
