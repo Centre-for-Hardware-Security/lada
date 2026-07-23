@@ -39,8 +39,9 @@
 38 - Change gridSize to 20. Same thing, sha3 worsens, rest are same
 39 - Remove grouping filter condition that both groups must have group size > 1 (the XOR part). Really bad, this destroys present and sha3 results
 40 - Remove pass depth > 0 condition for grouping pass. Interestingly, aes goes up to 84 but the rest of the designs go down across the board
+41 - Restore the previous two filter conditions (like it's 36). Then add back the group (xy, x, and y) and split distance passes (just xy), with the 1 useless pass connection of group xy -> split xy. Oh no it's worse
+42 - Take out the split distance pass again. But we still have centroid filter + group xy, x, y. No useless pass needed. Not good, decreases present somehow.
+43 - Take out group x and y, leave just group xy. Results are like same as 36, aes still bad. 
 
-
-41 - Restore the previous two filter conditions.
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 

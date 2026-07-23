@@ -24,6 +24,9 @@ namespace hal
                 // log_info("dataflow", "completed first pass? {} # of FFs {} groups in the pass {}", state->completedFirstPass, state->netlist_abstr.target_gates.size(), state->gates_of_group.size());
                 // log_info("dataflow", "gates of group {} group to box {}", state->gates_of_group.size(), state->groupToBox.size());
                 // log_info("dataflow", "group pass depth {}", state->passDepth);
+                // if (state->passDepth == 1) {
+                //     log_info("dataflow", "{}", state->gates_of_group.size());
+                // }
 
                 /* check characteristics */
                 std::map<std::set<u32>, std::list<u32>> characteristics_map;

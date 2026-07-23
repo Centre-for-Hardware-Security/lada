@@ -400,7 +400,7 @@ namespace hal
                     }
 
                     netlist_abstr.boundingBoxDistanceThreshold = static_cast<float>(maxCoord) / static_cast<float>(SpatialHashGrid::gridSize);
-                    log_info("dataflow", "{} {} {}", maxCoord, SpatialHashGrid::gridSize, netlist_abstr.boundingBoxDistanceThreshold);
+                    // log_info("dataflow", "{} {} {}", maxCoord, SpatialHashGrid::gridSize, netlist_abstr.boundingBoxDistanceThreshold);
 
                     // // Construct a spatial hashing grid that divides the floorplan coordinates into a grid 
                     // // and then organizes FFs into the specific 

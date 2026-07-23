@@ -142,7 +142,7 @@ namespace hal
                             split_by_successors_layout   = m_all_passes.emplace_back(std::bind(&split_by_successors_predecessors::process, config, _1, true, enableLayoutAnalysis));
                             split_by_predecessors_layout = m_all_passes.emplace_back(std::bind(&split_by_successors_predecessors::process, config, _1, false, enableLayoutAnalysis));
 
-                            // groupByLayoutDistance = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 0, enableLayoutAnalysis));
+                            groupByLayoutDistance = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 0, enableLayoutAnalysis));
                             // groupByLayoutDistanceX = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 1, enableLayoutAnalysis));
                             // groupByLayoutDistanceY = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 2, enableLayoutAnalysis));
 
