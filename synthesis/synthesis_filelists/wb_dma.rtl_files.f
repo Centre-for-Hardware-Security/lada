@@ -1,0 +1,13 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_ch_arb.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_ch_pri_enc.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_ch_rf.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_ch_sel.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_de.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_defines.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_inc30r.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_pri_enc_sub.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_rf.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_wb_if.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_wb_mast.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/wb_dma/wb_dma_wb_slv.v

@@ -1,5 +1,7 @@
-/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/aes/aes_128.v
-/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/aes/aes_192.v
-/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/aes/aes_256.v
-/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/aes/round.v
-/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis/dana_benchmarks_rtl/aes/table.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/aes/aes.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/aes/mixcolumns.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/aes/round.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/aes/sbox.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/aes/schedule.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/aes/shiftrows.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/aes/subbytes.v

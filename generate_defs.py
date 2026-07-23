@@ -208,9 +208,9 @@ def extract_features(netlists, folder_path):
         # os.path.splitext(os.path.splitext(os.path.basename(netlist))[0])[0]
 
         # Save on time by skipping over netlists that have already been generated
-        # if os.path.isfile(f"layout_data/{filename_wo_extension}_v21.def"): # Version of Innovus at end 
-        #     print(f"Skipping {filename_wo_extension} because its def file already exists.")
-        #     continue
+        if os.path.isfile(f"layout_data/{filename_wo_extension}_v21.def"): # Version of Innovus at end 
+            print(f"Skipping {filename_wo_extension} because its def file already exists.")
+            continue
 
         # Read the content of the netlist (unfortunately, this has to be done in order to extract the primary inputs and outputs/PIs and POs)
         netlist_content = []        

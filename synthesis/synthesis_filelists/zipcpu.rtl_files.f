@@ -1,0 +1,13 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/cpudefs.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/cpuops.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/dblfetch.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/div.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/icontrol.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/idecode.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/memops.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/prefetch.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/wbdblpriarb.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/wbdmac.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/zipbones.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/zipcpu.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/zipcpu/ziptimer.v

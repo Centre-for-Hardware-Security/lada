@@ -1,0 +1,14 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/RB_cnt.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/b_move.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/board_move.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/game_ai.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/heuristics.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/hvsync_gen.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/memory_bram.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/move_cell.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/moves_map.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/reversi.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/rs232.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/time_analysis.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/vga_controller.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/othello/rtl/xy_calculate.v
