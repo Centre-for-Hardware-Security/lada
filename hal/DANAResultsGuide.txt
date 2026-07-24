@@ -59,7 +59,13 @@
 58 - Changed condition thresholds to / 6 and then discrepancy of 20 (replace 32). No improvement for present, just made sha3 revert to 60s
 59 - Change condition threshold to / 3 and then discrepancy of 32 (replace 20). 
 60 - Add back group passes (xy, y, and z). Worse.
-61 - Remove them. Add back split by distance (xy, x, and y).
+61 - Remove them. Add back split by distance (xy, x, and y). Even worse results.
+62 - Never mind, go back to just the filtered passes. Restore the area reasonable check instead of centroid distance. present takes a blow, rest are same (aes still in the 80s)
+63 - Reduce area threshold to 3. No change from 62.
+64 - Reduce area threshold to 2. Nope, just slashes, sha3 further, marginal benefit for present.
+65 - Restore area threshold to 5. Try if else where if one group has size 1 (xor), do centroid distance, but if both sizes > 1, do area check, this is in grouping merge_allowed method. Meh, same as before, but present is reduced to 60.
+66 - The split passes are still there?! Took them out and rerun. Ok this restores present but nothing else changes. 
+
 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 

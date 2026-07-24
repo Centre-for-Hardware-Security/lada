@@ -1,0 +1,8 @@
+result_number,design,netlist,results_file,library,layout,num_ffs,nmi,purity,predicted_groups,ground_truth_regs,predicted_min_size,predicted_max_size,ground_truth_min_size,ground_truth_max_size
+476,aes,asap7-dana-benchmarks/aes/aes.toolB.new.fast.v,dana_results/476_aes_asap7_layout.txt,asap7,layout,6720,0.8682154547217302,0.7101190476190476,473,405,1,256,8,128
+477,basicrsa,asap7-dana-benchmarks/basicrsa/basicrsa.toolB.new.fast.v,dana_results/477_basicrsa_asap7_layout.txt,asap7,layout,8715,0.7459544391716362,0.8852553069420539,379,21,1,1024,1,514
+478,des,asap7-dana-benchmarks/des/des.toolB.new.fast.v,dana_results/478_des_asap7_layout.txt,asap7,layout,1984,0.8491393385773616,0.4879032258064516,17,48,64,120,32,64
+479,edge,asap7-dana-benchmarks/edge/edge.toolB.new.fast.v,dana_results/479_edge_asap7_layout.txt,asap7,layout,2929,0.9758097356641339,0.9474223284397405,123,147,1,67,1,64
+480,open8,asap7-dana-benchmarks/open8/open8.toolB.new.fast.v,dana_results/480_open8_asap7_layout.txt,asap7,layout,208,0.9293260451277988,0.9038461538461539,33,31,1,24,1,16
+481,present,asap7-dana-benchmarks/present/present.toolB.new.fast.v,dana_results/481_present_asap7_layout.txt,asap7,layout,151,0.600007387068635,1.0,15,4,1,61,2,80
+482,sha3,asap7-dana-benchmarks/sha3/sha3.toolB.new.fast.v,dana_results/482_sha3_asap7_layout.txt,asap7,layout,2245,0.946670855337295,0.9875278396436525,5,10,18,1601,1,1600

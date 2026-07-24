@@ -146,9 +146,9 @@ namespace hal
                             // groupByLayoutDistanceX = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 1, enableLayoutAnalysis));
                             // groupByLayoutDistanceY = m_all_passes.emplace_back(std::bind(&GroupByLayoutDistance::process, config, _1, 2, enableLayoutAnalysis));
 
-                            splitByLayoutDistance = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 0, enableLayoutAnalysis));
-                            splitByLayoutDistanceX = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 1, enableLayoutAnalysis));
-                            splitByLayoutDistanceY = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 2, enableLayoutAnalysis));
+                            // splitByLayoutDistance = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 0, enableLayoutAnalysis));
+                            // splitByLayoutDistanceX = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 1, enableLayoutAnalysis));
+                            // splitByLayoutDistanceY = m_all_passes.emplace_back(std::bind(&SplitByLayoutDistance::process, config, _1, 2, enableLayoutAnalysis));
 
                             if (config.has_known_groups)
                             {

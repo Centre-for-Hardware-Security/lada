@@ -608,6 +608,18 @@ namespace hal
 
                     netlist_abstr.boundingBoxDistanceThreshold = (netlist_abstr.boundingBoxDistanceThreshold / mstResult.threshold > 32.0) ? 
                         mstResult.threshold : netlist_abstr.boundingBoxDistanceThreshold;
+
+                        
+                    float ffArea = 100000000.0f;
+
+                    const float totalFfArea = static_cast<float>(netlist_abstr.target_gates.size()) * ffArea;
+
+                    const float designArea = static_cast<float>(spanX) * static_cast<float>(spanY);
+
+                    const float density = totalFfArea / designArea;
+
+                    log_info("dataflow", "Layout span X: {}, span Y: {}, max span: {}, FF count: {},\ndesign area: {}, density: {}",
+                        spanX, spanY, maxCoord, netlist_abstr.target_gates.size(), designArea, density);
                         
                     // log_info("dataflow", "{} {} {}", maxCoord, SpatialHashGrid::gridSize, netlist_abstr.boundingBoxDistanceThreshold);
 
