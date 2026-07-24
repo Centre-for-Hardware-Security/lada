@@ -581,21 +581,33 @@ namespace hal
                     // }
 
                     // Approximate the dimension of the floorplan by finding the largest x or y value 
-                    int maxCoord = 0;
+                    int minX = std::numeric_limits<int>::max();
+                    int maxX = std::numeric_limits<int>::min();
+                    int minY = std::numeric_limits<int>::max();
+                    int maxY = std::numeric_limits<int>::min();
+
                     for (const auto& [gateId, coord] : netlist_abstr.gateIdToCoord) {
-                        maxCoord = std::max(maxCoord, std::max(coord.x, coord.y));
+                        minX = std::min(minX, coord.x);
+                        maxX = std::max(maxX, coord.x);
+
+                        minY = std::min(minY, coord.y);
+                        maxY = std::max(maxY, coord.y);
                     }
+
+                    const int spanX = maxX - minX;
+                    const int spanY = maxY - minY;
+                    const int maxCoord = std::max(spanX, spanY);
 
                     const auto mstResult = calculateMstDistanceThreshold(netlist_abstr.gateIdToCoord, 3.0f);
 
-                    netlist_abstr.boundingBoxDistanceThreshold = static_cast<float>(maxCoord) / static_cast<float>(SpatialHashGrid::gridSize);
+                    netlist_abstr.boundingBoxDistanceThreshold = static_cast<float>(maxCoord) / 3; // static_cast<float>(SpatialHashGrid::gridSize);
 
                     log_info("dataflow", "MST threshold: {}, median edge: {}, MAD: {}, edge count: {} bounding box threshold: {}\nMST / bbt ratio: {}", 
                         mstResult.threshold, mstResult.medianEdgeLength, mstResult.madEdgeLength, mstResult.mstEdgeLengths.size(), 
                         netlist_abstr.boundingBoxDistanceThreshold, netlist_abstr.boundingBoxDistanceThreshold / mstResult.threshold );
 
-                    netlist_abstr.boundingBoxDistanceThreshold = (netlist_abstr.boundingBoxDistanceThreshold / mstResult.threshold > 8.0) ? 
-                        4.0 * mstResult.threshold : netlist_abstr.boundingBoxDistanceThreshold;
+                    netlist_abstr.boundingBoxDistanceThreshold = (netlist_abstr.boundingBoxDistanceThreshold / mstResult.threshold > 32.0) ? 
+                        mstResult.threshold : netlist_abstr.boundingBoxDistanceThreshold;
                         
                     // log_info("dataflow", "{} {} {}", maxCoord, SpatialHashGrid::gridSize, netlist_abstr.boundingBoxDistanceThreshold);
 

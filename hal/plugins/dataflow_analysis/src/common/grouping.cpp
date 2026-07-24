@@ -320,6 +320,20 @@ namespace hal
                 return false;
             }
 
+            bool merged_allowed_register_stage = false;
+
+            auto register_stages_group_2 = this->get_register_stage_intersect_of_group(group_2_id);
+            for (auto stage : this->get_register_stage_intersect_of_group(group_1_id))
+            {
+                if (register_stages_group_2.find(stage) != register_stages_group_2.end())
+                {
+                    merged_allowed_register_stage = true;
+                    break;
+                }
+            }
+
+            if (!merged_allowed_register_stage) return merged_allowed_register_stage;
+
             // DANA modification
             // First condition:
             // Don't do layout filtering on the first pass (when all groups are just the individual FFs)
@@ -328,7 +342,7 @@ namespace hal
             // After first pass, though, there still might be groups which contain only one FF
             // If just one of the groups has size of 1, and the other one has multiple FFs, a bounding box could still be formed
             // If both groups have size 1, no bounding box comparison is possible
-            if (enableLayoutAnalysis && passDepth > 0 && (gates_of_group.at(group_1_id).size() > 1 ^ gates_of_group.at(group_2_id).size() > 1)) {
+            if (enableLayoutAnalysis && passDepth > 0 && !(gates_of_group.at(group_1_id).size() == 1 && gates_of_group.at(group_2_id).size() == 1)) {
                 // Check if bounding box doesn't become excessively large after potential merger
                 // Also toggle on last boolean to log the bounding box areas and ratio (hard-coded unfortunately)
                 
@@ -341,18 +355,6 @@ namespace hal
                 //     return false;
                 // }
             } 
-
-            bool merged_allowed_register_stage = false;
-
-            auto register_stages_group_2 = this->get_register_stage_intersect_of_group(group_2_id);
-            for (auto stage : this->get_register_stage_intersect_of_group(group_1_id))
-            {
-                if (register_stages_group_2.find(stage) != register_stages_group_2.end())
-                {
-                    merged_allowed_register_stage = true;
-                    break;
-                }
-            }
 
             return merged_allowed_register_stage;
         }

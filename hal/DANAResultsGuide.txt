@@ -46,9 +46,20 @@
 45 - Took out the grouping pass. Not much change. edge is slightly better.
 46 - Restore grouping pass and reduced scaling factor for MST threshold to 1. It's the same as before. 
 47 - Make scaling factor 4 again. Restore the split pass with useless follow up (so it's grouping + split now, xy for both). No change really except for slight decrease in edge.
-48 -  
-
-45 - Set scaling factor of MST to 2. Results still the same. This makes no sense! 
+48 - Reordered layout analysis in grouping merge_allowed method to after the register stage check. Results are the same?!
+49 - Remove pass depth > 0 condition but keep the condition for group size > 1. Results are the same?!
+50 - Fixed gates of group size > 1 condition to == 1 condition in grouping merge_allowed method. Improves aes but lowers present and sha3
+51 - Same config as 50 but took out the split layout pass. Not much of a change.
+52 - Same config as 51 but took out the group layout pass. Now it's just the filtered DANA passes. Not much change, tiny improvement in some designs.
+53 - Replaced maxCoord with span calculation. present improves a little bit, but still not 91 yet. 
+54 - Restore group pass, xy, x, and y. Not really better, sha3 worsens somehow.
+55 - Remove group pass again. Back to just filtered passes. Change merge_allowed condition to only > 1 group sizes for both input groups. Nevermind, present gets slaughtered to 14
+56 - Change distanceThreshold to just maxCoord / 4, only filter out extreme distances. Revert merge_allowed condition to ==1.
+57 - Condition where if discrepancy between mst threshold and bounding box is > 32, then use mst threshold directly (no scaling).
+58 - Changed condition thresholds to / 6 and then discrepancy of 20 (replace 32). No improvement for present, just made sha3 revert to 60s
+59 - Change condition threshold to / 3 and then discrepancy of 32 (replace 20). 
+60 - Add back group passes (xy, y, and z). Worse.
+61 - Remove them. Add back split by distance (xy, x, and y).
 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
@@ -56,6 +67,7 @@ Idea - DANA original passes + layout distance xy, y, and z (remove the other lay
 aes 
 [dataflow] [info] MST threshold: 9169.197, median edge: 5532.2993, MAD: 1212.2993, edge count: 6719 bounding box threshold: 142927
 15.6
+129913
 
 basicrsa
 [dataflow] [info] MST threshold: 21038.846, median edge: 9305.564, MAD: 3911.0938, edge count: 8714 bounding box threshold: 259945
@@ -80,3 +92,39 @@ present
 sha3
 [dataflow] [info] MST threshold: 20619.154, median edge: 9305.564, MAD: 3771.1965, edge count: 2244 bounding box threshold: 129913
 6.3
+
+aes
+[dataflow] [info] MST threshold: 9169.197, median edge: 5532.2993, MAD: 1212.2993, edge count: 6719 bounding box threshold: 140940
+MST / bbt ratio: 15.371029
+36676.79
+
+basicrsa
+[dataflow] [info] MST threshold: 21038.846, median edge: 9305.564, MAD: 3911.0938, edge count: 8714 bounding box threshold: 243540
+MST / bbt ratio: 11.57573
+[dataflow] [info] 84155.38
+
+des
+[dataflow] [info] MST threshold: 5651.129, median edge: 4652.782, MAD: 332.78223, edge count: 1983 bounding box threshold: 47412
+MST / bbt ratio: 8.389828
+[dataflow] [info] 22604.516
+
+edge
+[dataflow] [info] MST threshold: 14615.81, median edge: 7432.409, MAD: 2394.4668, edge count: 2928 bounding box threshold: 61495
+MST / bbt ratio: 4.2074304
+[dataflow] [info] 61495
+
+open8
+[dataflow] [info] MST threshold: 14032.223, median edge: 6748.0557, MAD: 2428.0557, edge count: 207 bounding box threshold: 18630
+MST / bbt ratio: 1.3276585
+[dataflow] [info] 18630
+
+present
+[dataflow] [info] MST threshold: 20601.652, median edge: 8640, MAD: 3987.2178, edge count: 150 bounding box threshold: 16740
+MST / bbt ratio: 0.8125562
+[dataflow] [info] 16740
+
+sha3
+[dataflow] [info] MST threshold: 20619.154, median edge: 9305.564, MAD: 3771.1965, edge count: 2244 bounding box threshold: 57780
+MST / bbt ratio: 2.8022487
+[dataflow] [info] 57780
+

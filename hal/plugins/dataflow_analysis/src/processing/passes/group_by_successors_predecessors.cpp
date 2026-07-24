@@ -48,6 +48,8 @@ namespace hal
                     characteristics_map[characteristics_of_group].push_back(group_id);
                 }
 
+                int skipped = 0;
+
                 /* check if merge is allowed */
                 std::vector<std::vector<u32>> merge_sets;
                 for (auto& merge_candidates : characteristics_map)
@@ -68,6 +70,7 @@ namespace hal
                             if (!state->are_groups_allowed_to_merge(group_id, test_group_id, config.enforce_type_consistency, enableLayoutFilter))
                             {
                                 ++it;
+                                skipped++;
                                 continue;
                             }
 
@@ -128,6 +131,8 @@ namespace hal
                         }
                     }
                 }
+
+                // log_info("dataflow", "skipped {} state {} newstate {}", skipped, state->gates_of_group.size(), new_state->gates_of_group.size());
 
                 return new_state;
             }
