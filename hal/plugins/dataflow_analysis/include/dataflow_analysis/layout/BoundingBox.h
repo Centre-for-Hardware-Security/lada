@@ -27,7 +27,8 @@ namespace hal::dataflow
             void addBox(const BoundingBox& otherBox);
             void addCoord(const LayoutCoord& newCoord);
             bool isCloseTo(const BoundingBox& otherBox, float distanceThreshold) const;
-
+            float edgeDistanceTo(const BoundingBox& otherBox) const;
+            
             // Fields
             LayoutCoord lowerLeft;
             LayoutCoord upperRight;

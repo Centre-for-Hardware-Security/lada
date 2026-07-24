@@ -351,12 +351,16 @@ namespace hal
                 //     groupToBox.at(group_1_id).isCloseTo(groupToBox.at(group_2_id), netlist_abstr.boundingBoxDistanceThreshold));
 
                 // return groupToBox.at(group_1_id).isCloseTo(groupToBox.at(group_2_id), netlist_abstr.boundingBoxDistanceThreshold);
-                if (gates_of_group.at(group_1_id).size() == 1 ^ gates_of_group.at(group_2_id).size() == 1) {
-                    return groupToBox.at(group_1_id).isCloseTo(groupToBox.at(group_2_id), netlist_abstr.boundingBoxDistanceThreshold);
-                }
-                else {
-                    return isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, boundingBoxThreshold);
-                }
+                // if (gates_of_group.at(group_1_id).size() == 1 ^ gates_of_group.at(group_2_id).size() == 1) {
+                //     return groupToBox.at(group_1_id).isCloseTo(groupToBox.at(group_2_id), netlist_abstr.boundingBoxDistanceThreshold);
+                // }
+                // else {
+                //     return isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, boundingBoxThreshold);
+                // }
+
+                return groupToBox.at(group_1_id).edgeDistanceTo(groupToBox.at(group_2_id)) < netlist_abstr.boundingBoxDistanceThreshold;
+
+                // return isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, boundingBoxThreshold);
                 // if (!isNewAreaReasonable(groupToBox.at(group_1_id), groupToBox.at(group_2_id), printBoxLogs, boundingBoxThreshold)) {
                 //     return false;
                 // }

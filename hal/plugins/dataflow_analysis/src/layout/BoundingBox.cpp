@@ -143,5 +143,11 @@ namespace hal::dataflow {
         // log_info("dataflow", "our center {} other center {} distance {} threshold {}", centroid.toString(), otherBox.centroid.toString(), coordDistance(centroid, otherBox.centroid), distanceThreshold);
         return (coordDistance(centroid, otherBox.centroid) < distanceThreshold);
     }
+
+    float BoundingBox::edgeDistanceTo(const BoundingBox& otherBox) const {
+        const float dx = std::max({static_cast<float>(lowerLeft.x - otherBox.upperRight.x), static_cast<float>(otherBox.lowerLeft.x - upperRight.x), 0.0f});
+        const float dy = std::max({static_cast<float>(lowerLeft.y - otherBox.upperRight.y), static_cast<float>(otherBox.lowerLeft.y - upperRight.y), 0.0f});
+        return std::sqrt(dx * dx + dy * dy);
+    }
 }
 

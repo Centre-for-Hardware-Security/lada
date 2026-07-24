@@ -606,8 +606,8 @@ namespace hal
                         mstResult.threshold, mstResult.medianEdgeLength, mstResult.madEdgeLength, mstResult.mstEdgeLengths.size(), 
                         netlist_abstr.boundingBoxDistanceThreshold, netlist_abstr.boundingBoxDistanceThreshold / mstResult.threshold );
 
-                    netlist_abstr.boundingBoxDistanceThreshold = (netlist_abstr.boundingBoxDistanceThreshold / mstResult.threshold > 32.0) ? 
-                        mstResult.threshold : netlist_abstr.boundingBoxDistanceThreshold;
+                    // netlist_abstr.boundingBoxDistanceThreshold = (netlist_abstr.boundingBoxDistanceThreshold / mstResult.threshold > 32.0) ? 
+                    //     mstResult.threshold : netlist_abstr.boundingBoxDistanceThreshold;
 
                         
                     float ffArea = 100000000.0f;
@@ -621,6 +621,8 @@ namespace hal
                     log_info("dataflow", "Layout span X: {}, span Y: {}, max span: {}, FF count: {},\ndesign area: {}, density: {}",
                         spanX, spanY, maxCoord, netlist_abstr.target_gates.size(), designArea, density);
                         
+                    netlist_abstr.boundingBoxDistanceThreshold = (density < 0.2) ? mstResult.threshold : netlist_abstr.boundingBoxDistanceThreshold;
+                    
                     // log_info("dataflow", "{} {} {}", maxCoord, SpatialHashGrid::gridSize, netlist_abstr.boundingBoxDistanceThreshold);
 
                     // // Construct a spatial hashing grid that divides the floorplan coordinates into a grid 
