@@ -112,6 +112,15 @@ def parse_args():
         help="Gate library to use: lsi or asap7",
     )
 
+    parser.add_argument(
+        "--output-dir",
+        default="dana_results",
+        help=(
+            "Directory under hal/ where DANA output files and the summary CSV "
+            "will be written. Default: dana_results"
+        ),
+    )
+
     return parser.parse_args()
 
 
@@ -219,7 +228,7 @@ def run_dana(netlist_path, args, result_number):
     cmd.extend([
         "--dataflow",
         "--path",
-        "dana_results",
+        args.output_dir,
         "--gate-library",
         gate_library,
     ])
@@ -237,9 +246,10 @@ def run_dana(netlist_path, args, result_number):
         return None
         # return False
 
-    results_dir = Path("dana_results")
+    results_dir = Path(args.output_dir)
+    results_dir.mkdir(parents=True, exist_ok=True)
     groups_file = results_dir / "groups.txt"
-
+    
     if not groups_file.is_file():
         print(f"WARNING: DANA finished but groups.txt was not found for {netlist_path}")
         return None
@@ -284,7 +294,7 @@ def main():
     if not search_root.is_dir():
         raise FileNotFoundError(f"Could not find benchmark folder under hal/: {search_root}")
 
-    results_dir = Path("dana_results")
+    results_dir = Path(args.output_dir)
     results_dir.mkdir(exist_ok=True)
 
     netlists = discover_netlists(search_root)

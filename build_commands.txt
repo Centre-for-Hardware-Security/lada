@@ -68,3 +68,4 @@ DANA
 ./build/bin/hal -p asap7-dana-benchmarks/ --dataflow --path dana_results --gate-library plugins/gate_libraries/definitions/asap7sc7p5t.hgl --layout-dir ../ff_coords/
 
 python run_dana_batch.py asap7-dana-benchmarks --layout-analysis --library asap7
+python run_dana_batch.py resynth-benchmarks --library asap7
