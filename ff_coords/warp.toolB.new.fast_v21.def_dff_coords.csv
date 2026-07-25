@@ -224,14 +224,28 @@ triangleany/dut/lineAB/quadrant_reg,DFFHQNx1_ASAP7_75t_L,408496,119920
 triangleany/dut/buBC/quadrant_reg,DFFHQNx1_ASAP7_75t_L,104368,560560
 triangleany/dut/bvBC/quadrant_reg,DFFHQNx1_ASAP7_75t_L,345424,314320
 fetchmesh/src_bottomrightx_reg[9],DFFASRHQNx1_ASAP7_75t_L,254704,621040
+triangleany\/dut\/bvAB\/divider\/clk_gate_qr_reg/latch,ICGx3_ASAP7_75t_SL,189040,387760
+triangleany\/dut\/bvBC\/divider\/clk_gate_qr_reg/latch,ICGx3_ASAP7_75t_SL,370480,214960
 fetchmesh/src_bottomrightx_reg[6],DFFASRHQNx1_ASAP7_75t_L,263344,729040
 triangleany/dut/bupixel/divider/qr_reg[5],DFFHQNx1_ASAP7_75t_L,296176,526000
+triangleany\/dut\/bvAB\/clk_gate_x_reg/latch,ICGx4_ASAP7_75t_SL,195952,370480
+triangleany\/dut\/bupixel\/clk_gate_x_reg/latch,ICGx2_ASAP7_75t_SL,610672,284080
+triangleany\/dut\/clk_gate_x_reg/latch,ICGx1_ASAP7_75t_SL,584752,240880
+triangleany\/dut\/clk_gate_y_reg/latch,ICGx1_ASAP7_75t_L,498352,348880
 fetchmesh/src_bottomrighty_reg[1],DFFASRHQNx1_ASAP7_75t_L,342832,530320
 triangleany/dut/buAC/dx_reg[8],DFFHQNx1_ASAP7_75t_L,63760,448240
+decayunit\/clk_gate_d_data_reg/latch,ICGx1_ASAP7_75t_L,577840,586480
+pixeladdresses\/clk_gate_d_addr_reg/latch,ICGx8DC_ASAP7_75t_SL,610672,603760
+boundarycheck\/clk_gate_ts_x_checked_reg/latch,ICGx5_ASAP7_75t_SL,558832,361840
+fetchmesh\/clk_gate_adr_w_reg/latch,ICGx3_ASAP7_75t_SL,577840,621040
+fetchmesh\/clk_gate_adr_w_reg_0/latch,ICGx1_ASAP7_75t_L,468976,621040
 fetchmesh/dst_bottomleftx_reg[9],DFFASRHQNx1_ASAP7_75t_SL,394672,245200
+warpreg\/clk_gate_meshcountx_reg/latch,ICGx1_ASAP7_75t_L,377392,577840
 warpreg/meshcountx_reg[6],DFFASRHQNx1_ASAP7_75t_L,358384,612400
 writedest/mwb_adr_o_reg[24],DFFASRHQNx1_ASAP7_75t_L,629680,698800
+warpreg\/clk_gate_meshaddr_reg/latch,ICGx1_ASAP7_75t_L,456016,599440
 fetchmesh/dst_toprighty_reg[9],DFFASRHQNx1_ASAP7_75t_L,315184,262480
+warpreg\/clk_gate_hres_reg/latch,ICGx1_ASAP7_75t_SL,474160,517360
 triangleany/dut/lineAC/divider/divider_r_reg[7],DFFHQNx1_ASAP7_75t_L,51664,81040
 triangleany/dut/lineAC/divider/divider_r_reg[6],DFFHQNx1_ASAP7_75t_L,47344,76720
 triangleany/dut/lineAC/divider/divider_r_reg[5],DFFHQNx1_ASAP7_75t_L,64624,55120
@@ -290,6 +304,8 @@ triangleany/dut/buAC/divider/qr_reg[3],DFFHQNx1_ASAP7_75t_L,95728,754960
 triangleany/dut/buAC/divider/qr_reg[4],DFFHQNx1_ASAP7_75t_L,94864,772240
 triangleany/dut/lineBC/divider/qr_reg[9],DFFHQNx1_ASAP7_75t_L,530320,37840
 warpreg/inaddr_reg[13],DFFASRHQNx1_ASAP7_75t_L,653872,538960
+triangleany\/dut\/lineAB\/clk_gate_x_reg/latch,ICGx5_ASAP7_75t_SL,166576,137200
+triangleany\/dut\/bupixel\/divider\/clk_gate_qr_reg/latch,ICGx1_ASAP7_75t_SL,613264,232240
 triangleany/dut/buAC/divider/qr_reg[18],DFFHQNx1_ASAP7_75t_L,83632,478480
 fetchmesh/src_bottomleftx_reg[4],DFFASRHQNx1_ASAP7_75t_L,196816,772240
 triangleany/dut/buAC/divider/counter_reg[2],DFFHQNx1_ASAP7_75t_L,91408,495760
@@ -343,6 +359,7 @@ triangleany/dut/bvAC/divider/counter_reg[0],DFFHQNx1_ASAP7_75t_L,270256,439600
 triangleany/xA_reg[2],DFFASRHQNx1_ASAP7_75t_L,446512,184720
 triangleany/dut/bvAC/divider/qr_reg[1],DFFHQNx1_ASAP7_75t_L,292720,400720
 warpreg/meshsizey_reg[6],DFFASRHQNx1_ASAP7_75t_L,417136,556240
+fetchmesh\/clk_gate_dst_toplefty_reg/latch,ICGx3_ASAP7_75t_SL,394672,206320
 triangleany/dut/bvAC/dx_reg[8],DFFHQNx1_ASAP7_75t_L,259024,353200
 triangleany/dut/bvAC/divider/qr_reg[7],DFFHQNx1_ASAP7_75t_L,342832,387760
 triangleany/dut/bvAC/divider/qr_reg[8],DFFHQNx1_ASAP7_75t_L,344560,383440
@@ -419,6 +436,7 @@ fetchsource/d_addr2_reg[5],DFFASRHQNx1_ASAP7_75t_L,526000,724720
 triangleany/dut/lineAC/y_reg[1],DFFHQNx1_ASAP7_75t_L,621904,158800
 triangleany/dut/lineAC/y_reg[3],DFFHQNx1_ASAP7_75t_L,627952,128560
 triangleany/dut/lineAC/y_reg[8],DFFHQNx1_ASAP7_75t_L,631408,63760
+fetchmesh\/clk_gate_src_bottomlefty_reg/latch,ICGx8DC_ASAP7_75t_SL,351472,543280
 fetchmesh/dst_topleftx_reg[2],DFFASRHQNx1_ASAP7_75t_SL,414544,219280
 triangleany/dut/lineAC/dx_reg[0],DFFHQNx1_ASAP7_75t_L,112144,102640
 boundarycheck/ts_y_checked_reg[5],DFFASRHQNx1_ASAP7_75t_L,627952,335920
@@ -492,6 +510,7 @@ triangleany/dut/buAB/y_reg[9],DFFHQNx1_ASAP7_75t_L,52528,595120
 triangleany/vA_reg[4],DFFASRHQNx1_ASAP7_75t_L,394672,448240
 triangleany/dut/bvAC/x_reg[10],DFFHQNx1_ASAP7_75t_L,248656,335920
 fetchmesh/dst_bottomrighty_reg[0],DFFASRHQNx1_ASAP7_75t_L,290992,314320
+triangleany\/dut\/buAC\/divider\/clk_gate_qr_reg/latch,ICGx1_ASAP7_75t_L,83632,474160
 warpreg/inaddr_reg[8],DFFASRHQNx1_ASAP7_75t_L,550192,530320
 triangleany/dut/lineAC/divider/qr_reg[0],DFFHQNx1_ASAP7_75t_L,411088,137200
 triangleany/dut/buBC/divider/qr_reg[0],DFFHQNx1_ASAP7_75t_L,114736,491440
@@ -517,6 +536,7 @@ triangleany/dut/lineBC/y_reg[0],DFFHQNx1_ASAP7_75t_L,424048,46480
 triangleany/yC_reg[0],DFFASRHQNx1_ASAP7_75t_L,163120,305680
 triangleany/dut/buAC/dx_reg[5],DFFHQNx1_ASAP7_75t_L,56848,513040
 triangleany/dut/buAC/dx_reg[2],DFFHQNx1_ASAP7_75t_L,55984,547600
+fetchmesh\/clk_gate_dst_bottomrightx_reg/latch,ICGx3_ASAP7_75t_SL,463792,266800
 triangleany/dut/buAC/dx_reg[0],DFFHQNx1_ASAP7_75t_L,95728,573520
 triangleany/dut/buAC/eps_reg[7],DFFHQNx1_ASAP7_75t_L,31792,491440
 fetchmesh/dst_bottomrighty_reg[8],DFFASRHQNx1_ASAP7_75t_L,292720,232240
@@ -529,6 +549,7 @@ triangleany/dut/buAC/eps_reg[1],DFFHQNx1_ASAP7_75t_L,31792,586480
 triangleany/dut/buAC/y_reg[0],DFFHQNx1_ASAP7_75t_L,55120,703120
 fetchmesh/src_topleftx_reg[9],DFFASRHQNx1_ASAP7_75t_L,253840,625360
 writedest/mwb_adr_o_reg[3],DFFASRHQNx1_ASAP7_75t_L,498352,703120
+warpreg\/clk_gate_meshsizey_reg/latch,ICGx1_ASAP7_75t_SL,465520,543280
 triangleany/dut/buAC/y_reg[7],DFFHQNx1_ASAP7_75t_L,49072,707440
 triangleany/dut/buAC/y_reg[8],DFFHQNx1_ASAP7_75t_L,54256,694480
 triangleany/dut/buAB/divider/qr_reg[13],DFFHQNx1_ASAP7_75t_L,62032,379120
@@ -553,6 +574,7 @@ fetchmesh/dst_bottomleftx_reg[8],DFFASRHQNx1_ASAP7_75t_L,394672,227920
 triangleany/dut/buBC/x_reg[7],DFFHQNx1_ASAP7_75t_L,220144,193360
 triangleany/dut/buBC/x_reg[6],DFFHQNx1_ASAP7_75t_L,220144,167440
 triangleany/dut/buBC/x_reg[1],DFFHQNx1_ASAP7_75t_L,188176,137200
+triangleany\/dut\/buAC\/clk_gate_x_reg/latch,ICGx1_ASAP7_75t_L,83632,465520
 triangleany/dut/buAB/y_reg[2],DFFHQNx1_ASAP7_75t_L,57712,655600
 triangleany/dut/buBC/dx_reg[8],DFFHQNx1_ASAP7_75t_L,135472,68080
 triangleany/dut/buBC/dx_reg[5],DFFHQNx1_ASAP7_75t_L,239152,46480
@@ -616,6 +638,7 @@ triangleany/dut/bvAB/divider/qr_reg[13],DFFHQNx1_ASAP7_75t_L,153616,435280
 triangleany/uB_reg[8],DFFASRHQNx1_ASAP7_75t_L,187312,646960
 boundarycheck/td_x_checked_reg[2],DFFASRHQNx1_ASAP7_75t_L,553648,474160
 fetchmesh/src_bottomlefty_reg[5],DFFASRHQNx1_ASAP7_75t_L,400720,491440
+triangleany\/dut\/bvAC\/divider\/clk_gate_qr_reg/latch,ICGx3_ASAP7_75t_SL,308272,413680
 triangleany/dut/bupixel/divider/qr_reg[6],DFFHQNx1_ASAP7_75t_L,303088,530320
 triangleany/dut/bvAB/x_reg[7],DFFHQNx1_ASAP7_75t_L,83632,322960
 fetchsource/s_data_reg[1],DFFASRHQNx1_ASAP7_75t_L,394672,612400
@@ -630,6 +653,7 @@ triangleany/dut/bvAC/x_reg[3],DFFHQNx1_ASAP7_75t_L,192496,361840
 triangleany/dut/bvAC/x_reg[1],DFFHQNx1_ASAP7_75t_L,187312,331600
 triangleany/dut/bvBC/x_reg[0],DFFHQNx1_ASAP7_75t_L,239152,141520
 triangleany/dut/bvAC/dx_reg[7],DFFHQNx1_ASAP7_75t_L,220144,366160
+triangleany\/dut\/buAB\/divider\/clk_gate_qr_reg/latch,ICGx3_ASAP7_75t_SL,83632,418000
 triangleany/dut/bvAC/dx_reg[2],DFFHQNx1_ASAP7_75t_L,198544,461200
 triangleany/dut/bvAC/dx_reg[1],DFFHQNx1_ASAP7_75t_L,202000,474160
 triangleany/dut/bvAC/dx_reg[0],DFFHQNx1_ASAP7_75t_L,239152,474160
@@ -686,6 +710,7 @@ pixeladdresses/d_addr_reg[4],DFFASRHQNx1_ASAP7_75t_L,550192,685840
 warpreg/vres_reg[1],DFFASRHQNx1_ASAP7_75t_L,474160,513040
 fetchmesh/src_bottomrightx_reg[3],DFFASRHQNx1_ASAP7_75t_L,263344,746320
 triangleany/dut/bvBC/dx_reg[2],DFFHQNx1_ASAP7_75t_L,354928,81040
+triangleany\/dut\/bvBC\/clk_gate_x_reg/latch,ICGx4_ASAP7_75t_SL,344560,214960
 triangleany/dut/bvBC/dx_reg[0],DFFHQNx1_ASAP7_75t_L,394672,89680
 fetchmesh/dst_toplefty_reg[6],DFFASRHQNx1_ASAP7_75t_L,262480,292720
 triangleany/dut/bvBC/eps_reg[10],DFFHQNx1_ASAP7_75t_L,323824,214960
@@ -694,8 +719,10 @@ fetchmesh/dst_bottomleftx_reg[0],DFFASRHQNx1_ASAP7_75t_SL,366160,210640
 triangleany/dut/bvAC/divider/qr_reg[15],DFFHQNx1_ASAP7_75t_L,252976,418000
 triangleany/dut/bvBC/eps_reg[5],DFFHQNx1_ASAP7_75t_L,320368,111280
 warpreg/meshaddr_reg[3],DFFASRHQNx1_ASAP7_75t_L,450832,612400
+triangleany\/dut\/buBC\/clk_gate_x_reg/latch,ICGx1_ASAP7_75t_L,187312,193360
 triangleany/dut/buBC/eps_reg[8],DFFHQNx1_ASAP7_75t_L,159664,24880
 triangleany/dut/lineAC/divider/qr_reg[10],DFFHQNx1_ASAP7_75t_L,86224,111280
+warpreg\/clk_gate_decay_reg/latch,ICGx1_ASAP7_75t_L,417136,595120
 triangleany/dut/bvAB/dx_reg[3],DFFHQNx1_ASAP7_75t_L,136336,461200
 triangleany/dut/bvAB/dx_reg[1],DFFHQNx1_ASAP7_75t_L,189904,465520
 fetchmesh/dst_bottomleftx_reg[3],DFFASRHQNx1_ASAP7_75t_SL,422320,210640
@@ -742,6 +769,7 @@ decayunit/d_data_reg[21],DFFASRHQNx1_ASAP7_75t_L,526000,625360
 decayunit/d_data_reg[10],DFFASRHQNx1_ASAP7_75t_L,499216,668560
 triangleany/dut/buBC/eps_reg[2],DFFHQNx1_ASAP7_75t_L,202864,89680
 triangleany/dut/bvpixel/divider/qr_reg[8],DFFHQNx1_ASAP7_75t_L,683248,253840
+triangleany\/dut\/buBC\/divider\/clk_gate_qr_reg/latch,ICGx4_ASAP7_75t_SL,156208,189040
 decayunit/d_data_reg[3],DFFASRHQNx1_ASAP7_75t_L,511312,737680
 decayunit/d_addr2_reg[14],DFFASRHQNx1_ASAP7_75t_L,603760,668560
 triangleany/dut/lineAC/divider/counter_reg[1],DFFHQNx1_ASAP7_75t_L,152752,106960
@@ -796,6 +824,7 @@ triangleany/dut/bvpixel/divider/divider_r_reg[0],DFFHQNx1_ASAP7_75t_L,735952,167
 triangleany/dut/buAB/y_reg[0],DFFHQNx1_ASAP7_75t_L,55120,642640
 triangleany/dut/buAB/divider/qr_reg[15],DFFHQNx1_ASAP7_75t_L,58576,335920
 triangleany/dut/bvBC/dx_reg[8],DFFHQNx1_ASAP7_75t_L,294448,184720
+warpreg\/clk_gate_meshsizex_reg/latch,ICGx1_ASAP7_75t_SL,303088,577840
 warpreg/meshaddr_reg[21],DFFASRHQNx1_ASAP7_75t_L,733360,659920
 triangleany/dut/bvAB/divider/qr_reg[19],DFFHQNx1_ASAP7_75t_L,161392,413680
 writedest/mwb_dat_o_reg[6],DFFASRHQNx1_ASAP7_75t_L,607216,672880
@@ -805,11 +834,13 @@ triangleany/dut/buBC/divider/counter_reg[3],DFFHQNx1_ASAP7_75t_L,165712,167440
 fetchmesh/src_bottomlefty_reg[6],DFFASRHQNx1_ASAP7_75t_L,422320,461200
 triangleany/dut/bupixel/eps_reg[4],DFFHQNx1_ASAP7_75t_L,758416,236560
 triangleany/dut/bupixel/x_reg[10],DFFHQNx1_ASAP7_75t_L,627088,189040
+triangleany\/dut\/lineBC\/divider\/clk_gate_qr_reg/latch,ICGx3_ASAP7_75t_SL,426640,111280
 triangleany/yB_reg[2],DFFASRHQNx1_ASAP7_75t_L,163120,258160
 warpreg/inaddr_reg[19],DFFASRHQNx1_ASAP7_75t_L,732496,573520
 triangleany/dut/lineAC/divider/qr_reg[8],DFFHQNx1_ASAP7_75t_L,581296,124240
 triangleany/dut/bvpixel/divider/qr_reg[15],DFFHQNx1_ASAP7_75t_L,716944,94000
 fetchmesh/src_toprightx_reg[2],DFFASRHQNx1_ASAP7_75t_L,214960,711760
+arbiter3\/roundrobin3\/clk_gate_state_reg/latch,ICGx1_ASAP7_75t_L,636592,530320
 warpreg/meshsizex_reg[9],DFFASRHQNx1_ASAP7_75t_L,292720,582160
 triangleany/xC_reg[3],DFFASRHQNx1_ASAP7_75t_L,447376,202000
 triangleany/dut/bvBC/y_reg[3],DFFHQNx1_ASAP7_75t_L,395536,279760
@@ -818,6 +849,7 @@ triangleany/dut/buAC/eps_reg[0],DFFHQNx1_ASAP7_75t_L,64624,582160
 triangleany/xC_reg[6],DFFASRHQNx1_ASAP7_75t_L,513904,206320
 fetchmesh/dst_toplefty_reg[1],DFFASRHQNx1_ASAP7_75t_L,263344,322960
 fetchmesh/src_bottomlefty_reg[3],DFFASRHQNx1_ASAP7_75t_L,360976,487120
+fetchmesh\/clk_gate_dst_toprightx_reg/latch,ICGx3_ASAP7_75t_SL,464656,258160
 triangleany/dut/buBC/eps_reg[5],DFFHQNx1_ASAP7_75t_L,214096,24880
 triangleany/dut/lineAB/x_reg[1],DFFHQNx1_ASAP7_75t_L,151888,240880
 triangleany/dut/bvAC/divider/divider_r_reg[6],DFFHQNx1_ASAP7_75t_L,204592,392080
@@ -856,6 +888,7 @@ triangleany/dut/buAB/divider/divider_r_reg[0],DFFHQNx1_ASAP7_75t_L,57712,435280
 triangleany/xB_reg[0],DFFASRHQNx1_ASAP7_75t_L,394672,180400
 triangleany/dut/lineAC/dx_reg[8],DFFHQNx1_ASAP7_75t_L,43888,68080
 fetchmesh/dst_toplefty_reg[0],DFFASRHQNx1_ASAP7_75t_L,263344,327280
+triangleany\/dut\/bvpixel\/clk_gate_x_reg/latch,ICGx4_ASAP7_75t_SL,653872,223600
 triangleany/dut/lineBC/dx_reg[1],DFFHQNx1_ASAP7_75t_L,394672,46480
 triangleany/dut/buBC/divider/qr_reg[15],DFFHQNx1_ASAP7_75t_L,187312,72400
 triangleany/vA_reg[10],DFFASRHQNx1_ASAP7_75t_L,503536,405040
@@ -890,6 +923,7 @@ triangleany/dut/x_reg[8],DFFASRHQNx1_ASAP7_75t_L,605488,227920
 writedest/mwb_adr_o_reg[28],DFFASRHQNx1_ASAP7_75t_L,607216,763600
 triangleany/dut/lineAB/eps_reg[2],DFFHQNx1_ASAP7_75t_L,109552,184720
 warpreg/inaddr_reg[1],DFFASRHQNx1_ASAP7_75t_L,474160,595120
+warpreg\/clk_gate_inaddr_reg/latch,ICGx1_ASAP7_75t_L,512176,560560
 triangleany/dut/bvpixel/divider/counter_reg[1],DFFHQNx1_ASAP7_75t_L,634864,202000
 triangleany/dut/buAB/divider/qr_reg[17],DFFHQNx1_ASAP7_75t_L,63760,314320
 triangleany/dut/bvAB/divider/divider_r_reg[7],DFFHQNx1_ASAP7_75t_L,88816,400720
@@ -906,6 +940,7 @@ triangleany/dut/lineAC/y_reg[9],DFFHQNx1_ASAP7_75t_L,627952,29200
 triangleany/dut/lineBC/x_reg[2],DFFHQNx1_ASAP7_75t_L,239152,102640
 triangleany/dut/bupixel/divider/divider_r_reg[6],DFFHQNx1_ASAP7_75t_L,717808,176080
 triangleany/dut/bvAC/dx_reg[6],DFFHQNx1_ASAP7_75t_L,203728,379120
+triangleany\/dut\/bvAC\/clk_gate_x_reg/latch,ICGx4_ASAP7_75t_SL,240016,366160
 triangleany/xA_reg[3],DFFASRHQNx1_ASAP7_75t_L,450832,189040
 triangleany/dut/bvAC/eps_reg[9],DFFHQNx1_ASAP7_75t_L,271984,383440
 fetchmesh/src_toplefty_reg[9],DFFASRHQNx1_ASAP7_75t_L,498352,474160
@@ -939,6 +974,7 @@ triangleany/dut/lineAB/x_reg[2],DFFHQNx1_ASAP7_75t_L,143248,245200
 triangleany/dut/lineAB/eps_reg[7],DFFHQNx1_ASAP7_75t_L,31792,171760
 fetchsource/s_data_reg[19],DFFASRHQNx1_ASAP7_75t_L,318640,625360
 triangleany/dut/bvpixel/divider/counter_reg[2],DFFHQNx1_ASAP7_75t_L,634864,223600
+triangleany\/clk_gate_uC_reg/latch,ICGx8DC_ASAP7_75t_SL,348016,266800
 triangleany/dut/buBC/y_reg[0],DFFHQNx1_ASAP7_75t_L,116464,517360
 warpreg/meshsizex_reg[1],DFFASRHQNx1_ASAP7_75t_L,266800,582160
 triangleany/dut/bupixel/x_reg[6],DFFHQNx1_ASAP7_75t_L,656464,163120
@@ -977,8 +1013,10 @@ triangleany/dut/bvpixel/divider/qr_reg[11],DFFHQNx1_ASAP7_75t_L,716944,141520
 warpreg/meshcountx_reg[1],DFFASRHQNx1_ASAP7_75t_L,354064,564880
 triangleany/dut/lineAB/divider/divider_r_reg[6],DFFHQNx1_ASAP7_75t_L,50800,180400
 triangleany/dut/buBC/eps_reg[6],DFFHQNx1_ASAP7_75t_L,195952,24880
+triangleany\/dut\/lineAC\/clk_gate_dx_reg/latch,ICGx2_ASAP7_75t_SL,142384,418000
 triangleany/dut/buAC/divider/divider_r_reg[8],DFFHQNx1_ASAP7_75t_L,64624,461200
 triangleany/dut/lineAC/divider/counter_reg[3],DFFHQNx1_ASAP7_75t_L,151024,124240
+warpreg\/clk_gate_vres_reg/latch,ICGx1_ASAP7_75t_SL,481072,530320
 triangleany/dut/bvAB/eps_reg[6],DFFHQNx1_ASAP7_75t_L,106960,456880
 fetchmesh/src_bottomrighty_reg[5],DFFASRHQNx1_ASAP7_75t_L,399856,517360
 warpreg/outaddr_reg[8],DFFASRHQNx1_ASAP7_75t_L,563152,569200
@@ -1010,6 +1048,7 @@ warpreg/inaddr_reg[9],DFFASRHQNx1_ASAP7_75t_L,575248,538960
 triangleany/dut/buBC/divider/divider_r_reg[8],DFFHQNx1_ASAP7_75t_L,135472,72400
 triangleany/dut/bvpixel/divider/divider_r_reg[2],DFFHQNx1_ASAP7_75t_L,736816,137200
 triangleany/yA_reg[3],DFFASRHQNx1_ASAP7_75t_L,210640,258160
+triangleany\/dut\/lineAC\/divider\/clk_gate_qr_reg/latch,ICGx3_ASAP7_75t_SL,188176,128560
 triangleany/dut/x_reg[2],DFFASRHQNx1_ASAP7_75t_L,574384,227920
 pixeladdresses/s_addr_reg[14],DFFASRHQNx1_ASAP7_75t_L,658192,612400
 triangleany/yA_reg[7],DFFASRHQNx1_ASAP7_75t_L,214096,284080
@@ -1018,6 +1057,7 @@ triangleany/dut/buAC/divider/qr_reg[8],DFFHQNx1_ASAP7_75t_L,88816,694480
 warpreg/inaddr_reg[10],DFFASRHQNx1_ASAP7_75t_L,602032,538960
 triangleany/dut/bvBC/eps_reg[1],DFFHQNx1_ASAP7_75t_L,394672,111280
 warpreg/meshsizex_reg[2],DFFASRHQNx1_ASAP7_75t_L,313456,599440
+triangleany\/dut\/lineBC\/clk_gate_x_reg/latch,ICGx4_ASAP7_75t_SL,351472,94000
 writedest/mwb_adr_o_reg[29],DFFASRHQNx1_ASAP7_75t_L,607216,754960
 triangleany/dut/buBC/divider/qr_reg[7],DFFHQNx1_ASAP7_75t_L,168304,573520
 triangleany/dut/lineAB/eps_reg[9],DFFHQNx1_ASAP7_75t_L,31792,145840
@@ -1031,6 +1071,7 @@ triangleany/dut/bvAC/divider/counter_reg[2],DFFHQNx1_ASAP7_75t_L,290992,439600
 pixeladdresses/d_addr_reg[7],DFFASRHQNx1_ASAP7_75t_L,550192,677200
 triangleany/dut/buAB/eps_reg[6],DFFHQNx1_ASAP7_75t_L,31792,318640
 triangleany/dut/lineBC/divider/divider_r_reg[9],DFFHQNx1_ASAP7_75t_L,256432,59440
+triangleany\/dut\/lineAB\/divider\/clk_gate_qr_reg/latch,ICGx3_ASAP7_75t_SL,168304,145840
 warpreg/vres_reg[5],DFFASRHQNx1_ASAP7_75t_L,498352,526000
 warpreg/hres_reg[9],DFFASRHQNx1_ASAP7_75t_L,526000,500080
 triangleany/dut/lineBC/x_reg[5],DFFHQNx1_ASAP7_75t_L,270256,106960
@@ -1063,6 +1104,7 @@ triangleany/dut/buBC/x_reg[3],DFFHQNx1_ASAP7_75t_L,187312,158800
 triangleany/dut/bvBC/x_reg[2],DFFHQNx1_ASAP7_75t_L,239152,158800
 triangleany/dut/lineBC/y_reg[6],DFFHQNx1_ASAP7_75t_L,550192,46480
 triangleany/dut/bvpixel/y_reg[7],DFFHQNx1_ASAP7_75t_L,666832,318640
+triangleany\/dut\/buAB\/clk_gate_x_reg/latch,ICGx4_ASAP7_75t_SL,33520,422320
 triangleany/dut/buAB/divider/divider_r_reg[2],DFFHQNx1_ASAP7_75t_L,83632,392080
 boundarycheck/td_x_checked_reg[4],DFFASRHQNx1_ASAP7_75t_L,553648,482800
 triangleany/dut/buAB/divider/divider_r_reg[7],DFFHQNx1_ASAP7_75t_L,45616,297040
@@ -1138,6 +1180,7 @@ fetchmesh/adr_w_reg[27],DFFASRHQNx1_ASAP7_75t_L,681520,754960
 triangleany/dut/buAB/x_reg[8],DFFHQNx1_ASAP7_75t_L,64624,271120
 fetchmesh/dst_bottomleftx_reg[4],DFFASRHQNx1_ASAP7_75t_SL,446512,214960
 triangleany/dut/bupixel/x_reg[8],DFFHQNx1_ASAP7_75t_L,628816,184720
+writedest\/clk_gate_mwb_dat_o_reg/latch,ICGx1_ASAP7_75t_L,610672,586480
 warpreg/inaddr_reg[12],DFFASRHQNx1_ASAP7_75t_L,624496,543280
 fetchmesh/adr_w_reg[3],DFFASRHQNx1_ASAP7_75t_L,465520,651280
 fetchmesh/adr_w_reg[0],DFFASRHQNx1_ASAP7_75t_L,446512,638320
@@ -1177,6 +1220,7 @@ warpreg/decay_reg[5],DFFASRHQNx1_ASAP7_75t_L,422320,625360
 triangleany/dut/bupixel/y_reg[9],DFFHQNx1_ASAP7_75t_L,267664,560560
 triangleany/dut/lineAB/divider/qr_reg[8],DFFHQNx1_ASAP7_75t_L,531184,124240
 fetchmesh/dst_bottomrighty_reg[7],DFFASRHQNx1_ASAP7_75t_L,290992,301360
+fetchsource\/clk_gate_s_data_reg/latch,ICGx8DC_ASAP7_75t_SL,499216,685840
 triangleany/dut/buAB/y_reg[3],DFFHQNx1_ASAP7_75t_L,55120,646960
 triangleany/dut/bvAC/quadrant_reg,DFFHQNx1_ASAP7_75t_L,296176,370480
 fetchsource/d_addr2_reg[12],DFFASRHQNx1_ASAP7_75t_L,577840,681520
@@ -1217,6 +1261,7 @@ triangleany/dut/bupixel/eps_reg[0],DFFHQNx1_ASAP7_75t_L,738544,262480
 triangleany/dut/buAB/divider/qr_reg[4],DFFHQNx1_ASAP7_75t_L,100912,646960
 triangleany/dut/bvBC/divider/qr_reg[17],DFFHQNx1_ASAP7_75t_L,351472,171760
 fetchmesh/adr_w_reg[16],DFFASRHQNx1_ASAP7_75t_L,705712,638320
+triangleany\/dut\/lineAC\/clk_gate_x_reg/latch,ICGx2_ASAP7_75t_SL,188176,154480
 triangleany/dut/lineBC/divider/divider_r_reg[3],DFFHQNx1_ASAP7_75t_L,360112,42160
 triangleany/dut/bvpixel/dx_reg[6],DFFHQNx1_ASAP7_75t_L,729904,59440
 fetchmesh/dst_bottomrightx_reg[2],DFFASRHQNx1_ASAP7_75t_L,419728,232240
@@ -1232,6 +1277,7 @@ triangleany/dut/bvpixel/x_reg[10],DFFHQNx1_ASAP7_75t_L,660784,63760
 triangleany/dut/bupixel/divider/divider_r_reg[5],DFFHQNx1_ASAP7_75t_L,726448,227920
 triangleany/dut/bvBC/divider/qr_reg[13],DFFHQNx1_ASAP7_75t_L,357520,145840
 triangleany/dut/bupixel/y_reg[0],DFFHQNx1_ASAP7_75t_L,271984,478480
+fetchmesh\/clk_gate_dst_bottomlefty_reg/latch,ICGx3_ASAP7_75t_SL,370480,206320
 triangleany/dut/buBC/divider/qr_reg[10],DFFHQNx1_ASAP7_75t_L,160528,111280
 fetchmesh/remain_meshx_reg[2],DFFASRHQNx1_ASAP7_75t_L,318640,577840
 triangleany/xC_reg[5],DFFASRHQNx1_ASAP7_75t_L,498352,202000
@@ -1320,6 +1366,7 @@ triangleany/dut/lineAB/divider/divider_r_reg[7],DFFHQNx1_ASAP7_75t_L,46480,15448
 triangleany/dut/bvAB/y_reg[8],DFFHQNx1_ASAP7_75t_L,472432,340240
 boundarycheck/td_x_checked_reg[5],DFFASRHQNx1_ASAP7_75t_L,572656,478480
 boundarycheck/bc_ready_reg,DFFASRHQNx1_ASAP7_75t_L,602032,357520
+triangleany\/dut\/bupixel\/clk_gate_dx_reg/latch,ICGx2_ASAP7_75t_SL,615856,219280
 warpreg/outaddr_reg[29],DFFASRHQNx1_ASAP7_75t_L,659056,716080
 triangleany/dut/bvAC/dx_reg[9],DFFHQNx1_ASAP7_75t_L,253840,348880
 decayunit/d_data_reg[7],DFFASRHQNx1_ASAP7_75t_L,500080,677200
@@ -1522,10 +1569,13 @@ triangleany/dut/bvpixel/dx_reg[2],DFFHQNx1_ASAP7_75t_L,736816,132880
 writedest/mwb_dat_o_reg[9],DFFASRHQNx1_ASAP7_75t_L,681520,651280
 triangleany/xA_reg[0],DFFASRHQNx1_ASAP7_75t_L,394672,184720
 triangleany/dut/buBC/x_reg[8],DFFHQNx1_ASAP7_75t_L,239152,197680
+warpreg\/clk_gate_meshcounty_reg/latch,ICGx1_ASAP7_75t_L,417136,586480
 triangleany/vC_reg[5],DFFASRHQNx1_ASAP7_75t_L,404176,439600
+fetchmesh\/clk_gate_src_bottomleftx_reg/latch,ICGx1_ASAP7_75t_L,265072,586480
 triangleany/dut/buAC/x_reg[4],DFFHQNx1_ASAP7_75t_L,135472,327280
 triangleany/dut/buAB/eps_reg[10],DFFHQNx1_ASAP7_75t_L,31792,258160
 warpreg/inaddr_reg[26],DFFASRHQNx1_ASAP7_75t_L,705712,720400
+warpreg\/clk_gate_outaddr_reg/latch,ICGx1_ASAP7_75t_L,520816,573520
 triangleany/dut/buAB/eps_reg[2],DFFHQNx1_ASAP7_75t_L,31792,418000
 triangleany/dut/bvpixel/divider/qr_reg[1],DFFHQNx1_ASAP7_75t_L,614128,249520
 triangleany/dut/buBC/divider/divider_r_reg[6],DFFHQNx1_ASAP7_75t_L,187312,59440
@@ -1549,6 +1599,7 @@ triangleany/dut/bvAC/eps_reg[8],DFFHQNx1_ASAP7_75t_L,239152,361840
 triangleany/dut/lineAC/divider/divider_r_reg[0],DFFHQNx1_ASAP7_75t_L,113008,106960
 fetchmesh/state_reg[1],DFFASRHQNx1_ASAP7_75t_L,418000,513040
 triangleany/dut/bupixel/divider/counter_reg[1],DFFHQNx1_ASAP7_75t_L,665104,245200
+triangleany\/dut\/bvpixel\/divider\/clk_gate_qr_reg/latch,ICGx3_ASAP7_75t_SL,634864,236560
 triangleany/dut/bupixel/dx_reg[6],DFFHQNx1_ASAP7_75t_L,735088,176080
 pixeladdresses/s_addr_reg[12],DFFASRHQNx1_ASAP7_75t_L,609808,616720
 pixeladdresses/d_addr_reg[10],DFFASRHQNx1_ASAP7_75t_L,555376,668560
@@ -1608,6 +1659,7 @@ triangleany/uC_reg[8],DFFASRHQNx1_ASAP7_75t_L,195088,655600
 fetchmesh/dst_bottomlefty_reg[6],DFFASRHQNx1_ASAP7_75t_L,242608,284080
 triangleany/dut/lineBC/eps_reg[2],DFFHQNx1_ASAP7_75t_L,375664,76720
 triangleany/dut/bupixel/dx_reg[8],DFFHQNx1_ASAP7_75t_L,705712,163120
+triangleany\/clk_gate_xA_reg/latch,ICGx2_ASAP7_75t_SL,272848,366160
 writedest/mwb_adr_o_reg[6],DFFASRHQNx1_ASAP7_75t_L,506128,759280
 triangleany/dut/y_reg[7],DFFASRHQNx1_ASAP7_75t_L,526000,340240
 triangleany/dut/lineAB/eps_reg[0],DFFHQNx1_ASAP7_75t_L,135472,154480
@@ -1632,6 +1684,7 @@ triangleany/dut/buAB/x_reg[0],DFFHQNx1_ASAP7_75t_L,143248,266800
 pixeladdresses/s_addr_reg[0],DFFASRHQNx1_ASAP7_75t_L,501808,651280
 triangleany/dut/bupixel/divider/qr_reg[3],DFFHQNx1_ASAP7_75t_L,302224,504400
 arbiter3/roundrobin3/state_reg[1],DFFASRHQNx1_ASAP7_75t_L,665968,513040
+triangleany\/clk_gate_xB_reg/latch,ICGx1_ASAP7_75t_SL,261616,374800
 fetchmesh/dst_toprightx_reg[8],DFFASRHQNx1_ASAP7_75t_L,342832,240880
 triangleany/dut/buBC/divider/divider_r_reg[4],DFFHQNx1_ASAP7_75t_L,239152,63760
 warpreg/outaddr_reg[23],DFFASRHQNx1_ASAP7_75t_L,721264,694480

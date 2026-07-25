@@ -659,6 +659,8 @@ namespace hal
                 // Load the coordinates from stored data and store in netlist abstraction, which will carry the data for rest of program
                 netlist_abstr.gateIdToCoord = layoutMap.loadLayoutCsv(config.csvPath, netlist_abstr.gateNameToId);
 
+                log_info("dataflow", "size {}", netlist_abstr.gateIdToCoord.size());
+
                 // Original DANA preprocessing
                 std::vector<std::vector<Gate*>> known_target_groups;
                 std::vector<std::vector<Net*>> known_net_groups;

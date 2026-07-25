@@ -21,6 +21,7 @@ i_regf/mem_bypass_b_data_reg[7],DFFASRHQNx1_ASAP7_75t_L,421456,824080
 i_regf/i2_generic_dpram/mem_reg[2][16],DFFHQNx1_ASAP7_75t_L,110416,703120
 i_regf/i2_generic_dpram/mem_reg[11][23],DFFHQNx1_ASAP7_75t_L,140656,996880
 i_regf/i2_generic_dpram/mem_reg[1][2],DFFHQNx1_ASAP7_75t_L,31792,642640
+i_fetch\/clk_gate_inst_reg/latch,ICGx1_ASAP7_75t_L,377392,595120
 pcn_2_reg[10],DFFASRHQNx1_ASAP7_75t_L,396400,430960
 i_regf/i2_generic_dpram/mem_reg[4][14],DFFHQNx1_ASAP7_75t_L,64624,733360
 i_regf/i2_generic_dpram/mem_reg[14][26],DFFHQNx1_ASAP7_75t_L,116464,832720
@@ -111,6 +112,7 @@ i_regf/i2_generic_dpram/mem_reg[10][3],DFFHQNx1_ASAP7_75t_L,271984,634000
 i_regf/i1_generic_dpram/mem_reg[8][10],DFFHQNx1_ASAP7_75t_L,296176,621040
 i_regf/i1_generic_dpram/mem_reg[10][23],DFFHQNx1_ASAP7_75t_L,152752,884560
 i_regf/i1_generic_dpram/mem_reg[8][18],DFFHQNx1_ASAP7_75t_L,187312,884560
+i_fetch\/clk_gate_pc_reg/latch,ICGx4_ASAP7_75t_SL,313456,340240
 r_qra_reg[28],DFFASRHQNx1_ASAP7_75t_L,500080,590800
 i_fetch/pc_reg[16],DFFASRHQNx1_ASAP7_75t_L,411088,253840
 i_regf/i1_generic_dpram/mem_reg[9][0],DFFHQNx1_ASAP7_75t_L,31792,586480
@@ -147,6 +149,7 @@ i_regf/i1_generic_dpram/mem_reg[14][15],DFFHQNx1_ASAP7_75t_L,220144,608080
 i_regf/i1_generic_dpram/mem_reg[8][3],DFFHQNx1_ASAP7_75t_L,259888,616720
 i_regf/i1_generic_dpram/mem_reg[1][20],DFFHQNx1_ASAP7_75t_L,292720,1001200
 i_regf/i2_generic_dpram/mem_reg[11][14],DFFHQNx1_ASAP7_75t_L,31792,724720
+i_regf\/clk_gate_r_addrb_reg/latch,ICGx1_ASAP7_75t_L,414544,737680
 i_regf/i1_generic_dpram/mem_reg[14][31],DFFHQNx1_ASAP7_75t_L,83632,854320
 i_regf/i1_generic_dpram/mem_reg[15][8],DFFHQNx1_ASAP7_75t_L,143248,569200
 i_regf/i1_generic_dpram/mem_reg[8][5],DFFHQNx1_ASAP7_75t_L,301360,629680
@@ -215,6 +218,7 @@ ya_4_reg[6],DFFASRHQNx1_ASAP7_75t_L,573520,508720
 i_regf/i2_generic_dpram/mem_reg[2][19],DFFHQNx1_ASAP7_75t_L,168304,750640
 i_regf_status/reg_stat_reg[9],DFFASRHQNx1_ASAP7_75t_L,447376,754960
 i_fetch/pc_lat_reg[14],DFFASRHQNx1_ASAP7_75t_L,421456,305680
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[15\]/latch,ICGx1_ASAP7_75t_L,192496,780880
 i_regf/i2_generic_dpram/mem_reg[0][21],DFFHQNx1_ASAP7_75t_L,306544,862960
 i_regf/i2_generic_dpram/mem_reg[6][20],DFFHQNx1_ASAP7_75t_L,263344,919120
 i_fetch/pcn_reg[7],DFFASRHQNx1_ASAP7_75t_L,394672,366160
@@ -231,6 +235,7 @@ i_regf/i1_generic_dpram/mem_reg[3][12],DFFHQNx1_ASAP7_75t_L,254704,720400
 i_regf/i2_generic_dpram/mem_reg[14][31],DFFHQNx1_ASAP7_75t_L,83632,949360
 i_regf/i1_generic_dpram/mem_reg[8][13],DFFHQNx1_ASAP7_75t_L,97456,612400
 i_fetch/pcn_reg[14],DFFASRHQNx1_ASAP7_75t_L,447376,357520
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[14\]/latch,ICGx1_ASAP7_75t_L,187312,724720
 i_regf/i2_generic_dpram/mem_reg[3][7],DFFHQNx1_ASAP7_75t_L,293584,668560
 i_regf/i1_generic_dpram/mem_reg[4][20],DFFHQNx1_ASAP7_75t_L,345424,901840
 i_regf/i2_generic_dpram/mem_reg[14][7],DFFHQNx1_ASAP7_75t_L,345424,681520
@@ -291,6 +296,7 @@ ext_result_4_reg[22],DFFASRHQNx1_ASAP7_75t_L,265072,1027120
 i_fetch/pc_reg[22],DFFASRHQNx1_ASAP7_75t_L,369616,197680
 i_regf/i2_generic_dpram/mem_reg[10][13],DFFHQNx1_ASAP7_75t_L,93136,729040
 i_regf/i2_generic_dpram/mem_reg[0][14],DFFHQNx1_ASAP7_75t_L,114736,720400
+clk_gate_pcn_2_reg/latch,ICGx1_ASAP7_75t_L,405904,608080
 i_regf/i2_generic_dpram/mem_reg[7][6],DFFHQNx1_ASAP7_75t_L,50800,685840
 i_regf/i1_generic_dpram/mem_reg[13][4],DFFHQNx1_ASAP7_75t_L,306544,754960
 spl_addr_3_wb_reg[13],DFFASRHQNx1_ASAP7_75t_L,712624,469840
@@ -416,6 +422,7 @@ spqa_4_reg[18],DFFASRHQNx1_ASAP7_75t_L,266800,452560
 i_regf/i2_generic_dpram/mem_reg[1][15],DFFHQNx1_ASAP7_75t_L,271984,668560
 i_fetch/pc_reset_cnt_reg[1],DFFASRHQNx1_ASAP7_75t_L,265072,387760
 i_regf/mem_bypass_b_data_reg[2],DFFASRHQNx1_ASAP7_75t_L,369616,672880
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[0\]/latch,ICGx1_ASAP7_75t_L,200272,806800
 b_3_reg[27],DFFASRHQNx1_ASAP7_75t_L,459472,962320
 i_fetch/pc_reg[25],DFFASRHQNx1_ASAP7_75t_L,342832,202000
 i_regf/i1_generic_dpram/mem_reg[4][17],DFFHQNx1_ASAP7_75t_L,135472,733360
@@ -476,6 +483,7 @@ i_regf/mem_bypass_a_data_reg[31],DFFASRHQNx1_ASAP7_75t_L,394672,612400
 i_regf/mem_bypass_b_data_reg[19],DFFASRHQNx1_ASAP7_75t_L,420592,888880
 i_regf/i2_generic_dpram/mem_reg[0][15],DFFHQNx1_ASAP7_75t_L,239152,638320
 i_regf/i2_generic_dpram/mem_reg[15][22],DFFHQNx1_ASAP7_75t_L,99184,970960
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[7\]/latch,ICGx1_ASAP7_75t_L,251248,733360
 a_3_reg[8],DFFASRHQNx1_ASAP7_75t_L,467248,603760
 yb_4_reg[6],DFFASRHQNx1_ASAP7_75t_SL,715216,504400
 i_regf/i2_generic_dpram/mem_reg[13][4],DFFHQNx1_ASAP7_75t_L,304816,763600
@@ -533,6 +541,7 @@ i_int_cont/state_reg[1],DFFASRHQNx1_ASAP7_75t_L,352336,443920
 i_regf/i2_generic_dpram/mem_reg[9][27],DFFHQNx1_ASAP7_75t_L,217552,1009840
 i_fetch/pcn_reg[12],DFFASRHQNx1_ASAP7_75t_L,422320,370480
 r_qra_reg[31],DFFASRHQNx1_ASAP7_75t_L,500944,560560
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[9\]/latch,ICGx1_ASAP7_75t_L,170032,772240
 i_fetch/pc_reg[11],DFFASRHQNx1_ASAP7_75t_L,316912,253840
 yb_4_reg[20],DFFASRHQNx1_ASAP7_75t_L,780016,508720
 pcn_3_reg[31],DFFASRHQNx1_ASAP7_75t_L,367888,551920
@@ -566,6 +575,7 @@ wb_cfg_4_reg[2],DFFASRHQNx1_ASAP7_75t_L,498352,707440
 imm_2_reg[15],DFFASRHQNx1_ASAP7_75t_L,465520,858640
 i_fetch/pcn_reg[18],DFFASRHQNx1_ASAP7_75t_L,472432,374800
 spl_addr_3_wb_reg[25],DFFASRHQNx1_ASAP7_75t_L,654736,491440
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[12\]/latch,ICGx1_ASAP7_75t_L,195952,742000
 i_regf/i2_generic_dpram/mem_reg[3][0],DFFHQNx1_ASAP7_75t_L,31792,638320
 i_regf/i1_generic_dpram/mem_reg[1][25],DFFHQNx1_ASAP7_75t_L,31792,880240
 i_regf/i2_generic_dpram/mem_reg[13][12],DFFHQNx1_ASAP7_75t_L,62896,802480
@@ -763,6 +773,7 @@ i_regf/i1_generic_dpram/mem_reg[0][21],DFFHQNx1_ASAP7_75t_L,323824,871600
 i_regf/i2_generic_dpram/mem_reg[6][14],DFFHQNx1_ASAP7_75t_L,64624,737680
 i_regf/mem_bypass_a_data_reg[13],DFFASRHQNx1_ASAP7_75t_L,446512,629680
 i_regf/i1_generic_dpram/mem_reg[0][22],DFFHQNx1_ASAP7_75t_L,168304,906160
+i_regf_status\/clk_gate_reg_stat_reg/latch,ICGx3_ASAP7_75t_SL,362704,612400
 i_regf/i1_generic_dpram/mem_reg[0][23],DFFHQNx1_ASAP7_75t_L,168304,880240
 i_regf/i1_generic_dpram/mem_reg[0][24],DFFHQNx1_ASAP7_75t_L,323824,880240
 i_regf/i1_generic_dpram/mem_reg[0][25],DFFHQNx1_ASAP7_75t_L,113872,884560
@@ -1299,6 +1310,7 @@ i_regf/i2_generic_dpram/mem_reg[13][20],DFFHQNx1_ASAP7_75t_L,239152,966640
 i_regf/i2_generic_dpram/mem_reg[13][21],DFFHQNx1_ASAP7_75t_L,306544,811120
 i_regf/i2_generic_dpram/mem_reg[13][23],DFFHQNx1_ASAP7_75t_L,136336,966640
 i_regf/i2_generic_dpram/mem_reg[13][24],DFFHQNx1_ASAP7_75t_L,342832,966640
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[4\]/latch,ICGx1_ASAP7_75t_L,195952,716080
 i_regf/i2_generic_dpram/mem_reg[13][28],DFFHQNx1_ASAP7_75t_L,157936,824080
 i_regf/i2_generic_dpram/mem_reg[13][30],DFFHQNx1_ASAP7_75t_L,342832,962320
 i_regf/i2_generic_dpram/mem_reg[13][31],DFFHQNx1_ASAP7_75t_L,62032,958000
@@ -1347,8 +1359,19 @@ i_regf/i2_generic_dpram/do_reg_reg[27],DFFHQNx1_ASAP7_75t_L,218416,949360
 i_regf/i1_generic_dpram/mem_reg[10][25],DFFHQNx1_ASAP7_75t_L,86224,893200
 i_regf/i2_generic_dpram/do_reg_reg[31],DFFHQNx1_ASAP7_75t_L,64624,936400
 pcn_2_reg[19],DFFASRHQNx1_ASAP7_75t_L,474160,405040
+clk_gate_inst_vld_2_reg/latch,ICGx1_ASAP7_75t_L,365296,621040
+clk_gate_spl_addr_3_wb_reg/latch,ICGx3_ASAP7_75t_SL,405904,634000
+clk_gate_cond_jump_4_reg/latch,ICGx2_ASAP7_75t_SL,299632,616720
 spqa_4_reg[15],DFFASRHQNx1_ASAP7_75t_L,248656,448240
+i_int_cont\/clk_gate_r_int_num_reg/latch,ICGx2_ASAP7_75t_SL,342832,1027120
 i_regf/i2_generic_dpram/do_reg_reg[4],DFFHQNx1_ASAP7_75t_L,323824,754960
+i_fetch\/clk_gate_old_pc_reg/latch,ICGx5_ASAP7_75t_SL,314320,361840
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[1\]/latch,ICGx1_ASAP7_75t_L,151888,759280
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[5\]/latch,ICGx1_ASAP7_75t_L,207184,750640
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[6\]/latch,ICGx1_ASAP7_75t_L,217552,724720
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[8\]/latch,ICGx1_ASAP7_75t_L,200272,789520
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[11\]/latch,ICGx1_ASAP7_75t_L,170032,733360
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[13\]/latch,ICGx1_ASAP7_75t_L,221872,767920
 yb_4_reg[30],DFFASRHQNx1_ASAP7_75t_SL,732496,534640
 yb_4_reg[26],DFFASRHQNx1_ASAP7_75t_SL,757552,500080
 yb_4_reg[24],DFFASRHQNx1_ASAP7_75t_SL,766192,543280
@@ -1648,6 +1671,7 @@ i_regf/mem_bypass_a_data_reg[18],DFFASRHQNx1_ASAP7_75t_L,446512,612400
 i_regf/mem_bypass_a_data_reg[15],DFFASRHQNx1_ASAP7_75t_L,446512,655600
 i_regf/mem_bypass_a_data_reg[14],DFFASRHQNx1_ASAP7_75t_L,446512,672880
 i_regf/mem_bypass_a_data_reg[12],DFFASRHQNx1_ASAP7_75t_L,446512,608080
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[10\]/latch,ICGx1_ASAP7_75t_L,201136,772240
 i_regf/mem_bypass_a_data_reg[8],DFFASRHQNx1_ASAP7_75t_L,418864,590800
 i_regf/mem_bypass_a_data_reg[5],DFFASRHQNx1_ASAP7_75t_L,369616,577840
 i_fetch/pc_lat_reg[31],DFFASRHQNx1_ASAP7_75t_L,342832,279760
@@ -1742,6 +1766,7 @@ r_qra_reg[10],DFFASRHQNx1_ASAP7_75t_L,526000,603760
 i_regf/i2_generic_dpram/mem_reg[12][21],DFFHQNx1_ASAP7_75t_L,323824,850000
 i_regf/i2_generic_dpram/mem_reg[9][7],DFFHQNx1_ASAP7_75t_L,302224,789520
 i_regf/i1_generic_dpram/mem_reg[11][23],DFFHQNx1_ASAP7_75t_L,160528,1001200
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[3\]/latch,ICGx1_ASAP7_75t_L,221872,742000
 i_regf/i1_generic_dpram/mem_reg[8][7],DFFHQNx1_ASAP7_75t_L,198544,616720
 i_regf/i1_generic_dpram/mem_reg[2][27],DFFHQNx1_ASAP7_75t_L,240016,862960
 r_qra_reg[27],DFFASRHQNx1_ASAP7_75t_L,526000,608080
@@ -1769,6 +1794,7 @@ i_regf/i1_generic_dpram/mem_reg[14][5],DFFHQNx1_ASAP7_75t_L,346288,608080
 pcn_2_reg[13],DFFASRHQNx1_ASAP7_75t_L,453424,418000
 i_regf/i2_generic_dpram/mem_reg[5][17],DFFHQNx1_ASAP7_75t_L,187312,767920
 i_regf/i2_generic_dpram/mem_reg[15][3],DFFHQNx1_ASAP7_75t_L,267664,586480
+i_regf\/i2_generic_dpram\/clk_gate_mem_reg\[2\]/latch,ICGx1_ASAP7_75t_L,195952,798160
 wb_cfg_4_reg[3],DFFASRHQNx1_ASAP7_75t_L,498352,711760
 imm_2_reg[11],DFFASRHQNx1_ASAP7_75t_L,418864,845680
 yb_4_reg[25],DFFASRHQNx1_ASAP7_75t_SL,772240,538960

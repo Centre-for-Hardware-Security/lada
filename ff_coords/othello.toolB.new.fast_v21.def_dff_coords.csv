@@ -25,6 +25,7 @@ gai/bram/bram_reg[10][85],DFFHQNx1_ASAP7_75t_L,617584,275440
 gai/bram/bram_reg[11][210],DFFHQNx1_ASAP7_75t_L,47344,236560
 gai/bram/bram_reg[15][181],DFFHQNx1_ASAP7_75t_L,427504,59440
 gai/bram/bram_reg[15][180],DFFHQNx1_ASAP7_75t_L,322960,29200
+ta\/clk_gate_data_reg/latch,ICGx3_ASAP7_75t_SL,634864,128560
 gai/bram/bram_reg[15][177],DFFHQNx1_ASAP7_75t_L,220144,119920
 gai/bram/bram_reg[15][175],DFFHQNx1_ASAP7_75t_L,450832,824080
 gai/bram/bram_reg[15][173],DFFHQNx1_ASAP7_75t_L,290992,880240
@@ -681,6 +682,7 @@ gai/bram/bram_reg[9][134],DFFHQNx1_ASAP7_75t_L,98320,975280
 gai/bram/bram_reg[9][131],DFFHQNx1_ASAP7_75t_L,141520,962320
 gai/bram/bram_reg[9][130],DFFHQNx1_ASAP7_75t_L,266800,953680
 gai/bram/bram_reg[7][92],DFFHQNx1_ASAP7_75t_L,968368,279760
+ta\/clk_gate_hex_byte_q_reg/latch,ICGx1_ASAP7_75t_L,550192,68080
 gai/bram/bram_reg[12][131],DFFHQNx1_ASAP7_75t_L,139792,923440
 gai/bram/bram_reg[9][118],DFFHQNx1_ASAP7_75t_L,824944,50800
 gai/bram/bram_reg[9][114],DFFHQNx1_ASAP7_75t_L,613264,206320
@@ -1119,6 +1121,7 @@ gai/bram/bram_reg[13][30],DFFHQNx1_ASAP7_75t_L,531184,979600
 gai/bram/bram_reg[6][83],DFFHQNx1_ASAP7_75t_L,862960,81040
 gai/bram/bram_reg[6][81],DFFHQNx1_ASAP7_75t_L,817168,266800
 gai/bram/bram_reg[8][162],DFFHQNx1_ASAP7_75t_L,449104,227920
+ta\/tx\/clk_gate_TxD_dataReg_q_reg/latch,ICGx1_ASAP7_75t_L,526864,68080
 gai/bram/bram_reg[6][78],DFFHQNx1_ASAP7_75t_L,837904,275440
 gai/bram/bram_reg[8][121],DFFHQNx1_ASAP7_75t_L,842224,456880
 gai/bram/bram_reg[6][77],DFFHQNx1_ASAP7_75t_L,878512,374800
@@ -1275,6 +1278,7 @@ gai/bram/bram_reg[5][128],DFFHQNx1_ASAP7_75t_L,550192,802480
 gai/bram/bram_reg[5][127],DFFHQNx1_ASAP7_75t_L,842224,612400
 gai/bram/bram_reg[10][222],DFFHQNx1_ASAP7_75t_L,89680,690160
 gai/bram/bram_reg[5][123],DFFHQNx1_ASAP7_75t_L,933808,487120
+clk_gate_move_x_q_reg/latch,ICGx1_ASAP7_75t_L,478480,487120
 gai/bram/bram_reg[5][118],DFFHQNx1_ASAP7_75t_L,819760,33520
 gai/bram/bram_reg[5][117],DFFHQNx1_ASAP7_75t_L,773104,210640
 gai/bram/bram_reg[14][109],DFFHQNx1_ASAP7_75t_L,809392,193360
@@ -1552,6 +1556,7 @@ ta/data_reg[25],DFFHQNx1_ASAP7_75t_L,666832,63760
 gai/bram/bram_reg[8][148],DFFHQNx1_ASAP7_75t_L,87952,258160
 gai/bram/bram_reg[3][231],DFFHQNx1_ASAP7_75t_L,360976,945040
 gai/bram/bram_reg[12][104],DFFHQNx1_ASAP7_75t_L,809392,180400
+xy\/clk_gate_Y_reg/latch,ICGx1_ASAP7_75t_L,292720,560560
 gai/bram/bram_reg[3][230],DFFHQNx1_ASAP7_75t_L,290992,945040
 gai/bram/bram_reg[0][198],DFFHQNx1_ASAP7_75t_L,95728,893200
 gai/bram/bram_reg[7][117],DFFHQNx1_ASAP7_75t_L,730768,206320
@@ -2055,6 +2060,7 @@ gai/bram/bram_reg[4][157],DFFHQNx1_ASAP7_75t_L,99184,936400
 gai/bram/bram_reg[14][83],DFFHQNx1_ASAP7_75t_L,861232,63760
 gai/bram/bram_reg[15][113],DFFHQNx1_ASAP7_75t_L,686704,193360
 gai/bram/bram_reg[13][208],DFFHQNx1_ASAP7_75t_L,191632,871600
+gai\/bram\/clk_gate_bram_reg\[11\]/latch,ICGx2_ASAP7_75t_SL,716080,551920
 gai/bram/bram_reg[13][108],DFFHQNx1_ASAP7_75t_L,913072,42160
 gai/bram/bram_reg[3][70],DFFHQNx1_ASAP7_75t_L,935536,595120
 gai/bram/bram_reg[13][45],DFFHQNx1_ASAP7_75t_L,968368,901840
@@ -2229,6 +2235,7 @@ gai/bram/bram_reg[4][37],DFFHQNx1_ASAP7_75t_L,722128,910480
 gai/bram/bram_reg[8][72],DFFHQNx1_ASAP7_75t_L,894064,435280
 gai/bram/bram_reg[11][226],DFFHQNx1_ASAP7_75t_L,323824,180400
 board_B_q_reg[40],DFFHQNx1_ASAP7_75t_L,344560,236560
+gai\/clk_gate_state_q_reg/latch,ICGx1_ASAP7_75t_L,764464,521680
 gai/bram/bram_reg[2][161],DFFHQNx1_ASAP7_75t_L,356656,232240
 mm/RES_Q_reg[32],DFFHQNx1_ASAP7_75t_L,290992,720400
 bm/R_OUT_Q_reg[43],DFFHQNx1_ASAP7_75t_L,398992,344560
@@ -2725,6 +2732,7 @@ gai/bram/bram_reg[15][17],DFFHQNx1_ASAP7_75t_L,968368,720400
 bm/B_OUT_Q_reg[39],DFFHQNx1_ASAP7_75t_L,394672,629680
 gai/bram/bram_reg[15][30],DFFHQNx1_ASAP7_75t_L,528592,983920
 gai/bram/bram_reg[7][250],DFFHQNx1_ASAP7_75t_L,498352,154480
+vga_ctrl\/vga_sync\/clk_gate_wcntX_reg/latch,ICGx1_ASAP7_75t_L,532912,707440
 gai/bram/bram_reg[11][234],DFFHQNx1_ASAP7_75t_L,360112,68080
 gai/bram/bram_reg[1][190],DFFHQNx1_ASAP7_75t_L,417136,888880
 gai/map2/RES_Q_reg[55],DFFHQNx1_ASAP7_75t_L,664240,357520
@@ -2854,6 +2862,7 @@ gai/bram/bram_reg[0][172],DFFHQNx1_ASAP7_75t_L,204592,214960
 gai/blue_q_reg[38],DFFHQNx1_ASAP7_75t_L,271984,551920
 gai/bram/bram_reg[10][160],DFFHQNx1_ASAP7_75t_L,395536,780880
 gai/bram/bram_reg[2][190],DFFHQNx1_ASAP7_75t_L,416272,893200
+gai\/bram\/clk_gate_bram_reg\[10\]/latch,ICGx8DC_ASAP7_75t_SL,662512,595120
 gai/bram/bram_reg[13][54],DFFHQNx1_ASAP7_75t_L,967504,837040
 gai/bram/bram_reg[6][24],DFFHQNx1_ASAP7_75t_L,685840,927760
 gai/bram/bram_reg[3][208],DFFHQNx1_ASAP7_75t_L,213232,837040
@@ -3272,6 +3281,7 @@ gai/bram/bram_reg[7][207],DFFHQNx1_ASAP7_75t_L,31792,824080
 ta/data_reg[5],DFFHQNx1_ASAP7_75t_L,666832,98320
 gai/bram/bram_reg[14][92],DFFHQNx1_ASAP7_75t_L,930352,266800
 time_cnt_q_reg[13],DFFHQNx1_ASAP7_75t_L,653872,145840
+gai\/clk_gate_max_p_q_reg/latch,ICGx2_ASAP7_75t_SL,721264,720400
 gai/bram/bram_reg[2][60],DFFHQNx1_ASAP7_75t_L,861232,672880
 gai/bram/bram_reg[9][74],DFFHQNx1_ASAP7_75t_L,945904,331600
 gai/bram/bram_reg[0][5],DFFHQNx1_ASAP7_75t_L,634000,754960
@@ -3537,6 +3547,7 @@ gai/bram/bram_reg[9][167],DFFHQNx1_ASAP7_75t_L,375664,854320
 gai/blue_q_reg[11],DFFHQNx1_ASAP7_75t_SL,102640,331600
 gai/bram/bram_reg[5][168],DFFHQNx1_ASAP7_75t_L,264208,124240
 gai/max_p_q_reg[9],DFFHQNx1_ASAP7_75t_L,672880,690160
+vga_ctrl\/vga_sync\/clk_gate_wcntY_reg/latch,ICGx1_ASAP7_75t_L,470704,707440
 gai/M_q_reg[62],DFFHQNx1_ASAP7_75t_L,790384,409360
 gai/bram/bram_reg[8][7],DFFHQNx1_ASAP7_75t_L,602896,858640
 gai/M_q_reg[60],DFFHQNx1_ASAP7_75t_L,809392,413680
@@ -3872,6 +3883,7 @@ gai/bram/bram_reg[1][206],DFFHQNx1_ASAP7_75t_L,47344,746320
 gai/bram/bram_reg[11][69],DFFHQNx1_ASAP7_75t_L,826672,500080
 gai/bram/bram_reg[1][42],DFFHQNx1_ASAP7_75t_L,945904,789520
 gai/bram/bram_reg[2][145],DFFHQNx1_ASAP7_75t_L,418000,132880
+gai\/clk_gate_red_q_reg/latch,ICGx2_ASAP7_75t_SL,397264,530320
 gai/bram/bram_reg[1][46],DFFHQNx1_ASAP7_75t_L,836176,871600
 gai/bram/bram_reg[1][47],DFFHQNx1_ASAP7_75t_L,945904,962320
 gai/bram/bram_reg[1][53],DFFHQNx1_ASAP7_75t_L,945904,875920
@@ -3996,6 +4008,7 @@ gai/bram/bram_reg[2][11],DFFHQNx1_ASAP7_75t_L,623632,897520
 think_time_q_reg[7],DFFHQNx1_ASAP7_75t_L,557968,85360
 gai/bram/bram_reg[2][13],DFFHQNx1_ASAP7_75t_L,728176,759280
 gai/bram/bram_reg[2][22],DFFHQNx1_ASAP7_75t_L,772240,828400
+gai\/clk_gate_best_X_q_reg/latch,ICGx1_ASAP7_75t_L,757552,495760
 gai/bram/bram_reg[2][25],DFFHQNx1_ASAP7_75t_L,668560,901840
 gai/M_q_reg[7],DFFHQNx1_ASAP7_75t_L,785200,452560
 gai/bram/bram_reg[9][85],DFFHQNx1_ASAP7_75t_L,608944,202000
@@ -4287,6 +4300,7 @@ gai/bram/bram_reg[7][1],DFFHQNx1_ASAP7_75t_L,766192,802480
 gai/bram/bram_reg[1][204],DFFHQNx1_ASAP7_75t_L,48208,443920
 gai/bram/bram_reg[2][27],DFFHQNx1_ASAP7_75t_L,686704,746320
 gai/bram/bram_reg[15][166],DFFHQNx1_ASAP7_75t_L,303088,988240
+gai\/bram\/clk_gate_bram_reg\[15\]/latch,ICGx8DC_ASAP7_75t_SL,706576,521680
 gai/bram/bram_reg[11][151],DFFHQNx1_ASAP7_75t_L,135472,141520
 bm/B_OUT_Q_reg[34],DFFHQNx1_ASAP7_75t_L,360112,271120
 gai/bram/bram_reg[12][210],DFFHQNx1_ASAP7_75t_L,64624,240880
@@ -4475,8 +4489,31 @@ gai/bram/bram_reg[15][67],DFFHQNx1_ASAP7_75t_L,913072,500080
 gai/bram/bram_reg[5][219],DFFHQNx1_ASAP7_75t_L,394672,970960
 gai/blue_q_reg[44],DFFHQNx1_ASAP7_75t_L,265072,227920
 bm/B_OUT_Q_reg[14],DFFHQNx1_ASAP7_75t_L,108688,482800
+clk_gate_board_R_q_reg/latch,ICGx3_ASAP7_75t_SL,313456,422320
+clk_gate_time_cnt_q_reg/latch,ICGx4_ASAP7_75t_SL,579568,145840
 gai/blue_q_reg[31],DFFHQNx1_ASAP7_75t_SL,152752,685840
+clk_gate_think_time_q_reg/latch,ICGx3_ASAP7_75t_SL,565744,132880
+gai\/clk_gate_alfa_q_reg/latch,ICGx2_ASAP7_75t_SL,861232,720400
+gai\/clk_gate_sp_q_reg/latch,ICGx1_ASAP7_75t_L,757552,595120
+gai\/clk_gate_node_count_q_reg/latch,ICGx3_ASAP7_75t_SL,686704,141520
+xy\/clk_gate_X_reg/latch,ICGx1_ASAP7_75t_L,290992,569200
+ta\/clk_gate_how_many_q_reg/latch,ICGx1_ASAP7_75t_L,515632,102640
+ta\/clk_gate_state_q_reg/latch,ICGx1_ASAP7_75t_L,514768,94000
+vga_ctrl\/clk_gate_i_reg/latch,ICGx1_ASAP7_75t_L,427504,724720
+gai\/bram\/clk_gate_bram_reg\[0\]/latch,ICGx3_ASAP7_75t_SL,714352,543280
+gai\/bram\/clk_gate_bram_reg\[1\]/latch,ICGx2_ASAP7_75t_SL,714352,530320
 gai/bram/bram_reg[13][50],DFFHQNx1_ASAP7_75t_L,894064,975280
+gai\/bram\/clk_gate_bram_reg\[2\]/latch,ICGx2_ASAP7_75t_SL,580432,608080
+gai\/bram\/clk_gate_bram_reg\[3\]/latch,ICGx2_ASAP7_75t_SL,687568,608080
+gai\/bram\/clk_gate_bram_reg\[4\]/latch,ICGx2_ASAP7_75t_SL,757552,569200
+gai\/bram\/clk_gate_bram_reg\[5\]/latch,ICGx8DC_ASAP7_75t_SL,659056,530320
+gai\/bram\/clk_gate_bram_reg\[7\]/latch,ICGx8DC_ASAP7_75t_SL,662512,569200
+gai\/bram\/clk_gate_bram_reg\[9\]/latch,ICGx2_ASAP7_75t_SL,565744,599440
+gai\/bram\/clk_gate_bram_reg\[12\]/latch,ICGx3_ASAP7_75t_SL,662512,586480
+gai\/bram\/clk_gate_bram_reg\[13\]/latch,ICGx2_ASAP7_75t_SL,757552,586480
+gai\/bram\/clk_gate_bram_reg\[14\]/latch,ICGx8DC_ASAP7_75t_SL,662512,513040
+ta\/tx\/clk_gate_BaudGeneratorAcc_reg/latch,ICGx2_ASAP7_75t_SL,470704,55120
+vga_ctrl\/vga_sync\/clk_gate_cntY_reg/latch,ICGx1_ASAP7_75t_L,603760,711760
 gai/bram/bram_reg[7][136],DFFHQNx1_ASAP7_75t_L,31792,629680
 gai/bram/bram_reg[1][56],DFFHQNx1_ASAP7_75t_L,833584,793840
 gai/pass_q_reg,DFFHQNx1_ASAP7_75t_L,733360,500080
@@ -4601,6 +4638,7 @@ gai/bram/bram_reg[13][218],DFFHQNx1_ASAP7_75t_L,31792,564880
 gai/bram/bram_reg[5][119],DFFHQNx1_ASAP7_75t_L,913072,383440
 gai/bram/bram_reg[10][176],DFFHQNx1_ASAP7_75t_L,513904,258160
 gai/bram/bram_reg[2][166],DFFHQNx1_ASAP7_75t_L,308272,893200
+gai\/bram\/clk_gate_bram_reg\[6\]/latch,ICGx5_ASAP7_75t_SL,705712,616720
 gai/best_value_q_reg[4],DFFHQNx1_ASAP7_75t_L,666832,737680
 gai/bram/bram_reg[3][105],DFFHQNx1_ASAP7_75t_L,809392,59440
 gai/bram/bram_reg[15][164],DFFHQNx1_ASAP7_75t_L,321232,988240
@@ -4617,6 +4655,7 @@ ta/tx/BaudGeneratorAcc_reg[12],DFFHQNx1_ASAP7_75t_L,446512,29200
 gai/best_value_q_reg[14],DFFHQNx1_ASAP7_75t_L,738544,729040
 gai/bram/bram_reg[12][89],DFFHQNx1_ASAP7_75t_L,881104,124240
 gai/bram/bram_reg[5][19],DFFHQNx1_ASAP7_75t_L,827536,646960
+gai\/clk_gate_M_q_reg/latch,ICGx1_ASAP7_75t_SL,760144,547600
 ta/tx/BaudGeneratorAcc_reg[16],DFFHQNx1_ASAP7_75t_L,454288,50800
 gai/bram/bram_reg[3][48],DFFHQNx1_ASAP7_75t_L,861232,949360
 gai/bram/bram_reg[11][247],DFFHQNx1_ASAP7_75t_L,372208,184720
@@ -4659,6 +4698,7 @@ gai/bram/bram_reg[7][133],DFFHQNx1_ASAP7_75t_L,157936,763600
 gai/bram/bram_reg[0][190],DFFHQNx1_ASAP7_75t_L,416272,875920
 gai/bram/bram_reg[12][143],DFFHQNx1_ASAP7_75t_L,64624,538960
 gai/bram/bram_reg[15][194],DFFHQNx1_ASAP7_75t_L,202864,880240
+gai\/clk_gate_beta_q_reg/latch,ICGx3_ASAP7_75t_SL,717808,815440
 gai/bram/bram_reg[13][252],DFFHQNx1_ASAP7_75t_L,239152,42160
 gai/bram/bram_reg[11][167],DFFHQNx1_ASAP7_75t_L,365296,845680
 gai/bram/bram_reg[1][28],DFFHQNx1_ASAP7_75t_L,602032,962320
@@ -4884,6 +4924,7 @@ gai/bram/bram_reg[4][237],DFFHQNx1_ASAP7_75t_L,322960,802480
 gai/bram/bram_reg[8][146],DFFHQNx1_ASAP7_75t_L,100912,124240
 gai/bram/bram_reg[12][14],DFFHQNx1_ASAP7_75t_L,783472,729040
 gai/alfa_q_reg[1],DFFHQNx1_ASAP7_75t_L,878512,793840
+gai\/clk_gate_X_q_reg/latch,ICGx2_ASAP7_75t_SL,757552,482800
 gai/bram/bram_reg[9][11],DFFHQNx1_ASAP7_75t_L,583024,867280
 gai/bram/bram_reg[14][162],DFFHQNx1_ASAP7_75t_L,427504,210640
 gai/bram/bram_reg[11][229],DFFHQNx1_ASAP7_75t_L,49936,655600
@@ -4918,6 +4959,8 @@ gai/bram/bram_reg[2][137],DFFHQNx1_ASAP7_75t_L,135472,210640
 gai/bram/bram_reg[4][203],DFFHQNx1_ASAP7_75t_L,64624,776560
 gai/bram/bram_reg[12][251],DFFHQNx1_ASAP7_75t_L,479344,737680
 gai/bram/bram_reg[8][160],DFFHQNx1_ASAP7_75t_L,394672,772240
+ta\/tx\/clk_gate_state_reg/latch,ICGx1_ASAP7_75t_L,499216,68080
+gai\/bram\/clk_gate_bram_reg\[8\]/latch,ICGx2_ASAP7_75t_SL,757552,577840
 gai/node_count_q_reg[24],DFFHQNx1_ASAP7_75t_L,686704,76720
 gai/bram/bram_reg[8][236],DFFHQNx1_ASAP7_75t_L,204592,772240
 gai/bram/bram_reg[2][195],DFFHQNx1_ASAP7_75t_L,164848,785200

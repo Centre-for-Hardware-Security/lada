@@ -292,8 +292,11 @@ pe_block[14].pe_block1.pe1/o_high_reg[9],DFFHQNx1_ASAP7_75t_L,841360,249520
 pe_block[33].pe_block1.pe1/o_right_i_reg[3],DFFHQNx1_ASAP7_75t_L,94000,893200
 pe_block[41].pe_block1.pe1/o_right_m_reg[0],DFFHQNx1_ASAP7_75t_L,582160,970960
 pe_block[19].pe_block1.pe1/l_diag_score_i_reg[0],DFFHQNx1_ASAP7_75t_L,893200,646960
+pe_block\[42\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,662512,776560
 pe_block[16].pe_block1.pe1/l_diag_score_i_reg[10],DFFHQNx1_ASAP7_75t_L,964912,353200
+pe_block\[44\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,766192,867280
 pe_block[15].pe_block1.pe1/l_diag_score_i_reg[9],DFFHQNx1_ASAP7_75t_L,809392,370480
+pe_block\[0\].pe_block0.pe0\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,92272,305680
 pe_block[1].pe_block1.pe1/o_data_reg[1],DFFHQNx1_ASAP7_75t_L,31792,206320
 pe_block[36].pe_block1.pe1/l_diag_score_m_reg[6],DFFHQNx1_ASAP7_75t_L,220144,824080
 pe_block[1].pe_block1.pe1/l_diag_score_i_reg[3],DFFHQNx1_ASAP7_75t_L,55984,119920
@@ -445,6 +448,7 @@ pe_block[14].pe_block1.pe1/o_right_m_reg[7],DFFHQNx1_ASAP7_75t_L,964912,271120
 pe_block[43].pe_block1.pe1/o_right_i_reg[8],DFFHQNx1_ASAP7_75t_L,735088,850000
 pe_block[46].pe_block1.pe1/l_diag_score_i_reg[5],DFFHQNx1_ASAP7_75t_L,945904,958000
 pe_block[16].pe_block1.pe1/o_right_m_reg[4],DFFHQNx1_ASAP7_75t_L,970096,422320
+pe_block\[4\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,299632,214960
 pe_block[11].pe_block1.pe1/l_diag_score_i_reg[4],DFFHQNx1_ASAP7_75t_L,684112,29200
 pe_block[11].pe_block1.pe1/l_diag_score_m_reg[1],DFFHQNx1_ASAP7_75t_L,728176,68080
 pe_block[11].pe_block1.pe1/l_diag_score_m_reg[2],DFFHQNx1_ASAP7_75t_L,708304,42160
@@ -468,11 +472,14 @@ pe_block[11].pe_block1.pe1/o_high_reg[8],DFFHQNx1_ASAP7_75t_L,738544,214960
 pe_block[40].pe_block1.pe1/o_data_reg[1],DFFHQNx1_ASAP7_75t_L,512176,780880
 pe_block[12].pe_block1.pe1/l_diag_score_i_reg[0],DFFHQNx1_ASAP7_75t_L,864688,55120
 pe_block[9].pe_block1.pe1/o_rst_reg,DFFHQNx1_ASAP7_75t_L,653872,206320
+pe_block\[10\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx2_ASAP7_75t_SL,687568,189040
 pe_block[16].pe_block1.pe1/l_diag_score_m_reg[10],DFFHQNx1_ASAP7_75t_L,965776,348880
 pe_block[23].pe_block1.pe1/l_diag_score_m_reg[10],DFFHQNx1_ASAP7_75t_L,531184,392080
 pe_block[12].pe_block1.pe1/l_diag_score_m_reg[2],DFFHQNx1_ASAP7_75t_L,832720,59440
 pe_block[12].pe_block1.pe1/l_diag_score_m_reg[5],DFFHQNx1_ASAP7_75t_L,814576,59440
+pe_block\[26\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,308272,538960
 pe_block[46].pe_block1.pe1/l_diag_score_m_reg[1],DFFHQNx1_ASAP7_75t_L,988240,940720
+pe_block\[14\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,869872,214960
 pe_block[2].pe_block1.pe1/l_diag_score_i_reg[0],DFFHQNx1_ASAP7_75t_L,113872,33520
 pe_block[34].pe_block1.pe1/o_vld_reg,DFFHQNx1_ASAP7_75t_L,168304,819760
 pe_block[25].pe_block1.pe1/o_right_m_reg[8],DFFHQNx1_ASAP7_75t_L,397264,573520
@@ -682,6 +689,7 @@ pe_block[21].pe_block1.pe1/l_diag_score_i_reg[9],DFFHQNx1_ASAP7_75t_L,626224,634
 pe_block[21].pe_block1.pe1/l_diag_score_m_reg[0],DFFHQNx1_ASAP7_75t_L,627088,621040
 pe_block[21].pe_block1.pe1/l_diag_score_m_reg[5],DFFHQNx1_ASAP7_75t_L,634000,681520
 pe_block[14].pe_block1.pe1/o_right_i_reg[0],DFFHQNx1_ASAP7_75t_L,913072,214960
+pe_block\[6\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,397264,206320
 pe_block[21].pe_block1.pe1/o_right_m_reg[3],DFFHQNx1_ASAP7_75t_L,654736,500080
 pe_block[11].pe_block1.pe1/o_right_m_reg[4],DFFHQNx1_ASAP7_75t_L,761872,85360
 pe_block[37].pe_block1.pe1/o_high_reg[4],DFFHQNx1_ASAP7_75t_L,360976,716080
@@ -903,6 +911,7 @@ pe_block[30].pe_block1.pe1/o_high_reg[4],DFFHQNx1_ASAP7_75t_L,193360,612400
 pe_block[37].pe_block1.pe1/o_right_m_reg[1],DFFHQNx1_ASAP7_75t_L,373936,958000
 pe_block[27].pe_block1.pe1/o_high_reg[8],DFFHQNx1_ASAP7_75t_L,290992,595120
 pe_block[28].pe_block1.pe1/o_rst_reg,DFFHQNx1_ASAP7_75t_L,202864,526000
+pe_block\[45\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,887152,837040
 pe_block[28].pe_block1.pe1/o_data_reg[1],DFFHQNx1_ASAP7_75t_L,193360,521680
 pe_block[44].pe_block1.pe1/o_right_m_reg[5],DFFHQNx1_ASAP7_75t_L,821488,940720
 pe_block[28].pe_block1.pe1/l_diag_score_i_reg[3],DFFHQNx1_ASAP7_75t_L,271984,353200
@@ -928,10 +937,12 @@ pe_block[28].pe_block1.pe1/o_right_i_reg[5],DFFHQNx1_ASAP7_75t_L,203728,418000
 pe_block[39].pe_block1.pe1/l_diag_score_m_reg[4],DFFHQNx1_ASAP7_75t_L,427504,819760
 pe_block[28].pe_block1.pe1/o_high_reg[10],DFFHQNx1_ASAP7_75t_L,239152,543280
 pe_block[18].pe_block1.pe1/o_right_m_reg[8],DFFHQNx1_ASAP7_75t_L,920848,646960
+pe_block\[30\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,107824,538960
 pe_block[3].pe_block1.pe1/o_high_reg[2],DFFHQNx1_ASAP7_75t_L,249520,314320
 pe_block[28].pe_block1.pe1/o_high_reg[0],DFFHQNx1_ASAP7_75t_L,239152,638320
 pe_block[9].pe_block1.pe1/o_right_i_reg[5],DFFHQNx1_ASAP7_75t_L,613264,158800
 pe_block[28].pe_block1.pe1/o_high_reg[6],DFFHQNx1_ASAP7_75t_L,241744,590800
+pe_block\[46\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,913072,824080
 pe_block[9].pe_block1.pe1/o_right_i_reg[9],DFFHQNx1_ASAP7_75t_L,607216,171760
 pe_block[29].pe_block1.pe1/l_diag_score_i_reg[3],DFFHQNx1_ASAP7_75t_L,187312,344560
 pe_block[19].pe_block1.pe1/l_diag_score_m_reg[3],DFFHQNx1_ASAP7_75t_L,922576,677200
@@ -1051,6 +1062,7 @@ pe_block[13].pe_block1.pe1/o_right_m_reg[7],DFFHQNx1_ASAP7_75t_L,964912,106960
 pe_block[14].pe_block1.pe1/l_diag_score_i_reg[9],DFFHQNx1_ASAP7_75t_L,969232,180400
 pe_block[45].pe_block1.pe1/o_right_i_reg[6],DFFHQNx1_ASAP7_75t_L,930352,936400
 pe_block[27].pe_block1.pe1/l_diag_score_m_reg[0],DFFHQNx1_ASAP7_75t_L,342832,396400
+pe_block\[43\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,714352,867280
 pe_block[12].pe_block1.pe1/l_diag_score_i_reg[7],DFFHQNx1_ASAP7_75t_L,773968,42160
 pe_block[15].pe_block1.pe1/l_diag_score_m_reg[6],DFFHQNx1_ASAP7_75t_L,761872,366160
 pe_block[5].pe_block1.pe1/o_data_reg[0],DFFHQNx1_ASAP7_75t_L,253840,249520
@@ -1305,6 +1317,7 @@ pe_block[8].pe_block1.pe1/l_diag_score_m_reg[10],DFFHQNx1_ASAP7_75t_L,452560,240
 pe_block[10].pe_block1.pe1/o_right_i_reg[0],DFFHQNx1_ASAP7_75t_L,653872,102640
 pe_block[39].pe_block1.pe1/o_right_i_reg[5],DFFHQNx1_ASAP7_75t_L,479344,875920
 pe_block[44].pe_block1.pe1/o_high_reg[6],DFFHQNx1_ASAP7_75t_L,784336,780880
+pe_block\[40\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,550192,776560
 pe_block[47].pe_block1.pe1/l_diag_score_m_reg[5],DFFHQNx1_ASAP7_75t_L,943312,698800
 pe_block[22].pe_block1.pe1/o_high_reg[2],DFFHQNx1_ASAP7_75t_L,735952,443920
 pe_block[41].pe_block1.pe1/o_high_reg[9],DFFHQNx1_ASAP7_75t_L,634864,754960
@@ -1349,6 +1362,7 @@ pe_block[16].pe_block1.pe1/o_right_m_reg[5],DFFHQNx1_ASAP7_75t_L,982192,405040
 pe_block[21].pe_block1.pe1/o_right_i_reg[4],DFFHQNx1_ASAP7_75t_L,633136,513040
 pe_block[9].pe_block1.pe1/o_right_i_reg[1],DFFHQNx1_ASAP7_75t_L,634000,176080
 pe_block[47].pe_block1.pe1/o_right_m_reg[3],DFFHQNx1_ASAP7_75t_L,985648,750640
+pe_block\[2\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx2_ASAP7_75t_SL,149296,197680
 pe_block[46].pe_block1.pe1/o_right_m_reg[7],DFFHQNx1_ASAP7_75t_L,932080,845680
 pe_block[4].pe_block1.pe1/l_diag_score_m_reg[1],DFFHQNx1_ASAP7_75t_L,302224,184720
 pe_block[2].pe_block1.pe1/o_right_m_reg[5],DFFHQNx1_ASAP7_75t_L,151024,33520
@@ -1410,6 +1424,7 @@ pe_block[44].pe_block1.pe1/o_right_m_reg[1],DFFHQNx1_ASAP7_75t_L,790384,936400
 pe_block[27].pe_block1.pe1/o_right_i_reg[2],DFFHQNx1_ASAP7_75t_L,270256,439600
 pe_block[21].pe_block1.pe1/o_data_reg[1],DFFHQNx1_ASAP7_75t_L,634000,500080
 pe_block[43].pe_block1.pe1/o_right_m_reg[1],DFFHQNx1_ASAP7_75t_L,737680,949360
+pe_block\[9\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,610672,197680
 pe_block[35].pe_block1.pe1/o_high_reg[6],DFFHQNx1_ASAP7_75t_L,271984,754960
 pe_block[4].pe_block1.pe1/o_high_reg[6],DFFHQNx1_ASAP7_75t_L,310864,297040
 pe_block[42].pe_block1.pe1/o_high_reg[2],DFFHQNx1_ASAP7_75t_L,663376,711760
@@ -1603,6 +1618,7 @@ pe_block[25].pe_block1.pe1/l_diag_score_m_reg[4],DFFHQNx1_ASAP7_75t_L,477616,668
 pe_block[45].pe_block1.pe1/o_high_reg[5],DFFHQNx1_ASAP7_75t_L,809392,780880
 pe_block[20].pe_block1.pe1/o_right_m_reg[7],DFFHQNx1_ASAP7_75t_L,705712,672880
 pe_block[17].pe_block1.pe1/l_diag_score_m_reg[5],DFFHQNx1_ASAP7_75t_L,989968,474160
+pe_block\[28\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,217552,500080
 pe_block[36].pe_block1.pe1/l_diag_score_i_reg[8],DFFHQNx1_ASAP7_75t_L,220144,806800
 pe_block[20].pe_block1.pe1/l_diag_score_i_reg[4],DFFHQNx1_ASAP7_75t_L,781744,724720
 pe_block[47].pe_block1.pe1/o_high_reg[8],DFFHQNx1_ASAP7_75t_L,879376,737680
@@ -1613,6 +1629,7 @@ pe_block[31].pe_block1.pe1/l_diag_score_m_reg[0],DFFHQNx1_ASAP7_75t_L,34384,5994
 pe_block[32].pe_block1.pe1/l_diag_score_i_reg[8],DFFHQNx1_ASAP7_75t_L,44752,690160
 pe_block[27].pe_block1.pe1/o_high_reg[2],DFFHQNx1_ASAP7_75t_L,290992,651280
 pe_block[43].pe_block1.pe1/o_high_reg[8],DFFHQNx1_ASAP7_75t_L,738544,785200
+pe_block\[37\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,360112,802480
 pe_block[26].pe_block1.pe1/l_diag_score_i_reg[6],DFFHQNx1_ASAP7_75t_L,405904,392080
 pe_block[43].pe_block1.pe1/o_high_reg[5],DFFHQNx1_ASAP7_75t_L,738544,772240
 pe_block[6].pe_block1.pe1/o_right_i_reg[10],DFFHQNx1_ASAP7_75t_L,394672,210640
@@ -1663,6 +1680,7 @@ pe_block[14].pe_block1.pe1/o_high_reg[8],DFFHQNx1_ASAP7_75t_L,842224,288400
 pe_block[9].pe_block1.pe1/l_diag_score_i_reg[6],DFFHQNx1_ASAP7_75t_L,575248,297040
 pe_block[34].pe_block1.pe1/o_high_reg[10],DFFHQNx1_ASAP7_75t_L,202864,802480
 pe_block[43].pe_block1.pe1/l_diag_score_m_reg[2],DFFHQNx1_ASAP7_75t_L,633136,979600
+pe_block\[8\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,498352,223600
 pe_block[24].pe_block1.pe1/o_right_i_reg[7],DFFHQNx1_ASAP7_75t_L,498352,547600
 pe_block[34].pe_block1.pe1/o_rst_reg,DFFHQNx1_ASAP7_75t_L,162256,832720
 pe_block[43].pe_block1.pe1/l_diag_score_i_reg[7],DFFHQNx1_ASAP7_75t_L,664240,979600
@@ -1790,6 +1808,7 @@ pe_block[13].pe_block1.pe1/o_right_i_reg[4],DFFHQNx1_ASAP7_75t_L,964912,124240
 pe_block[39].pe_block1.pe1/o_right_i_reg[3],DFFHQNx1_ASAP7_75t_L,498352,880240
 pe_block[2].pe_block1.pe1/l_diag_score_i_reg[4],DFFHQNx1_ASAP7_75t_L,64624,59440
 pe_block[40].pe_block1.pe1/o_right_m_reg[2],DFFHQNx1_ASAP7_75t_L,564016,824080
+pe_block\[11\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,722128,180400
 pe_block[3].pe_block1.pe1/o_right_m_reg[6],DFFHQNx1_ASAP7_75t_L,220144,202000
 pe_block[27].pe_block1.pe1/o_right_i_reg[10],DFFHQNx1_ASAP7_75t_L,268528,530320
 pe_block[35].pe_block1.pe1/o_right_i_reg[8],DFFHQNx1_ASAP7_75t_L,220144,867280
@@ -1934,6 +1953,7 @@ pe_block[40].pe_block1.pe1/l_diag_score_m_reg[6],DFFHQNx1_ASAP7_75t_L,498352,698
 pe_block[33].pe_block1.pe1/o_right_m_reg[6],DFFHQNx1_ASAP7_75t_L,64624,858640
 pe_block[32].pe_block1.pe1/o_right_i_reg[5],DFFHQNx1_ASAP7_75t_L,86224,772240
 pe_block[43].pe_block1.pe1/o_right_i_reg[7],DFFHQNx1_ASAP7_75t_L,708304,875920
+pe_block\[36\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,299632,776560
 pe_block[35].pe_block1.pe1/l_diag_score_m_reg[1],DFFHQNx1_ASAP7_75t_L,245200,1005520
 pe_block[35].pe_block1.pe1/l_diag_score_i_reg[8],DFFHQNx1_ASAP7_75t_L,162256,983920
 pe_block[16].pe_block1.pe1/l_diag_score_m_reg[4],DFFHQNx1_ASAP7_75t_L,972688,284080
@@ -2075,7 +2095,17 @@ pe_block[7].pe_block1.pe1/o_right_m_reg[5],DFFHQNx1_ASAP7_75t_L,527728,81040
 pe_block[30].pe_block1.pe1/l_diag_score_i_reg[6],DFFHQNx1_ASAP7_75t_L,34384,422320
 pe_block[1].pe_block1.pe1/o_rst_reg,DFFHQNx1_ASAP7_75t_L,144976,227920
 pe_block[26].pe_block1.pe1/l_diag_score_i_reg[7],DFFHQNx1_ASAP7_75t_L,401584,405040
+pe_block\[35\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,191632,850000
+pe_block\[32\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,144112,707440
+pe_block\[27\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,294448,526000
+pe_block\[25\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,403312,517360
+pe_block\[23\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,506992,461200
 pe_block[24].pe_block1.pe1/o_right_m_reg[9],DFFHQNx1_ASAP7_75t_L,477616,582160
+pe_block\[22\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,662512,439600
+pe_block\[21\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,662512,569200
+pe_block\[18\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,869872,586480
+pe_block\[13\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,837904,193360
+pe_block\[3\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,217552,206320
 pe_block[7].pe_block1.pe1/o_high_reg[2],DFFHQNx1_ASAP7_75t_L,477616,344560
 pe_block[45].pe_block1.pe1/o_right_m_reg[3],DFFHQNx1_ASAP7_75t_L,964912,945040
 pe_block[28].pe_block1.pe1/o_high_reg[1],DFFHQNx1_ASAP7_75t_L,241744,634000
@@ -2129,6 +2159,7 @@ pe_block[38].pe_block1.pe1/o_high_reg[8],DFFHQNx1_ASAP7_75t_L,427504,746320
 pe_block[33].pe_block1.pe1/l_diag_score_i_reg[3],DFFHQNx1_ASAP7_75t_L,50800,850000
 pe_block[35].pe_block1.pe1/l_diag_score_i_reg[3],DFFHQNx1_ASAP7_75t_L,208912,983920
 pe_block[26].pe_block1.pe1/o_high_reg[0],DFFHQNx1_ASAP7_75t_L,323824,677200
+pe_block\[24\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,455152,551920
 pe_block[6].pe_block1.pe1/o_high_reg[10],DFFHQNx1_ASAP7_75t_L,394672,262480
 pe_block[41].pe_block1.pe1/o_right_i_reg[0],DFFHQNx1_ASAP7_75t_L,563152,888880
 pe_block[21].pe_block1.pe1/o_right_i_reg[8],DFFHQNx1_ASAP7_75t_L,675472,521680
@@ -2157,6 +2188,7 @@ pe_block[39].pe_block1.pe1/o_right_m_reg[5],DFFHQNx1_ASAP7_75t_L,498352,785200
 pe_block[45].pe_block1.pe1/o_rst_reg,DFFHQNx1_ASAP7_75t_L,842224,832720
 pe_block[31].pe_block1.pe1/l_diag_score_m_reg[2],DFFHQNx1_ASAP7_75t_L,39568,543280
 pe_block[15].pe_block1.pe1/o_right_m_reg[8],DFFHQNx1_ASAP7_75t_L,913072,340240
+pe_block\[38\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,407632,806800
 pe_block[20].pe_block1.pe1/o_high_reg[0],DFFHQNx1_ASAP7_75t_L,738544,487120
 pe_block[37].pe_block1.pe1/o_high_reg[3],DFFHQNx1_ASAP7_75t_L,359248,707440
 pe_block[44].pe_block1.pe1/l_diag_score_m_reg[6],DFFHQNx1_ASAP7_75t_L,738544,983920
@@ -2269,6 +2301,7 @@ pe_block[2].pe_block1.pe1/l_diag_score_i_reg[8],DFFHQNx1_ASAP7_75t_L,64624,85360
 pe_block[41].pe_block1.pe1/o_high_reg[2],DFFHQNx1_ASAP7_75t_L,634864,698800
 pe_block[24].pe_block1.pe1/o_right_i_reg[6],DFFHQNx1_ASAP7_75t_L,479344,543280
 pe_block[28].pe_block1.pe1/l_diag_score_i_reg[1],DFFHQNx1_ASAP7_75t_L,270256,379120
+pe_block\[19\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,814576,586480
 pe_block[0].pe_block0.pe0/o_high_reg[9],DFFHQNx1_ASAP7_75t_L,106096,266800
 pe_block[5].pe_block1.pe1/o_high_reg[5],DFFHQNx1_ASAP7_75t_L,357520,305680
 pe_block[16].pe_block1.pe1/l_diag_score_m_reg[8],DFFHQNx1_ASAP7_75t_L,964912,335920
@@ -2281,6 +2314,7 @@ pe_block[11].pe_block1.pe1/l_diag_score_m_reg[5],DFFHQNx1_ASAP7_75t_L,722992,248
 pe_block[43].pe_block1.pe1/l_diag_score_m_reg[0],DFFHQNx1_ASAP7_75t_L,663376,966640
 pe_block[39].pe_block1.pe1/l_diag_score_m_reg[7],DFFHQNx1_ASAP7_75t_L,404176,832720
 pe_block[30].pe_block1.pe1/l_diag_score_i_reg[3],DFFHQNx1_ASAP7_75t_L,62032,413680
+pe_block\[7\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,446512,210640
 pe_block[34].pe_block1.pe1/l_diag_score_i_reg[6],DFFHQNx1_ASAP7_75t_L,60304,940720
 pe_block[16].pe_block1.pe1/l_diag_score_i_reg[9],DFFHQNx1_ASAP7_75t_L,964912,340240
 pe_block[43].pe_block1.pe1/l_diag_score_i_reg[6],DFFHQNx1_ASAP7_75t_L,663376,988240
@@ -2291,6 +2325,7 @@ pe_block[30].pe_block1.pe1/l_diag_score_i_reg[10],DFFHQNx1_ASAP7_75t_L,47344,508
 pe_block[20].pe_block1.pe1/l_diag_score_i_reg[7],DFFHQNx1_ASAP7_75t_L,772240,703120
 pe_block[25].pe_block1.pe1/o_right_i_reg[4],DFFHQNx1_ASAP7_75t_L,403312,513040
 pe_block[38].pe_block1.pe1/l_diag_score_m_reg[1],DFFHQNx1_ASAP7_75t_L,463792,996880
+pe_block\[47\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,869872,802480
 pe_block[4].pe_block1.pe1/o_vld_reg,DFFHQNx1_ASAP7_75t_L,297904,258160
 pe_block[23].pe_block1.pe1/l_diag_score_m_reg[0],DFFHQNx1_ASAP7_75t_L,498352,405040
 pe_block[14].pe_block1.pe1/o_vld_reg,DFFHQNx1_ASAP7_75t_L,788656,284080
@@ -2307,6 +2342,7 @@ pe_block[3].pe_block1.pe1/o_right_m_reg[9],DFFHQNx1_ASAP7_75t_L,220144,223600
 pe_block[46].pe_block1.pe1/o_right_i_reg[2],DFFHQNx1_ASAP7_75t_L,989104,867280
 pe_block[42].pe_block1.pe1/o_right_i_reg[10],DFFHQNx1_ASAP7_75t_L,685840,832720
 pe_block[35].pe_block1.pe1/o_right_m_reg[3],DFFHQNx1_ASAP7_75t_L,220144,962320
+pe_block\[29\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,161392,491440
 pe_block[21].pe_block1.pe1/l_diag_score_i_reg[8],DFFHQNx1_ASAP7_75t_L,631408,651280
 pe_block[17].pe_block1.pe1/o_high_reg[1],DFFHQNx1_ASAP7_75t_L,790384,465520
 pe_block[23].pe_block1.pe1/o_right_m_reg[4],DFFHQNx1_ASAP7_75t_L,518224,409360
@@ -2372,6 +2408,7 @@ pe_block[0].pe_block0.pe0/o_right_i_reg[1],DFFHQNx1_ASAP7_75t_L,54256,219280
 pe_block[16].pe_block1.pe1/o_right_i_reg[0],DFFHQNx1_ASAP7_75t_L,894064,426640
 pe_block[9].pe_block1.pe1/o_high_reg[1],DFFHQNx1_ASAP7_75t_L,653872,318640
 pe_block[29].pe_block1.pe1/l_diag_score_m_reg[1],DFFHQNx1_ASAP7_75t_L,187312,357520
+pe_block\[31\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,92272,621040
 pe_block[34].pe_block1.pe1/o_right_m_reg[5],DFFHQNx1_ASAP7_75t_L,114736,1001200
 pe_block[19].pe_block1.pe1/o_right_m_reg[9],DFFHQNx1_ASAP7_75t_L,809392,672880
 pe_block[39].pe_block1.pe1/o_right_i_reg[1],DFFHQNx1_ASAP7_75t_L,498352,815440
@@ -2412,7 +2449,9 @@ pe_block[45].pe_block1.pe1/l_diag_score_m_reg[8],DFFHQNx1_ASAP7_75t_L,837904,970
 pe_block[14].pe_block1.pe1/o_right_i_reg[7],DFFHQNx1_ASAP7_75t_L,874192,240880
 pe_block[4].pe_block1.pe1/o_right_i_reg[3],DFFHQNx1_ASAP7_75t_L,260752,102640
 pe_block[5].pe_block1.pe1/o_high_reg[2],DFFHQNx1_ASAP7_75t_L,367024,340240
+pe_block\[12\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx2_ASAP7_75t_SL,824944,184720
 pe_block[14].pe_block1.pe1/o_right_i_reg[6],DFFHQNx1_ASAP7_75t_L,913072,249520
+pe_block\[1\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,135472,266800
 pe_block[30].pe_block1.pe1/l_diag_score_i_reg[2],DFFHQNx1_ASAP7_75t_L,64624,435280
 pe_block[46].pe_block1.pe1/o_right_i_reg[8],DFFHQNx1_ASAP7_75t_L,913072,850000
 pe_block[16].pe_block1.pe1/o_data_reg[1],DFFHQNx1_ASAP7_75t_L,766192,400720
@@ -2543,6 +2582,7 @@ pe_block[35].pe_block1.pe1/l_diag_score_i_reg[4],DFFHQNx1_ASAP7_75t_L,168304,100
 pe_block[7].pe_block1.pe1/l_diag_score_m_reg[1],DFFHQNx1_ASAP7_75t_L,523408,55120
 pe_block[31].pe_block1.pe1/o_data_reg[0],DFFHQNx1_ASAP7_75t_L,31792,655600
 pe_block[28].pe_block1.pe1/o_right_m_reg[2],DFFHQNx1_ASAP7_75t_L,220144,422320
+pe_block\[5\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,343696,227920
 pe_block[19].pe_block1.pe1/o_right_i_reg[3],DFFHQNx1_ASAP7_75t_L,790384,659920
 pe_block[21].pe_block1.pe1/l_diag_score_i_reg[10],DFFHQNx1_ASAP7_75t_L,625360,599440
 pe_block[28].pe_block1.pe1/o_right_m_reg[9],DFFHQNx1_ASAP7_75t_L,201136,409360
@@ -2567,6 +2607,7 @@ pe_block[41].pe_block1.pe1/o_right_i_reg[7],DFFHQNx1_ASAP7_75t_L,582160,858640
 pe_block[43].pe_block1.pe1/l_diag_score_i_reg[8],DFFHQNx1_ASAP7_75t_L,686704,979600
 pe_block[37].pe_block1.pe1/l_diag_score_m_reg[8],DFFHQNx1_ASAP7_75t_L,290992,970960
 pe_block[9].pe_block1.pe1/o_high_reg[8],DFFHQNx1_ASAP7_75t_L,653872,271120
+pe_block\[17\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,861232,474160
 pe_block[47].pe_block1.pe1/l_diag_score_i_reg[6],DFFHQNx1_ASAP7_75t_L,945040,707440
 pe_block[24].pe_block1.pe1/l_diag_score_m_reg[10],DFFHQNx1_ASAP7_75t_L,602032,595120
 pe_block[28].pe_block1.pe1/o_right_m_reg[7],DFFHQNx1_ASAP7_75t_L,200272,387760
@@ -2580,9 +2621,11 @@ pe_block[12].pe_block1.pe1/l_diag_score_m_reg[1],DFFHQNx1_ASAP7_75t_L,861232,464
 pe_block[27].pe_block1.pe1/l_diag_score_i_reg[9],DFFHQNx1_ASAP7_75t_L,323824,387760
 pe_block[9].pe_block1.pe1/l_diag_score_i_reg[2],DFFHQNx1_ASAP7_75t_L,580432,236560
 pe_block[45].pe_block1.pe1/o_right_i_reg[2],DFFHQNx1_ASAP7_75t_L,964912,923440
+pe_block\[20\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,721264,625360
 pe_block[25].pe_block1.pe1/o_vld_reg,DFFHQNx1_ASAP7_75t_L,358384,573520
 pe_block[21].pe_block1.pe1/o_right_i_reg[0],DFFHQNx1_ASAP7_75t_L,625360,577840
 pe_block[16].pe_block1.pe1/o_right_m_reg[6],DFFHQNx1_ASAP7_75t_L,982192,409360
+pe_block\[16\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,894064,383440
 pe_block[30].pe_block1.pe1/o_right_i_reg[7],DFFHQNx1_ASAP7_75t_L,111280,569200
 pe_block[14].pe_block1.pe1/l_diag_score_m_reg[0],DFFHQNx1_ASAP7_75t_L,976144,202000
 pe_block[44].pe_block1.pe1/l_diag_score_m_reg[0],DFFHQNx1_ASAP7_75t_L,790384,958000
@@ -2617,6 +2660,7 @@ pe_block[14].pe_block1.pe1/o_right_i_reg[9],DFFHQNx1_ASAP7_75t_L,875056,236560
 pe_block[46].pe_block1.pe1/l_diag_score_m_reg[9],DFFHQNx1_ASAP7_75t_L,915664,958000
 pe_block[42].pe_block1.pe1/o_high_reg[6],DFFHQNx1_ASAP7_75t_L,686704,750640
 pe_block[35].pe_block1.pe1/o_right_m_reg[0],DFFHQNx1_ASAP7_75t_L,247792,962320
+pe_block\[15\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,865552,370480
 pe_block[10].pe_block1.pe1/o_high_reg[2],DFFHQNx1_ASAP7_75t_L,705712,279760
 pe_block[18].pe_block1.pe1/o_high_reg[7],DFFHQNx1_ASAP7_75t_L,829264,556240
 pe_block[43].pe_block1.pe1/l_diag_score_i_reg[5],DFFHQNx1_ASAP7_75t_L,659056,962320
@@ -2640,6 +2684,7 @@ pe_block[36].pe_block1.pe1/o_right_m_reg[3],DFFHQNx1_ASAP7_75t_L,320368,867280
 pe_block[39].pe_block1.pe1/o_high_reg[10],DFFHQNx1_ASAP7_75t_L,446512,754960
 pe_block[10].pe_block1.pe1/o_right_m_reg[4],DFFHQNx1_ASAP7_75t_L,653872,29200
 pe_block[12].pe_block1.pe1/o_high_reg[4],DFFHQNx1_ASAP7_75t_L,761872,266800
+pe_block\[41\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_SL,568336,785200
 pe_block[17].pe_block1.pe1/o_right_i_reg[0],DFFHQNx1_ASAP7_75t_L,888016,521680
 pe_block[3].pe_block1.pe1/o_high_reg[3],DFFHQNx1_ASAP7_75t_L,247792,310000
 pe_block[28].pe_block1.pe1/l_diag_score_i_reg[5],DFFHQNx1_ASAP7_75t_L,254704,335920
@@ -2670,6 +2715,7 @@ pe_block[6].pe_block1.pe1/l_diag_score_i_reg[6],DFFHQNx1_ASAP7_75t_L,354928,4216
 pe_block[23].pe_block1.pe1/l_diag_score_m_reg[2],DFFHQNx1_ASAP7_75t_L,498352,366160
 pe_block[7].pe_block1.pe1/l_diag_score_i_reg[4],DFFHQNx1_ASAP7_75t_L,478480,63760
 pe_block[23].pe_block1.pe1/l_diag_score_m_reg[1],DFFHQNx1_ASAP7_75t_L,498352,392080
+pe_block\[33\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,144112,837040
 pe_block[24].pe_block1.pe1/l_diag_score_i_reg[0],DFFHQNx1_ASAP7_75t_L,557968,551920
 pe_block[8].pe_block1.pe1/o_right_m_reg[6],DFFHQNx1_ASAP7_75t_L,550192,219280
 pe_block[33].pe_block1.pe1/o_right_m_reg[8],DFFHQNx1_ASAP7_75t_L,62032,875920
@@ -2773,6 +2819,7 @@ pe_block[39].pe_block1.pe1/l_diag_score_i_reg[7],DFFHQNx1_ASAP7_75t_L,404176,828
 pe_block[6].pe_block1.pe1/o_right_i_reg[1],DFFHQNx1_ASAP7_75t_L,427504,81040
 pe_block[24].pe_block1.pe1/o_right_m_reg[10],DFFHQNx1_ASAP7_75t_L,498352,590800
 pe_block[16].pe_block1.pe1/o_high_reg[3],DFFHQNx1_ASAP7_75t_L,817168,430960
+pe_block\[34\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx1_ASAP7_75t_L,169168,854320
 pe_block[40].pe_block1.pe1/o_right_i_reg[0],DFFHQNx1_ASAP7_75t_L,562288,871600
 pe_block[15].pe_block1.pe1/l_diag_score_m_reg[10],DFFHQNx1_ASAP7_75t_L,809392,361840
 pe_block[1].pe_block1.pe1/o_right_m_reg[9],DFFHQNx1_ASAP7_75t_L,136336,189040
@@ -2818,6 +2865,7 @@ pe_block[31].pe_block1.pe1/o_high_reg[7],DFFHQNx1_ASAP7_75t_L,168304,668560
 pe_block[28].pe_block1.pe1/l_diag_score_m_reg[3],DFFHQNx1_ASAP7_75t_L,271120,366160
 pe_block[40].pe_block1.pe1/o_right_i_reg[3],DFFHQNx1_ASAP7_75t_L,550192,875920
 pe_block[28].pe_block1.pe1/l_diag_score_i_reg[0],DFFHQNx1_ASAP7_75t_L,268528,383440
+pe_block\[39\].pe_block1.pe1\/clk_gate_o_high_reg/latch,ICGx8DC_ASAP7_75t_SL,455152,772240
 pe_block[27].pe_block1.pe1/l_diag_score_m_reg[9],DFFHQNx1_ASAP7_75t_L,322960,400720
 pe_block[18].pe_block1.pe1/o_high_reg[0],DFFHQNx1_ASAP7_75t_L,869008,517360
 pe_block[12].pe_block1.pe1/l_diag_score_m_reg[3],DFFHQNx1_ASAP7_75t_L,832720,50800

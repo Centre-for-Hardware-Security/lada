@@ -78,8 +78,8 @@ def main():
     parser.add_argument(
         "--netlists-dir",
         type=Path,
-        default=Path("../resynth/netlists"),
-        help="Directory containing compressed netlists. Default: ../resynth/netlists",
+        default=Path("synthesis/netlists"),
+        help="Directory containing compressed netlists. Default: synthesis/netlists",
     )
 
     parser.add_argument(

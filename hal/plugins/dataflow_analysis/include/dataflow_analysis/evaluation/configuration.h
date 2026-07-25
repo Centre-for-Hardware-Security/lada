@@ -37,6 +37,7 @@ namespace hal
             {
                 std::vector<u32> prioritized_sizes;
                 u32 min_group_size;
+                bool enableLayoutAnalysis = false;
             };
 
         }    // namespace evaluation

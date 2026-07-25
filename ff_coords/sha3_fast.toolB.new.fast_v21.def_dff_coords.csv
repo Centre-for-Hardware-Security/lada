@@ -115,6 +115,7 @@ f_permutation_/out_reg[1499],DFFHQNx1_ASAP7_75t_L,786928,37840
 f_permutation_/out_reg[1591],DFFHQNx1_ASAP7_75t_L,1153264,439600
 f_permutation_/out_reg[1375],DFFHQNx1_ASAP7_75t_L,1153264,249520
 padder_/out_reg[331],DFFHQNx1_ASAP7_75t_L,1124752,158800
+f_permutation_\/clk_gate_out_reg/latch,ICGx8DC_ASAP7_75t_SL,89680,560560
 f_permutation_/i_reg[5],DFFHQNx1_ASAP7_75t_L,58576,396400
 f_permutation_/i_reg[8],DFFHQNx1_ASAP7_75t_L,57712,430960
 padder_/out_reg[55],DFFHQNx1_ASAP7_75t_SL,62896,1104880
@@ -1076,6 +1077,7 @@ f_permutation_/out_reg[1215],DFFHQNx1_ASAP7_75t_L,62032,1009840
 padder_/out_reg[231],DFFHQNx1_ASAP7_75t_L,92272,292720
 padder_/out_reg[487],DFFHQNx1_ASAP7_75t_L,1091056,68080
 padder_/out_reg[342],DFFHQNx1_ASAP7_75t_L,187312,132880
+padder_\/clk_gate_i_reg/latch,ICGx1_ASAP7_75t_L,33520,577840
 f_permutation_/out_reg[1013],DFFHQNx1_ASAP7_75t_L,602032,379120
 padder_/out_reg[281],DFFHQNx1_ASAP7_75t_L,1172272,634000
 f_permutation_/out_reg[791],DFFHQNx1_ASAP7_75t_L,135472,634000
@@ -1411,6 +1413,7 @@ padder_/out_reg[108],DFFHQNx1_ASAP7_75t_L,64624,1074640
 f_permutation_/out_reg[877],DFFHQNx1_ASAP7_75t_L,292720,616720
 padder_/out_reg[429],DFFHQNx1_ASAP7_75t_L,88816,966640
 f_permutation_/out_reg[1590],DFFHQNx1_ASAP7_75t_L,1147216,305680
+padder_\/clk_gate_out_reg/latch,ICGx8DC_ASAP7_75t_SL,83632,551920
 f_permutation_/out_reg[347],DFFHQNx1_ASAP7_75t_L,1021072,193360
 f_permutation_/out_reg[570],DFFHQNx1_ASAP7_75t_L,446512,1027120
 f_permutation_/out_reg[219],DFFHQNx1_ASAP7_75t_L,653872,89680

@@ -42,6 +42,7 @@ namespace hal
             dataflow::evaluation::Configuration eval_config;
             eval_config.prioritized_sizes = config.expected_sizes;
             eval_config.min_group_size    = config.min_group_size;
+            eval_config.enableLayoutAnalysis = config.enableLayoutAnalysis;
 
             if (!eval_config.prioritized_sizes.empty())
             {

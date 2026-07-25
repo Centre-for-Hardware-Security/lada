@@ -273,17 +273,19 @@ namespace hal
                     }
 
                     // Copy over the bounding box values from previous iteration to this one
-                    for (const auto& [group_id, gates] : output->gates_of_group) {
-                        auto it = gates.begin();
+                    if (config.enableLayoutAnalysis) {
+                        for (const auto& [group_id, gates] : output->gates_of_group) {
+                            auto it = gates.begin();
 
-                        output->groupToBox[group_id] = BoundingBox(netlist_abstr.gateIdToCoord.at(*it));
+                            output->groupToBox[group_id] = BoundingBox(netlist_abstr.gateIdToCoord.at(*it));
 
-                        ++it;
-                        for (; it != gates.end(); ++it) {
-                            output->groupToBox[group_id].addCoord(netlist_abstr.gateIdToCoord.at(*it));
+                            ++it;
+                            for (; it != gates.end(); ++it) {
+                                output->groupToBox[group_id].addCoord(netlist_abstr.gateIdToCoord.at(*it));
+                            }
+
+                            output->groupToBox[group_id].calculateArea();
                         }
-
-                        output->groupToBox[group_id].calculateArea();
                     }
 
                     return output;

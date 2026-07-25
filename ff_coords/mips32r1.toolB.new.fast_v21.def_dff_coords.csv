@@ -191,6 +191,7 @@ CP0/Count_reg[15],DFFHQNx1_ASAP7_75t_L,842224,297040
 CP0/Status_IE_reg,DFFHQNx1_ASAP7_75t_L,757552,262480
 IDEX/EX_MemtoReg_reg,DFFHQNx1_ASAP7_75t_L,583024,504400
 RegisterFile/registers_reg[29][5],DFFHQNx1_ASAP7_75t_L,923440,616720
+RegisterFile\/clk_gate_registers_reg\[5\]/latch,ICGx4_ASAP7_75t_SL,679792,694480
 IFID/ID_PCAdd4_reg[11],DFFHQNx1_ASAP7_75t_L,764464,158800
 RegisterFile/registers_reg[17][14],DFFHQNx1_ASAP7_75t_L,837040,711760
 RegisterFile/registers_reg[3][19],DFFHQNx1_ASAP7_75t_L,861232,940720
@@ -215,6 +216,7 @@ RegisterFile/registers_reg[4][30],DFFHQNx1_ASAP7_75t_L,738544,893200
 CP0/Count_reg[19],DFFHQNx1_ASAP7_75t_L,913072,266800
 RegisterFile/registers_reg[9][6],DFFHQNx1_ASAP7_75t_L,607216,742000
 CP0/Count_reg[0],DFFHQNx1_ASAP7_75t_L,779152,279760
+RegisterFile\/clk_gate_registers_reg\[8\]/latch,ICGx4_ASAP7_75t_SL,653872,703120
 CP0/Count_reg[6],DFFHQNx1_ASAP7_75t_L,712624,297040
 RegisterFile/registers_reg[19][31],DFFHQNx1_ASAP7_75t_L,774832,556240
 CP0/Compare_reg[8],DFFHQNx1_ASAP7_75t_L,757552,275440
@@ -255,6 +257,7 @@ RegisterFile/registers_reg[18][2],DFFHQNx1_ASAP7_75t_L,816304,530320
 CP0/Count_reg[7],DFFHQNx1_ASAP7_75t_L,715216,305680
 RegisterFile/registers_reg[31][16],DFFHQNx1_ASAP7_75t_L,917392,811120
 CP0/BadVAddr_reg[21],DFFHQNx1_ASAP7_75t_L,930352,223600
+RegisterFile\/clk_gate_registers_reg\[1\]/latch,ICGx4_ASAP7_75t_SL,685840,646960
 RegisterFile/registers_reg[31][0],DFFHQNx1_ASAP7_75t_L,785200,707440
 RegisterFile/registers_reg[25][18],DFFHQNx1_ASAP7_75t_L,861232,815440
 RegisterFile/registers_reg[26][30],DFFHQNx1_ASAP7_75t_L,826672,897520
@@ -266,6 +269,7 @@ IDEX/EX_ReadData1_reg[18],DFFHQNx1_ASAP7_75t_SL,927760,327280
 RegisterFile/registers_reg[30][1],DFFHQNx1_ASAP7_75t_L,787792,806800
 RegisterFile/registers_reg[17][0],DFFHQNx1_ASAP7_75t_L,832720,707440
 RegisterFile/registers_reg[29][14],DFFHQNx1_ASAP7_75t_L,810256,694480
+IDEX/EX_RestartPC_reg[9],SDFHx1_ASAP7_75t_SL,682384,258160
 IDEX/EX_Rt_reg[4],DFFHQNx2_ASAP7_75t_SL,653872,387760
 DataMem_Controller/LLSC_Address_reg[14],DFFHQNx1_ASAP7_75t_L,930352,495760
 RegisterFile/registers_reg[30][18],DFFHQNx1_ASAP7_75t_L,878512,815440
@@ -315,8 +319,10 @@ IDEX/EX_TrapCond_reg,DFFHQNx1_ASAP7_75t_L,619312,500080
 RegisterFile/registers_reg[23][0],DFFHQNx1_ASAP7_75t_L,785200,672880
 RegisterFile/registers_reg[15][31],DFFHQNx1_ASAP7_75t_L,676336,595120
 RegisterFile/registers_reg[21][0],DFFHQNx1_ASAP7_75t_L,773104,646960
+RegisterFile\/clk_gate_registers_reg\[7\]/latch,ICGx4_ASAP7_75t_SL,709168,698800
 RegisterFile/registers_reg[24][19],DFFHQNx1_ASAP7_75t_L,878512,923440
 RegisterFile/registers_reg[20][31],DFFHQNx1_ASAP7_75t_L,810256,547600
+EXMEM/M_ALU_Result_reg[1],SDFHx4_ASAP7_75t_SL,619312,551920
 RegisterFile/registers_reg[14][10],DFFHQNx1_ASAP7_75t_L,607216,858640
 RegisterFile/registers_reg[24][17],DFFHQNx1_ASAP7_75t_L,861232,625360
 CP0/Count_reg[27],DFFHQNx1_ASAP7_75t_L,834448,292720
@@ -351,6 +357,7 @@ CP0/Status_BEV_reg,DFFHQNx1_ASAP7_75t_L,809392,210640
 RegisterFile/registers_reg[28][5],DFFHQNx1_ASAP7_75t_L,890608,629680
 IDEX/EX_RestartPC_reg[28],DFFHQNx1_ASAP7_75t_L,833584,76720
 EXMEM/M_IsBDS_reg,DFFHQNx1_ASAP7_75t_L,686704,214960
+RegisterFile\/clk_gate_registers_reg\[16\]/latch,ICGx4_ASAP7_75t_SL,789520,737680
 RegisterFile/registers_reg[31][13],DFFHQNx1_ASAP7_75t_L,790384,932080
 IFID/ID_PCAdd4_reg[29],DFFHQNx1_ASAP7_75t_L,826672,137200
 RegisterFile/registers_reg[20][19],DFFHQNx1_ASAP7_75t_L,919984,867280
@@ -390,8 +397,10 @@ CP0/Status_IM_reg[7],DFFHQNx1_ASAP7_75t_L,809392,266800
 RegisterFile/registers_reg[29][24],DFFHQNx1_ASAP7_75t_L,928624,742000
 RegisterFile/registers_reg[25][30],DFFHQNx1_ASAP7_75t_L,836176,906160
 RegisterFile/registers_reg[30][0],DFFHQNx1_ASAP7_75t_L,790384,711760
+RegisterFile\/clk_gate_registers_reg\[24\]/latch,ICGx1_ASAP7_75t_SL,761008,698800
 CP0/Compare_reg[22],DFFHQNx1_ASAP7_75t_L,886288,266800
 RegisterFile/registers_reg[31][4],DFFHQNx1_ASAP7_75t_L,842224,789520
+IFID\/clk_gate_ID_PCAdd4_reg/latch,ICGx2_ASAP7_75t_SL,705712,271120
 RegisterFile/registers_reg[18][16],DFFHQNx1_ASAP7_75t_L,894064,776560
 RegisterFile/registers_reg[13][25],DFFHQNx1_ASAP7_75t_L,686704,927760
 RegisterFile/registers_reg[30][22],DFFHQNx1_ASAP7_75t_L,878512,945040
@@ -402,6 +411,7 @@ ALU/HILO_reg[6],DFFHQNx1_ASAP7_75t_L,527728,862960
 RegisterFile/registers_reg[15][15],DFFHQNx1_ASAP7_75t_L,634864,837040
 RegisterFile/registers_reg[30][5],DFFHQNx1_ASAP7_75t_L,871600,595120
 RegisterFile/registers_reg[4][19],DFFHQNx1_ASAP7_75t_L,738544,910480
+ALU\/clk_gate_HILO_reg_0/latch,ICGx1_ASAP7_75t_L,349744,746320
 RegisterFile/registers_reg[16][23],DFFHQNx1_ASAP7_75t_L,861232,586480
 IFID/ID_PCAdd4_reg[4],DFFHQNx1_ASAP7_75t_L,653872,193360
 RegisterFile/registers_reg[29][23],DFFHQNx1_ASAP7_75t_L,922576,612400
@@ -476,6 +486,7 @@ CP0/ErrorEPC_reg[3],DFFHQNx1_ASAP7_75t_L,764464,132880
 RegisterFile/registers_reg[24][11],DFFHQNx1_ASAP7_75t_L,790384,629680
 RegisterFile/registers_reg[11][21],DFFHQNx1_ASAP7_75t_L,653872,802480
 CP0/EPC_reg[11],DFFHQNx1_ASAP7_75t_L,785200,106960
+RegisterFile\/clk_gate_registers_reg\[3\]/latch,ICGx5_ASAP7_75t_SL,733360,677200
 CP0/Count_reg[28],DFFHQNx1_ASAP7_75t_L,828400,249520
 RegisterFile/registers_reg[19][18],DFFHQNx1_ASAP7_75t_L,884560,828400
 RegisterFile/registers_reg[29][4],DFFHQNx1_ASAP7_75t_L,812848,789520
@@ -515,6 +526,7 @@ RegisterFile/registers_reg[14][15],DFFHQNx1_ASAP7_75t_L,607216,850000
 CP0/BadVAddr_reg[26],DFFHQNx1_ASAP7_75t_L,885424,240880
 RegisterFile/registers_reg[8][6],DFFHQNx1_ASAP7_75t_L,602032,724720
 RegisterFile/registers_reg[5][27],DFFHQNx1_ASAP7_75t_L,705712,871600
+RegisterFile\/clk_gate_registers_reg\[12\]/latch,ICGx5_ASAP7_75t_SL,653872,694480
 RegisterFile/registers_reg[15][19],DFFHQNx1_ASAP7_75t_L,659056,936400
 IDEX/EX_Rt_reg[1],DFFHQNx2_ASAP7_75t_L,665968,392080
 RegisterFile/registers_reg[27][22],DFFHQNx1_ASAP7_75t_L,876784,932080
@@ -545,6 +557,7 @@ ALU/HILO_reg[2],DFFHQNx1_ASAP7_75t_L,531184,802480
 RegisterFile/registers_reg[14][1],DFFHQNx1_ASAP7_75t_L,608080,806800
 RegisterFile/registers_reg[5][6],DFFHQNx1_ASAP7_75t_L,686704,724720
 RegisterFile/registers_reg[28][11],DFFHQNx1_ASAP7_75t_L,809392,625360
+CP0\/clk_gate_Cause_IP_reg/latch,ICGx1_ASAP7_75t_L,763600,258160
 CP0/BadVAddr_reg[30],DFFHQNx1_ASAP7_75t_L,861232,240880
 RegisterFile/registers_reg[13][2],DFFHQNx1_ASAP7_75t_L,629680,668560
 RegisterFile/registers_reg[17][17],DFFHQNx1_ASAP7_75t_L,861232,569200
@@ -694,6 +707,7 @@ DataMem_Controller/LLSC_Address_reg[12],DFFHQNx1_ASAP7_75t_L,834448,526000
 ALU/HILO_reg[22],DFFHQNx1_ASAP7_75t_SL,367024,888880
 RegisterFile/registers_reg[25][3],DFFHQNx1_ASAP7_75t_L,861232,746320
 CP0/EPC_reg[15],DFFHQNx1_ASAP7_75t_L,831856,206320
+MEMWB/WB_ALU_Result_reg[1],SDFHx1_ASAP7_75t_L,677200,495760
 RegisterFile/registers_reg[12][27],DFFHQNx1_ASAP7_75t_L,634864,940720
 RegisterFile/registers_reg[1][8],DFFHQNx1_ASAP7_75t_L,680656,612400
 RegisterFile/registers_reg[7][24],DFFHQNx1_ASAP7_75t_L,705712,746320
@@ -777,6 +791,7 @@ IDEX/EX_RestartPC_reg[21],DFFHQNx1_ASAP7_75t_L,913072,223600
 DataMem_Controller/LLSC_Address_reg[28],DFFHQNx1_ASAP7_75t_L,875920,521680
 CP0/Compare_reg[6],DFFHQNx1_ASAP7_75t_L,731632,292720
 RegisterFile/registers_reg[31][8],DFFHQNx1_ASAP7_75t_L,790384,616720
+IDEX/EX_Link_reg,SDFHx4_ASAP7_75t_SL,625360,335920
 RegisterFile/registers_reg[16][20],DFFHQNx1_ASAP7_75t_L,861232,681520
 IFID/ID_PCAdd4_reg[8],DFFHQNx1_ASAP7_75t_L,705712,154480
 RegisterFile/registers_reg[25][27],DFFHQNx1_ASAP7_75t_L,842224,910480
@@ -793,6 +808,7 @@ EXMEM/M_KernelMode_reg,DFFHQNx1_ASAP7_75t_L,722128,288400
 RegisterFile/registers_reg[24][14],DFFHQNx1_ASAP7_75t_L,790384,681520
 DataMem_Controller/LLSC_Address_reg[21],DFFHQNx1_ASAP7_75t_L,915664,526000
 RegisterFile/registers_reg[26][28],DFFHQNx1_ASAP7_75t_L,782608,901840
+DataMem_Controller\/clk_gate_LLSC_Address_reg/latch,ICGx4_ASAP7_75t_SL,705712,452560
 ALU/Divider/work_reg[0],DFFHQNx1_ASAP7_75t_L,261616,785200
 RegisterFile/registers_reg[27][26],DFFHQNx1_ASAP7_75t_L,871600,642640
 RegisterFile/registers_reg[8][24],DFFHQNx1_ASAP7_75t_L,653872,754960
@@ -886,6 +902,7 @@ RegisterFile/registers_reg[27][17],DFFHQNx1_ASAP7_75t_L,878512,625360
 RegisterFile/registers_reg[16][12],DFFHQNx1_ASAP7_75t_L,790384,789520
 IDEX/EX_ReadData1_reg[17],DFFHQNx1_ASAP7_75t_SL,913072,340240
 CP0/ErrorEPC_reg[20],DFFHQNx1_ASAP7_75t_L,894064,197680
+CP0\/clk_gate_BadVAddr_reg/latch,ICGx4_ASAP7_75t_SL,720400,232240
 RegisterFile/registers_reg[23][10],DFFHQNx1_ASAP7_75t_L,773104,858640
 ALU/HILO_reg[4],DFFHQNx1_ASAP7_75t_L,531184,841360
 RegisterFile/registers_reg[31][2],DFFHQNx1_ASAP7_75t_L,826672,612400
@@ -919,6 +936,7 @@ IFID/ID_RestartPC_reg[9],DFFHQNx1_ASAP7_75t_L,720400,184720
 IDEX/EX_ALUOp_reg[4],DFFHQNx1_ASAP7_75t_L,582160,465520
 CP0/BadVAddr_reg[15],DFFHQNx1_ASAP7_75t_L,832720,240880
 RegisterFile/registers_reg[15][28],DFFHQNx1_ASAP7_75t_L,634864,932080
+RegisterFile\/clk_gate_registers_reg\[4\]/latch,ICGx4_ASAP7_75t_SL,727312,668560
 RegisterFile/registers_reg[25][2],DFFHQNx1_ASAP7_75t_L,815440,616720
 RegisterFile/registers_reg[26][11],DFFHQNx1_ASAP7_75t_L,762736,638320
 EXMEM/M_ReverseEndian_reg,DFFHQNx1_ASAP7_75t_L,759280,413680
@@ -1067,6 +1085,7 @@ RegisterFile/registers_reg[16][31],DFFHQNx1_ASAP7_75t_L,819760,564880
 RegisterFile/registers_reg[15][0],DFFHQNx1_ASAP7_75t_L,615856,733360
 RegisterFile/registers_reg[15][1],DFFHQNx1_ASAP7_75t_L,634864,802480
 RegisterFile/registers_reg[15][2],DFFHQNx1_ASAP7_75t_L,624496,681520
+ALU\/Divider\/clk_gate_cycle_reg/latch,ICGx1_ASAP7_75t_L,349744,737680
 RegisterFile/registers_reg[15][3],DFFHQNx1_ASAP7_75t_L,624496,703120
 RegisterFile/registers_reg[15][7],DFFHQNx1_ASAP7_75t_L,617584,776560
 RegisterFile/registers_reg[15][8],DFFHQNx1_ASAP7_75t_L,664240,590800
@@ -1613,7 +1632,38 @@ ALU/Divider/denom_reg[29],DFFHQNx1_ASAP7_75t_L,239152,698800
 ALU/Divider/denom_reg[30],DFFHQNx1_ASAP7_75t_L,239152,711760
 RegisterFile/registers_reg[29][6],DFFHQNx1_ASAP7_75t_L,918256,703120
 ALU/Divider/denom_reg[31],DFFHQNx1_ASAP7_75t_L,202000,724720
+CP0\/clk_gate_EPC_reg/latch,ICGx4_ASAP7_75t_SL,718672,206320
+CP0\/clk_gate_Compare_reg/latch,ICGx4_ASAP7_75t_SL,759280,279760
+CP0\/clk_gate_Status_RE_reg/latch,ICGx2_ASAP7_75t_SL,770512,297040
+CP0\/clk_gate_ErrorEPC_reg/latch,ICGx4_ASAP7_75t_SL,729040,197680
+IFID\/clk_gate_ID_RestartPC_reg/latch,ICGx4_ASAP7_75t_SL,718672,189040
+RegisterFile\/clk_gate_registers_reg\[31\]/latch,ICGx4_ASAP7_75t_SL,765328,737680
+RegisterFile\/clk_gate_registers_reg\[29\]/latch,ICGx5_ASAP7_75t_SL,817168,672880
+RegisterFile\/clk_gate_registers_reg\[28\]/latch,ICGx4_ASAP7_75t_SL,809392,711760
+RegisterFile\/clk_gate_registers_reg\[27\]/latch,ICGx5_ASAP7_75t_SL,763600,711760
+RegisterFile\/clk_gate_registers_reg\[26\]/latch,ICGx5_ASAP7_75t_SL,771376,729040
+RegisterFile\/clk_gate_registers_reg\[23\]/latch,ICGx4_ASAP7_75t_SL,822352,690160
+RegisterFile\/clk_gate_registers_reg\[21\]/latch,ICGx5_ASAP7_75t_SL,817168,664240
+RegisterFile\/clk_gate_registers_reg\[20\]/latch,ICGx5_ASAP7_75t_SL,827536,646960
+RegisterFile\/clk_gate_registers_reg\[19\]/latch,ICGx4_ASAP7_75t_SL,811120,746320
+RegisterFile\/clk_gate_registers_reg\[18\]/latch,ICGx4_ASAP7_75t_SL,814576,681520
+RegisterFile\/clk_gate_registers_reg\[17\]/latch,ICGx5_ASAP7_75t_SL,809392,720400
+RegisterFile\/clk_gate_registers_reg\[15\]/latch,ICGx4_ASAP7_75t_SL,665104,711760
+RegisterFile\/clk_gate_registers_reg\[14\]/latch,ICGx4_ASAP7_75t_SL,653872,729040
+RegisterFile\/clk_gate_registers_reg\[13\]/latch,ICGx4_ASAP7_75t_SL,654736,737680
+RegisterFile\/clk_gate_registers_reg\[11\]/latch,ICGx4_ASAP7_75t_SL,653872,720400
+RegisterFile\/clk_gate_registers_reg\[10\]/latch,ICGx4_ASAP7_75t_SL,678064,703120
+RegisterFile\/clk_gate_registers_reg\[9\]/latch,ICGx4_ASAP7_75t_SL,656464,685840
+RegisterFile\/clk_gate_registers_reg\[6\]/latch,ICGx5_ASAP7_75t_SL,729040,685840
+RegisterFile\/clk_gate_registers_reg\[2\]/latch,ICGx4_ASAP7_75t_SL,709168,677200
+IDEX\/clk_gate_EX_WantRtByEX_reg/latch,ICGx4_ASAP7_75t_SL,678928,322960
+ALU\/clk_gate_HILO_reg/latch,ICGx4_ASAP7_75t_SL,115600,716080
+EXMEM\/clk_gate_M_TrapCond_reg/latch,ICGx2_ASAP7_75t_SL,621040,297040
 MEMWB/WB_RtRd_reg[1],DFFHQNx2_ASAP7_75t_SL,662512,530320
+MEMWB/WB_ReadData_reg[1],SDFHx1_ASAP7_75t_SL,773104,487120
+MEMWB/WB_ReadData_reg[29],SDFHx1_ASAP7_75t_L,809392,426640
+IDEX/EX_NeedRsByEX_reg,SDFHx4_ASAP7_75t_SL,664240,396400
+EXMEM/M_ALU_Result_reg[30],SDFHx4_ASAP7_75t_SL,559696,560560
 ALU/HILO_reg[37],DFFHQNx1_ASAP7_75t_SL,213232,832720
 ALU/HILO_reg[40],DFFHQNx1_ASAP7_75t_SL,196816,923440
 RegisterFile/registers_reg[25][4],DFFHQNx1_ASAP7_75t_L,826672,798160
@@ -1625,12 +1675,15 @@ ALU/HILO_reg[56],DFFHQNx1_ASAP7_75t_L,112144,720400
 ALU/HILO_reg[54],DFFHQNx2_ASAP7_75t_SL,106096,729040
 ALU/HILO_reg[62],DFFHQNx2_ASAP7_75t_SL,101776,685840
 ALU/HILO_reg[59],DFFHQNx2_ASAP7_75t_SL,115600,694480
+EXMEM/M_RtRd_reg[4],SDFHx4_ASAP7_75t_SL,622768,547600
 IFID/ID_Instruction_reg[23],DFFHQNx1_ASAP7_75t_L,605488,547600
 IFID/ID_Instruction_reg[3],DFFHQNx1_ASAP7_75t_SL,576976,513040
 IFID/ID_Instruction_reg[2],DFFHQNx1_ASAP7_75t_SL,571792,430960
 MEMWB/WB_RtRd_reg[3],DFFHQNx2_ASAP7_75t_SL,682384,534640
 MEMWB/WB_RtRd_reg[4],DFFHQNx2_ASAP7_75t_SL,675472,508720
 EXMEM/M_RtRd_reg[1],DFFHQNx2_ASAP7_75t_SL,653872,500080
+IDEX/EX_Rs_reg[4],SDFHx4_ASAP7_75t_L,667696,348880
+EXMEM/M_RtRd_reg[3],SDFHx4_ASAP7_75t_SL,620176,543280
 ALU/HILO_reg[63],DFFHQNx2_ASAP7_75t_SL,135472,681520
 ALU/HILO_reg[61],DFFHQNx2_ASAP7_75t_SL,107824,677200
 RegisterFile/registers_reg[18][9],DFFHQNx1_ASAP7_75t_L,790384,742000
@@ -1656,6 +1709,7 @@ RegisterFile/registers_reg[24][24],DFFHQNx1_ASAP7_75t_L,878512,742000
 CP0/Cause_ExcCode30_reg[0],DFFHQNx1_ASAP7_75t_L,671152,271120
 RegisterFile/registers_reg[14][21],DFFHQNx1_ASAP7_75t_L,671152,806800
 ALU/HILO_reg[42],DFFHQNx2_ASAP7_75t_SL,187312,914800
+RegisterFile\/clk_gate_registers_reg\[25\]/latch,ICGx5_ASAP7_75t_SL,821488,655600
 RegisterFile/registers_reg[5][31],DFFHQNx1_ASAP7_75t_L,717808,603760
 MEMWB/WB_ReadData_reg[4],DFFHQNx1_ASAP7_75t_L,778288,469840
 EXMEM/M_ReadData2_reg[22],DFFHQNx1_ASAP7_75t_L,894064,474160
@@ -1745,6 +1799,7 @@ RegisterFile/registers_reg[4][4],DFFHQNx1_ASAP7_75t_L,721264,789520
 RegisterFile/registers_reg[25][0],DFFHQNx1_ASAP7_75t_L,822352,716080
 RegisterFile/registers_reg[17][18],DFFHQNx1_ASAP7_75t_L,866416,824080
 MEMWB/WB_ReadData_reg[8],DFFHQNx1_ASAP7_75t_L,780880,426640
+CP0\/clk_gate_Cause_CE_reg/latch,ICGx1_ASAP7_75t_L,666832,292720
 RegisterFile/registers_reg[6][17],DFFHQNx1_ASAP7_75t_L,738544,551920
 ALU/Divider/work_reg[25],DFFHQNx1_ASAP7_75t_L,168304,720400
 IFID/ID_PCAdd4_reg[2],DFFHQNx1_ASAP7_75t_L,634864,206320
@@ -1753,6 +1808,7 @@ MEMWB/WB_RtRd_reg[2],DFFHQNx1_ASAP7_75t_SL,673744,504400
 CP0/ErrorEPC_reg[2],DFFHQNx1_ASAP7_75t_L,733360,180400
 RegisterFile/registers_reg[20][23],DFFHQNx1_ASAP7_75t_L,916528,560560
 RegisterFile/registers_reg[11][10],DFFHQNx1_ASAP7_75t_L,608080,867280
+RegisterFile\/clk_gate_registers_reg\[30\]/latch,ICGx5_ASAP7_75t_SL,822352,698800
 RegisterFile/registers_reg[13][15],DFFHQNx1_ASAP7_75t_L,664240,845680
 RegisterFile/registers_reg[22][7],DFFHQNx1_ASAP7_75t_L,878512,737680
 RegisterFile/registers_reg[1][15],DFFHQNx1_ASAP7_75t_L,678064,850000
@@ -1764,6 +1820,7 @@ RegisterFile/registers_reg[10][8],DFFHQNx1_ASAP7_75t_L,669424,560560
 ALU/HILO_reg[51],DFFHQNx2_ASAP7_75t_SL,110416,802480
 RegisterFile/registers_reg[28][17],DFFHQNx1_ASAP7_75t_L,887152,634000
 EXMEM/M_ReadData2_reg[28],DFFHQNx1_ASAP7_75t_L,842224,405040
+RegisterFile\/clk_gate_registers_reg\[22\]/latch,ICGx4_ASAP7_75t_SL,841360,664240
 IDEX/EX_ReadData2_reg[7],DFFHQNx1_ASAP7_75t_SL,728176,353200
 CP0/Compare_reg[10],DFFHQNx1_ASAP7_75t_L,788656,284080
 EXMEM/M_ALU_Result_reg[0],DFFHQNx1_ASAP7_75t_SL,627088,538960
@@ -1795,6 +1852,7 @@ PC/Q_reg[31],DFFHQNx1_ASAP7_75t_SL,809392,137200
 RegisterFile/registers_reg[3][26],DFFHQNx1_ASAP7_75t_L,757552,659920
 CP0/EPC_reg[28],DFFHQNx1_ASAP7_75t_L,824944,98320
 RegisterFile/registers_reg[26][14],DFFHQNx1_ASAP7_75t_L,861232,733360
+ALU\/Divider\/clk_gate_neg_reg/latch,ICGx3_ASAP7_75t_SL,208048,711760
 RegisterFile/registers_reg[17][7],DFFHQNx1_ASAP7_75t_L,831856,720400
 RegisterFile/registers_reg[7][18],DFFHQNx1_ASAP7_75t_L,705712,832720
 RegisterFile/registers_reg[7][0],DFFHQNx1_ASAP7_75t_L,705712,742000

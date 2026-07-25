@@ -20,7 +20,15 @@ qrisc32_EX/pipe_ex_out_reg[dst_r][2],DFFHQNx1_ASAP7_75t_L,58576,625360
 qrisc32_EX/new_address_reg[31],DFFHQNx1_ASAP7_75t_SL,202000,677200
 qrisc32_EX/pipe_ex_out_reg[val_dst][31],DFFHQNx1_ASAP7_75t_SL,205456,664240
 qrisc32_EX/new_address_reg[30],DFFHQNx1_ASAP7_75t_SL,204592,681520
+qrisc32_ID\/clk_gate_rf_reg\[27\]/latch,ICGx4_ASAP7_75t_SL,503536,236560
+qrisc32_ID\/clk_gate_rf_reg\[26\]/latch,ICGx4_ASAP7_75t_SL,503536,374800
+qrisc32_ID\/clk_gate_rf_reg\[24\]/latch,ICGx4_ASAP7_75t_SL,508720,409360
+qrisc32_ID\/clk_gate_rf_reg\[17\]/latch,ICGx4_ASAP7_75t_SL,200272,219280
+qrisc32_ID\/clk_gate_rf_reg\[16\]/latch,ICGx4_ASAP7_75t_SL,239152,379120
 qrisc32_ID/rf_reg[18][11],DFFHQNx1_ASAP7_75t_L,164848,353200
+qrisc32_ID\/clk_gate_rf_reg\[3\]/latch,ICGx4_ASAP7_75t_SL,209776,167440
+qrisc32_ID\/clk_gate_rf_reg\[0\]/latch,ICGx4_ASAP7_75t_SL,214960,193360
+qrisc32_IF\/clk_gate_stalled_adr0_reg/latch,ICGx3_ASAP7_75t_SL,168304,707440
 qrisc32_MEM/avm_data_read.address_r_reg[29],DFFHQNx1_ASAP7_75t_L,622768,729040
 qrisc32_MEM/avm_data_read.address_r_reg[19],DFFHQNx1_ASAP7_75t_L,550192,733360
 qrisc32_ID/rf_reg[13][8],DFFHQNx1_ASAP7_75t_L,686704,145840
@@ -80,6 +88,7 @@ qrisc32_EX/pipe_ex_out_reg[val_r1][1],DFFHQNx1_ASAP7_75t_L,452560,551920
 qrisc32_EX/pipe_ex_out_reg[val_r1][0],DFFHQNx1_ASAP7_75t_L,449968,560560
 qrisc32_EX/pipe_ex_out_reg[val_r2][31],DFFHQNx1_ASAP7_75t_SL,394672,430960
 qrisc32_EX/pipe_ex_out_reg[val_r2][30],DFFHQNx1_ASAP7_75t_L,402448,413680
+qrisc32_ID/pipe_id_out_reg[val_r2][2],SDFHx4_ASAP7_75t_SL,135472,500080
 qrisc32_EX/pipe_ex_out_reg[val_r2][25],DFFHQNx1_ASAP7_75t_L,405040,422320
 qrisc32_EX/pipe_ex_out_reg[val_r2][16],DFFHQNx1_ASAP7_75t_L,454288,418000
 qrisc32_EX/pipe_ex_out_reg[val_r2][11],DFFHQNx1_ASAP7_75t_L,479344,426640
@@ -164,6 +173,7 @@ qrisc32_ID/rf_reg[28][6],DFFHQNx1_ASAP7_75t_L,669424,340240
 qrisc32_ID/rf_reg[19][11],DFFHQNx1_ASAP7_75t_L,145840,206320
 qrisc32_ID/rf_reg[28][4],DFFHQNx1_ASAP7_75t_L,669424,344560
 qrisc32_ID/rf_reg[28][3],DFFHQNx1_ASAP7_75t_L,583024,275440
+qrisc32_ID\/clk_gate_rf_reg\[1\]/latch,ICGx4_ASAP7_75t_SL,240016,111280
 qrisc32_ID/rf_reg[28][2],DFFHQNx1_ASAP7_75t_L,615856,353200
 qrisc32_ID/rf_reg[28][1],DFFHQNx1_ASAP7_75t_L,550192,361840
 qrisc32_ID/rf_reg[27][29],DFFHQNx1_ASAP7_75t_L,427504,310000
@@ -249,6 +259,7 @@ qrisc32_ID/rf_reg[31][18],DFFHQNx1_ASAP7_75t_L,653872,279760
 qrisc32_ID/rf_reg[20][27],DFFHQNx1_ASAP7_75t_L,322096,271120
 qrisc32_ID/rf_reg[20][25],DFFHQNx1_ASAP7_75t_L,252112,249520
 qrisc32_ID/rf_reg[20][24],DFFHQNx1_ASAP7_75t_L,321232,240880
+qrisc32_ID\/clk_gate_rf_reg\[18\]/latch,ICGx4_ASAP7_75t_SL,198544,370480
 qrisc32_ID/rf_reg[25][20],DFFHQNx1_ASAP7_75t_L,602896,223600
 qrisc32_ID/rf_reg[7][28],DFFHQNx1_ASAP7_75t_L,271984,145840
 qrisc32_ID/rf_reg[20][20],DFFHQNx1_ASAP7_75t_L,215824,249520
@@ -262,6 +273,7 @@ qrisc32_ID/rf_reg[20][4],DFFHQNx1_ASAP7_75t_L,42160,327280
 qrisc32_EX/pipe_ex_out_reg[val_r1][21],DFFHQNx1_ASAP7_75t_L,508720,491440
 qrisc32_ID/rf_reg[20][0],DFFHQNx1_ASAP7_75t_L,49072,305680
 qrisc32_ID/rf_reg[13][23],DFFHQNx1_ASAP7_75t_L,427504,141520
+qrisc32_MEM\/clk_gate_avm_data_write.address_r_reg/latch,ICGx8DC_ASAP7_75t_SL,610672,430960
 qrisc32_ID/rf_reg[19][28],DFFHQNx1_ASAP7_75t_L,323824,202000
 qrisc32_ID/rf_reg[20][12],DFFHQNx1_ASAP7_75t_L,45616,240880
 qrisc32_ID/rf_reg[24][7],DFFHQNx1_ASAP7_75t_L,602032,400720
@@ -486,6 +498,7 @@ qrisc32_ID/rf_reg[19][14],DFFHQNx1_ASAP7_75t_L,191632,206320
 qrisc32_ID/pipe_id_out_reg[val_r1][1],DFFHQNx2_ASAP7_75t_SL,98320,603760
 qrisc32_EX/pipe_ex_out_reg[val_dst][5],DFFHQNx1_ASAP7_75t_L,47344,651280
 qrisc32_ID/rf_reg[11][24],DFFHQNx1_ASAP7_75t_L,550192,189040
+qrisc32_ID\/clk_gate_rf_reg\[8\]/latch,ICGx4_ASAP7_75t_SL,514768,154480
 qrisc32_MEM/avm_data_write.data_w_reg[1],DFFHQNx1_ASAP7_75t_L,722992,456880
 qrisc32_ID/rf_reg[4][1],DFFHQNx1_ASAP7_75t_L,99184,81040
 qrisc32_ID/rf_reg[24][24],DFFHQNx1_ASAP7_75t_L,531184,396400
@@ -568,6 +581,7 @@ qrisc32_ID/rf_reg[31][20],DFFHQNx1_ASAP7_75t_L,602032,279760
 qrisc32_ID/rf_reg[27][21],DFFHQNx1_ASAP7_75t_L,449968,314320
 qrisc32_ID/rf_reg[26][17],DFFHQNx1_ASAP7_75t_L,449104,383440
 qrisc32_ID/rf_reg[7][26],DFFHQNx1_ASAP7_75t_L,271984,119920
+qrisc32_ID\/clk_gate_rf_reg\[2\]/latch,ICGx4_ASAP7_75t_SL,208912,176080
 qrisc32_ID/rf_reg[27][1],DFFHQNx1_ASAP7_75t_L,531184,314320
 qrisc32_ID/rf_reg[23][29],DFFHQNx1_ASAP7_75t_L,346288,310000
 qrisc32_ID/rf_reg[10][27],DFFHQNx1_ASAP7_75t_L,446512,128560
@@ -581,6 +595,7 @@ qrisc32_ID/rf_reg[10][6],DFFHQNx1_ASAP7_75t_L,634864,137200
 qrisc32_ID/rf_reg[10][14],DFFHQNx1_ASAP7_75t_L,634864,150160
 qrisc32_ID/rf_reg[11][5],DFFHQNx1_ASAP7_75t_L,613264,76720
 qrisc32_ID/rf_reg[1][16],DFFHQNx1_ASAP7_75t_L,148432,128560
+qrisc32_IF\/clk_gate_instruction_reg/latch,ICGx4_ASAP7_75t_SL,31792,426640
 qrisc32_ID/rf_reg[26][7],DFFHQNx1_ASAP7_75t_L,602032,387760
 qrisc32_ID/rf_reg[15][4],DFFHQNx1_ASAP7_75t_L,706576,119920
 qrisc32_ID/rf_reg[17][26],DFFHQNx1_ASAP7_75t_L,306544,202000
@@ -651,12 +666,14 @@ qrisc32_ID/rf_reg[20][16],DFFHQNx1_ASAP7_75t_L,113872,236560
 qrisc32_ID/rf_reg[31][5],DFFHQNx1_ASAP7_75t_L,575248,314320
 qrisc32_ID/rf_reg[31][7],DFFHQNx1_ASAP7_75t_L,583024,318640
 qrisc32_EX/pipe_ex_out_reg[val_r1][12],DFFHQNx1_ASAP7_75t_L,498352,534640
+qrisc32_ID\/clk_gate_rf_reg\[29\]/latch,ICGx4_ASAP7_75t_SL,498352,245200
 qrisc32_ID/rf_reg[5][19],DFFHQNx1_ASAP7_75t_L,301360,33520
 qrisc32_ID/rf_reg[12][21],DFFHQNx1_ASAP7_75t_L,417136,24880
 qrisc32_ID/rf_reg[31][24],DFFHQNx1_ASAP7_75t_L,530320,279760
 qrisc32_ID/rf_reg[1][10],DFFHQNx1_ASAP7_75t_L,116464,145840
 qrisc32_ID/rf_reg[12][26],DFFHQNx1_ASAP7_75t_L,517360,176080
 qrisc32_ID/rf_reg[28][0],DFFHQNx1_ASAP7_75t_L,633136,353200
+qrisc32_ID\/clk_gate_rf_reg\[23\]/latch,ICGx4_ASAP7_75t_SL,264208,284080
 qrisc32_ID/rf_reg[9][0],DFFHQNx1_ASAP7_75t_L,674608,63760
 qrisc32_ID/rf_reg[10][3],DFFHQNx1_ASAP7_75t_L,583024,37840
 qrisc32_ID/pipe_id_out_reg[val_dst][20],DFFHQNx1_ASAP7_75t_L,271984,478480
@@ -703,6 +720,7 @@ qrisc32_ID/rf_reg[11][4],DFFHQNx1_ASAP7_75t_L,705712,81040
 qrisc32_ID/rf_reg[29][14],DFFHQNx1_ASAP7_75t_L,627088,258160
 qrisc32_ID/rf_reg[10][17],DFFHQNx1_ASAP7_75t_L,446512,37840
 qrisc32_ID/rf_reg[31][27],DFFHQNx1_ASAP7_75t_L,407632,301360
+qrisc32_ID\/clk_gate_rf_reg\[11\]/latch,ICGx5_ASAP7_75t_SL,498352,180400
 qrisc32_MEM/avm_data_write.address_r_reg[8],DFFHQNx1_ASAP7_75t_L,705712,374800
 qrisc32_ID/rf_reg[6][11],DFFHQNx1_ASAP7_75t_L,239152,94000
 qrisc32_ID/rf_reg[19][5],DFFHQNx1_ASAP7_75t_L,135472,297040
@@ -742,11 +760,13 @@ qrisc32_ID/rf_reg[26][12],DFFHQNx1_ASAP7_75t_L,663376,366160
 qrisc32_ID/rf_reg[13][18],DFFHQNx1_ASAP7_75t_L,634864,202000
 qrisc32_ID/rf_reg[1][17],DFFHQNx1_ASAP7_75t_L,239152,55120
 qrisc32_ID/rf_reg[18][31],DFFHQNx1_ASAP7_75t_L,367888,374800
+qrisc32_ID\/clk_gate_rf_reg\[20\]/latch,ICGx4_ASAP7_75t_SL,271120,253840
 qrisc32_EX/pipe_ex_out_reg[val_r2][17],DFFHQNx1_ASAP7_75t_L,455152,426640
 qrisc32_IF/instruction_reg[29],DFFHQNx1_ASAP7_75t_L,32656,500080
 qrisc32_ID/rf_reg[29][24],DFFHQNx1_ASAP7_75t_L,529456,262480
 qrisc32_EX/pipe_ex_out_reg[val_r2][24],DFFHQNx1_ASAP7_75t_L,426640,430960
 qrisc32_ID/rf_reg[15][26],DFFHQNx1_ASAP7_75t_L,479344,214960
+qrisc32_ID\/clk_gate_rf_reg\[14\]/latch,ICGx4_ASAP7_75t_SL,522544,180400
 qrisc32_ID/rf_reg[1][23],DFFHQNx1_ASAP7_75t_L,342832,106960
 qrisc32_MEM/avm_data_write.address_r_reg[25],DFFHQNx1_ASAP7_75t_L,722992,340240
 qrisc32_ID/pipe_id_out_reg[incr_r2][3],DFFHQNx1_ASAP7_75t_L,83632,474160
@@ -831,6 +851,7 @@ qrisc32_ID/rf_reg[20][18],DFFHQNx1_ASAP7_75t_L,168304,236560
 qrisc32_ID/rf_reg[28][21],DFFHQNx1_ASAP7_75t_L,446512,344560
 qrisc32_MEM/avm_data_write.data_w_reg[15],DFFHQNx1_ASAP7_75t_L,722992,465520
 qrisc32_ID/rf_reg[13][5],DFFHQNx1_ASAP7_75t_L,602032,81040
+qrisc32_ID\/clk_gate_rf_reg\[13\]/latch,ICGx4_ASAP7_75t_SL,503536,202000
 qrisc32_ID/rf_reg[4][25],DFFHQNx1_ASAP7_75t_L,323824,59440
 qrisc32_ID/rf_reg[30][1],DFFHQNx1_ASAP7_75t_L,550192,370480
 qrisc32_ID/rf_reg[31][16],DFFHQNx1_ASAP7_75t_L,705712,279760
@@ -912,6 +933,7 @@ qrisc32_ID/rf_reg[26][13],DFFHQNx1_ASAP7_75t_L,518224,387760
 qrisc32_ID/pipe_id_out_reg[val_dst][23],DFFHQNx1_ASAP7_75t_L,254704,482800
 qrisc32_EX/pipe_ex_out_reg[val_dst][13],DFFHQNx1_ASAP7_75t_L,116464,595120
 qrisc32_MEM/avm_data_read.address_r_reg[17],DFFHQNx1_ASAP7_75t_L,530320,733360
+qrisc32_ID\/clk_gate_rf_reg\[9\]/latch,ICGx4_ASAP7_75t_SL,500080,189040
 qrisc32_ID/pipe_id_out_reg[val_r1][4],DFFHQNx2_ASAP7_75t_SL,162256,538960
 qrisc32_ID/rf_reg[26][14],DFFHQNx1_ASAP7_75t_L,611536,370480
 qrisc32_ID/rf_reg[20][3],DFFHQNx1_ASAP7_75t_L,91408,236560
@@ -921,6 +943,8 @@ qrisc32_EX/pipe_ex_out_reg[val_dst][3],DFFHQNx1_ASAP7_75t_L,83632,608080
 qrisc32_ID/rf_reg[13][3],DFFHQNx1_ASAP7_75t_L,583024,81040
 qrisc32_EX/pipe_ex_out_reg[val_r2][3],DFFHQNx1_ASAP7_75t_L,468976,422320
 qrisc32_ID/rf_reg[12][2],DFFHQNx1_ASAP7_75t_L,655600,42160
+qrisc32_EX\/clk_gate_new_address_reg/latch,ICGx4_ASAP7_75t_SL,51664,677200
+qrisc32_ID\/clk_gate_rf_reg\[21\]/latch,ICGx4_ASAP7_75t_SL,189040,258160
 qrisc32_ID/rf_reg[18][13],DFFHQNx1_ASAP7_75t_L,241744,366160
 qrisc32_EX/pipe_ex_out_reg[val_r1][17],DFFHQNx1_ASAP7_75t_L,525136,495760
 qrisc32_ID/rf_reg[14][21],DFFHQNx1_ASAP7_75t_L,476752,29200
@@ -946,6 +970,7 @@ qrisc32_ID/rf_reg[21][22],DFFHQNx1_ASAP7_75t_L,323824,219280
 qrisc32_ID/rf_reg[9][31],DFFHQNx1_ASAP7_75t_L,453424,50800
 qrisc32_ID/rf_reg[21][19],DFFHQNx1_ASAP7_75t_L,271984,310000
 qrisc32_EX/pipe_ex_out_reg[val_r2][15],DFFHQNx1_ASAP7_75t_L,458608,443920
+qrisc32_ID\/clk_gate_rf_reg\[10\]/latch,ICGx4_ASAP7_75t_SL,510448,163120
 qrisc32_MEM/pipe_mem_out_reg[val_dst][10],DFFHQNx1_ASAP7_75t_SL,36976,443920
 qrisc32_EX/pipe_ex_out_reg[val_r1][9],DFFHQNx1_ASAP7_75t_L,479344,551920
 qrisc32_IF/avm_instructions.address_r_reg[22],DFFHQNx1_ASAP7_75t_L,151024,716080
@@ -968,6 +993,7 @@ qrisc32_ID/rf_reg[20][26],DFFHQNx1_ASAP7_75t_L,315184,253840
 qrisc32_ID/rf_reg[22][31],DFFHQNx1_ASAP7_75t_L,323824,344560
 qrisc32_ID/rf_reg[11][31],DFFHQNx1_ASAP7_75t_L,399856,81040
 qrisc32_ID/rf_reg[24][9],DFFHQNx1_ASAP7_75t_L,560560,396400
+qrisc32_ID\/clk_gate_rf_reg\[25\]/latch,ICGx4_ASAP7_75t_SL,503536,227920
 qrisc32_ID/rf_reg[22][9],DFFHQNx1_ASAP7_75t_L,147568,344560
 qrisc32_ID/rf_reg[11][16],DFFHQNx1_ASAP7_75t_L,575248,141520
 qrisc32_ID/rf_reg[14][29],DFFHQNx1_ASAP7_75t_L,479344,102640
@@ -1022,6 +1048,7 @@ qrisc32_ID/rf_reg[29][17],DFFHQNx1_ASAP7_75t_L,451696,331600
 qrisc32_MEM/avm_data_write.address_r_reg[14],DFFHQNx1_ASAP7_75t_L,722992,392080
 qrisc32_IF/stalled_adr0_reg[9],DFFHQNx1_ASAP7_75t_L,93136,694480
 qrisc32_ID/rf_reg[27][6],DFFHQNx1_ASAP7_75t_L,680656,310000
+qrisc32_ID\/clk_gate_rf_reg\[4\]/latch,ICGx4_ASAP7_75t_SL,209776,184720
 qrisc32_ID/rf_reg[12][13],DFFHQNx1_ASAP7_75t_L,511312,29200
 qrisc32_ID/rf_reg[29][15],DFFHQNx1_ASAP7_75t_L,477616,335920
 qrisc32_ID/rf_reg[5][17],DFFHQNx1_ASAP7_75t_L,189040,42160
@@ -1061,6 +1088,7 @@ qrisc32_ID/rf_reg[26][4],DFFHQNx1_ASAP7_75t_L,653872,370480
 qrisc32_ID/rf_reg[23][0],DFFHQNx1_ASAP7_75t_L,31792,271120
 qrisc32_ID/rf_reg[18][27],DFFHQNx1_ASAP7_75t_L,357520,361840
 qrisc32_ID/pipe_id_out_reg[val_r2][22],DFFHQNx1_ASAP7_75t_L,394672,443920
+qrisc32_ID\/clk_gate_rf_reg\[5\]/latch,ICGx4_ASAP7_75t_SL,240880,119920
 qrisc32_ID/pipe_id_out_reg[val_r1][10],DFFHQNx2_ASAP7_75t_SL,187312,603760
 qrisc32_ID/rf_reg[20][9],DFFHQNx1_ASAP7_75t_L,150160,327280
 qrisc32_IF/instruction_reg[21],DFFHQNx1_ASAP7_75t_L,33520,482800
@@ -1086,7 +1114,9 @@ qrisc32_EX/pipe_ex_out_reg[val_r2][0],DFFHQNx1_ASAP7_75t_L,83632,469840
 qrisc32_ID/rf_reg[18][18],DFFHQNx1_ASAP7_75t_L,187312,361840
 qrisc32_ID/rf_reg[31][23],DFFHQNx1_ASAP7_75t_L,406768,275440
 qrisc32_ID/rf_reg[17][8],DFFHQNx1_ASAP7_75t_L,92272,275440
+qrisc32_ID\/clk_gate_rf_reg\[28\]/latch,ICGx4_ASAP7_75t_SL,448240,275440
 qrisc32_ID/rf_reg[8][3],DFFHQNx1_ASAP7_75t_L,579568,24880
+qrisc32_ID\/clk_gate_rf_reg\[6\]/latch,ICGx4_ASAP7_75t_SL,239152,102640
 qrisc32_ID/rf_reg[15][11],DFFHQNx1_ASAP7_75t_L,572656,106960
 qrisc32_ID/rf_reg[22][0],DFFHQNx1_ASAP7_75t_L,59440,327280
 qrisc32_ID/rf_reg[25][3],DFFHQNx1_ASAP7_75t_L,583024,223600
@@ -1163,6 +1193,7 @@ qrisc32_IF/instruction_reg[8],DFFHQNx1_ASAP7_75t_L,34384,193360
 qrisc32_ID/rf_reg[30][9],DFFHQNx1_ASAP7_75t_L,568336,370480
 qrisc32_ID/rf_reg[11][7],DFFHQNx1_ASAP7_75t_L,621904,81040
 qrisc32_ID/rf_reg[6][1],DFFHQNx1_ASAP7_75t_L,135472,81040
+qrisc32_ID\/clk_gate_rf_reg\[7\]/latch,ICGx4_ASAP7_75t_SL,239152,128560
 qrisc32_ID/pipe_id_out_reg[val_r2][24],DFFHQNx1_ASAP7_75t_L,394672,448240
 qrisc32_IF/avm_instructions.address_r_reg[25],DFFHQNx1_ASAP7_75t_L,187312,733360
 qrisc32_ID/rf_reg[23][10],DFFHQNx1_ASAP7_75t_L,36112,253840
@@ -1244,6 +1275,7 @@ qrisc32_EX/pipe_ex_out_reg[val_dst][30],DFFHQNx1_ASAP7_75t_SL,202864,659920
 qrisc32_ID/rf_reg[15][23],DFFHQNx1_ASAP7_75t_L,446512,141520
 qrisc32_ID/rf_reg[2][25],DFFHQNx1_ASAP7_75t_L,292720,68080
 qrisc32_ID/rf_reg[5][15],DFFHQNx1_ASAP7_75t_L,297904,42160
+qrisc32_ID\/clk_gate_rf_reg\[22\]/latch,ICGx4_ASAP7_75t_SL,264208,266800
 qrisc32_ID/rf_reg[0][24],DFFHQNx1_ASAP7_75t_L,259888,171760
 qrisc32_IF/stalled_adr0_reg[11],DFFHQNx1_ASAP7_75t_L,96592,707440
 qrisc32_ID/rf_reg[6][24],DFFHQNx1_ASAP7_75t_L,375664,145840
@@ -1303,9 +1335,11 @@ qrisc32_MEM/pipe_mem_out_reg[val_dst][24],DFFHQNx1_ASAP7_75t_SL,47344,547600
 qrisc32_ID/rf_reg[16][7],DFFHQNx1_ASAP7_75t_L,116464,379120
 qrisc32_MEM/pipe_mem_out_reg[val_dst][31],DFFHQNx1_ASAP7_75t_SL,62896,595120
 qrisc32_ID/rf_reg[21][29],DFFHQNx1_ASAP7_75t_L,323824,305680
+qrisc32_ID\/clk_gate_rf_reg\[19\]/latch,ICGx4_ASAP7_75t_SL,206320,288400
 qrisc32_ID/rf_reg[14][4],DFFHQNx1_ASAP7_75t_L,653872,106960
 qrisc32_MEM/avm_data_write.data_w_reg[11],DFFHQNx1_ASAP7_75t_L,705712,465520
 qrisc32_EX/pipe_ex_out_reg[val_dst][12],DFFHQNx1_ASAP7_75t_L,101776,590800
+qrisc32_ID\/clk_gate_rf_reg\[30\]/latch,ICGx4_ASAP7_75t_SL,503536,366160
 qrisc32_IF/stalled_adr0_reg[5],DFFHQNx1_ASAP7_75t_L,39568,733360
 qrisc32_ID/pipe_id_out_reg[val_dst][14],DFFHQNx1_ASAP7_75t_L,187312,547600
 qrisc32_ID/rf_reg[27][2],DFFHQNx1_ASAP7_75t_L,619312,318640
@@ -1342,13 +1376,16 @@ qrisc32_IF/instruction_reg[25],DFFHQNx1_ASAP7_75t_L,31792,439600
 qrisc32_EX/new_address_reg[19],DFFHQNx1_ASAP7_75t_L,168304,664240
 qrisc32_MEM/avm_data_write.data_w_reg[29],DFFHQNx1_ASAP7_75t_L,722992,383440
 qrisc32_ID/pipe_id_out_reg[val_r1][13],DFFHQNx1_ASAP7_75t_SL,187312,538960
+qrisc32_ID\/clk_gate_rf_reg\[12\]/latch,ICGx4_ASAP7_75t_SL,514768,171760
 qrisc32_ID/rf_reg[20][19],DFFHQNx1_ASAP7_75t_L,268528,327280
+qrisc32_ID\/clk_gate_rf_reg\[15\]/latch,ICGx4_ASAP7_75t_SL,503536,210640
 qrisc32_ID/rf_reg[27][13],DFFHQNx1_ASAP7_75t_L,521680,318640
 qrisc32_ID/rf_reg[8][27],DFFHQNx1_ASAP7_75t_L,459472,119920
 qrisc32_ID/pipe_id_out_reg[val_r2][8],DFFHQNx1_ASAP7_75t_SL,167440,461200
 qrisc32_ID/rf_reg[24][18],DFFHQNx1_ASAP7_75t_L,617584,413680
 qrisc32_ID/rf_reg[27][22],DFFHQNx1_ASAP7_75t_L,551056,232240
 qrisc32_EX/pipe_ex_out_reg[val_r2][23],DFFHQNx1_ASAP7_75t_L,427504,426640
+qrisc32_ID\/clk_gate_rf_reg\[31\]/latch,ICGx4_ASAP7_75t_SL,498352,335920
 qrisc32_EX/new_address_reg[15],DFFHQNx1_ASAP7_75t_L,135472,651280
 qrisc32_ID/pipe_id_out_reg[val_dst][31],DFFHQNx1_ASAP7_75t_L,220144,534640
 qrisc32_ID/rf_reg[7][25],DFFHQNx1_ASAP7_75t_L,271120,72400
@@ -1404,6 +1441,7 @@ qrisc32_ID/rf_reg[31][6],DFFHQNx1_ASAP7_75t_L,705712,310000
 qrisc32_EX/pipe_ex_out_reg[val_dst][6],DFFHQNx1_ASAP7_75t_L,47344,659920
 qrisc32_ID/rf_reg[8][9],DFFHQNx1_ASAP7_75t_L,500944,111280
 qrisc32_EX/pipe_ex_out_reg[val_r2][18],DFFHQNx1_ASAP7_75t_L,458608,435280
+qrisc32_ID/pipe_id_out_reg[incr_r2][2],SDFHx1_ASAP7_75t_L,60304,495760
 qrisc32_ID/rf_reg[19][4],DFFHQNx1_ASAP7_75t_L,64624,279760
 qrisc32_ID/rf_reg[26][8],DFFHQNx1_ASAP7_75t_L,634864,374800
 qrisc32_ID/rf_reg[9][10],DFFHQNx1_ASAP7_75t_L,674608,180400
@@ -1418,6 +1456,7 @@ qrisc32_ID/rf_reg[7][14],DFFHQNx1_ASAP7_75t_L,154480,158800
 qrisc32_ID/rf_reg[9][21],DFFHQNx1_ASAP7_75t_L,455152,59440
 qrisc32_ID/rf_reg[2][0],DFFHQNx1_ASAP7_75t_L,139792,171760
 qrisc32_ID/rf_reg[13][9],DFFHQNx1_ASAP7_75t_L,554512,102640
+qrisc32_MEM\/clk_gate_avm_data_read.address_r_reg/latch,ICGx4_ASAP7_75t_SL,348880,720400
 qrisc32_EX/new_address_reg[11],DFFHQNx1_ASAP7_75t_L,106960,664240
 qrisc32_ID/rf_reg[20][8],DFFHQNx1_ASAP7_75t_L,42160,322960
 qrisc32_ID/pipe_id_out_reg[mul_op],DFFHQNx1_ASAP7_75t_L,102640,642640
@@ -1532,6 +1571,7 @@ qrisc32_MEM/avm_data_write.address_r_reg[16],DFFHQNx1_ASAP7_75t_L,705712,357520
 qrisc32_ID/rf_reg[2][14],DFFHQNx1_ASAP7_75t_L,151024,176080
 qrisc32_IF/stalled_adr0_reg[16],DFFHQNx1_ASAP7_75t_L,116464,707440
 qrisc32_ID/rf_reg[25][23],DFFHQNx1_ASAP7_75t_L,459472,223600
+qrisc32_ID/pipe_id_out_reg[val_r2][0],SDFHx4_ASAP7_75t_SL,135472,504400
 qrisc32_ID/rf_reg[7][16],DFFHQNx1_ASAP7_75t_L,151024,132880
 qrisc32_ID/pipe_id_out_reg[val_dst][30],DFFHQNx1_ASAP7_75t_L,252976,504400
 qrisc32_IF/avm_instructions.address_r_reg[5],DFFHQNx1_ASAP7_75t_L,64624,724720

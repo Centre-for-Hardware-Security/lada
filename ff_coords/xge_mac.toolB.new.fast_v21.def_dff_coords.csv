@@ -378,6 +378,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[13][39],DFFHQNx1_ASAP7_75t_L,1654384,47
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[84][69],DFFHQNx1_ASAP7_75t_L,894064,197680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[13][27],DFFHQNx1_ASAP7_75t_L,1561072,418000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[13][21],DFFHQNx1_ASAP7_75t_L,1690672,837040
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[110\]/latch,ICGx2_ASAP7_75t_SL,96592,1307920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[122][46],DFFHQNx1_ASAP7_75t_L,1504912,331600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[13][18],DFFHQNx1_ASAP7_75t_L,1707952,802480
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][43],DFFHQNx1_ASAP7_75t_L,351472,288400
@@ -417,6 +418,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][49],DFFHQNx1_ASAP7_75t_L,1446160,30
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[14][0],DFFHQNx1_ASAP7_75t_L,1562800,802480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][0],DFFHQNx1_ASAP7_75t_L,1017616,893200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][61],DFFHQNx1_ASAP7_75t_L,1690672,55120
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[57\]/latch,ICGx1_ASAP7_75t_L,1174000,189040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[74][49],DFFHQNx1_ASAP7_75t_L,1034896,1657840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][52],DFFHQNx1_ASAP7_75t_L,1722640,236560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][50],DFFHQNx1_ASAP7_75t_L,1558480,266800
@@ -515,6 +517,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[87][70],DFFHQNx1_ASAP7_75t_L,930352,301
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][71],DFFHQNx1_ASAP7_75t_L,653872,189040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][70],DFFHQNx1_ASAP7_75t_L,634864,227920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][69],DFFHQNx1_ASAP7_75t_L,583024,141520
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[14\]/latch,ICGx1_ASAP7_75t_L,1662160,1217200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][62],DFFHQNx1_ASAP7_75t_L,736816,132880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[19][34],DFFHQNx1_ASAP7_75t_L,479344,1091920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][61],DFFHQNx1_ASAP7_75t_L,712624,137200
@@ -678,6 +681,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[22][0],DFFHQNx1_ASAP7_75t_L,604624,6469
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][43],DFFHQNx1_ASAP7_75t_L,1454800,513040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[32][39],DFFHQNx1_ASAP7_75t_L,583024,1480720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[1][20],DFFHQNx1_ASAP7_75t_L,1723504,742000
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[33\]/latch,ICGx1_ASAP7_75t_L,792112,111280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][66],DFFHQNx1_ASAP7_75t_L,944176,569200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][65],DFFHQNx1_ASAP7_75t_L,965776,612400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][31],DFFHQNx1_ASAP7_75t_L,653872,1238800
@@ -854,6 +858,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[27][26],DFFHQNx1_ASAP7_75t_L,686704,526
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[83][58],DFFHQNx1_ASAP7_75t_L,982192,115600
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][30],DFFHQNx1_ASAP7_75t_L,323824,482800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][22],DFFHQNx1_ASAP7_75t_L,811984,936400
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[32\]/latch,ICGx1_ASAP7_75t_L,773968,154480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[27][23],DFFHQNx1_ASAP7_75t_L,531184,482800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[27][20],DFFHQNx1_ASAP7_75t_L,531184,551920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][19],DFFHQNx1_ASAP7_75t_L,256432,1005520
@@ -993,6 +998,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][28],DFFHQNx1_ASAP7_75t_L,842224,547
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][26],DFFHQNx1_ASAP7_75t_L,669424,443920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][66],DFFHQNx1_ASAP7_75t_L,686704,1368400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][23],DFFHQNx1_ASAP7_75t_L,507856,478480
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[66\]/latch,ICGx1_ASAP7_75t_L,1294960,141520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][20],DFFHQNx1_ASAP7_75t_L,506128,560560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[54][28],DFFHQNx1_ASAP7_75t_L,634864,1256080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][13],DFFHQNx1_ASAP7_75t_L,842224,737680
@@ -1084,6 +1090,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][33],DFFHQNx1_ASAP7_75t_L,1243984,452
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[105][2],DFFHQNx1_ASAP7_75t_L,971824,871600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[32][48],DFFHQNx1_ASAP7_75t_L,461200,258160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[32][46],DFFHQNx1_ASAP7_75t_L,759280,275440
+tx_dq0\/clk_gate_curr_state_reg/latch,ICGx1_ASAP7_75t_L,1702768,1303600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[32][40],DFFHQNx1_ASAP7_75t_L,675472,379120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[32][39],DFFHQNx1_ASAP7_75t_L,634864,370480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[50][15],DFFHQNx1_ASAP7_75t_L,925168,789520
@@ -1612,6 +1619,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][12],DFFHQNx1_ASAP7_75t_L,188176,10
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[19][32],DFFHQNx1_ASAP7_75t_L,465520,1126480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[45][46],DFFHQNx1_ASAP7_75t_L,778288,258160
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][35],DFFHQNx1_ASAP7_75t_L,1483312,1411600
+tx_dq0\/clk_gate_crc32_d64_reg/latch,ICGx1_ASAP7_75t_L,1460848,1437520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][6],DFFHQNx1_ASAP7_75t_L,964912,655600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[106][70],DFFHQNx1_ASAP7_75t_L,152752,1338160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[45][45],DFFHQNx1_ASAP7_75t_L,786928,383440
@@ -1771,6 +1779,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][16],DFFHQNx1_ASAP7_75t_L,1516144,13
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][24],DFFHQNx1_ASAP7_75t_L,1229296,672880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][22],DFFHQNx1_ASAP7_75t_L,1723504,897520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[57][3],DFFHQNx1_ASAP7_75t_L,1253488,824080
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[114\]/latch,ICGx1_ASAP7_75t_L,1235344,137200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][11],DFFHQNx1_ASAP7_75t_L,1616368,893200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[109][65],DFFHQNx1_ASAP7_75t_L,168304,1377040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[124][33],DFFHQNx1_ASAP7_75t_L,1308784,435280
@@ -2095,6 +2104,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][11],DFFHQNx1_ASAP7_75t_L,1618096,90
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][30],DFFHQNx1_ASAP7_75t_L,837040,474160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[46][48],DFFHQNx1_ASAP7_75t_L,565744,253840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[42][19],DFFHQNx1_ASAP7_75t_L,634864,625360
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[37\]/latch,ICGx1_ASAP7_75t_SL,519088,1212880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][7],DFFHQNx1_ASAP7_75t_L,1308784,875920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[39][41],DFFHQNx1_ASAP7_75t_L,582160,1536880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][45],DFFHQNx1_ASAP7_75t_L,1707952,426640
@@ -2576,6 +2586,7 @@ tx_dq0/xgxs_txd_reg[57],DFFASRHQNx1_ASAP7_75t_L,1742512,1307920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][60],DFFHQNx1_ASAP7_75t_L,427504,1342480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][34],DFFHQNx1_ASAP7_75t_L,1341616,379120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][33],DFFHQNx1_ASAP7_75t_L,1345072,418000
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[7\]/latch,ICGx1_ASAP7_75t_L,1664752,1204240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][27],DFFHQNx1_ASAP7_75t_L,1434928,526000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][22],DFFHQNx1_ASAP7_75t_L,1690672,996880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][19],DFFHQNx1_ASAP7_75t_L,1690672,1117840
@@ -2655,6 +2666,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[104][50],DFFHQNx1_ASAP7_75t_L,1026256,3
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][20],DFFHQNx1_ASAP7_75t_L,1456528,1169680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[32][30],DFFHQNx1_ASAP7_75t_L,520816,1217200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][20],DFFHQNx1_ASAP7_75t_L,1703632,1135120
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[51\]/latch,ICGx2_ASAP7_75t_SL,809392,1247440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[16][52],DFFHQNx1_ASAP7_75t_L,580432,206320
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][19],DFFHQNx1_ASAP7_75t_L,1693264,1113520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][16],DFFHQNx1_ASAP7_75t_L,1707952,1018480
@@ -2708,10 +2720,12 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][40],DFFHQNx1_ASAP7_75t_L,1463440,48
 rx_eq0/crc_rx_reg[3],DFFASRHQNx1_ASAP7_75t_L,209776,335920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][38],DFFHQNx1_ASAP7_75t_L,1587856,573520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][15],DFFHQNx1_ASAP7_75t_L,399856,992560
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[57\]/latch,ICGx2_ASAP7_75t_SL,684112,1217200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][32],DFFHQNx1_ASAP7_75t_L,1327792,495760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][48],DFFHQNx1_ASAP7_75t_L,774832,1714000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][33],DFFHQNx1_ASAP7_75t_L,1016752,1178320
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[70][37],DFFHQNx1_ASAP7_75t_L,1464304,543280
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[100\]/latch,ICGx1_ASAP7_75t_L,1069456,119920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][29],DFFHQNx1_ASAP7_75t_L,1327792,569200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][36],DFFHQNx1_ASAP7_75t_L,1126480,1567120
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][62],DFFHQNx1_ASAP7_75t_L,1720048,1649200
@@ -2770,6 +2784,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[13][53],DFFHQNx1_ASAP7_75t_L,930352,175
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][24],DFFHQNx1_ASAP7_75t_L,1327792,664240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][33],DFFHQNx1_ASAP7_75t_L,1327792,418000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][20],DFFHQNx1_ASAP7_75t_L,1690672,1109200
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[11\]/latch,ICGx1_ASAP7_75t_L,352336,37840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[35][10],DFFHQNx1_ASAP7_75t_L,1032304,724720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][18],DFFHQNx1_ASAP7_75t_L,1711408,1083280
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][23],DFFHQNx1_ASAP7_75t_L,1504912,1752880
@@ -2791,6 +2806,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][3],DFFHQNx1_ASAP7_75t_L,1449616,107
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][69],DFFHQNx1_ASAP7_75t_L,1308784,223600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[49][27],DFFHQNx1_ASAP7_75t_L,656464,1199920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][50],DFFHQNx1_ASAP7_75t_L,605488,271120
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[52\]/latch,ICGx1_ASAP7_75t_L,718672,1325200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][57],DFFHQNx1_ASAP7_75t_L,1542064,115600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][55],DFFHQNx1_ASAP7_75t_L,1385680,176080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][62],DFFHQNx1_ASAP7_75t_L,1456528,111280
@@ -2938,6 +2954,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][42],DFFHQNx1_ASAP7_75t_L,875056,33
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][4],DFFHQNx1_ASAP7_75t_L,550192,966640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][64],DFFHQNx1_ASAP7_75t_L,1291504,716080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[32][60],DFFHQNx1_ASAP7_75t_L,767056,210640
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[53\]/latch,ICGx2_ASAP7_75t_SL,687568,1307920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[82][46],DFFHQNx1_ASAP7_75t_L,1131664,361840
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[75][1],DFFHQNx1_ASAP7_75t_L,728176,1165360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[41][60],DFFHQNx1_ASAP7_75t_L,790384,202000
@@ -3024,6 +3041,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[122][0],DFFHQNx1_ASAP7_75t_L,1516144,10
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[1][45],DFFHQNx1_ASAP7_75t_L,870736,1519600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][30],DFFHQNx1_ASAP7_75t_L,812848,491440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][57],DFFHQNx1_ASAP7_75t_L,165712,1701040
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[11\]/latch,ICGx1_ASAP7_75t_L,869008,1299280
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[11][51],DFFHQNx1_ASAP7_75t_L,1543792,1791760
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[72][51],DFFHQNx1_ASAP7_75t_L,1346800,214960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][43],DFFHQNx1_ASAP7_75t_L,1101424,491440
@@ -3136,6 +3154,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[79][6],DFFHQNx1_ASAP7_75t_L,1400368,114
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[61][22],DFFHQNx1_ASAP7_75t_L,1656112,850000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][46],DFFHQNx1_ASAP7_75t_L,290992,1614640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[12][11],DFFHQNx1_ASAP7_75t_L,626224,923440
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[47\]/latch,ICGx1_ASAP7_75t_L,814576,158800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[16][54],DFFHQNx1_ASAP7_75t_L,576976,115600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[74][27],DFFHQNx1_ASAP7_75t_L,1464304,577840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][13],DFFHQNx1_ASAP7_75t_L,1612048,1139440
@@ -3247,6 +3266,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[47][65],DFFHQNx1_ASAP7_75t_L,919120,612
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][35],DFFHQNx1_ASAP7_75t_L,1605136,677200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][54],DFFHQNx1_ASAP7_75t_L,1299280,128560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[53][50],DFFHQNx1_ASAP7_75t_L,1607728,240880
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[76\]/latch,ICGx1_ASAP7_75t_SL,989968,1385680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][47],DFFHQNx1_ASAP7_75t_L,1516144,253840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][46],DFFHQNx1_ASAP7_75t_L,1500592,249520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[36][0],DFFHQNx1_ASAP7_75t_L,656464,681520
@@ -3485,6 +3505,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[96][39],DFFHQNx1_ASAP7_75t_L,139792,162
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[39][38],DFFHQNx1_ASAP7_75t_L,617584,400720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[70][19],DFFHQNx1_ASAP7_75t_L,1707952,1152400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][28],DFFHQNx1_ASAP7_75t_L,1100560,1195600
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[17\]/latch,ICGx2_ASAP7_75t_SL,351472,1221520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][57],DFFHQNx1_ASAP7_75t_L,735088,29200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][57],DFFHQNx1_ASAP7_75t_L,994288,154480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][54],DFFHQNx1_ASAP7_75t_L,1046128,202000
@@ -3493,6 +3514,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[77][16],DFFHQNx1_ASAP7_75t_L,1742512,98
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[91][47],DFFHQNx1_ASAP7_75t_L,1129936,318640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][53],DFFHQNx1_ASAP7_75t_L,1120432,236560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][15],DFFHQNx1_ASAP7_75t_L,1692400,1070320
+rx_eq0\/clk_gate_crc_rx_reg/latch,ICGx1_ASAP7_75t_L,113872,491440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][48],DFFHQNx1_ASAP7_75t_L,913072,219280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][55],DFFHQNx1_ASAP7_75t_L,1049584,1688080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][18],DFFHQNx1_ASAP7_75t_L,731632,1009840
@@ -3507,6 +3529,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][69],DFFHQNx1_ASAP7_75t_L,503536,163
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[10][10],DFFHQNx1_ASAP7_75t_L,1541200,815440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][41],DFFHQNx1_ASAP7_75t_L,84496,1523920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][54],DFFHQNx1_ASAP7_75t_L,1742512,132880
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[118\]/latch,ICGx2_ASAP7_75t_SL,982192,1351120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][24],DFFHQNx1_ASAP7_75t_L,1256944,685840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[74][26],DFFHQNx1_ASAP7_75t_L,1308784,651280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][28],DFFHQNx1_ASAP7_75t_L,1142032,491440
@@ -3549,6 +3572,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[79][24],DFFHQNx1_ASAP7_75t_L,1380496,65
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][6],DFFHQNx1_ASAP7_75t_L,1036624,1014160
 tx_dq0/txhfifo_rdata_d1_reg[50],DFFASRHQNx1_ASAP7_75t_L,1690672,1558480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][12],DFFHQNx1_ASAP7_75t_L,1494544,703120
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[63\]/latch,ICGx2_ASAP7_75t_SL,809392,1256080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][49],DFFHQNx1_ASAP7_75t_L,500080,310000
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][6],DFFHQNx1_ASAP7_75t_L,447376,573520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][25],DFFHQNx1_ASAP7_75t_L,705712,582160
@@ -4010,6 +4034,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[29][3],DFFHQNx1_ASAP7_75t_L,402448,8456
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[88][37],DFFHQNx1_ASAP7_75t_L,1091056,504400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[88][36],DFFHQNx1_ASAP7_75t_L,1137712,547600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][59],DFFHQNx1_ASAP7_75t_L,211504,1709680
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[72\]/latch,ICGx1_ASAP7_75t_L,943312,1377040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[88][35],DFFHQNx1_ASAP7_75t_L,1153264,681520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[96][43],DFFHQNx1_ASAP7_75t_L,150160,1580080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[41][52],DFFHQNx1_ASAP7_75t_L,570928,189040
@@ -4086,6 +4111,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][50],DFFHQNx1_ASAP7_75t_L,1019344,30
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][49],DFFHQNx1_ASAP7_75t_L,842224,262480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][20],DFFHQNx1_ASAP7_75t_L,138928,1048720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[81][57],DFFHQNx1_ASAP7_75t_L,995152,145840
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[66\]/latch,ICGx1_ASAP7_75t_SL,887152,1342480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][45],DFFHQNx1_ASAP7_75t_L,1152400,413680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[12][34],DFFHQNx1_ASAP7_75t_L,1239664,366160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[62][26],DFFHQNx1_ASAP7_75t_L,809392,1130800
@@ -4309,6 +4335,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[92][12],DFFHQNx1_ASAP7_75t_L,256432,103
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][35],DFFHQNx1_ASAP7_75t_L,446512,1139440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[57][15],DFFHQNx1_ASAP7_75t_L,1643152,893200
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][47],DFFHQNx1_ASAP7_75t_L,372208,189040
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[81\]/latch,ICGx1_ASAP7_75t_L,1051312,150160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[92][38],DFFHQNx1_ASAP7_75t_L,1041808,435280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[51][35],DFFHQNx1_ASAP7_75t_L,1690672,668560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[92][37],DFFHQNx1_ASAP7_75t_L,1068592,500080
@@ -4357,6 +4384,7 @@ wishbone_if0/status_local_fault_d1_reg,DFFASRHQNx1_ASAP7_75t_L,58576,802480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[85][45],DFFHQNx1_ASAP7_75t_L,1184368,413680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][0],DFFHQNx1_ASAP7_75t_L,634864,893200
 tx_dq0/xgmii_txd_reg[46],DFFASRHQNx1_ASAP7_75t_L,1770160,1260400
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[11\]/latch,ICGx1_ASAP7_75t_L,1250896,197680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[62][18],DFFHQNx1_ASAP7_75t_L,1667344,815440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[113][11],DFFHQNx1_ASAP7_75t_L,1567984,1126480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[54][20],DFFHQNx1_ASAP7_75t_L,913072,824080
@@ -4451,6 +4479,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[15][8],DFFHQNx1_ASAP7_75t_L,323824,5908
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[105][57],DFFHQNx1_ASAP7_75t_L,47344,1748560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][7],DFFHQNx1_ASAP7_75t_L,322096,793840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[41][24],DFFHQNx1_ASAP7_75t_L,721264,491440
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[10\]/latch,ICGx1_ASAP7_75t_L,1250896,189040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[95][15],DFFHQNx1_ASAP7_75t_L,1255216,983920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[53][2],DFFHQNx1_ASAP7_75t_L,685840,759280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][27],DFFHQNx1_ASAP7_75t_L,634864,465520
@@ -4532,6 +4561,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[79][45],DFFHQNx1_ASAP7_75t_L,1503184,40
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][39],DFFHQNx1_ASAP7_75t_L,1594768,491440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[127][6],DFFHQNx1_ASAP7_75t_L,1448752,1113520
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][5],DFFHQNx1_ASAP7_75t_L,410224,530320
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[110\]/latch,ICGx1_ASAP7_75t_L,1096240,154480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[62][2],DFFHQNx1_ASAP7_75t_L,1483312,880240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][35],DFFHQNx1_ASAP7_75t_L,1567984,659920
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][10],DFFHQNx1_ASAP7_75t_L,202864,573520
@@ -4592,6 +4622,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[93][26],DFFHQNx1_ASAP7_75t_L,1205104,60
 rx_data_fifo0/fifo0/genblk2.mem0/mem_rdata_reg[55],DFFASRHQNx1_ASAP7_75t_L,1752880,258160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][14],DFFHQNx1_ASAP7_75t_L,945904,1113520
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][45],DFFHQNx1_ASAP7_75t_L,1645744,1701040
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[43\]/latch,ICGx1_ASAP7_75t_L,828400,154480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][54],DFFHQNx1_ASAP7_75t_L,1327792,111280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][37],DFFHQNx1_ASAP7_75t_L,894064,504400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[112][57],DFFHQNx1_ASAP7_75t_L,1586992,33520
@@ -4651,6 +4682,7 @@ rx_eq0/xgxs_rxd_barrel_reg[23],DFFASRHQNx1_ASAP7_75t_L,87952,491440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[50][11],DFFHQNx1_ASAP7_75t_L,1604272,923440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[54][62],DFFHQNx1_ASAP7_75t_L,1764112,33520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][56],DFFHQNx1_ASAP7_75t_L,513904,1748560
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_rdata_reg/latch,ICGx1_ASAP7_75t_L,456016,85360
 tx_dq0/shift_crc_data_reg[39],DFFASRHQNx1_ASAP7_75t_L,1332112,1593040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[19][31],DFFHQNx1_ASAP7_75t_L,479344,1104880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[5][49],DFFHQNx1_ASAP7_75t_L,1653520,292720
@@ -4704,6 +4736,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[86][25],DFFHQNx1_ASAP7_75t_L,32656,1174
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[10][8],DFFHQNx1_ASAP7_75t_L,669424,958000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[28][32],DFFHQNx1_ASAP7_75t_L,513904,418000
 rx_dq0/end_eop_reg,DFFASRHQNx1_ASAP7_75t_L,1177456,253840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[95\]/latch,ICGx1_ASAP7_75t_L,1079824,171760
 tx_dq0/crc32_d64_reg[14],DFFHQNx1_ASAP7_75t_L,1448752,1459120
 rx_dq0/pkt_rx_mod_reg[1],DFFASRHQNx1_ASAP7_75t_L,1770160,785200
 tx_dq0/crc32_d64_reg[18],DFFHQNx1_ASAP7_75t_L,1501456,1545520
@@ -4806,6 +4839,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[29][62],DFFHQNx1_ASAP7_75t_L,775696,248
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[24][55],DFFHQNx1_ASAP7_75t_L,602896,37840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][25],DFFHQNx1_ASAP7_75t_L,1745104,694480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][33],DFFHQNx1_ASAP7_75t_L,427504,1277680
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[31\]/latch,ICGx2_ASAP7_75t_SL,471568,1290640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[93][44],DFFHQNx1_ASAP7_75t_L,1186096,426640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][17],DFFHQNx1_ASAP7_75t_L,1537744,1027120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][21],DFFHQNx1_ASAP7_75t_L,1758064,850000
@@ -4868,6 +4902,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][11],DFFHQNx1_ASAP7_75t_L,634864,707
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[25][71],DFFHQNx1_ASAP7_75t_L,507856,1428880
 rx_eq0/xgxs_rxd_barrel_reg[63],DFFASRHQNx1_ASAP7_75t_L,83632,560560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[13][22],DFFHQNx1_ASAP7_75t_L,964912,906160
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[96\]/latch,ICGx2_ASAP7_75t_SL,139792,1195600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][7],DFFHQNx1_ASAP7_75t_L,1409008,1070320
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][63],DFFHQNx1_ASAP7_75t_L,187312,76720
 tx_data_fifo0/fifo0/genblk2.mem0/rdata_reg[17],DFFASRHQNx1_ASAP7_75t_L,1302736,1243120
@@ -4952,6 +4987,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][36],DFFHQNx1_ASAP7_75t_L,617584,149
 rx_eq0/xgxs_rxd_barrel_reg[6],DFFASRHQNx1_ASAP7_75t_L,86224,430960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][46],DFFHQNx1_ASAP7_75t_L,721264,322960
 rx_eq0/xgxs_rxd_barrel_reg[4],DFFASRHQNx1_ASAP7_75t_L,59440,318640
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[12\]/latch,ICGx1_ASAP7_75t_L,1673392,1238800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[13][51],DFFHQNx1_ASAP7_75t_L,930352,1718320
 rx_eq0/xgmii_rxd_d1_reg[35],DFFASRHQNx1_ASAP7_75t_L,34384,266800
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][56],DFFHQNx1_ASAP7_75t_L,345424,33520
@@ -5008,6 +5044,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[25][53],DFFHQNx1_ASAP7_75t_L,602032,172
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[29][52],DFFHQNx1_ASAP7_75t_L,500944,227920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][38],DFFHQNx1_ASAP7_75t_L,531184,1489360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][39],DFFHQNx1_ASAP7_75t_L,1498864,551920
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[26\]/latch,ICGx2_ASAP7_75t_SL,454288,1264720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[127][7],DFFHQNx1_ASAP7_75t_L,1379632,1061680
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][41],DFFHQNx1_ASAP7_75t_L,1690672,1796080
 rx_eq0/crc_rx_reg[23],DFFASRHQNx1_ASAP7_75t_L,145840,392080
@@ -5146,6 +5183,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[9][47],DFFHQNx1_ASAP7_75t_L,876784,1541
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][30],DFFHQNx1_ASAP7_75t_L,1506640,646960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][44],DFFHQNx1_ASAP7_75t_L,1412464,448240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[56][30],DFFHQNx1_ASAP7_75t_L,771376,1143760
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[88\]/latch,ICGx2_ASAP7_75t_SL,196816,1346800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[17][41],DFFHQNx1_ASAP7_75t_L,705712,370480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[97][30],DFFHQNx1_ASAP7_75t_L,1068592,646960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[29][37],DFFHQNx1_ASAP7_75t_L,869872,513040
@@ -5280,6 +5318,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][42],DFFHQNx1_ASAP7_75t_L,106960,15
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[115][49],DFFHQNx1_ASAP7_75t_L,1241392,1692400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[42][57],DFFHQNx1_ASAP7_75t_L,322960,1649200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[42][71],DFFHQNx1_ASAP7_75t_L,821488,210640
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[8\]/latch,ICGx1_ASAP7_75t_SL,843088,1351120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[24][12],DFFHQNx1_ASAP7_75t_L,841360,634000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][13],DFFHQNx1_ASAP7_75t_L,1593904,1161040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][47],DFFHQNx1_ASAP7_75t_L,1147216,318640
@@ -5344,6 +5383,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][56],DFFHQNx1_ASAP7_75t_L,323824,5944
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][56],DFFHQNx1_ASAP7_75t_L,1604272,119920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][15],DFFHQNx1_ASAP7_75t_L,1654384,1044400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[81][71],DFFHQNx1_ASAP7_75t_L,271984,1385680
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[65\]/latch,ICGx2_ASAP7_75t_SL,920848,1411600
 rx_eq0/crc_shift_data_reg[44],DFFASRHQNx1_ASAP7_75t_L,88816,197680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][23],DFFHQNx1_ASAP7_75t_L,966640,1022800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[57][47],DFFHQNx1_ASAP7_75t_L,861232,1571440
@@ -5387,6 +5427,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[8][14],DFFHQNx1_ASAP7_75t_L,885424,9277
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[58][16],DFFHQNx1_ASAP7_75t_L,1651792,880240
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][34],DFFHQNx1_ASAP7_75t_L,1666480,1631920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[72][48],DFFHQNx1_ASAP7_75t_L,1462576,266800
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[91\]/latch,ICGx1_ASAP7_75t_L,1102288,158800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[117][24],DFFHQNx1_ASAP7_75t_L,1327792,621040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[6][8],DFFHQNx1_ASAP7_75t_L,1535152,772240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_rdata_reg[21],DFFASRHQNx1_ASAP7_75t_L,1275952,1208560
@@ -5411,6 +5452,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][57],DFFHQNx1_ASAP7_75t_L,1069456,16
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][40],DFFHQNx1_ASAP7_75t_L,1717456,439600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][12],DFFHQNx1_ASAP7_75t_L,1464304,824080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][64],DFFHQNx1_ASAP7_75t_L,1308784,698800
+tx_data_fifo0\/fifo0\/ctrl0\/clk_gate_wr_ptr_reg/latch,ICGx1_ASAP7_75t_L,573520,1346800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][59],DFFHQNx1_ASAP7_75t_L,89680,1744240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][27],DFFHQNx1_ASAP7_75t_L,1412464,573520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[29][16],DFFHQNx1_ASAP7_75t_L,502672,573520
@@ -5487,6 +5529,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[47][0],DFFHQNx1_ASAP7_75t_L,705712,7290
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][4],DFFHQNx1_ASAP7_75t_L,654736,880240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[112][20],DFFHQNx1_ASAP7_75t_L,1755472,1091920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[8][36],DFFHQNx1_ASAP7_75t_L,1722640,608080
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[76\]/latch,ICGx1_ASAP7_75t_L,1294096,193360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][10],DFFHQNx1_ASAP7_75t_L,1564528,780880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][23],DFFHQNx1_ASAP7_75t_L,1705360,1122160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_rdata_reg[8],DFFASRHQNx1_ASAP7_75t_L,1613776,772240
@@ -5711,6 +5754,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[19][30],DFFHQNx1_ASAP7_75t_L,790384,547
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[117][13],DFFHQNx1_ASAP7_75t_L,1613776,1161040
 rx_eq0/crc32_d8_reg[22],DFFASRHQNx1_ASAP7_75t_L,239152,357520
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][37],DFFHQNx1_ASAP7_75t_L,427504,322960
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[28\]/latch,ICGx2_ASAP7_75t_SL,471568,1299280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][58],DFFHQNx1_ASAP7_75t_L,1089328,1670800
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][10],DFFHQNx1_ASAP7_75t_L,220144,672880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][5],DFFHQNx1_ASAP7_75t_L,671152,750640
@@ -5826,6 +5870,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][32],DFFHQNx1_ASAP7_75t_L,1308784,4
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][57],DFFHQNx1_ASAP7_75t_L,1540336,102640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[114][55],DFFHQNx1_ASAP7_75t_L,1237936,1683760
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][5],DFFHQNx1_ASAP7_75t_L,1121296,996880
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[80\]/latch,ICGx1_ASAP7_75t_SL,188176,1385680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][13],DFFHQNx1_ASAP7_75t_L,1604272,1044400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][5],DFFHQNx1_ASAP7_75t_L,1412464,871600
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][25],DFFHQNx1_ASAP7_75t_L,241744,677200
@@ -6001,6 +6046,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][63],DFFHQNx1_ASAP7_75t_L,945904,76
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[35][28],DFFHQNx1_ASAP7_75t_L,550192,1174000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[27][32],DFFHQNx1_ASAP7_75t_L,449968,1204240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[86][57],DFFHQNx1_ASAP7_75t_L,995152,150160
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[14\]/latch,ICGx1_ASAP7_75t_L,368752,72400
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[0][40],DFFHQNx1_ASAP7_75t_L,1759792,1683760
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][66],DFFHQNx1_ASAP7_75t_L,1339888,958000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][60],DFFHQNx1_ASAP7_75t_L,1254352,124240
@@ -6335,6 +6381,8 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][28],DFFHQNx1_ASAP7_75t_L,550192,123
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[92][18],DFFHQNx1_ASAP7_75t_L,219280,1057360
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[0][26],DFFHQNx1_ASAP7_75t_L,426640,443920
 rx_eq0/crc_shift_data_reg[3],DFFASRHQNx1_ASAP7_75t_L,301360,318640
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[62\]/latch,ICGx1_ASAP7_75t_L,1185232,171760
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[62\]/latch,ICGx2_ASAP7_75t_SL,757552,1212880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[51][23],DFFHQNx1_ASAP7_75t_L,942448,884560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][8],DFFHQNx1_ASAP7_75t_L,291856,733360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[105][60],DFFHQNx1_ASAP7_75t_L,191632,1446160
@@ -6670,10 +6718,12 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[14][70],DFFHQNx1_ASAP7_75t_L,1227568,30
 rx_eq0/crc_shift_data_reg[59],DFFASRHQNx1_ASAP7_75t_L,84496,150160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[97][44],DFFHQNx1_ASAP7_75t_L,1147216,461200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][51],DFFHQNx1_ASAP7_75t_L,1765840,145840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[77\]/latch,ICGx1_ASAP7_75t_L,1294960,184720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][54],DFFHQNx1_ASAP7_75t_L,116464,1618960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[58][9],DFFHQNx1_ASAP7_75t_L,1396912,677200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[95][3],DFFHQNx1_ASAP7_75t_L,152752,880240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][31],DFFHQNx1_ASAP7_75t_L,1026256,491440
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[51\]/latch,ICGx1_ASAP7_75t_L,1191280,180400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[45][19],DFFHQNx1_ASAP7_75t_L,604624,612400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[28][11],DFFHQNx1_ASAP7_75t_L,410224,819760
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][23],DFFHQNx1_ASAP7_75t_L,513904,469840
@@ -6683,6 +6733,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[41][14],DFFHQNx1_ASAP7_75t_L,367888,962
 rx_eq0/curr_byte_cnt_reg[11],DFFASRHQNx1_ASAP7_75t_L,54256,94000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][39],DFFHQNx1_ASAP7_75t_L,634864,357520
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[13][3],DFFHQNx1_ASAP7_75t_L,394672,538960
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[83\]/latch,ICGx2_ASAP7_75t_SL,210640,1368400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][1],DFFHQNx1_ASAP7_75t_L,842224,651280
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[7][41],DFFHQNx1_ASAP7_75t_L,342832,258160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[70][50],DFFHQNx1_ASAP7_75t_L,1431472,279760
@@ -6744,6 +6795,7 @@ tx_dq0/txhfifo_wdata_reg[23],DFFASRHQNx1_ASAP7_75t_L,1331248,1390000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][11],DFFHQNx1_ASAP7_75t_L,1537744,1091920
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][18],DFFHQNx1_ASAP7_75t_L,1351120,1774480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][33],DFFHQNx1_ASAP7_75t_L,914800,383440
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[73\]/latch,ICGx1_ASAP7_75t_L,972688,1342480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[12][62],DFFHQNx1_ASAP7_75t_L,1706224,81040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[40][20],DFFHQNx1_ASAP7_75t_L,551920,534640
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[11][22],DFFHQNx1_ASAP7_75t_L,168304,551920
@@ -6783,6 +6835,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[81][35],DFFHQNx1_ASAP7_75t_L,1153264,69
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][24],DFFHQNx1_ASAP7_75t_L,1135120,1156720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[11][64],DFFHQNx1_ASAP7_75t_L,922576,1381360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][4],DFFHQNx1_ASAP7_75t_L,551056,1156720
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[109\]/latch,ICGx1_ASAP7_75t_L,1135984,154480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[32][43],DFFHQNx1_ASAP7_75t_L,773968,439600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][4],DFFHQNx1_ASAP7_75t_L,617584,547600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][4],DFFHQNx1_ASAP7_75t_L,1330384,893200
@@ -6845,6 +6898,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][1],DFFHQNx1_ASAP7_75t_L,1447024,100
 rx_dq0/pkt_rx_data_reg[14],DFFASRHQNx1_ASAP7_75t_L,1770160,677200
 tx_dq0/xgxs_txd_barrel_reg[55],DFFASRHQNx1_ASAP7_75t_L,1742512,1498000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][16],DFFHQNx1_ASAP7_75t_L,564016,586480
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[25\]/latch,ICGx2_ASAP7_75t_SL,513904,1256080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[127][14],DFFHQNx1_ASAP7_75t_L,1608592,940720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[102][33],DFFHQNx1_ASAP7_75t_L,945904,374800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[79][26],DFFHQNx1_ASAP7_75t_L,1200784,1208560
@@ -7022,6 +7076,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/rdata_reg[50],DFFASRHQNx1_ASAP7_75t_L,463792,15
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[11][52],DFFHQNx1_ASAP7_75t_L,394672,189040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][61],DFFHQNx1_ASAP7_75t_L,945040,1480720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[51][13],DFFHQNx1_ASAP7_75t_L,942448,798160
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[68\]/latch,ICGx2_ASAP7_75t_SL,890608,1299280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[53][54],DFFHQNx1_ASAP7_75t_L,1760656,193360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[40][17],DFFHQNx1_ASAP7_75t_L,721264,655600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[47][9],DFFHQNx1_ASAP7_75t_L,945904,685840
@@ -7059,6 +7114,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[111][19],DFFHQNx1_ASAP7_75t_L,1184368,1
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][23],DFFHQNx1_ASAP7_75t_L,1772752,1104880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[63][29],DFFHQNx1_ASAP7_75t_L,1224112,551920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[83][6],DFFHQNx1_ASAP7_75t_L,1040080,983920
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[70\]/latch,ICGx1_ASAP7_75t_L,1306192,167440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[51][45],DFFHQNx1_ASAP7_75t_L,1707952,405040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[40][48],DFFHQNx1_ASAP7_75t_L,557968,232240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[54][55],DFFHQNx1_ASAP7_75t_L,1501456,158800
@@ -7221,6 +7277,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[43][17],DFFHQNx1_ASAP7_75t_L,727312,664
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[84][6],DFFHQNx1_ASAP7_75t_L,1042672,1005520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[46][6],DFFHQNx1_ASAP7_75t_L,202864,694480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[41][21],DFFHQNx1_ASAP7_75t_L,653872,733360
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[2\]/latch,ICGx1_ASAP7_75t_L,1662160,1221520
 tx_dq0/eop_reg[7],DFFASRHQNx1_ASAP7_75t_L,1638832,1342480
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][24],DFFHQNx1_ASAP7_75t_L,447376,396400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[91][17],DFFHQNx1_ASAP7_75t_L,1205104,1044400
@@ -7257,6 +7314,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[40][6],DFFHQNx1_ASAP7_75t_L,913072,6685
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[54][48],DFFHQNx1_ASAP7_75t_L,1601680,318640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[1][66],DFFHQNx1_ASAP7_75t_L,1276816,785200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[97][37],DFFHQNx1_ASAP7_75t_L,1085872,577840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[93\]/latch,ICGx1_ASAP7_75t_L,1079824,167440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[49][0],DFFHQNx1_ASAP7_75t_L,659920,871600
 rx_eq0/crc_shift_data_reg[32],DFFASRHQNx1_ASAP7_75t_L,137200,271120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[98][5],DFFHQNx1_ASAP7_75t_L,1135120,966640
@@ -7282,6 +7340,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[10][19],DFFHQNx1_ASAP7_75t_L,139792,638
 tx_dq0/txhfifo_rdata_d1_reg[59],DFFASRHQNx1_ASAP7_75t_L,1709680,1593040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][62],DFFHQNx1_ASAP7_75t_L,923440,68080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][14],DFFHQNx1_ASAP7_75t_L,135472,1044400
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[92\]/latch,ICGx1_ASAP7_75t_SL,211504,1377040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][24],DFFHQNx1_ASAP7_75t_L,1153264,634000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[84][51],DFFHQNx1_ASAP7_75t_L,1048720,249520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][60],DFFHQNx1_ASAP7_75t_L,1436656,150160
@@ -7447,6 +7506,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][35],DFFHQNx1_ASAP7_75t_L,1750288,655
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][70],DFFHQNx1_ASAP7_75t_L,892336,297040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[39][36],DFFHQNx1_ASAP7_75t_L,937264,491440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][21],DFFHQNx1_ASAP7_75t_L,1656112,958000
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[120\]/latch,ICGx2_ASAP7_75t_SL,884560,1316560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[36][35],DFFHQNx1_ASAP7_75t_L,565744,1204240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[114][61],DFFHQNx1_ASAP7_75t_L,1200784,1463440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][26],DFFHQNx1_ASAP7_75t_L,659920,491440
@@ -7463,6 +7523,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][32],DFFHQNx1_ASAP7_75t_L,1552432,129
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][7],DFFHQNx1_ASAP7_75t_L,1124752,1087600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[98][30],DFFHQNx1_ASAP7_75t_L,1135984,655600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[94][13],DFFHQNx1_ASAP7_75t_L,1237936,1126480
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[125\]/latch,ICGx1_ASAP7_75t_L,1293232,163120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][26],DFFHQNx1_ASAP7_75t_L,1327792,629680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][1],DFFHQNx1_ASAP7_75t_L,1032304,888880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[75][36],DFFHQNx1_ASAP7_75t_L,1047856,1571440
@@ -7547,6 +7608,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[96][26],DFFHQNx1_ASAP7_75t_L,1152400,57
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[85][49],DFFHQNx1_ASAP7_75t_L,240016,1774480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][33],DFFHQNx1_ASAP7_75t_L,945904,383440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][4],DFFHQNx1_ASAP7_75t_L,550192,1117840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[27\]/latch,ICGx1_ASAP7_75t_L,827536,132880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[27][46],DFFHQNx1_ASAP7_75t_L,809392,301360
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][6],DFFHQNx1_ASAP7_75t_L,447376,564880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][37],DFFHQNx1_ASAP7_75t_L,271984,1644880
@@ -7595,6 +7657,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[36][61],DFFHQNx1_ASAP7_75t_L,686704,106
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][30],DFFHQNx1_ASAP7_75t_L,1484176,646960
 tx_dq0/crc32_d8_reg[20],DFFHQNx1_ASAP7_75t_L,1483312,1463440
 tx_dq0/crc32_d8_reg[12],DFFHQNx1_ASAP7_75t_L,1484176,1459120
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[40\]/latch,ICGx1_ASAP7_75t_L,809392,141520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][66],DFFHQNx1_ASAP7_75t_L,917392,590800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][51],DFFHQNx1_ASAP7_75t_L,1343344,275440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[10][57],DFFHQNx1_ASAP7_75t_L,913072,1666480
@@ -7645,11 +7708,13 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[122][7],DFFHQNx1_ASAP7_75t_L,1410736,10
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][22],DFFHQNx1_ASAP7_75t_L,811984,1001200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[112][62],DFFHQNx1_ASAP7_75t_L,1185232,1390000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[25][18],DFFHQNx1_ASAP7_75t_L,684112,595120
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[107\]/latch,ICGx2_ASAP7_75t_SL,193360,1307920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][62],DFFHQNx1_ASAP7_75t_L,1769296,37840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][46],DFFHQNx1_ASAP7_75t_L,1078960,357520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[25][55],DFFHQNx1_ASAP7_75t_L,621040,33520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][60],DFFHQNx1_ASAP7_75t_L,633136,1446160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][59],DFFHQNx1_ASAP7_75t_L,1382224,137200
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[85\]/latch,ICGx2_ASAP7_75t_SL,165712,1385680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][46],DFFHQNx1_ASAP7_75t_L,520816,1614640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[127][42],DFFHQNx1_ASAP7_75t_L,1396912,418000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[79][37],DFFHQNx1_ASAP7_75t_L,1464304,582160
@@ -7682,6 +7747,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[17][52],DFFHQNx1_ASAP7_75t_L,395536,175
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[82][33],DFFHQNx1_ASAP7_75t_L,99184,1247440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[124][70],DFFHQNx1_ASAP7_75t_L,1049584,1433200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][37],DFFHQNx1_ASAP7_75t_L,1447024,599440
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[29\]/latch,ICGx1_ASAP7_75t_L,838768,163120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][53],DFFHQNx1_ASAP7_75t_L,508720,55120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[10][43],DFFHQNx1_ASAP7_75t_L,945904,1601680
 rx_eq0/xgxs_rxd_barrel_reg[7],DFFASRHQNx1_ASAP7_75t_L,41296,335920
@@ -7930,8 +7996,12 @@ rx_eq0/xgxs_rxd_barrel_reg[14],DFFASRHQNx1_ASAP7_75t_L,51664,249520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[94][47],DFFHQNx1_ASAP7_75t_L,1172272,340240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][0],DFFHQNx1_ASAP7_75t_L,479344,819760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[86][14],DFFHQNx1_ASAP7_75t_L,271984,1083280
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[8\]/latch,ICGx1_ASAP7_75t_L,377392,76720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[115][60],DFFHQNx1_ASAP7_75t_L,1243120,106960
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[11\]/latch,ICGx1_ASAP7_75t_L,1673392,1191280
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[5\]/latch,ICGx1_ASAP7_75t_L,1663024,1208560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][61],DFFHQNx1_ASAP7_75t_L,1401232,50800
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[120\]/latch,ICGx1_ASAP7_75t_L,1279408,141520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][19],DFFHQNx1_ASAP7_75t_L,1177456,1053040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][66],DFFHQNx1_ASAP7_75t_L,1359760,958000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[93][2],DFFHQNx1_ASAP7_75t_L,1069456,910480
@@ -7987,6 +8057,7 @@ tx_dq0/crc32_d8_reg[24],DFFHQNx1_ASAP7_75t_L,1507504,1515280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[112][48],DFFHQNx1_ASAP7_75t_L,1251760,1787440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[83][35],DFFHQNx1_ASAP7_75t_L,1121296,677200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[120][23],DFFHQNx1_ASAP7_75t_L,1662160,1053040
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[10\]/latch,ICGx1_ASAP7_75t_L,377392,68080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[56][51],DFFHQNx1_ASAP7_75t_L,1661296,214960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][58],DFFHQNx1_ASAP7_75t_L,1619824,102640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[73][40],DFFHQNx1_ASAP7_75t_L,997744,1575760
@@ -8181,6 +8252,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[81][17],DFFHQNx1_ASAP7_75t_L,1237936,10
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[83][31],DFFHQNx1_ASAP7_75t_L,967504,461200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[106][45],DFFHQNx1_ASAP7_75t_L,1089328,409360
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[6][28],DFFHQNx1_ASAP7_75t_L,373072,500080
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[69\]/latch,ICGx1_ASAP7_75t_L,1294960,150160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][4],DFFHQNx1_ASAP7_75t_L,550192,983920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][36],DFFHQNx1_ASAP7_75t_L,1091056,573520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[11][13],DFFHQNx1_ASAP7_75t_L,874192,966640
@@ -8192,6 +8264,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][0],DFFHQNx1_ASAP7_75t_L,515632,85432
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[60][49],DFFHQNx1_ASAP7_75t_L,1644016,340240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[111][32],DFFHQNx1_ASAP7_75t_L,1019344,474160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[96][31],DFFHQNx1_ASAP7_75t_L,967504,456880
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[1\]/latch,ICGx1_ASAP7_75t_L,1243120,167440
 rx_eq0/crc32_d64_reg[11],DFFASRHQNx1_ASAP7_75t_L,161392,275440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[27][10],DFFHQNx1_ASAP7_75t_L,861232,698800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[40][27],DFFHQNx1_ASAP7_75t_L,360112,1178320
@@ -8471,6 +8544,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][51],DFFHQNx1_ASAP7_75t_L,881968,177
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][41],DFFHQNx1_ASAP7_75t_L,708304,348880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[57][23],DFFHQNx1_ASAP7_75t_L,1638832,703120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][25],DFFHQNx1_ASAP7_75t_L,1483312,681520
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[115\]/latch,ICGx1_ASAP7_75t_L,1250032,132880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][20],DFFHQNx1_ASAP7_75t_L,757552,1001200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][16],DFFHQNx1_ASAP7_75t_L,837904,850000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][26],DFFHQNx1_ASAP7_75t_L,634000,439600
@@ -8580,6 +8654,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[69][45],DFFHQNx1_ASAP7_75t_L,1431472,44
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][26],DFFHQNx1_ASAP7_75t_L,479344,1156720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][41],DFFHQNx1_ASAP7_75t_L,83632,1485040
 tx_dq0/xgxs_txd_reg[30],DFFASRHQNx1_ASAP7_75t_L,1743376,1441840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[35\]/latch,ICGx1_ASAP7_75t_L,809392,119920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][53],DFFHQNx1_ASAP7_75t_L,1250032,72400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[7][37],DFFHQNx1_ASAP7_75t_L,811120,1454800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][14],DFFHQNx1_ASAP7_75t_L,964912,992560
@@ -8721,6 +8796,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][56],DFFHQNx1_ASAP7_75t_L,1516144,4
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][51],DFFHQNx1_ASAP7_75t_L,1068592,297040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[117][30],DFFHQNx1_ASAP7_75t_L,1189552,1299280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[81][56],DFFHQNx1_ASAP7_75t_L,252976,1705360
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[14\]/latch,ICGx2_ASAP7_75t_SL,917392,1346800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[77][39],DFFHQNx1_ASAP7_75t_L,1538608,482800
 tx_dq0/xgxs_txd_reg[34],DFFASRHQNx1_ASAP7_75t_L,1742512,1355440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][11],DFFHQNx1_ASAP7_75t_L,603760,992560
@@ -8787,6 +8863,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[113][49],DFFHQNx1_ASAP7_75t_L,1432336,3
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[75][59],DFFHQNx1_ASAP7_75t_L,1019344,1739920
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[10][24],DFFHQNx1_ASAP7_75t_L,1396912,1679440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[36][2],DFFHQNx1_ASAP7_75t_L,447376,698800
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[9\]/latch,ICGx1_ASAP7_75t_L,1663888,1195600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][42],DFFHQNx1_ASAP7_75t_L,757552,301360
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][38],DFFHQNx1_ASAP7_75t_L,360112,361840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][43],DFFHQNx1_ASAP7_75t_L,772240,465520
@@ -8825,6 +8902,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[109][48],DFFHQNx1_ASAP7_75t_L,878512,22
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][17],DFFHQNx1_ASAP7_75t_L,734224,651280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[74][34],DFFHQNx1_ASAP7_75t_L,1244848,1269040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][50],DFFHQNx1_ASAP7_75t_L,531184,318640
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[41\]/latch,ICGx1_ASAP7_75t_SL,342832,1247440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][14],DFFHQNx1_ASAP7_75t_L,1639696,953680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[53][28],DFFHQNx1_ASAP7_75t_L,1690672,556240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[93][13],DFFHQNx1_ASAP7_75t_L,1246576,1130800
@@ -8844,6 +8922,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[106][44],DFFHQNx1_ASAP7_75t_L,1086736,4
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][62],DFFHQNx1_ASAP7_75t_L,1101424,1450480
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][30],DFFHQNx1_ASAP7_75t_L,1495408,1670800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[49][63],DFFHQNx1_ASAP7_75t_L,686704,1428880
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[85\]/latch,ICGx1_ASAP7_75t_L,1047856,163120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][54],DFFHQNx1_ASAP7_75t_L,1747696,119920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[95][26],DFFHQNx1_ASAP7_75t_L,1182640,616720
 tx_dq0/xgxs_txd_reg[7],DFFASRHQNx1_ASAP7_75t_L,1713136,1562800
@@ -8910,6 +8989,7 @@ tx_dq0/txhfifo_wdata_reg[6],DFFASRHQNx1_ASAP7_75t_L,1327792,1398640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[112][31],DFFHQNx1_ASAP7_75t_L,1093648,1286320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][19],DFFHQNx1_ASAP7_75t_L,813712,841360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[104][20],DFFHQNx1_ASAP7_75t_L,1201648,1130800
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[84\]/latch,ICGx1_ASAP7_75t_L,1031440,158800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[117][17],DFFHQNx1_ASAP7_75t_L,1516144,1018480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[75][66],DFFHQNx1_ASAP7_75t_L,1338160,945040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][0],DFFHQNx1_ASAP7_75t_L,1032304,919120
@@ -9085,6 +9165,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[124][71],DFFHQNx1_ASAP7_75t_L,1299280,2
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[24][51],DFFHQNx1_ASAP7_75t_L,479344,197680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[72][45],DFFHQNx1_ASAP7_75t_L,1535152,400720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[82][54],DFFHQNx1_ASAP7_75t_L,256432,1653520
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[18\]/latch,ICGx1_ASAP7_75t_L,776560,124240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][65],DFFHQNx1_ASAP7_75t_L,1328656,785200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][63],DFFHQNx1_ASAP7_75t_L,686704,150160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][20],DFFHQNx1_ASAP7_75t_L,1016752,1113520
@@ -9181,6 +9262,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][28],DFFHQNx1_ASAP7_75t_L,1146352,51
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[86][31],DFFHQNx1_ASAP7_75t_L,84496,1156720
 tx_dq0/xgmii_txd_reg[27],DFFASRHQNx1_ASAP7_75t_L,1770160,1415920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][45],DFFHQNx1_ASAP7_75t_L,458608,1536880
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[39\]/latch,ICGx1_ASAP7_75t_L,520816,1234480
 tx_dq0/xgxs_txd_reg[27],DFFASRHQNx1_ASAP7_75t_L,1759792,1424560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[49][8],DFFHQNx1_ASAP7_75t_L,659056,819760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[45][52],DFFHQNx1_ASAP7_75t_L,374800,1800400
@@ -9217,6 +9299,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][64],DFFHQNx1_ASAP7_75t_L,1250032,72
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][20],DFFHQNx1_ASAP7_75t_L,322096,534640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[102][59],DFFHQNx1_ASAP7_75t_L,965776,29200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[38][35],DFFHQNx1_ASAP7_75t_L,527728,1303600
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[27\]/latch,ICGx2_ASAP7_75t_SL,453424,1273360
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][71],DFFHQNx1_ASAP7_75t_L,86224,119920
 rx_eq0/xgxs_rxd_barrel_reg[46],DFFASRHQNx1_ASAP7_75t_L,54256,227920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[115][26],DFFHQNx1_ASAP7_75t_L,1307056,612400
@@ -9262,6 +9345,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][49],DFFHQNx1_ASAP7_75t_L,479344,284
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[127][32],DFFHQNx1_ASAP7_75t_L,1306192,452560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[91][41],DFFHQNx1_ASAP7_75t_L,841360,374800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[97][1],DFFHQNx1_ASAP7_75t_L,1019344,862960
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[79\]/latch,ICGx1_ASAP7_75t_L,938992,1385680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[74][16],DFFHQNx1_ASAP7_75t_L,1723504,1001200
 tx_dq0/xgmii_txd_reg[16],DFFASRHQNx1_ASAP7_75t_L,1770160,1506640
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[15][11],DFFHQNx1_ASAP7_75t_L,1379632,1796080
@@ -9314,6 +9398,7 @@ tx_dq0/xgmii_txd_reg[30],DFFASRHQNx1_ASAP7_75t_L,1770160,1390000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[40][57],DFFHQNx1_ASAP7_75t_L,734224,42160
 tx_dq0/xgxs_txd_barrel_reg[38],DFFASRHQNx1_ASAP7_75t_L,1702768,1506640
 tx_dq0/crc32_tx_reg[13],DFFHQNx1_ASAP7_75t_L,1643152,1536880
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[126\]/latch,ICGx2_ASAP7_75t_SL,843088,1342480
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][22],DFFHQNx1_ASAP7_75t_L,1347664,1714000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[86][65],DFFHQNx1_ASAP7_75t_L,1187824,767920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[28][17],DFFHQNx1_ASAP7_75t_L,367888,893200
@@ -9328,6 +9413,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[54][39],DFFHQNx1_ASAP7_75t_L,1604272,53
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][9],DFFHQNx1_ASAP7_75t_L,1412464,711760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[47][51],DFFHQNx1_ASAP7_75t_L,347152,1679440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][55],DFFHQNx1_ASAP7_75t_L,498352,1683760
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[73\]/latch,ICGx1_ASAP7_75t_L,1309648,180400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][36],DFFHQNx1_ASAP7_75t_L,1093648,586480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][43],DFFHQNx1_ASAP7_75t_L,1604272,469840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[19][12],DFFHQNx1_ASAP7_75t_L,790384,621040
@@ -9448,6 +9534,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[54][1],DFFHQNx1_ASAP7_75t_L,1483312,932
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][50],DFFHQNx1_ASAP7_75t_L,1148080,1778800
 tx_dq0/shift_crc_data_reg[3],DFFASRHQNx1_ASAP7_75t_L,1407280,1446160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[127][2],DFFHQNx1_ASAP7_75t_L,1498864,940720
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[116\]/latch,ICGx1_ASAP7_75t_L,1275952,124240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][53],DFFHQNx1_ASAP7_75t_L,1187824,1731280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[97][39],DFFHQNx1_ASAP7_75t_L,913072,435280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[85][14],DFFHQNx1_ASAP7_75t_L,1068592,819760
@@ -9577,11 +9664,13 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[75][46],DFFHQNx1_ASAP7_75t_L,1537744,26
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[24][53],DFFHQNx1_ASAP7_75t_L,498352,37840
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][24],DFFHQNx1_ASAP7_75t_L,427504,396400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[95][43],DFFHQNx1_ASAP7_75t_L,1172272,495760
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[2\]/latch,ICGx2_ASAP7_75t_SL,714352,1299280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[19][17],DFFHQNx1_ASAP7_75t_L,449968,1061680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][21],DFFHQNx1_ASAP7_75t_L,1715728,932080
 tx_dq0/txhfifo_wstatus_reg[1],DFFASRHQNx1_ASAP7_75t_L,1303600,1420240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][31],DFFHQNx1_ASAP7_75t_L,945904,443920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[34][13],DFFHQNx1_ASAP7_75t_L,475888,875920
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[127\]/latch,ICGx1_ASAP7_75t_L,1308784,189040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[27][27],DFFHQNx1_ASAP7_75t_L,395536,1208560
 rx_eq0/xgxs_rxd_barrel_d1_reg[20],DFFASRHQNx1_ASAP7_75t_L,152752,413680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][4],DFFHQNx1_ASAP7_75t_L,498352,789520
@@ -9633,6 +9722,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[105][11],DFFHQNx1_ASAP7_75t_L,1172272,9
 tx_dq0/crc32_d64_reg[4],DFFHQNx1_ASAP7_75t_L,1379632,1498000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[34][36],DFFHQNx1_ASAP7_75t_L,583024,1515280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][21],DFFHQNx1_ASAP7_75t_L,64624,1100560
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[121\]/latch,ICGx1_ASAP7_75t_L,1289776,158800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[109][54],DFFHQNx1_ASAP7_75t_L,85360,1714000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][5],DFFHQNx1_ASAP7_75t_L,219280,720400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][30],DFFHQNx1_ASAP7_75t_L,1743376,612400
@@ -9944,6 +10034,7 @@ rx_dq0/pkt_rx_data_reg[59],DFFASRHQNx1_ASAP7_75t_L,1770160,271120
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][32],DFFHQNx1_ASAP7_75t_L,1567984,1282000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][7],DFFHQNx1_ASAP7_75t_L,707440,880240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][58],DFFHQNx1_ASAP7_75t_L,463792,1765840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[105\]/latch,ICGx1_ASAP7_75t_L,1101424,132880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[10][4],DFFHQNx1_ASAP7_75t_L,1345072,841360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[122][33],DFFHQNx1_ASAP7_75t_L,1308784,413680
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][35],DFFHQNx1_ASAP7_75t_L,321232,392080
@@ -9961,6 +10052,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[1][43],DFFHQNx1_ASAP7_75t_L,869008,1459
 wishbone_if0/wb_dat_o_reg[5],DFFASRHQNx1_ASAP7_75t_L,88816,780880
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[7][60],DFFHQNx1_ASAP7_75t_L,1742512,1675120
 wishbone_if0/wb_dat_o_reg[6],DFFASRHQNx1_ASAP7_75t_L,88816,776560
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[60\]/latch,ICGx2_ASAP7_75t_SL,706576,1212880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][56],DFFHQNx1_ASAP7_75t_L,1034032,81040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][21],DFFHQNx1_ASAP7_75t_L,271120,862960
 wishbone_if0/cpureg_int_pending_reg[0],DFFASRHQNx1_ASAP7_75t_L,31792,742000
@@ -9973,6 +10065,7 @@ wishbone_if0/cpureg_int_pending_reg[5],DFFASRHQNx1_ASAP7_75t_L,38704,754960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[5][15],DFFHQNx1_ASAP7_75t_L,773104,923440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[127][71],DFFHQNx1_ASAP7_75t_L,983056,1454800
 wishbone_if0/cpureg_int_pending_reg[6],DFFASRHQNx1_ASAP7_75t_L,85360,754960
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[83\]/latch,ICGx1_ASAP7_75t_L,1016752,163120
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[15][43],DFFHQNx1_ASAP7_75t_L,1381360,1390000
 wishbone_if0/cpureg_int_pending_reg[8],DFFASRHQNx1_ASAP7_75t_L,84496,707440
 wishbone_if0/cpureg_int_mask_reg[3],DFFASRHQNx1_ASAP7_75t_L,54256,733360
@@ -10108,6 +10201,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[114][37],DFFHQNx1_ASAP7_75t_L,1516144,5
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[120][29],DFFHQNx1_ASAP7_75t_L,1360624,569200
 tx_dq0/xgmii_txd_reg[59],DFFASRHQNx1_ASAP7_75t_L,1744240,1186960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_rdata_reg[38],DFFASRHQNx1_ASAP7_75t_L,1764112,478480
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[81\]/latch,ICGx1_ASAP7_75t_SL,188176,1368400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[51][52],DFFHQNx1_ASAP7_75t_L,1742512,219280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[92][10],DFFHQNx1_ASAP7_75t_L,1205104,845680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[51][6],DFFHQNx1_ASAP7_75t_L,686704,785200
@@ -10329,10 +10423,12 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][20],DFFHQNx1_ASAP7_75t_L,479344,534
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][35],DFFHQNx1_ASAP7_75t_L,1498000,664240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][39],DFFHQNx1_ASAP7_75t_L,1535152,521680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][29],DFFHQNx1_ASAP7_75t_L,1120432,1161040
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[36\]/latch,ICGx1_ASAP7_75t_L,758416,137200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[114][32],DFFHQNx1_ASAP7_75t_L,1288912,474160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][47],DFFHQNx1_ASAP7_75t_L,188176,1627600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][70],DFFHQNx1_ASAP7_75t_L,826672,292720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[83][12],DFFHQNx1_ASAP7_75t_L,342832,1091920
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[19\]/latch,ICGx1_ASAP7_75t_L,446512,1238800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][40],DFFHQNx1_ASAP7_75t_L,1404688,487120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][41],DFFHQNx1_ASAP7_75t_L,1412464,405040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[70][43],DFFHQNx1_ASAP7_75t_L,1412464,534640
@@ -10471,6 +10567,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[12][47],DFFHQNx1_ASAP7_75t_L,1690672,30
 tx_dq0/ifg_deficit_reg[2],DFFASRHQNx1_ASAP7_75t_L,1649200,1312240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][58],DFFHQNx1_ASAP7_75t_L,1485040,46480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[69][48],DFFHQNx1_ASAP7_75t_L,1153264,1696720
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[47\]/latch,ICGx2_ASAP7_75t_SL,347152,1230160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[95][56],DFFHQNx1_ASAP7_75t_L,1101424,89680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][51],DFFHQNx1_ASAP7_75t_L,1084144,301360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][9],DFFHQNx1_ASAP7_75t_L,1555888,1074640
@@ -10521,6 +10618,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[113][16],DFFHQNx1_ASAP7_75t_L,1016752,9
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][61],DFFHQNx1_ASAP7_75t_L,406768,1325200
 rx_eq0/xgxs_rxd_barrel_d1_reg[25],DFFASRHQNx1_ASAP7_75t_L,88816,301360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[98][25],DFFHQNx1_ASAP7_75t_L,1137712,707440
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[89\]/latch,ICGx2_ASAP7_75t_SL,192496,1316560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[98][27],DFFHQNx1_ASAP7_75t_L,212368,1165360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[62][64],DFFHQNx1_ASAP7_75t_L,1225840,724720
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][70],DFFHQNx1_ASAP7_75t_L,138064,85360
@@ -10583,6 +10681,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][71],DFFHQNx1_ASAP7_75t_L,1301008,2
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[83][53],DFFHQNx1_ASAP7_75t_L,1032304,227920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][2],DFFHQNx1_ASAP7_75t_L,479344,759280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[122][4],DFFHQNx1_ASAP7_75t_L,1409872,927760
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[101\]/latch,ICGx1_ASAP7_75t_L,1084144,141520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][49],DFFHQNx1_ASAP7_75t_L,1656976,258160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[122][14],DFFHQNx1_ASAP7_75t_L,1638832,949360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[91][60],DFFHQNx1_ASAP7_75t_L,865552,119920
@@ -10653,6 +10752,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][12],DFFHQNx1_ASAP7_75t_L,970096,111
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[122][60],DFFHQNx1_ASAP7_75t_L,1308784,89680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][47],DFFHQNx1_ASAP7_75t_L,568336,1627600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][17],DFFHQNx1_ASAP7_75t_L,790384,672880
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[98\]/latch,ICGx1_ASAP7_75t_L,1068592,141520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][25],DFFHQNx1_ASAP7_75t_L,1656112,685840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][7],DFFHQNx1_ASAP7_75t_L,941584,608080
 tx_dq0/curr_state_reg[2],DFFASRHQNx1_ASAP7_75t_L,1700176,1307920
@@ -10909,6 +11009,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][48],DFFHQNx1_ASAP7_75t_L,1483312,3
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[31][58],DFFHQNx1_ASAP7_75t_L,551056,1787440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][2],DFFHQNx1_ASAP7_75t_L,550192,819760
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][43],DFFHQNx1_ASAP7_75t_L,1448752,491440
+tx_dq0\/clk_gate_shift_crc_cnt_reg/latch,ICGx1_ASAP7_75t_L,1555024,1441840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][50],DFFHQNx1_ASAP7_75t_L,1407280,331600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][55],DFFHQNx1_ASAP7_75t_L,1395184,132880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[120][22],DFFHQNx1_ASAP7_75t_L,1657840,962320
@@ -10923,6 +11024,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[113][4],DFFHQNx1_ASAP7_75t_L,653872,101
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[51][10],DFFHQNx1_ASAP7_75t_L,1495408,785200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][26],DFFHQNx1_ASAP7_75t_L,1200784,1195600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][5],DFFHQNx1_ASAP7_75t_L,1431472,1070320
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[109\]/latch,ICGx2_ASAP7_75t_SL,135472,1316560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][23],DFFHQNx1_ASAP7_75t_L,1153264,1104880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][66],DFFHQNx1_ASAP7_75t_L,1379632,910480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[25][12],DFFHQNx1_ASAP7_75t_L,375664,862960
@@ -10991,6 +11093,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][10],DFFHQNx1_ASAP7_75t_L,1153264,8
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[73][24],DFFHQNx1_ASAP7_75t_L,1360624,655600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][33],DFFHQNx1_ASAP7_75t_L,769648,1251760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[84][7],DFFHQNx1_ASAP7_75t_L,57712,1001200
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[3\]/latch,ICGx1_ASAP7_75t_L,1251760,193360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[70][35],DFFHQNx1_ASAP7_75t_L,1120432,1169680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][44],DFFHQNx1_ASAP7_75t_L,1504912,422320
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[61][50],DFFHQNx1_ASAP7_75t_L,1586992,249520
@@ -11099,6 +11202,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[8][57],DFFHQNx1_ASAP7_75t_L,1714864,102
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][0],DFFHQNx1_ASAP7_75t_L,214960,491440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][16],DFFHQNx1_ASAP7_75t_L,520816,586480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[82][44],DFFHQNx1_ASAP7_75t_L,1128208,443920
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[93\]/latch,ICGx2_ASAP7_75t_SL,189040,1377040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][14],DFFHQNx1_ASAP7_75t_L,1513552,949360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[81][41],DFFHQNx1_ASAP7_75t_L,923440,318640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][15],DFFHQNx1_ASAP7_75t_L,1775344,1018480
@@ -11286,6 +11390,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[9][14],DFFHQNx1_ASAP7_75t_L,1495408,742
 tx_dq0/shift_crc_data_reg[61],DFFASRHQNx1_ASAP7_75t_L,1303600,1580080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[114][53],DFFHQNx1_ASAP7_75t_L,1239664,85360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][5],DFFHQNx1_ASAP7_75t_L,395536,737680
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[45\]/latch,ICGx1_ASAP7_75t_L,833584,141520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][39],DFFHQNx1_ASAP7_75t_L,1639696,452560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[45][22],DFFHQNx1_ASAP7_75t_L,321232,1040080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][55],DFFHQNx1_ASAP7_75t_L,602896,55120
@@ -11377,6 +11482,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[112][2],DFFHQNx1_ASAP7_75t_L,1498864,97
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[85][5],DFFHQNx1_ASAP7_75t_L,1069456,966640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][26],DFFHQNx1_ASAP7_75t_L,1187824,586480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][6],DFFHQNx1_ASAP7_75t_L,1135984,1122160
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[4\]/latch,ICGx1_ASAP7_75t_L,1673392,1234480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[14][45],DFFHQNx1_ASAP7_75t_L,913072,1601680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][40],DFFHQNx1_ASAP7_75t_L,938992,405040
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][50],DFFHQNx1_ASAP7_75t_L,1619824,1787440
@@ -11449,6 +11555,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][9],DFFHQNx1_ASAP7_75t_L,1552432,122
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][63],DFFHQNx1_ASAP7_75t_L,1153264,1420240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[69][38],DFFHQNx1_ASAP7_75t_L,1567984,573520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[111][15],DFFHQNx1_ASAP7_75t_L,1175728,992560
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[56\]/latch,ICGx2_ASAP7_75t_SL,727312,1277680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[111][16],DFFHQNx1_ASAP7_75t_L,1173136,979600
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][51],DFFHQNx1_ASAP7_75t_L,1536016,1726960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[111][17],DFFHQNx1_ASAP7_75t_L,1172272,1031440
@@ -11593,6 +11700,7 @@ rx_eq0/xgmii_rxd_d1_reg[36],DFFASRHQNx1_ASAP7_75t_L,47344,271120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][1],DFFHQNx1_ASAP7_75t_L,967504,629680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[97][20],DFFHQNx1_ASAP7_75t_L,145840,1035760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[46][59],DFFHQNx1_ASAP7_75t_L,342832,1718320
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[13\]/latch,ICGx1_ASAP7_75t_L,360112,55120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[10][66],DFFHQNx1_ASAP7_75t_L,1308784,811120
 tx_dq0/txhfifo_rdata_d1_reg[22],DFFASRHQNx1_ASAP7_75t_L,1638832,1584400
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[106][36],DFFHQNx1_ASAP7_75t_L,1120432,586480
@@ -11773,6 +11881,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][59],DFFHQNx1_ASAP7_75t_L,936400,150
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[125][20],DFFHQNx1_ASAP7_75t_L,809392,1070320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[62][43],DFFHQNx1_ASAP7_75t_L,842224,1631920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][37],DFFHQNx1_ASAP7_75t_L,1121296,556240
+tx_dq0\/clk_gate_ifg_deficit_reg/latch,ICGx1_ASAP7_75t_L,1661296,1316560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[49][52],DFFHQNx1_ASAP7_75t_L,1742512,236560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[87][32],DFFHQNx1_ASAP7_75t_L,47344,1178320
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][45],DFFHQNx1_ASAP7_75t_L,1497136,413680
@@ -11876,6 +11985,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[8][11],DFFHQNx1_ASAP7_75t_L,634864,9320
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[111][2],DFFHQNx1_ASAP7_75t_L,997744,871600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][35],DFFHQNx1_ASAP7_75t_L,1068592,698800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[105][0],DFFHQNx1_ASAP7_75t_L,980464,888880
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[111\]/latch,ICGx1_ASAP7_75t_L,1103152,150160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[105][5],DFFHQNx1_ASAP7_75t_L,1101424,1027120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[91][61],DFFHQNx1_ASAP7_75t_L,290992,1459120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[79][48],DFFHQNx1_ASAP7_75t_L,1496272,266800
@@ -12010,6 +12120,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][14],DFFHQNx1_ASAP7_75t_L,1085008,8
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][17],DFFHQNx1_ASAP7_75t_L,1148080,996880
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[6][46],DFFHQNx1_ASAP7_75t_L,372208,253840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][2],DFFHQNx1_ASAP7_75t_L,1485904,1001200
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[16\]/latch,ICGx1_ASAP7_75t_SL,373072,1247440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[122][57],DFFHQNx1_ASAP7_75t_L,1120432,1783120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][19],DFFHQNx1_ASAP7_75t_L,1327792,1009840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][22],DFFHQNx1_ASAP7_75t_L,1308784,923440
@@ -12102,6 +12213,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[54][36],DFFHQNx1_ASAP7_75t_L,1669936,60
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][18],DFFHQNx1_ASAP7_75t_L,1281136,1027120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[49][18],DFFHQNx1_ASAP7_75t_L,837904,884560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[56][57],DFFHQNx1_ASAP7_75t_L,773968,1765840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[41\]/latch,ICGx1_ASAP7_75t_L,809392,145840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][34],DFFHQNx1_ASAP7_75t_L,982192,383440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[8][61],DFFHQNx1_ASAP7_75t_L,894064,1450480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[124][14],DFFHQNx1_ASAP7_75t_L,1599088,962320
@@ -12362,6 +12474,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[50][21],DFFHQNx1_ASAP7_75t_L,931216,850
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[96][38],DFFHQNx1_ASAP7_75t_L,1068592,439600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[32][41],DFFHQNx1_ASAP7_75t_L,678064,366160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[96][40],DFFHQNx1_ASAP7_75t_L,926032,422320
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[4\]/latch,ICGx1_ASAP7_75t_L,1233616,141520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[79][38],DFFHQNx1_ASAP7_75t_L,1510960,491440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[96][46],DFFHQNx1_ASAP7_75t_L,1049584,348880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][35],DFFHQNx1_ASAP7_75t_L,656464,1182640
@@ -12430,6 +12543,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[95][42],DFFHQNx1_ASAP7_75t_L,862096,318
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][45],DFFHQNx1_ASAP7_75t_L,1447888,426640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[87][55],DFFHQNx1_ASAP7_75t_L,945904,158800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[95][57],DFFHQNx1_ASAP7_75t_L,1084144,89680
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[48\]/latch,ICGx1_ASAP7_75t_SL,705712,1269040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[1][21],DFFHQNx1_ASAP7_75t_L,1759792,845680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[95][69],DFFHQNx1_ASAP7_75t_L,878512,206320
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[63][25],DFFHQNx1_ASAP7_75t_L,1618096,698800
@@ -12507,6 +12621,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[6][9],DFFHQNx1_ASAP7_75t_L,157072,69016
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][66],DFFHQNx1_ASAP7_75t_L,1275952,793840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][70],DFFHQNx1_ASAP7_75t_L,1256944,322960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][71],DFFHQNx1_ASAP7_75t_L,1243984,253840
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[29\]/latch,ICGx2_ASAP7_75t_SL,506992,1294960
 rx_hold_fifo0/fifo0/ctrl0/wr_ptr_reg[3],DFFASRHQNx1_ASAP7_75t_L,446512,33520
 rx_hold_fifo0/fifo0/ctrl0/wr_ptr_reg[2],DFFASRHQNx1_ASAP7_75t_L,422320,29200
 rx_hold_fifo0/fifo0/ctrl0/wr_ptr_reg[1],DFFASRHQNx1_ASAP7_75t_L,394672,24880
@@ -12725,8 +12840,10 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][8],DFFHQNx1_ASAP7_75t_L,348016,6512
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[6][61],DFFHQNx1_ASAP7_75t_L,1399504,1355440
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][9],DFFHQNx1_ASAP7_75t_L,159664,672880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][42],DFFHQNx1_ASAP7_75t_L,94000,1480720
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[15\]/latch,ICGx2_ASAP7_75t_SL,843088,1368400
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][11],DFFHQNx1_ASAP7_75t_L,262480,664240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][48],DFFHQNx1_ASAP7_75t_L,658192,1783120
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[33\]/latch,ICGx1_ASAP7_75t_L,510448,1195600
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][13],DFFHQNx1_ASAP7_75t_L,140656,672880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][46],DFFHQNx1_ASAP7_75t_L,724720,318640
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][14],DFFHQNx1_ASAP7_75t_L,446512,612400
@@ -12875,6 +12992,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][31],DFFHQNx1_ASAP7_75t_L,320368,383
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[94][31],DFFHQNx1_ASAP7_75t_L,970096,487120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[70][53],DFFHQNx1_ASAP7_75t_L,1174000,1748560
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][38],DFFHQNx1_ASAP7_75t_L,372208,374800
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[7\]/latch,ICGx1_ASAP7_75t_L,351472,42160
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][39],DFFHQNx1_ASAP7_75t_L,360112,145840
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[13][69],DFFHQNx1_ASAP7_75t_L,218416,124240
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][40],DFFHQNx1_ASAP7_75t_L,373936,322960
@@ -12892,6 +13010,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][47],DFFHQNx1_ASAP7_75t_L,342832,167
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][48],DFFHQNx1_ASAP7_75t_L,254704,124240
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][51],DFFHQNx1_ASAP7_75t_L,355792,128560
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][52],DFFHQNx1_ASAP7_75t_L,446512,184720
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[15\]/latch,ICGx1_ASAP7_75t_L,351472,46480
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][55],DFFHQNx1_ASAP7_75t_L,254704,72400
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][59],DFFHQNx1_ASAP7_75t_L,116464,85360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][41],DFFHQNx1_ASAP7_75t_L,1642288,405040
@@ -12922,6 +13041,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][19],DFFHQNx1_ASAP7_75t_L,214096,94
 tx_data_fifo0/fifo0/genblk2.mem0/rdata_reg[44],DFFASRHQNx1_ASAP7_75t_L,1297552,1662160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[9][8],DFFHQNx1_ASAP7_75t_L,668560,945040
 tx_dq0/shift_crc_data_reg[0],DFFASRHQNx1_ASAP7_75t_L,1407280,1441840
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[114\]/latch,ICGx2_ASAP7_75t_SL,983056,1325200
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[11][16],DFFHQNx1_ASAP7_75t_L,196816,569200
 tx_data_fifo0/fifo0/ctrl0/rd_ptr_reg[6],DFFASRHQNx1_ASAP7_75t_L,629680,1307920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[117][44],DFFHQNx1_ASAP7_75t_L,1224112,1606000
@@ -13001,6 +13121,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[10][33],DFFHQNx1_ASAP7_75t_L,353200,227
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[94][46],DFFHQNx1_ASAP7_75t_L,165712,1536880
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[10][34],DFFHQNx1_ASAP7_75t_L,351472,202000
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[10][35],DFFHQNx1_ASAP7_75t_L,317776,396400
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[99\]/latch,ICGx2_ASAP7_75t_SL,140656,1238800
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[10][36],DFFHQNx1_ASAP7_75t_L,426640,348880
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[10][39],DFFHQNx1_ASAP7_75t_L,373936,158800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[13][13],DFFHQNx1_ASAP7_75t_L,941584,923440
@@ -13031,6 +13152,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][17],DFFHQNx1_ASAP7_75t_L,187312,5605
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[96][2],DFFHQNx1_ASAP7_75t_L,191632,793840
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[10][70],DFFHQNx1_ASAP7_75t_L,138928,89680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][55],DFFHQNx1_ASAP7_75t_L,945904,167440
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[13\]/latch,ICGx1_ASAP7_75t_L,1661296,1212880
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[10][71],DFFHQNx1_ASAP7_75t_L,116464,128560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][31],DFFHQNx1_ASAP7_75t_L,100912,1195600
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][48],DFFHQNx1_ASAP7_75t_L,290992,111280
@@ -13100,8 +13222,10 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][45],DFFHQNx1_ASAP7_75t_L,399856,2149
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][46],DFFHQNx1_ASAP7_75t_L,306544,232240
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][47],DFFHQNx1_ASAP7_75t_L,290992,167440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][16],DFFHQNx1_ASAP7_75t_L,1174864,988240
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[79\]/latch,ICGx1_ASAP7_75t_L,1310512,184720
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][48],DFFHQNx1_ASAP7_75t_L,168304,111280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][70],DFFHQNx1_ASAP7_75t_L,52528,1420240
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[116\]/latch,ICGx1_ASAP7_75t_L,993424,1402960
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][49],DFFHQNx1_ASAP7_75t_L,394672,158800
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][51],DFFHQNx1_ASAP7_75t_L,306544,132880
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][52],DFFHQNx1_ASAP7_75t_L,394672,180400
@@ -13124,6 +13248,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][70],DFFHQNx1_ASAP7_75t_L,109552,3784
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[85][62],DFFHQNx1_ASAP7_75t_L,271120,1333840
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][71],DFFHQNx1_ASAP7_75t_L,87952,111280
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[29][43],DFFHQNx1_ASAP7_75t_L,814576,452560
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[124\]/latch,ICGx1_ASAP7_75t_L,1279408,184720
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][0],DFFHQNx1_ASAP7_75t_L,213232,517360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[77][12],DFFHQNx1_ASAP7_75t_L,945904,1096240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][66],DFFHQNx1_ASAP7_75t_L,1101424,1359760
@@ -13176,6 +13301,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][42],DFFHQNx1_ASAP7_75t_L,426640,2797
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][43],DFFHQNx1_ASAP7_75t_L,354928,322960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][38],DFFHQNx1_ASAP7_75t_L,1120432,1493680
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][44],DFFHQNx1_ASAP7_75t_L,342832,331600
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[26\]/latch,ICGx1_ASAP7_75t_L,836176,189040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[19][41],DFFHQNx1_ASAP7_75t_L,446512,1554160
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][48],DFFHQNx1_ASAP7_75t_L,290992,124240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[127][23],DFFHQNx1_ASAP7_75t_L,809392,1048720
@@ -13223,6 +13349,7 @@ tx_dq0/shift_crc_data_reg[5],DFFASRHQNx1_ASAP7_75t_L,1355440,1502320
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[126][24],DFFHQNx1_ASAP7_75t_L,1379632,616720
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[7][22],DFFHQNx1_ASAP7_75t_L,187312,521680
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[7][26],DFFHQNx1_ASAP7_75t_L,411952,435280
+tx_dq0\/clk_gate_byte_cnt_reg/latch,ICGx1_ASAP7_75t_L,1310512,1351120
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[7][27],DFFHQNx1_ASAP7_75t_L,411952,374800
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[7][28],DFFHQNx1_ASAP7_75t_L,355792,452560
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[7][29],DFFHQNx1_ASAP7_75t_L,411952,461200
@@ -13299,6 +13426,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][5],DFFHQNx1_ASAP7_75t_L,712624,1087
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[6][48],DFFHQNx1_ASAP7_75t_L,254704,132880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][15],DFFHQNx1_ASAP7_75t_L,1694992,854320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[117][3],DFFHQNx1_ASAP7_75t_L,735088,1048720
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[105\]/latch,ICGx1_ASAP7_75t_SL,92272,1290640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][29],DFFHQNx1_ASAP7_75t_L,893200,1238800
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[6][49],DFFHQNx1_ASAP7_75t_L,446512,163120
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[6][50],DFFHQNx1_ASAP7_75t_L,271984,98320
@@ -13435,6 +13563,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[39][6],DFFHQNx1_ASAP7_75t_L,996880,6728
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][55],DFFHQNx1_ASAP7_75t_L,271984,72400
 tx_dq0/crc32_d8_reg[18],DFFHQNx1_ASAP7_75t_L,1515280,1536880
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][57],DFFHQNx1_ASAP7_75t_L,411952,119920
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[13\]/latch,ICGx1_ASAP7_75t_L,1224976,158800
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][60],DFFHQNx1_ASAP7_75t_L,190768,72400
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][12],DFFHQNx1_ASAP7_75t_L,1491088,1191280
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][61],DFFHQNx1_ASAP7_75t_L,290992,63760
@@ -13531,6 +13660,7 @@ rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][15],DFFHQNx1_ASAP7_75t_L,290992,5044
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][17],DFFHQNx1_ASAP7_75t_L,189904,621040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][29],DFFHQNx1_ASAP7_75t_L,1068592,577840
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][19],DFFHQNx1_ASAP7_75t_L,143248,621040
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[39\]/latch,ICGx1_ASAP7_75t_L,776560,132880
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][20],DFFHQNx1_ASAP7_75t_L,314320,517360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][12],DFFHQNx1_ASAP7_75t_L,1224112,1061680
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][21],DFFHQNx1_ASAP7_75t_L,151024,616720
@@ -14236,6 +14366,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[105][22],DFFHQNx1_ASAP7_75t_L,252976,83
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][66],DFFHQNx1_ASAP7_75t_L,965776,1454800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][55],DFFHQNx1_ASAP7_75t_L,674608,1770160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[31][42],DFFHQNx1_ASAP7_75t_L,573520,1610320
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[64\]/latch,ICGx2_ASAP7_75t_SL,916528,1385680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[122][1],DFFHQNx1_ASAP7_75t_L,530320,958000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][41],DFFHQNx1_ASAP7_75t_L,1431472,387760
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][50],DFFHQNx1_ASAP7_75t_L,1360624,310000
@@ -14325,6 +14456,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][14],DFFHQNx1_ASAP7_75t_L,878512,10
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[24][34],DFFHQNx1_ASAP7_75t_L,358384,1273360
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][30],DFFHQNx1_ASAP7_75t_L,1153264,668560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][18],DFFHQNx1_ASAP7_75t_L,842224,1009840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[64\]/latch,ICGx1_ASAP7_75t_L,1310512,150160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][19],DFFHQNx1_ASAP7_75t_L,878512,1035760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[50][8],DFFHQNx1_ASAP7_75t_L,707440,815440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[122][5],DFFHQNx1_ASAP7_75t_L,528592,962320
@@ -14567,6 +14699,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][51],DFFHQNx1_ASAP7_75t_L,1276816,1
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][53],DFFHQNx1_ASAP7_75t_L,1251760,1726960
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][15],DFFHQNx1_ASAP7_75t_L,1567984,1610320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][55],DFFHQNx1_ASAP7_75t_L,1239664,1739920
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[42\]/latch,ICGx1_ASAP7_75t_L,809392,132880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][56],DFFHQNx1_ASAP7_75t_L,1275952,1705360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][58],DFFHQNx1_ASAP7_75t_L,1256944,1705360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[118][62],DFFHQNx1_ASAP7_75t_L,1183504,1368400
@@ -14634,6 +14767,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[117][62],DFFHQNx1_ASAP7_75t_L,1183504,1
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[12][34],DFFHQNx1_ASAP7_75t_L,1690672,1623280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][0],DFFHQNx1_ASAP7_75t_L,634864,1053040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][2],DFFHQNx1_ASAP7_75t_L,679792,1053040
+rx_data_fifo0\/fifo0\/ctrl0\/clk_gate_wr_ptr_reg/latch,ICGx1_ASAP7_75t_L,1103152,124240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][58],DFFHQNx1_ASAP7_75t_L,100912,1783120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[38][31],DFFHQNx1_ASAP7_75t_L,499216,1282000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][3],DFFHQNx1_ASAP7_75t_L,737680,1053040
@@ -14653,6 +14787,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[35][71],DFFHQNx1_ASAP7_75t_L,412816,143
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][31],DFFHQNx1_ASAP7_75t_L,1130800,1282000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][32],DFFHQNx1_ASAP7_75t_L,1127344,1333840
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[126][56],DFFHQNx1_ASAP7_75t_L,1021072,1748560
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[75\]/latch,ICGx1_ASAP7_75t_L,1276816,189040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][33],DFFHQNx1_ASAP7_75t_L,1127344,1346800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][34],DFFHQNx1_ASAP7_75t_L,1189552,1333840
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][37],DFFHQNx1_ASAP7_75t_L,1237072,1610320
@@ -14746,6 +14881,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[92][38],DFFHQNx1_ASAP7_75t_L,209776,147
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[49][17],DFFHQNx1_ASAP7_75t_L,833584,811120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[114][19],DFFHQNx1_ASAP7_75t_L,919984,1014160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[114][21],DFFHQNx1_ASAP7_75t_L,924304,988240
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[72\]/latch,ICGx1_ASAP7_75t_L,1292368,189040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][59],DFFHQNx1_ASAP7_75t_L,1093648,1761520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[114][25],DFFHQNx1_ASAP7_75t_L,1148944,1307920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][46],DFFHQNx1_ASAP7_75t_L,1151536,1528240
@@ -15080,6 +15216,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[109][29],DFFHQNx1_ASAP7_75t_L,87952,134
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[109][30],DFFHQNx1_ASAP7_75t_L,86224,1329520
 sync_clk_wb0/meta_sync0/meta[5].meta_sync_single0/genblk1.edg2_reg,DFFASRHQNx1_ASAP7_75t_L,85360,681520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[109][32],DFFHQNx1_ASAP7_75t_L,94000,1312240
+rx_hold_fifo0\/fifo0\/ctrl0\/clk_gate_rd_ptr_reg/latch,ICGx1_ASAP7_75t_L,446512,76720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[109][33],DFFHQNx1_ASAP7_75t_L,85360,1325200
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[11][60],DFFHQNx1_ASAP7_75t_L,1692400,1666480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[109][34],DFFHQNx1_ASAP7_75t_L,87088,1355440
@@ -15141,6 +15278,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][34],DFFHQNx1_ASAP7_75t_L,98320,135
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[117][33],DFFHQNx1_ASAP7_75t_L,1293232,439600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][38],DFFHQNx1_ASAP7_75t_L,116464,1536880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][8],DFFHQNx1_ASAP7_75t_L,88816,962320
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[50\]/latch,ICGx2_ASAP7_75t_SL,809392,1264720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][39],DFFHQNx1_ASAP7_75t_L,36976,1541200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[108][45],DFFHQNx1_ASAP7_75t_L,47344,1536880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[27][42],DFFHQNx1_ASAP7_75t_L,822352,322960
@@ -15220,6 +15358,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][57],DFFHQNx1_ASAP7_75t_L,116464,17
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][60],DFFHQNx1_ASAP7_75t_L,204592,1329520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][63],DFFHQNx1_ASAP7_75t_L,167440,1355440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][66],DFFHQNx1_ASAP7_75t_L,187312,1329520
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[17\]/latch,ICGx1_ASAP7_75t_L,810256,106960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][71],DFFHQNx1_ASAP7_75t_L,152752,1359760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][0],DFFHQNx1_ASAP7_75t_L,550192,871600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[7][5],DFFHQNx1_ASAP7_75t_L,583024,802480
@@ -15411,6 +15550,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][12],DFFHQNx1_ASAP7_75t_L,239152,11
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][13],DFFHQNx1_ASAP7_75t_L,116464,1091920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][39],DFFHQNx1_ASAP7_75t_L,875920,426640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[57][53],DFFHQNx1_ASAP7_75t_L,759280,1778800
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[7\]/latch,ICGx2_ASAP7_75t_SL,757552,1221520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[88][14],DFFHQNx1_ASAP7_75t_L,1022800,776560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][14],DFFHQNx1_ASAP7_75t_L,135472,1083280
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][59],DFFHQNx1_ASAP7_75t_L,1772752,1731280
@@ -15438,6 +15578,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[49][49],DFFHQNx1_ASAP7_75t_L,685840,174
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][34],DFFHQNx1_ASAP7_75t_L,239152,1199920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][36],DFFHQNx1_ASAP7_75t_L,195952,1588720
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][16],DFFHQNx1_ASAP7_75t_L,1498864,1299280
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[102\]/latch,ICGx2_ASAP7_75t_SL,139792,1221520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[117][28],DFFHQNx1_ASAP7_75t_L,1555024,590800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[103][37],DFFHQNx1_ASAP7_75t_L,189040,1636240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[35][3],DFFHQNx1_ASAP7_75t_L,1035760,703120
@@ -15583,6 +15724,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][57],DFFHQNx1_ASAP7_75t_L,116464,16
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[72][47],DFFHQNx1_ASAP7_75t_L,995152,1614640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][58],DFFHQNx1_ASAP7_75t_L,116464,1670800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][20],DFFHQNx1_ASAP7_75t_L,974416,983920
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[43\]/latch,ICGx1_ASAP7_75t_L,342832,1212880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][61],DFFHQNx1_ASAP7_75t_L,94000,1394320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][62],DFFHQNx1_ASAP7_75t_L,83632,1398640
 wishbone_if0/cpureg_int_mask_reg[6],DFFASRHQNx1_ASAP7_75t_L,49936,750640
@@ -15604,6 +15746,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][15],DFFHQNx1_ASAP7_75t_L,191632,10
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[18][23],DFFHQNx1_ASAP7_75t_L,583024,500080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][16],DFFHQNx1_ASAP7_75t_L,111280,1061680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[97][13],DFFHQNx1_ASAP7_75t_L,135472,1027120
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[50\]/latch,ICGx1_ASAP7_75t_L,1206832,137200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][10],DFFHQNx1_ASAP7_75t_L,681520,832720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][17],DFFHQNx1_ASAP7_75t_L,138064,1053040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][19],DFFHQNx1_ASAP7_75t_L,187312,1061680
@@ -15661,6 +15804,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][58],DFFHQNx1_ASAP7_75t_L,1352848,137
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[100][71],DFFHQNx1_ASAP7_75t_L,116464,1415920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[83][12],DFFHQNx1_ASAP7_75t_L,1283728,1083280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[99][3],DFFHQNx1_ASAP7_75t_L,164848,720400
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[9\]/latch,ICGx1_ASAP7_75t_L,351472,29200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[99][4],DFFHQNx1_ASAP7_75t_L,159664,750640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[99][5],DFFHQNx1_ASAP7_75t_L,151024,742000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[99][6],DFFHQNx1_ASAP7_75t_L,158800,789520
@@ -15767,6 +15911,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[98][70],DFFHQNx1_ASAP7_75t_L,116464,145
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[11][27],DFFHQNx1_ASAP7_75t_L,1412464,1186960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][9],DFFHQNx1_ASAP7_75t_L,579568,1165360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[97][1],DFFHQNx1_ASAP7_75t_L,187312,707440
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[6\]/latch,ICGx1_ASAP7_75t_SL,773104,1256080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[97][3],DFFHQNx1_ASAP7_75t_L,187312,711760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][14],DFFHQNx1_ASAP7_75t_L,220144,1005520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[60][54],DFFHQNx1_ASAP7_75t_L,722992,1796080
@@ -16042,6 +16187,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[92][7],DFFHQNx1_ASAP7_75t_L,135472,9968
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][8],DFFHQNx1_ASAP7_75t_L,672880,884560
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[33],DFFASRHQNx1_ASAP7_75t_L,1592176,1549840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[72][17],DFFHQNx1_ASAP7_75t_L,1586992,1031440
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_rdata_reg/latch,ICGx1_ASAP7_75t_L,1695856,1277680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][15],DFFHQNx1_ASAP7_75t_L,705712,677200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[92][8],DFFHQNx1_ASAP7_75t_L,151024,841360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[92][13],DFFHQNx1_ASAP7_75t_L,268528,1040080
@@ -16211,6 +16357,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][64],DFFHQNx1_ASAP7_75t_L,239152,145
 rx_eq0/crc_shift_data_reg[55],DFFASRHQNx1_ASAP7_75t_L,111280,176080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][70],DFFHQNx1_ASAP7_75t_L,256432,1467760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[126][60],DFFHQNx1_ASAP7_75t_L,990832,1498000
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[61\]/latch,ICGx2_ASAP7_75t_SL,710032,1221520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[106][34],DFFHQNx1_ASAP7_75t_L,135472,1355440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[98][53],DFFHQNx1_ASAP7_75t_L,1071184,236560
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[32],DFFASRHQNx1_ASAP7_75t_L,456880,262480
@@ -16302,6 +16449,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[49][52],DFFHQNx1_ASAP7_75t_L,657328,175
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[88][30],DFFHQNx1_ASAP7_75t_L,116464,1186960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[69][28],DFFHQNx1_ASAP7_75t_L,1098832,1182640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[88][31],DFFHQNx1_ASAP7_75t_L,135472,1174000
+tx_data_fifo0\/fifo0\/ctrl0\/clk_gate_rd_ptr_reg/latch,ICGx1_ASAP7_75t_L,653872,1316560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[88][39],DFFHQNx1_ASAP7_75t_L,213232,1498000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[88][40],DFFHQNx1_ASAP7_75t_L,189904,1541200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[47][47],DFFHQNx1_ASAP7_75t_L,773104,266800
@@ -16708,6 +16856,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[104][22],DFFHQNx1_ASAP7_75t_L,1177456,9
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][10],DFFHQNx1_ASAP7_75t_L,100912,1066000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][30],DFFHQNx1_ASAP7_75t_L,664240,1234480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][13],DFFHQNx1_ASAP7_75t_L,291856,1143760
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_rdata_reg/latch,ICGx1_ASAP7_75t_L,1275952,1355440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][14],DFFHQNx1_ASAP7_75t_L,271120,1139440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][15],DFFHQNx1_ASAP7_75t_L,265936,1143760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[29][53],DFFHQNx1_ASAP7_75t_L,564880,1722640
@@ -16741,8 +16890,10 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[12][0],DFFHQNx1_ASAP7_75t_L,634864,9191
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][55],DFFHQNx1_ASAP7_75t_L,242608,1722640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][57],DFFHQNx1_ASAP7_75t_L,297040,1705360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][59],DFFHQNx1_ASAP7_75t_L,308272,1696720
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[53\]/latch,ICGx1_ASAP7_75t_L,1188688,163120
 tx_dq0/xgxs_txd_reg[31],DFFASRHQNx1_ASAP7_75t_L,1747696,1394320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][60],DFFHQNx1_ASAP7_75t_L,257296,1364080
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[49\]/latch,ICGx1_ASAP7_75t_L,718672,1316560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[7][36],DFFHQNx1_ASAP7_75t_L,815440,1519600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[51][46],DFFHQNx1_ASAP7_75t_L,1707952,305680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][65],DFFHQNx1_ASAP7_75t_L,254704,1394320
@@ -16840,6 +16991,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][23],DFFHQNx1_ASAP7_75t_L,936400,118
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[92][69],DFFHQNx1_ASAP7_75t_L,875056,219280
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][43],DFFHQNx1_ASAP7_75t_L,342832,271120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[31][64],DFFHQNx1_ASAP7_75t_L,567472,1394320
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[22\]/latch,ICGx1_ASAP7_75t_L,774832,158800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[36][1],DFFHQNx1_ASAP7_75t_L,1022800,638320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][30],DFFHQNx1_ASAP7_75t_L,1234480,1186960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][32],DFFHQNx1_ASAP7_75t_L,1203376,1204240
@@ -16854,6 +17006,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][38],DFFHQNx1_ASAP7_75t_L,974416,151
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[12][14],DFFHQNx1_ASAP7_75t_L,964912,919120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][63],DFFHQNx1_ASAP7_75t_L,710032,176080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][40],DFFHQNx1_ASAP7_75t_L,980464,1545520
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[108\]/latch,ICGx1_ASAP7_75t_L,136336,1273360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][41],DFFHQNx1_ASAP7_75t_L,971824,1541200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[13][30],DFFHQNx1_ASAP7_75t_L,865552,1212880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[77][46],DFFHQNx1_ASAP7_75t_L,1497136,240880
@@ -16884,6 +17037,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[95][47],DFFHQNx1_ASAP7_75t_L,1172272,31
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[13][31],DFFHQNx1_ASAP7_75t_L,1255216,530320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][64],DFFHQNx1_ASAP7_75t_L,965776,1381360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][65],DFFHQNx1_ASAP7_75t_L,965776,1325200
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[6\]/latch,ICGx1_ASAP7_75t_L,359248,76720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][42],DFFHQNx1_ASAP7_75t_L,722992,1580080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][71],DFFHQNx1_ASAP7_75t_L,975280,1398640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[77][3],DFFHQNx1_ASAP7_75t_L,733360,1109200
@@ -17043,6 +17197,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[75][71],DFFHQNx1_ASAP7_75t_L,1046128,13
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][42],DFFHQNx1_ASAP7_75t_L,783472,1480720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[74][0],DFFHQNx1_ASAP7_75t_L,686704,1156720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[74][21],DFFHQNx1_ASAP7_75t_L,1717456,966640
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[117\]/latch,ICGx2_ASAP7_75t_SL,970096,1312240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[86][53],DFFHQNx1_ASAP7_75t_L,297040,1752880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[74][1],DFFHQNx1_ASAP7_75t_L,733360,1156720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][15],DFFHQNx1_ASAP7_75t_L,776560,962320
@@ -17220,6 +17375,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][6],DFFHQNx1_ASAP7_75t_L,554512,1066
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][8],DFFHQNx1_ASAP7_75t_L,580432,1070320
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[77][23],DFFHQNx1_ASAP7_75t_L,1742512,1174000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[114][23],DFFHQNx1_ASAP7_75t_L,1772752,1091920
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[59\]/latch,ICGx2_ASAP7_75t_SL,820624,1342480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][9],DFFHQNx1_ASAP7_75t_L,583024,1083280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][13],DFFHQNx1_ASAP7_75t_L,1031440,1087600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][15],DFFHQNx1_ASAP7_75t_L,1068592,1074640
@@ -17241,6 +17397,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][47],DFFHQNx1_ASAP7_75t_L,1137712,15
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][49],DFFHQNx1_ASAP7_75t_L,1153264,1739920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[25][58],DFFHQNx1_ASAP7_75t_L,602032,1705360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][52],DFFHQNx1_ASAP7_75t_L,1173136,1722640
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[74\]/latch,ICGx1_ASAP7_75t_L,1275952,193360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[54][70],DFFHQNx1_ASAP7_75t_L,631408,1402960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[71][53],DFFHQNx1_ASAP7_75t_L,1172272,1735600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][29],DFFHQNx1_ASAP7_75t_L,686704,1273360
@@ -17358,6 +17515,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[69][65],DFFHQNx1_ASAP7_75t_L,1152400,13
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[51][69],DFFHQNx1_ASAP7_75t_L,1205104,236560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[69][66],DFFHQNx1_ASAP7_75t_L,1153264,1364080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][6],DFFHQNx1_ASAP7_75t_L,550192,1109200
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[71\]/latch,ICGx1_ASAP7_75t_L,1305328,158800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][8],DFFHQNx1_ASAP7_75t_L,571792,1113520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][10],DFFHQNx1_ASAP7_75t_L,567472,1109200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[56][2],DFFHQNx1_ASAP7_75t_L,1464304,888880
@@ -17409,6 +17567,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][45],DFFHQNx1_ASAP7_75t_L,207184,151
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][61],DFFHQNx1_ASAP7_75t_L,1172272,1415920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][24],DFFHQNx1_ASAP7_75t_L,1224112,625360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][62],DFFHQNx1_ASAP7_75t_L,1172272,1441840
+tx_hold_fifo0\/fifo0\/ctrl0\/clk_gate_wr_ptr_reg/latch,ICGx1_ASAP7_75t_L,1709680,1186960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][70],DFFHQNx1_ASAP7_75t_L,1153264,1372720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][2],DFFHQNx1_ASAP7_75t_L,531184,1143760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[67][3],DFFHQNx1_ASAP7_75t_L,526864,1148080
@@ -17527,6 +17686,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[32][15],DFFHQNx1_ASAP7_75t_L,409360,945
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[10][46],DFFHQNx1_ASAP7_75t_L,945904,1627600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[105][69],DFFHQNx1_ASAP7_75t_L,861232,184720
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[31],DFFASRHQNx1_ASAP7_75t_L,1562800,1670800
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[77\]/latch,ICGx1_ASAP7_75t_SL,981328,1377040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][47],DFFHQNx1_ASAP7_75t_L,1101424,1510960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][48],DFFHQNx1_ASAP7_75t_L,1203376,1709680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][51],DFFHQNx1_ASAP7_75t_L,1201648,1675120
@@ -17631,6 +17791,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][28],DFFHQNx1_ASAP7_75t_L,1484176,136
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[63][22],DFFHQNx1_ASAP7_75t_L,773104,845680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[63][23],DFFHQNx1_ASAP7_75t_L,788656,850000
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][63],DFFHQNx1_ASAP7_75t_L,1567984,50800
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[0\]/latch,ICGx1_ASAP7_75t_L,394672,59440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[63][26],DFFHQNx1_ASAP7_75t_L,826672,1126480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[63][28],DFFHQNx1_ASAP7_75t_L,824944,1204240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][4],DFFHQNx1_ASAP7_75t_L,619312,534640
@@ -17664,6 +17825,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][10],DFFHQNx1_ASAP7_75t_L,616720,107
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[63][53],DFFHQNx1_ASAP7_75t_L,809392,1787440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[49][46],DFFHQNx1_ASAP7_75t_L,1721776,327280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[63][55],DFFHQNx1_ASAP7_75t_L,809392,1739920
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[10\]/latch,ICGx1_ASAP7_75t_SL,874192,1307920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[63][57],DFFHQNx1_ASAP7_75t_L,809392,1761520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[63][60],DFFHQNx1_ASAP7_75t_L,712624,1510960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[77][48],DFFHQNx1_ASAP7_75t_L,1068592,1701040
@@ -17736,6 +17898,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][15],DFFHQNx1_ASAP7_75t_L,891472,793
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][13],DFFHQNx1_ASAP7_75t_L,258160,962320
 tx_dq0/xgxs_txd_reg[0],DFFASRHQNx1_ASAP7_75t_L,1714000,1558480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[61][20],DFFHQNx1_ASAP7_75t_L,721264,871600
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[37\]/latch,ICGx1_ASAP7_75t_L,763600,145840
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[61][21],DFFHQNx1_ASAP7_75t_L,735952,780880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][60],DFFHQNx1_ASAP7_75t_L,509584,1351120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[61][22],DFFHQNx1_ASAP7_75t_L,733360,841360
@@ -17851,6 +18014,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][5],DFFHQNx1_ASAP7_75t_L,631408,7592
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][9],DFFHQNx1_ASAP7_75t_L,604624,785200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][12],DFFHQNx1_ASAP7_75t_L,823216,828400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][17],DFFHQNx1_ASAP7_75t_L,817168,802480
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[90\]/latch,ICGx1_ASAP7_75t_L,1103152,137200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][18],DFFHQNx1_ASAP7_75t_L,816304,884560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][29],DFFHQNx1_ASAP7_75t_L,705712,569200
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[83][13],DFFHQNx1_ASAP7_75t_L,1275952,1074640
@@ -17889,6 +18053,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][52],DFFHQNx1_ASAP7_75t_L,842224,177
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][53],DFFHQNx1_ASAP7_75t_L,862960,1774480
 tx_hold_fifo0/fifo0/genblk1.mem0/rdata_reg[59],DFFASRHQNx1_ASAP7_75t_L,1755472,1606000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][55],DFFHQNx1_ASAP7_75t_L,861232,1748560
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[12\]/latch,ICGx1_ASAP7_75t_L,356656,68080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][56],DFFHQNx1_ASAP7_75t_L,862960,1787440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][57],DFFHQNx1_ASAP7_75t_L,842224,1748560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[124][10],DFFHQNx1_ASAP7_75t_L,1535152,949360
@@ -17977,6 +18142,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][40],DFFHQNx1_ASAP7_75t_L,1703632,170
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[57][32],DFFHQNx1_ASAP7_75t_L,781744,1130800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[57][34],DFFHQNx1_ASAP7_75t_L,775696,1195600
 rx_hold_fifo0/fifo0/genblk1.mem0/rdata_reg[39],DFFASRHQNx1_ASAP7_75t_L,474160,271120
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[52\]/latch,ICGx1_ASAP7_75t_L,1190416,167440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[57][36],DFFHQNx1_ASAP7_75t_L,774832,1562800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][36],DFFHQNx1_ASAP7_75t_L,1586992,621040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[57][41],DFFHQNx1_ASAP7_75t_L,815440,1567120
@@ -18090,6 +18256,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[11][31],DFFHQNx1_ASAP7_75t_L,920848,129
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][58],DFFHQNx1_ASAP7_75t_L,634864,1765840
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][62],DFFHQNx1_ASAP7_75t_L,653872,1420240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[68][7],DFFHQNx1_ASAP7_75t_L,583024,1104880
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[28\]/latch,ICGx1_ASAP7_75t_L,833584,167440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[66][36],DFFHQNx1_ASAP7_75t_L,1086736,1480720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][64],DFFHQNx1_ASAP7_75t_L,632272,1390000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][70],DFFHQNx1_ASAP7_75t_L,633136,1398640
@@ -18209,6 +18376,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][70],DFFHQNx1_ASAP7_75t_L,722992,249
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[93][29],DFFHQNx1_ASAP7_75t_L,1032304,500080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][4],DFFHQNx1_ASAP7_75t_L,669424,776560
 rx_eq0/crc_rx_reg[13],DFFASRHQNx1_ASAP7_75t_L,138928,482800
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[18\]/latch,ICGx1_ASAP7_75t_L,429232,1225840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[98][52],DFFHQNx1_ASAP7_75t_L,982192,227920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][6],DFFHQNx1_ASAP7_75t_L,678064,780880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][8],DFFHQNx1_ASAP7_75t_L,669424,815440
@@ -18436,6 +18604,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][53],DFFHQNx1_ASAP7_75t_L,708304,173
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[105][56],DFFHQNx1_ASAP7_75t_L,52528,1778800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[16][37],DFFHQNx1_ASAP7_75t_L,422320,1523920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_rdata_reg[41],DFFASRHQNx1_ASAP7_75t_L,1280272,1627600
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[15\]/latch,ICGx1_ASAP7_75t_L,1224112,171760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][54],DFFHQNx1_ASAP7_75t_L,656464,1709680
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[88][18],DFFHQNx1_ASAP7_75t_L,1224112,1096240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][39],DFFHQNx1_ASAP7_75t_L,888880,1480720
@@ -18662,6 +18831,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[7][69],DFFHQNx1_ASAP7_75t_L,1246576,206
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][59],DFFHQNx1_ASAP7_75t_L,342832,1761520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][23],DFFHQNx1_ASAP7_75t_L,291856,1139440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][6],DFFHQNx1_ASAP7_75t_L,550192,1126480
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[40\]/latch,ICGx2_ASAP7_75t_SL,342832,1264720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[30][27],DFFHQNx1_ASAP7_75t_L,397264,1273360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[44][62],DFFHQNx1_ASAP7_75t_L,374800,1446160
 rx_eq0/xgxs_rxd_barrel_d1_reg[44],DFFASRHQNx1_ASAP7_75t_L,33520,184720
@@ -18748,6 +18918,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][41],DFFHQNx1_ASAP7_75t_L,1137712,1
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[11][64],DFFHQNx1_ASAP7_75t_L,1395184,1191280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[102][32],DFFHQNx1_ASAP7_75t_L,239152,1212880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[42][26],DFFHQNx1_ASAP7_75t_L,322096,1139440
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[82\]/latch,ICGx1_ASAP7_75t_L,1016752,167440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[42][27],DFFHQNx1_ASAP7_75t_L,358384,1156720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[47][55],DFFHQNx1_ASAP7_75t_L,620176,55120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[11][11],DFFHQNx1_ASAP7_75t_L,634864,975280
@@ -18776,6 +18947,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[56][44],DFFHQNx1_ASAP7_75t_L,760144,158
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[42][60],DFFHQNx1_ASAP7_75t_L,360112,1463440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[42][62],DFFHQNx1_ASAP7_75t_L,342832,1463440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[69][58],DFFHQNx1_ASAP7_75t_L,1485040,137200
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[104\]/latch,ICGx1_ASAP7_75t_L,1083280,150160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[42][64],DFFHQNx1_ASAP7_75t_L,395536,1472080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[42][65],DFFHQNx1_ASAP7_75t_L,375664,1467760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[42][66],DFFHQNx1_ASAP7_75t_L,375664,1480720
@@ -19013,6 +19185,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][35],DFFHQNx1_ASAP7_75t_L,554512,119
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[1][29],DFFHQNx1_ASAP7_75t_L,809392,1320880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[1][44],DFFHQNx1_ASAP7_75t_L,831856,1498000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][37],DFFHQNx1_ASAP7_75t_L,550192,1459120
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[117\]/latch,ICGx1_ASAP7_75t_L,1275952,128560
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][38],DFFHQNx1_ASAP7_75t_L,531184,1463440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][40],DFFHQNx1_ASAP7_75t_L,531184,1476400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][55],DFFHQNx1_ASAP7_75t_L,189904,1761520
@@ -19024,6 +19197,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[101][13],DFFHQNx1_ASAP7_75t_L,1256944,1
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][47],DFFHQNx1_ASAP7_75t_L,551056,1450480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][48],DFFHQNx1_ASAP7_75t_L,506128,1649200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][50],DFFHQNx1_ASAP7_75t_L,506128,1657840
+rx_hold_fifo0\/fifo0\/ctrl0\/clk_gate_wr_ptr_reg/latch,ICGx1_ASAP7_75t_L,397264,33520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][51],DFFHQNx1_ASAP7_75t_L,516496,1696720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[6][0],DFFHQNx1_ASAP7_75t_L,1567984,789520
 rx_eq0/crc_shift_data_reg[17],DFFASRHQNx1_ASAP7_75t_L,111280,292720
@@ -19314,6 +19488,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[31][26],DFFHQNx1_ASAP7_75t_L,474160,128
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][24],DFFHQNx1_ASAP7_75t_L,1412464,1670800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[31][31],DFFHQNx1_ASAP7_75t_L,375664,1294960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[31][35],DFFHQNx1_ASAP7_75t_L,410224,1286320
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[86\]/latch,ICGx1_ASAP7_75t_SL,204592,1420240
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[51][5],DFFHQNx1_ASAP7_75t_L,1402096,919120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[31][36],DFFHQNx1_ASAP7_75t_L,567472,1562800
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][7],DFFHQNx1_ASAP7_75t_L,1514416,1199920
@@ -19509,6 +19684,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][6],DFFHQNx1_ASAP7_75t_L,322960,7636
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][9],DFFHQNx1_ASAP7_75t_L,323824,819760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][12],DFFHQNx1_ASAP7_75t_L,321232,854320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][13],DFFHQNx1_ASAP7_75t_L,316048,901840
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[1\]/latch,ICGx1_ASAP7_75t_L,371344,24880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][15],DFFHQNx1_ASAP7_75t_L,316048,932080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][16],DFFHQNx1_ASAP7_75t_L,317776,914800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[26][19],DFFHQNx1_ASAP7_75t_L,321232,880240
@@ -19657,6 +19833,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][38],DFFHQNx1_ASAP7_75t_L,479344,150
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][33],DFFHQNx1_ASAP7_75t_L,427504,1169680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][39],DFFHQNx1_ASAP7_75t_L,475888,1575760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][43],DFFHQNx1_ASAP7_75t_L,478480,1528240
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[5\]/latch,ICGx2_ASAP7_75t_SL,757552,1238800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][46],DFFHQNx1_ASAP7_75t_L,476752,1597360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[23][47],DFFHQNx1_ASAP7_75t_L,478480,1588720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[120][63],DFFHQNx1_ASAP7_75t_L,1540336,33520
@@ -19706,6 +19883,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[22][21],DFFHQNx1_ASAP7_75t_L,472432,962
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[22][24],DFFHQNx1_ASAP7_75t_L,410224,1122160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[22][28],DFFHQNx1_ASAP7_75t_L,411952,1174000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[17][71],DFFHQNx1_ASAP7_75t_L,394672,1368400
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[103\]/latch,ICGx1_ASAP7_75t_L,1075504,132880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[28][24],DFFHQNx1_ASAP7_75t_L,721264,461200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[22][31],DFFHQNx1_ASAP7_75t_L,401584,1104880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[22][33],DFFHQNx1_ASAP7_75t_L,402448,1178320
@@ -19775,6 +19953,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][38],DFFHQNx1_ASAP7_75t_L,525136,152
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][40],DFFHQNx1_ASAP7_75t_L,530320,1584400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][41],DFFHQNx1_ASAP7_75t_L,528592,1562800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][44],DFFHQNx1_ASAP7_75t_L,513904,1610320
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[0\]/latch,ICGx1_ASAP7_75t_L,1227568,167440
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[22][42],DFFHQNx1_ASAP7_75t_L,761008,310000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][47],DFFHQNx1_ASAP7_75t_L,530320,1593040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][48],DFFHQNx1_ASAP7_75t_L,466384,1735600
@@ -19793,6 +19972,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[50][4],DFFHQNx1_ASAP7_75t_L,686704,7765
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[21][65],DFFHQNx1_ASAP7_75t_L,449104,1394320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][14],DFFHQNx1_ASAP7_75t_L,397264,1027120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][3],DFFHQNx1_ASAP7_75t_L,360976,737680
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[42\]/latch,ICGx1_ASAP7_75t_SL,342832,1238800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][4],DFFHQNx1_ASAP7_75t_L,343696,698800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][7],DFFHQNx1_ASAP7_75t_L,346288,659920
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][10],DFFHQNx1_ASAP7_75t_L,346288,690160
@@ -20087,6 +20267,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[14][24],DFFHQNx1_ASAP7_75t_L,869872,123
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[14][25],DFFHQNx1_ASAP7_75t_L,875920,1238800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][66],DFFHQNx1_ASAP7_75t_L,1256944,789520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[14][29],DFFHQNx1_ASAP7_75t_L,894064,1230160
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[98\]/latch,ICGx2_ASAP7_75t_SL,144112,1169680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[14][30],DFFHQNx1_ASAP7_75t_L,875056,1225840
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[14][33],DFFHQNx1_ASAP7_75t_L,913072,1243120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[14][38],DFFHQNx1_ASAP7_75t_L,913936,1593040
@@ -20243,6 +20424,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[11][61],DFFHQNx1_ASAP7_75t_L,927760,145
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[11][62],DFFHQNx1_ASAP7_75t_L,930352,1446160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[11][65],DFFHQNx1_ASAP7_75t_L,930352,1407280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[11][66],DFFHQNx1_ASAP7_75t_L,913072,1372720
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[86\]/latch,ICGx1_ASAP7_75t_L,1051312,167440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[11][71],DFFHQNx1_ASAP7_75t_L,930352,1398640
 tx_dq0/xgxs_txd_reg[59],DFFASRHQNx1_ASAP7_75t_L,1717456,1282000
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[10][0],DFFHQNx1_ASAP7_75t_L,634864,962320
@@ -20362,6 +20544,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[8][48],DFFHQNx1_ASAP7_75t_L,913072,1752
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[111][9],DFFHQNx1_ASAP7_75t_L,52528,919120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[8][49],DFFHQNx1_ASAP7_75t_L,913072,1748560
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[82][57],DFFHQNx1_ASAP7_75t_L,1016752,111280
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[91\]/latch,ICGx2_ASAP7_75t_SL,163984,1273360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[8][50],DFFHQNx1_ASAP7_75t_L,913072,1739920
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][63],DFFHQNx1_ASAP7_75t_L,1746832,98320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[8][53],DFFHQNx1_ASAP7_75t_L,891472,1752880
@@ -20524,6 +20707,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][28],DFFHQNx1_ASAP7_75t_L,782608,1307
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][35],DFFHQNx1_ASAP7_75t_L,785200,1320880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][36],DFFHQNx1_ASAP7_75t_L,889744,1502320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][37],DFFHQNx1_ASAP7_75t_L,913936,1467760
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[97\]/latch,ICGx2_ASAP7_75t_SL,144112,1186960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[22][48],DFFHQNx1_ASAP7_75t_L,498352,1735600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][38],DFFHQNx1_ASAP7_75t_L,888016,1472080
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[4][42],DFFHQNx1_ASAP7_75t_L,913072,1476400
@@ -20575,12 +20759,14 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][21],DFFHQNx1_ASAP7_75t_L,1557616,168
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][45],DFFHQNx1_ASAP7_75t_L,759280,1519600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[106][34],DFFHQNx1_ASAP7_75t_L,878512,374800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][47],DFFHQNx1_ASAP7_75t_L,762736,1510960
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[5\]/latch,ICGx1_ASAP7_75t_L,360112,50800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[58][15],DFFHQNx1_ASAP7_75t_L,816304,824080
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][31],DFFHQNx1_ASAP7_75t_L,1460848,1636240
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][66],DFFHQNx1_ASAP7_75t_L,1432336,1800400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][55],DFFHQNx1_ASAP7_75t_L,757552,1670800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][60],DFFHQNx1_ASAP7_75t_L,809392,1407280
 rx_eq0/xgxs_rxd_barrel_d1_reg[45],DFFASRHQNx1_ASAP7_75t_L,33520,171760
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[100\]/latch,ICGx1_ASAP7_75t_L,113872,1290640
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[3][61],DFFHQNx1_ASAP7_75t_L,788656,1402960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[5][41],DFFHQNx1_ASAP7_75t_L,1606864,405040
 tx_data_fifo0/fifo0/ctrl0/rd_gray_sync_reg[7],DFFASRHQNx1_ASAP7_75t_L,607216,1329520
@@ -20610,6 +20796,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][22],DFFHQNx1_ASAP7_75t_L,813712,9839
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][24],DFFHQNx1_ASAP7_75t_L,730768,1299280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][27],DFFHQNx1_ASAP7_75t_L,738544,1294960
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][30],DFFHQNx1_ASAP7_75t_L,757552,1269040
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[4\]/latch,ICGx1_ASAP7_75t_SL,757552,1247440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][34],DFFHQNx1_ASAP7_75t_L,767920,1320880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[34][27],DFFHQNx1_ASAP7_75t_L,653872,517360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[2][36],DFFHQNx1_ASAP7_75t_L,777424,1515280
@@ -20707,6 +20894,7 @@ sync_clk_wb0/meta_sync0/meta[0].meta_sync_single0/genblk1.edg1_reg,DFFASRHQNx1_A
 sync_clk_wb0/meta_sync0/meta[0].meta_sync_single0/genblk1.meta_reg,DFFASRHQNx1_ASAP7_75t_L,107824,664240
 sync_clk_wb0/meta_sync1/meta[0].meta_sync_single0/out_reg,DFFASRHQNx1_ASAP7_75t_L,38704,815440
 sync_clk_wb0/meta_sync1/meta[0].meta_sync_single0/genblk1.meta_reg,DFFASRHQNx1_ASAP7_75t_L,59440,828400
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[24\]/latch,ICGx1_ASAP7_75t_L,836176,176080
 rx_eq0/xgxs_rxc_barrel_reg[6],DFFASRHQNx1_ASAP7_75t_L,59440,478480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[16][24],DFFHQNx1_ASAP7_75t_L,395536,1126480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[53][63],DFFHQNx1_ASAP7_75t_L,1742512,33520
@@ -20765,6 +20953,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/rdata_reg[63],DFFASRHQNx1_ASAP7_75t_L,1718320,1
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[72][64],DFFHQNx1_ASAP7_75t_L,1016752,1424560
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[0],DFFASRHQNx1_ASAP7_75t_L,1586992,1364080
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[34][42],DFFHQNx1_ASAP7_75t_L,719536,335920
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[38\]/latch,ICGx1_ASAP7_75t_L,498352,1264720
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[3],DFFASRHQNx1_ASAP7_75t_L,1486768,1282000
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[4],DFFASRHQNx1_ASAP7_75t_L,1502320,1718320
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[9],DFFASRHQNx1_ASAP7_75t_L,1607728,1290640
@@ -20780,6 +20969,7 @@ tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[111][11],DFFHQNx1_ASAP7_75t_L,84496,914
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[24],DFFASRHQNx1_ASAP7_75t_L,1562800,1666480
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[27],DFFASRHQNx1_ASAP7_75t_L,1437520,1290640
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[29],DFFASRHQNx1_ASAP7_75t_L,1562800,1679440
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[6\]/latch,ICGx1_ASAP7_75t_L,1251760,163120
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[34],DFFASRHQNx1_ASAP7_75t_L,1661296,1588720
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[35],DFFASRHQNx1_ASAP7_75t_L,1562800,1407280
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[37],DFFASRHQNx1_ASAP7_75t_L,1552432,1390000
@@ -21022,8 +21212,10 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][8],DFFHQNx1_ASAP7_75t_L,1601680,1191
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][9],DFFHQNx1_ASAP7_75t_L,1536016,1282000
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][14],DFFHQNx1_ASAP7_75t_L,1351984,1748560
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][16],DFFHQNx1_ASAP7_75t_L,1515280,1307920
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[25\]/latch,ICGx1_ASAP7_75t_L,836176,184720
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][19],DFFHQNx1_ASAP7_75t_L,1435792,1178320
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][20],DFFHQNx1_ASAP7_75t_L,1454800,1178320
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[101\]/latch,ICGx1_ASAP7_75t_SL,135472,1208560
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][24],DFFHQNx1_ASAP7_75t_L,1360624,1644880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[40][39],DFFHQNx1_ASAP7_75t_L,394672,1631920
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][25],DFFHQNx1_ASAP7_75t_L,1537744,1333840
@@ -21159,6 +21351,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][0],DFFHQNx1_ASAP7_75t_L,1562800,1385
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[47][20],DFFHQNx1_ASAP7_75t_L,294448,1018480
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][1],DFFHQNx1_ASAP7_75t_L,1458256,1778800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][71],DFFHQNx1_ASAP7_75t_L,1328656,262480
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[69\]/latch,ICGx2_ASAP7_75t_SL,920848,1377040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][25],DFFHQNx1_ASAP7_75t_L,976144,1234480
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][2],DFFHQNx1_ASAP7_75t_L,1613776,1623280
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][3],DFFHQNx1_ASAP7_75t_L,1483312,1208560
@@ -21200,6 +21393,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][70],DFFHQNx1_ASAP7_75t_L,1638832,120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][1],DFFHQNx1_ASAP7_75t_L,733360,1113520
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][0],DFFHQNx1_ASAP7_75t_L,1545520,1351120
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][3],DFFHQNx1_ASAP7_75t_L,1483312,1243120
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[68\]/latch,ICGx1_ASAP7_75t_L,1305328,154480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][25],DFFHQNx1_ASAP7_75t_L,1072048,1221520
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][5],DFFHQNx1_ASAP7_75t_L,1535152,1230160
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][6],DFFHQNx1_ASAP7_75t_L,1516144,1562800
@@ -21274,6 +21468,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][25],DFFHQNx1_ASAP7_75t_L,1540336,129
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][27],DFFHQNx1_ASAP7_75t_L,1380496,1174000
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][30],DFFHQNx1_ASAP7_75t_L,1461712,1649200
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][32],DFFHQNx1_ASAP7_75t_L,1560208,1182640
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[89\]/latch,ICGx1_ASAP7_75t_L,1097968,167440
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][33],DFFHQNx1_ASAP7_75t_L,1536880,1541200
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][23],DFFHQNx1_ASAP7_75t_L,1505776,1800400
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][1],DFFHQNx1_ASAP7_75t_L,187312,850000
@@ -21284,6 +21479,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][37],DFFHQNx1_ASAP7_75t_L,1434928,132
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][38],DFFHQNx1_ASAP7_75t_L,1350256,1398640
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][44],DFFHQNx1_ASAP7_75t_L,1567120,1791760
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][45],DFFHQNx1_ASAP7_75t_L,1614640,1705360
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[88\]/latch,ICGx1_ASAP7_75t_L,1098832,171760
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[3][49],DFFHQNx1_ASAP7_75t_L,1640560,1791760
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][43],DFFHQNx1_ASAP7_75t_L,1433200,1415920
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[8][61],DFFHQNx1_ASAP7_75t_L,1412464,1368400
@@ -21346,6 +21542,7 @@ tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][71],DFFHQNx1_ASAP7_75t_L,1643152,127
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][5],DFFHQNx1_ASAP7_75t_L,1536016,1178320
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][10],DFFHQNx1_ASAP7_75t_L,1587856,1195600
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][17],DFFHQNx1_ASAP7_75t_L,1464304,1294960
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[10\]/latch,ICGx1_ASAP7_75t_L,1669072,1251760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[106][63],DFFHQNx1_ASAP7_75t_L,187312,1325200
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][19],DFFHQNx1_ASAP7_75t_L,1436656,1174000
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][20],DFFHQNx1_ASAP7_75t_L,1459984,1165360
@@ -21482,6 +21679,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[48][7],DFFHQNx1_ASAP7_75t_L,1291504,906
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][54],DFFHQNx1_ASAP7_75t_L,940720,1800400
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[5][9],DFFHQNx1_ASAP7_75t_L,138064,603760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[41][41],DFFHQNx1_ASAP7_75t_L,342832,1597360
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[5\]/latch,ICGx1_ASAP7_75t_L,1233616,154480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[22][66],DFFHQNx1_ASAP7_75t_L,938992,573520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][60],DFFHQNx1_ASAP7_75t_L,1454800,171760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[107][65],DFFHQNx1_ASAP7_75t_L,162256,1364080
@@ -21494,53 +21692,166 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][29],DFFHQNx1_ASAP7_75t_L,655600,538
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[119][11],DFFHQNx1_ASAP7_75t_L,634864,1070320
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[81][40],DFFHQNx1_ASAP7_75t_L,913072,405040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[35][18],DFFHQNx1_ASAP7_75t_L,498352,875920
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[24\]/latch,ICGx1_ASAP7_75t_SL,519088,1221520
+rx_dq0\/clk_gate_pkt_rx_data_reg/latch,ICGx8DC_ASAP7_75t_SL,1751152,500080
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[14][56],DFFHQNx1_ASAP7_75t_L,342832,63760
+tx_dq0\/clk_gate_shift_crc_eop_reg/latch,ICGx1_ASAP7_75t_L,1441840,1437520
+tx_dq0\/clk_gate_crc32_tx_reg/latch,ICGx1_ASAP7_75t_L,1586992,1441840
+tx_dq0\/clk_gate_crc32_d8_reg/latch,ICGx1_ASAP7_75t_L,1466032,1441840
+tx_dq0\/clk_gate_eop_reg/latch,ICGx1_ASAP7_75t_L,1640560,1329520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[64][28],DFFHQNx1_ASAP7_75t_L,1095376,1230160
+fault_sm0\/clk_gate_seq_cnt_reg/latch,ICGx1_ASAP7_75t_L,55984,651280
+wishbone_if0\/clk_gate_wb_dat_o_reg/latch,ICGx1_ASAP7_75t_L,66352,780880
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[7][29],DFFHQNx1_ASAP7_75t_L,837040,1316560
+wishbone_if0\/clk_gate_cpureg_int_mask_reg/latch,ICGx1_ASAP7_75t_L,50800,780880
+rx_data_fifo0\/fifo0\/ctrl0\/clk_gate_rd_ptr_reg/latch,ICGx1_ASAP7_75t_L,1224112,63760
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[126\]/latch,ICGx1_ASAP7_75t_L,1277680,163120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][27],DFFHQNx1_ASAP7_75t_L,1600816,456880
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[123\]/latch,ICGx1_ASAP7_75t_L,1275952,132880
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[122\]/latch,ICGx1_ASAP7_75t_L,1275952,150160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[9][9],DFFHQNx1_ASAP7_75t_L,1407280,724720
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[119\]/latch,ICGx1_ASAP7_75t_L,1291504,132880
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[118\]/latch,ICGx1_ASAP7_75t_L,1254352,137200
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[4][48],DFFHQNx1_ASAP7_75t_L,256432,137200
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[113\]/latch,ICGx1_ASAP7_75t_L,1250896,150160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[22][54],DFFHQNx1_ASAP7_75t_L,510448,1731280
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[112\]/latch,ICGx1_ASAP7_75t_L,1275952,154480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[120][59],DFFHQNx1_ASAP7_75t_L,1327792,37840
 rx_data_fifo0/fifo0/genblk2.mem0/mem_rdata_reg[44],DFFASRHQNx1_ASAP7_75t_L,1744240,422320
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[108\]/latch,ICGx1_ASAP7_75t_L,1134256,171760
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[107\]/latch,ICGx1_ASAP7_75t_L,1099696,163120
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[16][14],DFFHQNx1_ASAP7_75t_L,774832,694480
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[106\]/latch,ICGx1_ASAP7_75t_L,1134256,158800
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[102\]/latch,ICGx1_ASAP7_75t_L,1068592,154480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[6][4],DFFHQNx1_ASAP7_75t_L,1343344,871600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[33][40],DFFHQNx1_ASAP7_75t_L,508720,1489360
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[99\]/latch,ICGx1_ASAP7_75t_L,1068592,124240
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[97\]/latch,ICGx1_ASAP7_75t_L,1075504,128560
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_rdata_reg[5],DFFASRHQNx1_ASAP7_75t_L,1586992,1333840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[96\]/latch,ICGx1_ASAP7_75t_L,1068592,158800
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[94\]/latch,ICGx1_ASAP7_75t_L,1120432,154480
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[87\]/latch,ICGx1_ASAP7_75t_L,1046992,154480
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[7][47],DFFHQNx1_ASAP7_75t_L,824944,1515280
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[80\]/latch,ICGx1_ASAP7_75t_L,1032304,163120
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[78\]/latch,ICGx1_ASAP7_75t_L,1307056,171760
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[67\]/latch,ICGx1_ASAP7_75t_L,1307056,176080
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[63\]/latch,ICGx1_ASAP7_75t_L,1175728,180400
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[61\]/latch,ICGx1_ASAP7_75t_L,1189552,184720
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[60\]/latch,ICGx1_ASAP7_75t_L,1174000,193360
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[114][20],DFFHQNx1_ASAP7_75t_L,913072,996880
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[59\]/latch,ICGx1_ASAP7_75t_L,1197328,193360
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[58\]/latch,ICGx1_ASAP7_75t_L,1174000,197680
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[56\]/latch,ICGx1_ASAP7_75t_L,1189552,189040
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[55\]/latch,ICGx1_ASAP7_75t_L,1206832,150160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[75][33],DFFHQNx1_ASAP7_75t_L,1327792,448240
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[54\]/latch,ICGx1_ASAP7_75t_L,1201648,145840
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[1][26],DFFHQNx1_ASAP7_75t_L,1352848,1653520
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[49\]/latch,ICGx1_ASAP7_75t_L,1206832,158800
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[48\]/latch,ICGx1_ASAP7_75t_L,1206832,163120
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[46\]/latch,ICGx1_ASAP7_75t_L,823216,137200
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[44\]/latch,ICGx1_ASAP7_75t_L,829264,150160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[55][49],DFFHQNx1_ASAP7_75t_L,1642288,310000
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[38\]/latch,ICGx1_ASAP7_75t_L,776560,150160
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[34\]/latch,ICGx1_ASAP7_75t_L,777424,141520
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[11][34],DFFHQNx1_ASAP7_75t_L,290992,197680
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][48],DFFHQNx1_ASAP7_75t_L,214096,1718320
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[71\]/latch,ICGx2_ASAP7_75t_SL,913072,1320880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][50],DFFHQNx1_ASAP7_75t_L,1403824,279760
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[31\]/latch,ICGx1_ASAP7_75t_L,792112,154480
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[30\]/latch,ICGx1_ASAP7_75t_L,779152,145840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[23\]/latch,ICGx1_ASAP7_75t_L,776560,128560
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[21\]/latch,ICGx1_ASAP7_75t_L,775696,137200
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[20\]/latch,ICGx1_ASAP7_75t_L,792112,115600
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[19\]/latch,ICGx1_ASAP7_75t_L,792112,124240
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[16\]/latch,ICGx1_ASAP7_75t_L,759280,141520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_rdata_reg[42],DFFASRHQNx1_ASAP7_75t_L,1770160,379120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][2],DFFHQNx1_ASAP7_75t_L,583024,780880
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[14\]/latch,ICGx1_ASAP7_75t_L,1206832,180400
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[0][66],DFFHQNx1_ASAP7_75t_L,299632,621040
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[12\]/latch,ICGx1_ASAP7_75t_L,1206832,184720
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[2][10],DFFHQNx1_ASAP7_75t_L,1560208,1269040
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[9\]/latch,ICGx1_ASAP7_75t_L,1245712,184720
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[8\]/latch,ICGx1_ASAP7_75t_L,1225840,189040
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[76][16],DFFHQNx1_ASAP7_75t_L,1743376,1001200
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[7\]/latch,ICGx1_ASAP7_75t_L,1236208,145840
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[2\]/latch,ICGx1_ASAP7_75t_L,1250032,158800
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[4\]/latch,ICGx1_ASAP7_75t_L,354064,59440
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[3\]/latch,ICGx1_ASAP7_75t_L,352336,24880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[9][36],DFFHQNx1_ASAP7_75t_L,1722640,616720
+rx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[2\]/latch,ICGx1_ASAP7_75t_L,371344,81040
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[6][13],DFFHQNx1_ASAP7_75t_L,759280,893200
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[127\]/latch,ICGx2_ASAP7_75t_SL,867280,1325200
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[125\]/latch,ICGx2_ASAP7_75t_SL,894928,1351120
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[124\]/latch,ICGx2_ASAP7_75t_SL,889744,1325200
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[123\]/latch,ICGx2_ASAP7_75t_SL,964912,1303600
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[80][21],DFFHQNx1_ASAP7_75t_L,1173136,832720
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[78][31],DFFHQNx1_ASAP7_75t_L,1189552,1199920
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[122\]/latch,ICGx2_ASAP7_75t_SL,866416,1351120
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[121\]/latch,ICGx2_ASAP7_75t_SL,913072,1338160
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[119\]/latch,ICGx2_ASAP7_75t_SL,989968,1333840
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[115\]/latch,ICGx2_ASAP7_75t_SL,991696,1299280
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[113\]/latch,ICGx2_ASAP7_75t_SL,989104,1359760
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[112\]/latch,ICGx2_ASAP7_75t_SL,989968,1394320
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[111\]/latch,ICGx2_ASAP7_75t_SL,135472,1290640
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[106\]/latch,ICGx2_ASAP7_75t_SL,164848,1290640
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[104\]/latch,ICGx2_ASAP7_75t_SL,98320,1299280
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[103\]/latch,ICGx2_ASAP7_75t_SL,135472,1178320
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[95\]/latch,ICGx1_ASAP7_75t_SL,170032,1320880
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[94\]/latch,ICGx2_ASAP7_75t_SL,165712,1282000
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[90\]/latch,ICGx1_ASAP7_75t_SL,187312,1294960
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[87\]/latch,ICGx1_ASAP7_75t_SL,204592,1394320
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[89][63],DFFHQNx1_ASAP7_75t_L,218416,1454800
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[84\]/latch,ICGx2_ASAP7_75t_SL,203728,1428880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[59][5],DFFHQNx1_ASAP7_75t_L,1396912,910480
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[82\]/latch,ICGx1_ASAP7_75t_SL,208912,1385680
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[78\]/latch,ICGx1_ASAP7_75t_L,921712,1394320
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[75\]/latch,ICGx2_ASAP7_75t_SL,921712,1428880
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[116][58],DFFHQNx1_ASAP7_75t_L,1493680,68080
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[74\]/latch,ICGx1_ASAP7_75t_SL,921712,1420240
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[90][22],DFFHQNx1_ASAP7_75t_L,265936,945040
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[70\]/latch,ICGx2_ASAP7_75t_SL,913072,1329520
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[67\]/latch,ICGx1_ASAP7_75t_SL,921712,1402960
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[58\]/latch,ICGx2_ASAP7_75t_SL,712624,1286320
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[55\]/latch,ICGx2_ASAP7_75t_SL,705712,1247440
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[54\]/latch,ICGx1_ASAP7_75t_SL,683248,1269040
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[46\]/latch,ICGx1_ASAP7_75t_SL,348880,1204240
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[45\]/latch,ICGx5_ASAP7_75t_SL,365296,1238800
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[9][29],DFFHQNx1_ASAP7_75t_L,1431472,1644880
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[44\]/latch,ICGx5_ASAP7_75t_SL,342832,1290640
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[36\]/latch,ICGx1_ASAP7_75t_SL,511312,1204240
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[35\]/latch,ICGx2_ASAP7_75t_SL,456016,1230160
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[7][22],DFFHQNx1_ASAP7_75t_L,1775344,867280
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[34\]/latch,ICGx1_ASAP7_75t_L,498352,1277680
 tx_dq0/xgmii_txd_reg[24],DFFASRHQNx1_ASAP7_75t_L,1770160,1433200
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[102][27],DFFHQNx1_ASAP7_75t_L,203728,1225840
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[32\]/latch,ICGx1_ASAP7_75t_L,500080,1234480
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[39][9],DFFHQNx1_ASAP7_75t_L,997744,681520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[7][53],DFFHQNx1_ASAP7_75t_L,1600816,223600
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[30\]/latch,ICGx2_ASAP7_75t_SL,453424,1247440
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[23\]/latch,ICGx1_ASAP7_75t_L,475024,1256080
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[22\]/latch,ICGx2_ASAP7_75t_SL,452560,1256080
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[6][51],DFFHQNx1_ASAP7_75t_L,352336,141520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_rdata_reg[46],DFFASRHQNx1_ASAP7_75t_L,1766704,370480
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[21\]/latch,ICGx2_ASAP7_75t_SL,446512,1290640
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[0][7],DFFHQNx1_ASAP7_75t_L,1275952,819760
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[20\]/latch,ICGx1_ASAP7_75t_L,446512,1299280
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[62][48],DFFHQNx1_ASAP7_75t_L,826672,1761520
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[6][64],DFFHQNx1_ASAP7_75t_L,1306192,703120
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[13\]/latch,ICGx2_ASAP7_75t_SL,843088,1359760
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[12\]/latch,ICGx3_ASAP7_75t_SL,865552,1290640
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[9\]/latch,ICGx1_ASAP7_75t_SL,868144,1333840
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[105][10],DFFHQNx1_ASAP7_75t_L,64624,862960
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[3\]/latch,ICGx1_ASAP7_75t_L,675472,1294960
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[1\]/latch,ICGx2_ASAP7_75t_SL,714352,1307920
+tx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[0\]/latch,ICGx2_ASAP7_75t_SL,757552,1230160
+tx_hold_fifo0\/fifo0\/ctrl0\/clk_gate_rd_ptr_reg/latch,ICGx1_ASAP7_75t_L,1702768,1221520
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[15\]/latch,ICGx1_ASAP7_75t_L,1657840,1186960
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[8\]/latch,ICGx1_ASAP7_75t_L,1666480,1247440
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][62],DFFHQNx1_ASAP7_75t_L,1016752,1498000
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[6\]/latch,ICGx1_ASAP7_75t_L,1671664,1230160
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[3\]/latch,ICGx1_ASAP7_75t_L,1673392,1186960
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[1\]/latch,ICGx1_ASAP7_75t_L,1673392,1182640
+tx_hold_fifo0\/fifo0\/genblk1.mem0\/clk_gate_mem_reg\[0\]/latch,ICGx1_ASAP7_75t_L,1670800,1243120
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[91][32],DFFHQNx1_ASAP7_75t_L,137200,1156720
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][13],DFFHQNx1_ASAP7_75t_L,810256,763600
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[0][22],DFFHQNx1_ASAP7_75t_L,198544,513040
@@ -21558,6 +21869,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[110][61],DFFHQNx1_ASAP7_75t_L,861232,37
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[58][19],DFFHQNx1_ASAP7_75t_L,1638832,763600
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[20][51],DFFHQNx1_ASAP7_75t_L,479344,1791760
 rx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[6][12],DFFHQNx1_ASAP7_75t_L,372208,646960
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[65\]/latch,ICGx1_ASAP7_75t_L,1310512,141520
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[126][12],DFFHQNx1_ASAP7_75t_L,773104,1022800
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[15][44],DFFHQNx1_ASAP7_75t_L,1567120,387760
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[123][19],DFFHQNx1_ASAP7_75t_L,869872,1074640
@@ -21654,6 +21966,7 @@ rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[121][41],DFFHQNx1_ASAP7_75t_L,1360624,4
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[88][71],DFFHQNx1_ASAP7_75t_L,239152,1402960
 rx_data_fifo0/fifo0/genblk2.mem0/mem_reg[52][36],DFFHQNx1_ASAP7_75t_L,1690672,603760
 tx_hold_fifo0/fifo0/genblk1.mem0/mem_reg[11][10],DFFHQNx1_ASAP7_75t_L,1586992,1186960
+rx_data_fifo0\/fifo0\/genblk2.mem0\/clk_gate_mem_reg\[92\]/latch,ICGx1_ASAP7_75t_L,1080688,163120
 tx_dq0/crc32_d8_reg[14],DFFHQNx1_ASAP7_75t_L,1516144,1454800
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[65][20],DFFHQNx1_ASAP7_75t_L,1016752,1122160
 tx_data_fifo0/fifo0/genblk2.mem0/mem_reg[37][23],DFFHQNx1_ASAP7_75t_L,460336,901840
