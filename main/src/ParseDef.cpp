@@ -103,8 +103,8 @@ void ParseDef::saveFFCellCoords(const std::string& filename) {
     out << "instance_name,cell_type,x,y\n";
 
     for (const auto& [instName, coord] : cellCoords_) {
-        if (startsWith(coord.cellType, "DFF") || startsWith(coord.cellType, "SDF") || startsWith(coord.cellType, "DHL") 
-            || startsWith(coord.cellType, "DLL") || startsWith(coord.cellType, "ICG")) {
+        if (startsWith(coord.cellType, "DFF") || startsWith(coord.cellType, "SDF")) { // || startsWith(coord.cellType, "DHL") 
+            // || startsWith(coord.cellType, "DLL") || startsWith(coord.cellType, "ICG")) {
             out << instName << "," << coord.cellType << "," << coord.x << "," << coord.y << "\n";
         }
     }

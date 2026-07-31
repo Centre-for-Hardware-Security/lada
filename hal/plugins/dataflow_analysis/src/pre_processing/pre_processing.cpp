@@ -600,7 +600,7 @@ namespace hal
 
                     const auto mstResult = calculateMstDistanceThreshold(netlist_abstr.gateIdToCoord, 3.0f);
 
-                    netlist_abstr.boundingBoxDistanceThreshold = static_cast<float>(maxCoord) / 3; // static_cast<float>(SpatialHashGrid::gridSize);
+                    netlist_abstr.boundingBoxDistanceThreshold = static_cast<float>(maxCoord) / 4; // static_cast<float>(SpatialHashGrid::gridSize);
 
                     log_info("dataflow", "MST threshold: {}, median edge: {}, MAD: {}, edge count: {} bounding box threshold: {}\nMST / bbt ratio: {}", 
                         mstResult.threshold, mstResult.medianEdgeLength, mstResult.madEdgeLength, mstResult.mstEdgeLengths.size(), 
@@ -621,7 +621,7 @@ namespace hal
                     log_info("dataflow", "Layout span X: {}, span Y: {}, max span: {}, FF count: {},\ndesign area: {}, density: {}",
                         spanX, spanY, maxCoord, netlist_abstr.target_gates.size(), designArea, density);
                         
-                    netlist_abstr.boundingBoxDistanceThreshold = (density < 0.2) ? mstResult.threshold : netlist_abstr.boundingBoxDistanceThreshold;
+                    netlist_abstr.boundingBoxDistanceThreshold = (density < 0.15) ? mstResult.threshold : netlist_abstr.boundingBoxDistanceThreshold;
                     
                     // log_info("dataflow", "{} {} {}", maxCoord, SpatialHashGrid::gridSize, netlist_abstr.boundingBoxDistanceThreshold);
 

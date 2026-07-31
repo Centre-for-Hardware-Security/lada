@@ -1,0 +1,4 @@
+0 - With density threshold of 0.2. Results bad, some degrade compared to without layout analysis.
+1 - With density threshold of 0.15. Only minor improvements. 
+2 - Change bounding box threshold from / 3 to / 4. No big changes, some minor increase/decrease. Seems a bit lower tbh.
+3 - Rerun with same settings as 2, results unchanged. Strangely, the logs don't show layout logs but the console actually does. 

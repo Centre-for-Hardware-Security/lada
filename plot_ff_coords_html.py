@@ -6,6 +6,7 @@ import html
 import json
 import os
 import random
+import traceback
 from pathlib import Path
 from string import Template
 
@@ -19,6 +20,26 @@ except ImportError:
         "Install it with:\n"
         "    pip install plotly"
     )
+
+
+IGNORED_CELL_PREFIXES = ("DHL", "DLL", "ICG")
+
+def remove_ignored_latches(df: pd.DataFrame):
+    """Remove rows whose cell_type begins with DHL, DLL, or ICG."""
+    cell_types = (
+        df["cell_type"]
+        .fillna("")
+        .astype(str)
+        .str.strip()
+        .str.upper()
+    )
+
+    ignored_mask = cell_types.str.startswith(
+        IGNORED_CELL_PREFIXES
+    )
+    ignored_count = int(ignored_mask.sum())
+
+    return df.loc[~ignored_mask].copy(), ignored_count
 
 
 def base_reg_name(instance_name: str) -> str:
@@ -117,6 +138,11 @@ def prepare_coordinate_data(csv_path: Path, seed: int):
 
     # Remove rows that cannot be plotted.
     df = df.dropna(subset=["instance_name", "x", "y"]).copy()
+
+    # Ignore latches and integrated clock-gating cells.
+    df, ignored_count = remove_ignored_latches(df)
+
+    print(f"Ignored {ignored_count} DHL/DLL/ICG row(s)")
 
     # Ensure coordinates are numeric.
     df["x"] = pd.to_numeric(df["x"], errors="coerce")
@@ -771,8 +797,9 @@ def main():
             print(f"Saved: {output_path}")
             generated_count += 1
 
-        except Exception as error:
-            print(f"ERROR processing {csv_path}: {error}")
+        except Exception:
+            print(f"ERROR processing {csv_path}:")
+            traceback.print_exc()
             failed_count += 1
 
     print("\nFinished.")
