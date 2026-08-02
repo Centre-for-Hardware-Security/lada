@@ -89,7 +89,7 @@ def guess_top_module(design):
         "aes": "aes_128",
         "des": "des",
         "edge": "Edge_Core",
-        "ibex": "ibex_top",
+        "ibex": "ibex_core", # "ibex_top",
         "open8": "Open8_CPU", # Open8
         "present": "PresentEnc",
         "sha3": "keccak",

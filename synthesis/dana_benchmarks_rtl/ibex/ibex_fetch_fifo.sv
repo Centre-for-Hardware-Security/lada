@@ -13,31 +13,32 @@
 `include "prim_assert.sv"
 
 module ibex_fetch_fifo #(
-  parameter int unsigned NUM_REQS = 2,
-  parameter bit          ResetAll = 1'b0
+  parameter int unsigned NUM_REQS = 2
 ) (
-  input  logic                clk_i,
-  input  logic                rst_ni,
+    input  logic        clk_i,
+    input  logic        rst_ni,
 
-  // control signals
-  input  logic                clear_i,   // clears the contents of the FIFO
-  output logic [NUM_REQS-1:0] busy_o,
+    // control signals
+    input  logic        clear_i,          // clears the contents of the FIFO
 
-  // input port
-  input  logic                in_valid_i,
-  input  logic [31:0]         in_addr_i,
-  input  logic [31:0]         in_rdata_i,
-  input  logic                in_err_i,
+    // input port
+    input  logic        in_valid_i,
+    output logic        in_ready_o,
+    input  logic [31:0] in_addr_i,
+    input  logic [31:0] in_rdata_i,
+    input  logic        in_err_i,
 
-  // output port
-  output logic                out_valid_o,
-  input  logic                out_ready_i,
-  output logic [31:0]         out_addr_o,
-  output logic [31:0]         out_rdata_o,
-  output logic                out_err_o,
-  output logic                out_err_plus2_o
+    // output port
+    output logic        out_valid_o,
+    input  logic        out_ready_i,
+    output logic [31:0] out_addr_o,
+    output logic [31:0] out_rdata_o,
+    output logic        out_err_o,
+    output logic        out_err_plus2_o
 );
 
+  // To gain extra performance DEPTH should be increased, this is due to some inefficiencies in the
+  // way the fetch fifo operates see issue #574 for more details
   localparam int unsigned DEPTH = NUM_REQS+1;
 
   // index 0 is used for output
@@ -56,7 +57,6 @@ module ibex_fetch_fifo #(
   logic                     aligned_is_compressed, unaligned_is_compressed;
 
   logic                     addr_incr_two;
-  logic [31:1]              instr_addr_next;
   logic [31:1]              instr_addr_d, instr_addr_q;
   logic                     instr_addr_en;
   logic                     unused_addr_in;
@@ -102,9 +102,8 @@ module ibex_fetch_fifo #(
   assign valid_unaligned = valid_q[1] ? 1'b1 :
                                         (valid_q[0] & in_valid_i);
 
-  // If there is an error, rdata is unknown
-  assign unaligned_is_compressed = (rdata[17:16] != 2'b11) & ~err;
-  assign aligned_is_compressed   = (rdata[ 1: 0] != 2'b11) & ~err;
+  assign unaligned_is_compressed    = rdata[17:16] != 2'b11;
+  assign aligned_is_compressed      = rdata[ 1: 0] != 2'b11;
 
   ////////////////////////////////////////
   // Instruction aligner (if unaligned) //
@@ -142,43 +141,31 @@ module ibex_fetch_fifo #(
   assign addr_incr_two = instr_addr_q[1] ? unaligned_is_compressed :
                                            aligned_is_compressed;
 
-  assign instr_addr_next = (instr_addr_q[31:1] +
-                            // Increment address by 4 or 2
-                            {29'd0,~addr_incr_two,addr_incr_two});
-
   assign instr_addr_d = clear_i ? in_addr_i[31:1] :
-                                  instr_addr_next;
+                                  (instr_addr_q[31:1] +
+                                   // Increment address by 4 or 2
+                                   {29'd0,~addr_incr_two,addr_incr_two});
 
-  if (ResetAll) begin : g_instr_addr_ra
-    always_ff @(posedge clk_i or negedge rst_ni) begin
-      if (!rst_ni) begin
-        instr_addr_q <= '0;
-      end else if (instr_addr_en) begin
-        instr_addr_q <= instr_addr_d;
-      end
-    end
-  end else begin : g_instr_addr_nr
-    always_ff @(posedge clk_i) begin
-      if (instr_addr_en) begin
-        instr_addr_q <= instr_addr_d;
-      end
+  always_ff @(posedge clk_i) begin
+    if (instr_addr_en) begin
+      instr_addr_q <= instr_addr_d;
     end
   end
 
-  // Output PC of current instruction
-  assign out_addr_o      = {instr_addr_q, 1'b0};
+  assign out_addr_o[31:1] = instr_addr_q[31:1];
+  assign out_addr_o[0]    = 1'b0;
 
   // The LSB of the address is unused, since all addresses are halfword aligned
   assign unused_addr_in = in_addr_i[0];
 
-  /////////////////
-  // FIFO status //
-  /////////////////
+  ////////////////
+  // input port //
+  ////////////////
 
-  // Indicate the fill level of fifo-entries. This is used to determine when a new request can be
-  // made on the bus. The prefetch buffer only needs to know about the upper entries which overlap
-  // with NUM_REQS.
-  assign busy_o = valid_q[DEPTH-1:DEPTH-NUM_REQS];
+  // Accept data as long as our FIFO has space to accept the maximum number of outstanding
+  // requests. Note that the prefetch buffer does not count how many requests are actually
+  // outstanding, so space must be reserved for the maximum number.
+  assign in_ready_o = ~valid_q[DEPTH-NUM_REQS];
 
   /////////////////////
   // FIFO management //
@@ -234,22 +221,10 @@ module ibex_fetch_fifo #(
   end
 
   for (genvar i = 0; i < DEPTH; i++) begin : g_fifo_regs
-    if (ResetAll) begin : g_rdata_ra
-      always_ff @(posedge clk_i or negedge rst_ni) begin
-        if (!rst_ni) begin
-          rdata_q[i] <= '0;
-          err_q[i]   <= '0;
-        end else if (entry_en[i]) begin
-          rdata_q[i] <= rdata_d[i];
-          err_q[i]   <= err_d[i];
-        end
-      end
-    end else begin : g_rdata_nr
-      always_ff @(posedge clk_i) begin
-        if (entry_en[i]) begin
-          rdata_q[i] <= rdata_d[i];
-          err_q[i]   <= err_d[i];
-        end
+    always_ff @(posedge clk_i) begin
+      if (entry_en[i]) begin
+        rdata_q[i]   <= rdata_d[i];
+        err_q[i]     <= err_d[i];
       end
     end
   end
