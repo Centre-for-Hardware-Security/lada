@@ -69,6 +69,9 @@
 68 - Try just area threshold 3 without the if else condition. present still bad, oh well.
 69 - Use edge to edge distance for the grouping merge_allowed method. Both aes and present better. Good result.
 70 - Changed distance threshold ternary to be based on density instead of mst-maxcoord threshold ratio. No change from 69.
+No layout 1 - Added ibex and OpenTitan
+71 - Reran DANA layout analysis with the 2 new benchmarks. Very slight (0.1 to 0.3) improvement.
+ 
 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
