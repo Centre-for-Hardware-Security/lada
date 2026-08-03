@@ -223,7 +223,7 @@ def extract_features(netlists, folder_path):
                     continue
 
                 # Skip past clock gating modules   
-                if 'module' in line and 'CLOCK_GATE' in line:
+                if 'module' in line and ('CLOCK_GATE' in line or 'generic_ram' in line):
                     clock_gate_toggled = True
                 if clock_gate_toggled:     
                     if 'endmodule' in line:

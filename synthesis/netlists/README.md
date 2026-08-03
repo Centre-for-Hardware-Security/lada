@@ -15,11 +15,12 @@ The netlist files have been parsed to extract statistics for each combination of
 | edge | toolB | new | fast | 18510 | 3003 | 40258.09 |
 | EF_AES | toolB | new | fast | 9589 | 3029 | 32090.48 |
 | eth_mac | toolB | new | fast | 14150 | 11688 | 73439.57 |
-| ibex | toolB | new | fast | 11508 | 2028 | 25882.58 |
+| ibex | toolB | new | fast | 12025 | 1997 | 26397.20 |
 | keccak | toolB | new | fast | 18475 | 2215 | 43319.51 |
 | mips32r1 | toolB | new | fast | 20933 | 1906 | 37069.83 |
 | oc8051 | toolB | new | fast | 7325 | 3053 | 23701.43 |
 | open8 | toolB | new | fast | 2116 | 225 | 3968.31 |
+| opentitan | toolB | new | fast | 91563 | 23034 | 238054.27 |
 | othello | toolB | new | fast | 12460 | 5072 | 40468.47 |
 | present | toolB | new | fast | 642 | 152 | 1806.75 |
 | qrisc32 | toolB | new | fast | 11549 | 1579 | 22229.22 |
@@ -40,13 +41,13 @@ The netlist files have been parsed to extract statistics for each combination of
 
 ### Summary Statistics
 
-- **Total Netlists Processed:** 31
-- **Average Gate Count:** 23020.87
-- **Average Flop Count:** 3900.29
-- **Average Total Area:** 48769.17 µm²
+- **Total Netlists Processed:** 32
+- **Average Gate Count:** 25178.97
+- **Average Flop Count:** 4497.25
+- **Average Total Area:** 54700.41 µm²
 - **Biggest Netlist (Gates):** aes.toolB.new.fast (163575 gates)
 - **Smallest Netlist (Gates):** present.toolB.new.fast (642 gates)
-- **Biggest Netlist (Flops):** xge_mac.toolB.new.fast (21982 flops)
+- **Biggest Netlist (Flops):** opentitan.toolB.new.fast (23034 flops)
 - **Smallest Netlist (Flops):** present.toolB.new.fast (152 flops)
-- **Biggest Netlist (Area):** aes.toolB.new.fast (225547.86 µm²)
+- **Biggest Netlist (Area):** opentitan.toolB.new.fast (238054.27 µm²)
 - **Smallest Netlist (Area):** present.toolB.new.fast (1806.75 µm²)
