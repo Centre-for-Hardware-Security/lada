@@ -74,6 +74,34 @@ if {[catch {
     define_design_lib WORK -path "./work"
 
     # -------------------------------
+    # Handle include files if they exist
+    # -------------------------------
+    if {[info exists ::env(RTL_INCLUDE_FILELIST)] &&
+        [file exists $::env(RTL_INCLUDE_FILELIST)]} {
+
+        set include_fp [open $::env(RTL_INCLUDE_FILELIST) r]
+        set include_text [read $include_fp]
+        close $include_fp
+
+        foreach include_dir [split $include_text "\n"] {
+            set include_dir [string trim $include_dir]
+
+            if {$include_dir ne "" && [file isdirectory $include_dir]} {
+                lappend search_path $include_dir
+            }
+        }
+
+        set search_path [lsort -unique $search_path]
+
+        puts "RTL include directories:"
+        foreach include_dir $search_path {
+            puts "  $include_dir"
+        }
+    } else {
+        puts "INFO: No RTL include file list was provided."
+    }
+
+    # -------------------------------
     # RTL File Collection from filelist
     # -------------------------------
     if {![file exists $RTL_FILELIST]} {

@@ -44,16 +44,175 @@ SYSTEMVERILOG_EXTS = {".sv"}
 VHDL_EXTS = {".vhd", ".vhdl"}
 RTL_EXTS = VERILOG_EXTS | SYSTEMVERILOG_EXTS | VHDL_EXTS
 
-def collect_rtl_files(design_path):
-    """Return all supported RTL files below design_path, sorted for repeatability."""
-    rtl_files = []
-    for root, _, files in os.walk(design_path):
-        for filename in files:
-            ext = Path(filename).suffix.lower()
-            if ext in RTL_EXTS:
-                rtl_files.append(os.path.abspath(os.path.join(root, filename)))
-    return sorted(rtl_files)
+HEADER_EXTS = {".svh", ".vh"}
 
+# def collect_rtl_files(design_path):
+#     """Return all supported RTL files below design_path, sorted for repeatability."""
+#     rtl_files = []
+#     for root, _, files in os.walk(design_path):
+#         for filename in files:
+#             ext = Path(filename).suffix.lower()
+#             if ext in RTL_EXTS:
+#                 rtl_files.append(os.path.abspath(os.path.join(root, filename)))
+#     return sorted(rtl_files)
+
+def find_manifest(design_path, candidate_names):
+    """
+    Find a manifest file.
+
+    Checks the design root first, then searches recursively. Root-level
+    manifests take precedence because they are normally authoritative.
+    """
+    design_path = os.path.abspath(design_path)
+
+    for name in candidate_names:
+        candidate = os.path.join(design_path, name)
+        if os.path.isfile(candidate):
+            return candidate
+
+    matches = []
+
+    for root, _, files in os.walk(design_path):
+        for name in candidate_names:
+            if name in files:
+                matches.append(os.path.join(root, name))
+
+    if not matches:
+        return None
+
+    # Prefer the shallowest match, then sort for repeatability.
+    matches.sort(
+        key=lambda path: (
+            len(Path(path).relative_to(design_path).parts),
+            path,
+        )
+    )
+
+    return os.path.abspath(matches[0])
+
+def read_path_manifest(manifest_path, design_path):
+    """
+    Read paths from a one-entry-per-line manifest.
+
+    Relative paths are resolved first relative to the manifest directory,
+    then relative to the design root.
+    """
+    resolved_paths = []
+    manifest_dir = os.path.dirname(os.path.abspath(manifest_path))
+    design_root = os.path.abspath(design_path)
+
+    with open(manifest_path, "r", encoding="utf-8") as fp:
+        for raw_line in fp:
+            line = raw_line.strip()
+
+            if not line or line.startswith("#"):
+                continue
+
+            # Ignore common compiler/file-list switches.
+            if line.startswith(("-D", "+define+")):
+                continue
+
+            # Support include-directory entries if this function is used
+            # on a mixed .f file.
+            if line.startswith("+incdir+"):
+                line = line[len("+incdir+"):]
+
+            elif line.startswith("-I"):
+                line = line[2:].strip()
+
+            if not line:
+                continue
+
+            if os.path.isabs(line):
+                candidate = os.path.normpath(line)
+            else:
+                candidate = os.path.normpath(
+                    os.path.join(manifest_dir, line)
+                )
+
+                if not os.path.exists(candidate):
+                    candidate = os.path.normpath(
+                        os.path.join(design_root, line)
+                    )
+
+            resolved_paths.append(os.path.abspath(candidate))
+
+    return resolved_paths
+
+def unique_existing_directories(paths):
+    """Remove duplicates while preserving order."""
+    result = []
+    seen = set()
+
+    for path in paths:
+        path = os.path.abspath(path)
+
+        if not os.path.isdir(path):
+            continue
+
+        key = os.path.normcase(path)
+
+        if key in seen:
+            continue
+
+        seen.add(key)
+        result.append(path)
+
+    return result
+
+def collect_include_dirs(design_path, rtl_files):
+    """
+    Collect include directories for any RTL design.
+
+    Sources:
+      1. Explicit include-directory manifest, when present.
+      2. Directories containing compiled RTL files.
+      3. Directories containing .svh or .vh headers.
+      4. The design root itself.
+
+    This is not OpenTitan-specific.
+    """
+    design_path = os.path.abspath(design_path)
+
+    include_dirs = [design_path]
+
+    include_manifest = find_manifest(
+        design_path,
+        [
+            "include_dirs.f",
+            "include_paths.f",
+            "includes.f",
+            "incdirs.f",
+        ],
+    )
+
+    if include_manifest:
+        print(f"  Using include manifest: {include_manifest}")
+
+        for path in read_path_manifest(
+            include_manifest,
+            design_path,
+        ):
+            if os.path.isdir(path):
+                include_dirs.append(path)
+            else:
+                print(
+                    f"  WARNING: include directory does not exist: {path}"
+                )
+
+    # Every compiled source directory is a reasonable include location.
+    for rtl_file in rtl_files:
+        include_dirs.append(os.path.dirname(rtl_file))
+
+    # Find header-only directories.
+    for root, _, files in os.walk(design_path):
+        if any(
+            Path(filename).suffix.lower() in HEADER_EXTS
+            for filename in files
+        ):
+            include_dirs.append(os.path.abspath(root))
+
+    return unique_existing_directories(include_dirs)
 
 def classify_rtl_language(rtl_files):
     """Classify the design language based on file extensions."""
@@ -72,6 +231,81 @@ def classify_rtl_language(rtl_files):
         return "verilog"
     return "unknown"
 
+def collect_rtl_files(design_path):
+    """
+    Return RTL files for any design.
+
+    If an ordered file manifest exists, preserve its order.
+    Otherwise recursively find RTL files and sort them.
+    """
+    manifest_path = find_manifest(
+        design_path,
+        [
+            "rtl_files.f",
+            "filelist.f",
+            "files.f",
+            "sources.f",
+            "rtl.f",
+        ],
+    )
+
+    if manifest_path:
+        print(f"  Using ordered RTL manifest: {manifest_path}")
+
+        rtl_files = []
+        missing_files = []
+
+        for path in read_path_manifest(manifest_path, design_path):
+            ext = Path(path).suffix.lower()
+
+            if ext not in RTL_EXTS:
+                continue
+
+            if os.path.isfile(path):
+                rtl_files.append(path)
+            else:
+                missing_files.append(path)
+
+        if missing_files:
+            print("  WARNING: files missing from RTL manifest:")
+            for path in missing_files:
+                print(f"    {path}")
+
+        if rtl_files:
+            return rtl_files, manifest_path
+
+        print(
+            "  WARNING: manifest contained no usable RTL files; "
+            "using recursive scan"
+        )
+
+    rtl_files = []
+
+    for root, _, files in os.walk(design_path):
+        for filename in files:
+            ext = Path(filename).suffix.lower()
+
+            if ext in RTL_EXTS:
+                rtl_files.append(
+                    os.path.abspath(os.path.join(root, filename))
+                )
+
+    return sorted(rtl_files), None
+
+def write_include_filelist(design, include_dirs):
+    filelist_dir = os.path.abspath("synthesis_filelists")
+    os.makedirs(filelist_dir, exist_ok=True)
+
+    include_file_path = os.path.join(
+        filelist_dir,
+        f"{design}.include_dirs.f",
+    )
+
+    with open(include_file_path, "w", encoding="utf-8") as fp:
+        for directory in include_dirs:
+            fp.write(directory + "\n")
+
+    return include_file_path
 
 def write_rtl_filelist(design, rtl_files):
     """Write one path per line to avoid quoting problems with spaces in paths."""
@@ -93,7 +327,8 @@ def guess_top_module(design):
         "open8": "Open8_CPU", # Open8
         "present": "PresentEnc",
         "sha3": "keccak",
-        "basicrsa": "RSACypher" # rsa_top
+        "basicrsa": "RSACypher", # rsa_top
+        "opentitan": "top_earlgrey"
     }
     return top_overrides.get(design, design)
 
@@ -104,7 +339,11 @@ designs = [
 
 for design in designs:
     design_path = os.path.join(designs_dir, design)
-    rtl_files = collect_rtl_files(design_path)
+    rtl_files, source_manifest = collect_rtl_files(design_path)
+    # rtl_files = collect_rtl_files(design_path)
+
+    include_dirs = collect_include_dirs(design_path, rtl_files)
+    include_filelist = write_include_filelist(design, include_dirs)
 
     if not rtl_files:
         print(f"Skipping {design}: no Verilog/SystemVerilog files found")
@@ -144,6 +383,8 @@ for design in designs:
             env["RTL_FILELIST"] = os.path.abspath(rtl_filelist)
             env["RUN_DIR"] = os.path.abspath(run_dir)
             env["DESIGN_ROOT"] = os.path.abspath(design_path)
+
+            env["RTL_INCLUDE_FILELIST"] = os.path.abspath(include_filelist)
 
             run_dir = os.path.join("run", f"{design}_{tool_name}_{version_name}_{speed}")
             os.makedirs(run_dir, exist_ok=True)
