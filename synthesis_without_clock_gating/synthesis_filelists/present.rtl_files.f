@@ -1,0 +1,9 @@
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/present/AsyncMux.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/present/PresentEnc.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/present/PresentStateMachine.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/present/Reg.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/present/counter.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/present/keyupd.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/present/kody.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/present/pLayer.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/present/slayer.vhd

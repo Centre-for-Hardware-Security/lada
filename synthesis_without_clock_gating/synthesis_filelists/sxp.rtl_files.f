@@ -1,0 +1,12 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/alu_r.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/dpmem.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/fetch.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/generic_dpram.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/generic_spram.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/generic_tpram.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/int_cont.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/mem_regf.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/regf_status.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/sxp.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/sync_regf.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/sxp/timer_cont.v

@@ -1,0 +1,16 @@
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/Open8.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/Open8_pkg.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_alu16.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_btn_int.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_clk_detect.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_etc.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_gpin.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_gpio.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_gpout.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_hd44780_4b.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_hd44780_8b.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_pit.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_ram_1k.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_rom_32k.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_rtc.vhd
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/synthesis_without_clock_gating/dana_benchmarks_rtl/open8/o8_vdsm8.vhd

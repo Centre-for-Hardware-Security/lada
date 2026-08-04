@@ -1,0 +1,14 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/alu.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/define.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/define_para.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/include_func.sv
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/instrbits.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/instrman.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/lsu.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/membuf.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/mprf.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/mul.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/predictor.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/schedule.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/ssrv_top.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/riscv_ss_32/sys_csr.v

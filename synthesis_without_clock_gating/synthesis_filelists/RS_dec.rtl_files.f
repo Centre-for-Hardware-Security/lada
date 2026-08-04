@@ -1,0 +1,12 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/BM_lamda.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/DP_RAM.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/GF_matrix_ascending_binary.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/GF_matrix_dec.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/GF_mult_add_syndromes.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/Omega_Phy.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/RS_dec.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/error_correction.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/input_syndromes.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/lamda_roots.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/out_stage.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/RS_dec/transport_in2out.v

@@ -197,7 +197,7 @@ def format_pin_for_tcl(pin):
 
 # Examine every Cadence netlist in the resynth folder and input it to the Innovus script, which generates the layout coordinates for gates/standard cells
 # If it's assumed that the input param is a list every time, then it doesn't matter if the user selects an individual netlist or a folder of netlists
-def extract_features(netlists, folder_path):
+def extract_features(netlists, folder_path, output_dir):
     # Grab the gate count (or more specifically, gate + FF count) from all rows in the resynth netlist stats file
     design_sizes = extract_stats(folder_path) # (netlist_dir)
 
@@ -208,7 +208,7 @@ def extract_features(netlists, folder_path):
         # os.path.splitext(os.path.splitext(os.path.basename(netlist))[0])[0]
 
         # Save on time by skipping over netlists that have already been generated
-        if os.path.isfile(f"layout_data/{filename_wo_extension}_v21.def"): # Version of Innovus at end 
+        if os.path.isfile(os.path.join(output_dir, f"{filename_wo_extension}_v21.def")): # Version of Innovus at end 
             print(f"Skipping {filename_wo_extension} because its def file already exists.")
             continue
 
@@ -223,7 +223,7 @@ def extract_features(netlists, folder_path):
                     continue
 
                 # Skip past clock gating modules   
-                if 'module' in line and ('CLOCK_GATE' in line or 'generic_ram' in line):
+                if 'module' in line and ('CLOCK_GATE' in line or 'generic_ram' in line or 'generic_rom' in line):
                     clock_gate_toggled = True
                 if clock_gate_toggled:     
                     if 'endmodule' in line:
@@ -373,6 +373,7 @@ def extract_features(netlists, folder_path):
         env["DESIGN_NAME"] = module_name # parsed_name["design"]
         # Adjust period based on the synthesis clock speeds used in Resynth database
         env["CLK_PERIOD"] = "1000" if (parsed_name["speed"] == "fast") else "1000000"
+        env["OUTPUT_DIR"] = output_dir
 
         print(env["NETLIST_FILENAME"])
 
@@ -413,6 +414,11 @@ def main():
         default = "-",
         help="Select an individual netlist to extract features from (write path)."
     )
+    parser.add_argument(
+        "--output-dir",
+        default="layout_data",
+        help="Directory where generated DEF/layout files will be written."
+    )
     args = parser.parse_args()
 
     netlists = []
@@ -427,7 +433,7 @@ def main():
 
     # Only run the method when user has inputted the param in a valid manner
     if (len(netlists) > 0):
-        extract_features(netlists, args.folder)
+        extract_features(netlists, args.folder, args.output_dir)
     
 if __name__ == "__main__":
     main()

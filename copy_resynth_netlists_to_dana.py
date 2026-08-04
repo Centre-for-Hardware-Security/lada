@@ -7,13 +7,14 @@ import subprocess
 from pathlib import Path
 
 
-EXCLUDED_DESIGNS = {
+DANA_DESIGNS = {
     "aes",
     "basicrsa",
     "des",
     "edge",
     "ibex",
     "open8",
+    "opentitan",
     "present",
     "sha3",
 }
@@ -33,7 +34,7 @@ def extract_design_name(def_path):
     return filename.split(".tool", 1)[0]
 
 
-def collect_layout_designs(layout_dir):
+def collect_layout_designs(layout_dir, dana_benchmarks):
     """Return a dictionary mapping design name to its DEF file."""
     designs = {}
 
@@ -44,8 +45,11 @@ def collect_layout_designs(layout_dir):
             print("Skipping unrecognized DEF filename: {}".format(def_path.name))
             continue
 
-        if design in EXCLUDED_DESIGNS:
+        if not dana_benchmarks and design in DANA_DESIGNS:
             print("Skipping existing DANA benchmark: {}".format(design))
+            continue
+        elif dana_benchmarks and design not in DANA_DESIGNS:
+            print("Skipping resynth benchmark: {}".format(design))
             continue
 
         designs[design] = def_path.resolve()
@@ -95,6 +99,19 @@ def main():
         help="Print planned actions without running the executable or creating files.",
     )
 
+    parser.add_argument(
+        "--dana-benchmarks",
+        default=False,
+        help="Only do DANA benchmarks.",
+    )
+
+    parser.add_argument(
+        "--ff-coord-path",
+        type=Path,
+        default=Path("ff_coords"),
+        help="Path where extracted FF coords will be saved.",
+    )
+
     args = parser.parse_args()
 
     layout_dir = args.layout_dir.resolve()
@@ -102,6 +119,7 @@ def main():
     output_dir = args.output_dir.resolve()
     script_dir = Path(__file__).resolve().parent
     exe = script_dir / "find_def_ff_coords"
+    ff_coord_path = args.ff_coord_path
 
     if not layout_dir.is_dir():
         raise SystemExit("Layout directory not found: {}".format(layout_dir))
@@ -112,7 +130,7 @@ def main():
     if not exe.is_file():
         raise SystemExit("Executable not found: {}".format(exe))
 
-    designs = collect_layout_designs(layout_dir)
+    designs = collect_layout_designs(layout_dir, args.dana_benchmarks)
 
     print("\nUnique eligible designs found in layout_data: {}".format(len(designs)))
 
@@ -158,7 +176,7 @@ def main():
 
         try:
             subprocess.run(
-                [str(exe), str(def_path)],
+                [str(exe), str(def_path), str(ff_coord_path)],
                 check=True,
             )
         except subprocess.CalledProcessError as exc:

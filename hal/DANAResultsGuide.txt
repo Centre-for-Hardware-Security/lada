@@ -71,7 +71,8 @@
 70 - Changed distance threshold ternary to be based on density instead of mst-maxcoord threshold ratio. No change from 69.
 No layout 1 - Added ibex and OpenTitan
 71 - Reran DANA layout analysis with the 2 new benchmarks. Very slight (0.1 to 0.3) improvement.
- 
+No layout 2 - Regular DANA (no layout analysis) on 9 DANA benchmarks synthesized without clock gating
+72 - DANA layout analysis on the benchmarks without clock gating. Most benchmarks are slightly worse.
 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 

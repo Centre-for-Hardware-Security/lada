@@ -12,7 +12,7 @@
 
 namespace {
   void commandLine() {
-      std::cerr << "find_def_ff_coords design.def" << std::endl;
+      std::cerr << "find_def_ff_coords design.def out_directory" << std::endl;
   }
 }
 
@@ -22,6 +22,7 @@ int main(int argc, char* argv[]) {
     exit(1);
   }
   std::filesystem::path filePath = argv[1];
+  std::filesystem::path outDir = argv[2];
   // std::filesystem::path filePath(argv[1]);
 
   re_registers::ParseDef defParser;
@@ -32,7 +33,7 @@ int main(int argc, char* argv[]) {
   std::filesystem::path outName = filePath.filename();
   outName += "_dff_coords.csv";
 
-  std::filesystem::path outPath = std::filesystem::path("ff_coords") / outName;
+  std::filesystem::path outPath = std::filesystem::path(outDir) / outName;
 
   defParser.saveFFCellCoords(outPath.string());
   // defParser.saveFFCellCoords("ff_coords/" + std::string(filePath) + "_dff_coords.csv");

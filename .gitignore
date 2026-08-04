@@ -48,6 +48,7 @@ cadence.cmu.bash
 innovus
 scrapped
 synthesis/run
+synthesis_without_clock_gating/run
 
 # Logs
 **/xrun.history

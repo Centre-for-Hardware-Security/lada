@@ -1,0 +1,14 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/arbiter3.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/boundarycheck.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/bresenham.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/decay.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/divider10.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/fetchmesh.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/fetchsource.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/pixeladdresses.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/roundrobin3.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/triangle.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/triangleany.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/warp.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/warpreg.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/warp/writedest.v
