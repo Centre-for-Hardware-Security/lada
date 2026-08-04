@@ -2,3 +2,6 @@
 1 - With density threshold of 0.15. Only minor improvements. 
 2 - Change bounding box threshold from / 3 to / 4. No big changes, some minor increase/decrease. Seems a bit lower tbh.
 3 - Rerun with same settings as 2, results unchanged. Strangely, the logs don't show layout logs but the console actually does. 
+No layout 1 - Regular DANA on resynth benchmarks without clock gating 
+4 - DANA with layout analysis on the resynth benchmarks without clock gating. Improvement for some, a few decrease, I guess it's better than with the DANA ones.
+5 - 
