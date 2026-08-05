@@ -4,4 +4,4 @@
 3 - Rerun with same settings as 2, results unchanged. Strangely, the logs don't show layout logs but the console actually does. 
 No layout 1 - Regular DANA on resynth benchmarks without clock gating 
 4 - DANA with layout analysis on the resynth benchmarks without clock gating. Improvement for some, a few decrease, I guess it's better than with the DANA ones.
-5 - 
+No layout 2 - Regular DANA with the fixed evaluation script parser. Back to benchmarks with clock gating.

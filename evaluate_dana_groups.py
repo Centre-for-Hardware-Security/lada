@@ -37,7 +37,7 @@ FF_RE = re.compile(r"^\s*([^,\s][^,]*?)\s*,\s*type:\s*([^,]+?)\s*,\s*id:\s*(\d+)
 #   foo[25][3]         -> foo[25]
 TRAILING_UNDERSCORE_INDEX_RE = re.compile(r"_+\d+_$")
 # TRAILING_BRACKET_INDEX_RE = re.compile(r"\[\d+\]$")
-TRAILING_BRACKET_INDEX_RE = re.compile(r"\[\d+\]$")
+TRAILING_BRACKET_INDEX_RE = re.compile(r"(?:\[\d+\])+$")
 
 
 def basename_from_ff_name(name: str) -> str:
@@ -182,7 +182,7 @@ def main() -> None:
         help="Print metrics as JSON instead of human-readable text",
     )
     args = parser.parse_args()
-
+    
     ff_names, pred_labels, true_labels = parse_dana_groups(args.groups_file)
 
     result = {
