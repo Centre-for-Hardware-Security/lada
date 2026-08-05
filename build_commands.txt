@@ -79,3 +79,6 @@ python run_dana_batch.py resynth-benchmarks_without_clock_gating --library asap7
 
 python copy_resynth_netlists_to_dana.py --layout-dir layout_data_without_clock_gating/ --netlists-dir ../resynth/netlists --output-dir hal/resynth-benchmarks_without_clock_gating --ff-coord-path ff_coords_without_clock_gating --dana-benchmarks True
 python copy_resynth_netlists_to_dana.py --layout-dir layout_data_without_clock_gating/ --netlists-dir synthesis_without_clock_gating/netlists --output-dir hal/asap7-dana-benchmarks_without_clock_gating --ff-coord-path ff_coords_without_clock_gating --dana-benchmarks True
+
+Visualization Tool
+./scripts/run.sh --software-gl --coords-folder ../ff_coords --groups-folder dana_outputs

@@ -1,0 +1,7 @@
+instance_name,cell_type,x,y
+core/count_reg[0],DFFHQNx1_ASAP7_75t_L,10,10
+core/count_reg[1],DFFHQNx1_ASAP7_75t_L,20,10
+core/count_reg[2],DFFHQNx1_ASAP7_75t_L,30,10
+core/state_reg[0],DFFHQNx1_ASAP7_75t_L,10,30
+core/state_reg[1],DFFHQNx1_ASAP7_75t_L,20,30
+core/state_reg[2],DFFHQNx1_ASAP7_75t_L,30,30

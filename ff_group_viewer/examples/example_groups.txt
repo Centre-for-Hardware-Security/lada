@@ -1,0 +1,15 @@
+State:
+
+ID:7, Size:3, CLK: {1}, EN: {}, R: {}, S: {}
+  Successors:   {}
+  Predecessors: {}
+core/count_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 10, RS:
+core/state_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 20, RS:
+core/state_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 21, RS:
+
+ID:2, Size:3, CLK: {2}, EN: {}, R: {}, S: {}
+  Successors:   {}
+  Predecessors: {}
+core/count_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 11, RS:
+core/count_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 12, RS:
+core/state_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 22, RS:

@@ -1,0 +1,10 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/afs/ece.cmu.edu/usr/kx2/Public/re_registers/ff_group_viewer/build/CMakeFiles/_CMakeLTOTest-CXX/src/main.cpp
+
