@@ -36,6 +36,7 @@ FF_RE = re.compile(r"^\s*([^,\s][^,]*?)\s*,\s*type:\s*([^,]+?)\s*,\s*id:\s*(\d+)
 #   foo[31]            -> foo
 #   foo[25][3]         -> foo[25]
 TRAILING_UNDERSCORE_INDEX_RE = re.compile(r"_+\d+_$")
+# TRAILING_BRACKET_INDEX_RE = re.compile(r"\[\d+\]$")
 TRAILING_BRACKET_INDEX_RE = re.compile(r"\[\d+\]$")
 
 

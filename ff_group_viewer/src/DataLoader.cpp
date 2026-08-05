@@ -123,8 +123,18 @@ QString canonicalInstanceName(const QString &name)
 
 QString baseRegisterName(const QString &instanceName)
 {
-    const int bracket = instanceName.indexOf(QLatin1Char('['));
-    return bracket >= 0 ? instanceName.left(bracket) : instanceName;
+    QString result = instanceName.trimmed();
+
+    // Remove only trailing numeric array dimensions:
+    // reg[3]       -> reg
+    // reg[3][12]   -> reg
+    // block[4]/reg[7] -> block[4]/reg
+    static const QRegularExpression trailingIndices(
+        QStringLiteral(R"((?:\[\d+\])+$)")
+    );
+
+    result.remove(trailingIndices);
+    return result;
 }
 
 QColor deterministicGroupColor(int index, int seedOffset)
