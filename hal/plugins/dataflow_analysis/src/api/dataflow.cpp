@@ -97,25 +97,19 @@ namespace hal
              * Run this only after DANA has converged. It must not feed back
              * into majority voting during the first implementation.
              */
-            if (config.enableLayoutAnalysis && final_grouping != nullptr)
-            {
+            if (config.enableLayoutAnalysis && final_grouping != nullptr) {
                 dataflow::PostProcess::Configuration post_config;
 
-                post_config.k_nearest               = 8;
-                post_config.min_pred_jaccard        = 0.50;
-                post_config.min_succ_jaccard        = 0.35;
-                post_config.min_layout_coverage     = 0.20;
-                post_config.max_fragment_size_ratio = 1.10;
-
-                post_config.tiny_fragment_max_size  = 2;
+                post_config.k_nearest = 8;
+                post_config.min_pred_jaccard = 0.60;
+                post_config.min_succ_jaccard = 0.30;
+                post_config.min_layout_coverage = 0.025;
+                post_config.enforce_fragment_size_ratio = false;
+                post_config.tiny_fragment_max_size = 2;
                 post_config.tiny_component_min_groups = 4;
-                post_config.tiny_component_min_ffs    = 8;
+                post_config.tiny_component_min_ffs = 8;
 
-                final_grouping =
-                    dataflow::PostProcess::run(
-                        post_config,
-                        final_grouping,
-                        config.netlist);
+                final_grouping = dataflow::PostProcess::run(post_config, final_grouping, config.netlist);
             }
 
             dataflow::processing::clear();
