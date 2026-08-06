@@ -182,6 +182,10 @@ def main() -> None:
         help="Print metrics as JSON instead of human-readable text",
     )
     args = parser.parse_args()
+
+    # # Test the 2D array clip 
+    # print("Normalization test:", basename_from_ff_name("Regfile_reg_0__7_"))
+    # print("Normalization test:", basename_from_ff_name("Program_Ctr_reg_8_"))
     
     ff_names, pred_labels, true_labels = parse_dana_groups(args.groups_file)
 

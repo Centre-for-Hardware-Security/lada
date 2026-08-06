@@ -1,0 +1,9 @@
+result_number,design,netlist,results_file,library,layout,num_ffs,nmi,purity,predicted_groups,ground_truth_regs,predicted_min_size,predicted_max_size,ground_truth_min_size,ground_truth_max_size
+593,edge,hal-benchmarks/cpu/edge/edge_lsi_10k_synopsys.v,dana_results/593_edge_lsi_nolayout.txt,lsi,nolayout,2929,0.959956199577565,0.8794810515534313,88,147,1,214,1,64
+594,ibex,hal-benchmarks/cpu/ibex_risc-v/ibex_lsi_10k_synopsys.v,dana_results/594_ibex_lsi_nolayout.txt,lsi,nolayout,2354,0.9741902276271494,0.9617672047578589,92,125,1,56,1,64
+595,open8,hal-benchmarks/cpu/open8/open8_lsi_10k_synopsys.v,dana_results/595_open8_lsi_nolayout.txt,lsi,nolayout,208,0.9597605634979564,0.9326923076923077,30,31,1,21,1,16
+596,des,hal-benchmarks/crypto/des/des_lsi_10k_synopsys.v,dana_results/596_des_lsi_nolayout.txt,lsi,nolayout,1976,0.8490334124412104,0.48582995951417,17,48,64,120,32,64
+597,present,hal-benchmarks/crypto/present/present_lsi_10k_synopsys.v,dana_results/597_present_lsi_nolayout.txt,lsi,nolayout,151,0.916573038204864,1.0,9,4,1,76,2,80
+598,rsa,hal-benchmarks/crypto/rsa/rsa_lsi_10k_synopsys.v,dana_results/598_rsa_lsi_nolayout.txt,lsi,nolayout,8715,0.8100187445962683,0.8231784279977051,1224,21,1,1024,1,514
+599,sha-3,hal-benchmarks/crypto/sha-3/sha-3_lsi_10k_synopsys.v,dana_results/599_sha-3_lsi_nolayout.txt,lsi,nolayout,2245,0.6628800458361939,0.9991091314031181,25,10,1,1601,1,1600
+600,tiny,hal-benchmarks/crypto/tiny_aes/tiny_aes_hsing_lsi_10k_synopsys.v,dana_results/600_tiny_lsi_nolayout.txt,lsi,nolayout,6720,0.7184927552602798,0.2571428571428571,21,405,128,416,8,128

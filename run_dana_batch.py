@@ -141,7 +141,8 @@ def discover_netlists(search_root):
     Returns a sorted list of netlist paths relative to hal/.
     """
 
-    ignored_dirs = {"soc", "simple_circuits"}
+    # ignored_dirs = {"soc", "simple_circuits"}
+    ignored_dirs = {"simple_circuits"}
     netlists = []
 
     for root, dirs, files in os.walk(search_root):
@@ -151,7 +152,8 @@ def discover_netlists(search_root):
         root = Path(root)
 
         for filename in files:
-            if Path(filename).suffix.lower() == ".v": # in [".v", ".vhd", ".vhdl"]:
+            # Have to make a dumb edge case here for opentitan 
+            if Path(filename).suffix.lower() == ".v" or (filename == "opentitan_lsi_10k_synopsys.vhd"): # in [".v", ".vhd", ".vhdl"]:
                 netlists.append(root / filename)
 
     return sorted(netlists)

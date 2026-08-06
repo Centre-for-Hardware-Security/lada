@@ -5,3 +5,4 @@
 No layout 1 - Regular DANA on resynth benchmarks without clock gating 
 4 - DANA with layout analysis on the resynth benchmarks without clock gating. Improvement for some, a few decrease, I guess it's better than with the DANA ones.
 No layout 2 - Regular DANA with the fixed evaluation script parser. Back to benchmarks with clock gating.
+5 - DANA layout analysis with the fixed evaluation script parser. Some designs with tiny NMI improvements, a few have tiny decreases.
