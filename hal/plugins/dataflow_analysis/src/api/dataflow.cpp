@@ -5,6 +5,7 @@
 #include "dataflow_analysis/processing/processing.h"
 #include "hal_core/utilities/log.h"
 #include "dataflow_analysis/layout/PostProcess.h"
+#include "dataflow_analysis/layout/PostProcessSplitCount.h"
 
 namespace hal
 {
@@ -98,18 +99,29 @@ namespace hal
              * into majority voting during the first implementation.
              */
             if (config.enableLayoutAnalysis && final_grouping != nullptr) {
-                dataflow::PostProcess::Configuration post_config;
+                dataflow::PostProcess::Configuration merge_config;
+                merge_config.k_nearest = 8;
+                merge_config.min_pred_jaccard = 0.60;
+                merge_config.min_succ_jaccard = 0.30;
+                merge_config.min_layout_coverage = 0.025;
+                merge_config.enforce_fragment_size_ratio = false;
+                merge_config.tiny_fragment_max_size = 2;
+                merge_config.tiny_component_min_groups = 4;
+                merge_config.tiny_component_min_ffs = 8;
 
-                post_config.k_nearest = 8;
-                post_config.min_pred_jaccard = 0.60;
-                post_config.min_succ_jaccard = 0.30;
-                post_config.min_layout_coverage = 0.025;
-                post_config.enforce_fragment_size_ratio = false;
-                post_config.tiny_fragment_max_size = 2;
-                post_config.tiny_component_min_groups = 4;
-                post_config.tiny_component_min_ffs = 8;
+                final_grouping = dataflow::PostProcess::run(merge_config, final_grouping, config.netlist);
 
-                final_grouping = dataflow::PostProcess::run(post_config, final_grouping, config.netlist);
+                dataflow::PostProcessSplitCount::Configuration split_config;
+                split_config.min_group_size = 16;
+                split_config.max_count_distance = 0.40;
+                split_config.min_child_size = 4;
+                split_config.max_children = 6;
+                split_config.max_largest_child_fraction = 0.65;
+                split_config.max_residual_fraction = 0.15;
+                split_config.max_centroid_spacing = 15.0;
+                split_config.ignore_layout_when_no_successors = true;
+
+                final_grouping = dataflow::PostProcessSplitCount::run(split_config, final_grouping, config.netlist);
             }
 
             dataflow::processing::clear();
