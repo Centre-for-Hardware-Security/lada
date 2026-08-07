@@ -78,7 +78,7 @@ No layout 3 - Regular DANA with the fixed evaluation script parser. Back to benc
 LSI no layout 1 - Rerun LSI with the fixed evaluation script parser. Mostly the same. 
 74 - Reverted evaluation script parser to previous method. Added postprocessing method. For DANA, I think it's just basicrsa that improves. 
 75 - Refined postprocessing algorithm that's optimized for DANA benchmarks but there seem to be NMI improvements across the board.
-76 - 
+76 - Combined split-group postprocessing algorithm. Major NMI improvements for des and xtea
 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 

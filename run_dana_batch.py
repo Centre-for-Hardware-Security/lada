@@ -188,9 +188,9 @@ def extract_design_name(netlist_path):
 
     # First split at dot, then split at underscore.
     first_dot_part = stem.split(".")[0]
-    design_name = first_dot_part.split("_")[0]
+    # design_name = first_dot_part.split("_")[0]
 
-    return design_name
+    return first_dot_part # design_name
 
 def get_initial_result_number(results_dir):
     """
