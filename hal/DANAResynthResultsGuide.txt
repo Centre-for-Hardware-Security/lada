@@ -9,3 +9,5 @@ No layout 2 - Regular DANA with the fixed evaluation script parser. Back to benc
 6 - Reverted evaluation script parser to previous method. Added postprocessing method. Some designs have major improvements while rest stay the same. Corresponds to DANA 74.
 7 - Refined postprocessing algorithm that's optimized for DANA benchmarks but there seem to be NMI improvements across the board.
 8 - Combined split-group postprocessing algorithm. Major NMI improvements for des and xtea
+9 - New parameters optimized to improve mips and wb_dma
+10 - More parameter optimization for mips and wb_dma
