@@ -30,7 +30,8 @@ namespace hal
 
             enum class Mode {
                 general,
-                high_fragmentation
+                high_fragmentation,
+                clock_root_array
             };
 
             Mode detect_mode(const std::shared_ptr<Grouping>& input, Netlist* netlist);

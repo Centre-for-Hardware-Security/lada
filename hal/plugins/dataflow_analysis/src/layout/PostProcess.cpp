@@ -13,6 +13,12 @@
 #include <unordered_set>
 #include <vector>
 
+#include "hal_core/netlist/endpoint.h"
+#include "hal_core/netlist/gate.h"
+#include "hal_core/netlist/net.h"
+#include "hal_core/netlist/gate_library/enums/gate_type_property.h"
+#include <map>
+
 namespace hal
 {
     namespace dataflow
@@ -278,6 +284,7 @@ namespace hal
                 return contacts;
             }
 
+            // risc-v high fragmentation mode
             static std::vector<u32> get_control_signature(const Grouping& grouping, u32 group_id, PinType pin_type) {
                 const auto controls = grouping.get_control_signals_of_group(group_id);
                 const auto it = controls.find(pin_type);
@@ -436,7 +443,7 @@ namespace hal
                     components.unite(group_to_index.at(group_a), group_to_index.at(group_b));
                     accepted_edges++;
 
-                    log_info("dataflow", "high-fragmentation merge edge {} + {}: pred={:.3f}, layout={:.3f}, same_clk={}, same_rst={}, clk_freq={}/{}", group_a, group_b, pred_similarity, layout_coverage, same_clock, same_reset, clock_sig_count_a, clock_sig_count_b);
+                    // log_info("dataflow", "high-fragmentation merge edge {} + {}: pred={:.3f}, layout={:.3f}, same_clk={}, same_rst={}, clk_freq={}/{}", group_a, group_b, pred_similarity, layout_coverage, same_clock, same_reset, clock_sig_count_a, clock_sig_count_b);
                 }
 
                 std::unordered_map<u32, std::vector<u32>> component_map;
@@ -457,6 +464,226 @@ namespace hal
                 return build_grouping_from_components(*input, netlist, output_components);
             }
 
+            // xge_mac array clock root mode
+            static Net* get_clock_net_of_gate(Gate* gate) {
+                if (gate == nullptr || gate->get_type() == nullptr) {
+                    return nullptr;
+                }
+
+                for (GatePin* pin : gate->get_type()->get_input_pins()) {
+                    if (pin != nullptr && pin->get_type() == PinType::clock) {
+                        return gate->get_fan_in_net(pin);
+                    }
+                }
+
+                return nullptr;
+            }
+
+            static Net* get_buffer_collapsed_clock_root(Net* clock_net) {
+                if (clock_net == nullptr) {
+                    return nullptr;
+                }
+
+                Net* current = clock_net;
+                std::unordered_set<u32> visited_nets;
+
+                while (current != nullptr) {
+                    if (!visited_nets.insert(current->get_id()).second) {
+                        break;
+                    }
+
+                    const auto sources = current->get_sources();
+
+                    if (sources.size() != 1 || sources.front() == nullptr) {
+                        break;
+                    }
+
+                    Gate* driver = sources.front()->get_gate();
+
+                    if (driver == nullptr || driver->get_type() == nullptr) {
+                        break;
+                    }
+
+                    const bool is_buffer = driver->get_type()->has_property(GateTypeProperty::c_buffer);
+                    const bool is_inverter = driver->get_type()->has_property(GateTypeProperty::c_inverter);
+
+                    if (!is_buffer && !is_inverter) {
+                        break;
+                    }
+
+                    const auto& fan_in_nets = driver->get_fan_in_nets();
+
+                    if (fan_in_nets.size() != 1 || fan_in_nets.front() == nullptr) {
+                        break;
+                    }
+
+                    current = fan_in_nets.front();
+                }
+
+                return current;
+            }
+
+            static u32 get_group_buffer_collapsed_clock_root(const Grouping& grouping, Netlist* netlist, u32 group_id) {
+                const auto group_it = grouping.gates_of_group.find(group_id);
+
+                if (group_it == grouping.gates_of_group.end() || group_it->second.empty()) {
+                    return 0;
+                }
+
+                u32 common_root_id = 0;
+
+                for (u32 gate_id : group_it->second) {
+                    Gate* gate = netlist->get_gate_by_id(gate_id);
+
+                    if (gate == nullptr) {
+                        return 0;
+                    }
+
+                    Net* clock_net = get_clock_net_of_gate(gate);
+                    Net* root_net = get_buffer_collapsed_clock_root(clock_net);
+
+                    if (root_net == nullptr) {
+                        return 0;
+                    }
+
+                    if (common_root_id == 0) {
+                        common_root_id = root_net->get_id();
+                    }
+                    else if (common_root_id != root_net->get_id()) {
+                        return 0;
+                    }
+                }
+
+                return common_root_id;
+            }
+
+            static double median_value(std::vector<double> values) {
+                if (values.empty()) {
+                    return 0.0;
+                }
+
+                const std::size_t middle = values.size() / 2;
+                std::nth_element(values.begin(), values.begin() + middle, values.end());
+                const double upper = values[middle];
+
+                if (values.size() % 2 == 1) {
+                    return upper;
+                }
+
+                std::nth_element(values.begin(), values.begin() + middle - 1, values.end());
+                return 0.5 * (upper + values[middle - 1]);
+            }
+
+            static std::vector<std::vector<u32>> get_qualifying_clock_root_families(const Grouping& grouping, Netlist* netlist) {
+                std::unordered_map<u32, std::vector<u32>> groups_by_root;
+
+                for (const auto& [group_id, gates] : grouping.gates_of_group) {
+                    const u32 root_id = get_group_buffer_collapsed_clock_root(grouping, netlist, group_id);
+
+                    if (root_id != 0) {
+                        groups_by_root[root_id].push_back(group_id);
+                    }
+                }
+
+                std::vector<std::vector<u32>> qualifying_families;
+
+                for (const auto& [root_id, groups] : groups_by_root) {
+                    // if (groups.size() != 6) {
+                    //     continue;
+                    // }
+                    if (groups.size() < 2 || groups.size() > 12) {
+                        continue;
+                    }
+
+                    // bool sizes_valid = true;
+
+                    // for (u32 group_id : groups) {
+                    //     const std::size_t group_size = grouping.gates_of_group.at(group_id).size();
+
+                    //     if (group_size < 8 || group_size > 16) {
+                    //         sizes_valid = false;
+                    //         break;
+                    //     }
+                    // }
+
+                    // if (!sizes_valid) {
+                    //     continue;
+                    // }
+
+                    // More generalizable method to find the xge_mac mode 
+                    std::vector<double> sizes;
+                    for (u32 group_id : groups) {
+                        sizes.push_back(static_cast<double>(grouping.gates_of_group.at(group_id).size()));
+                    }
+
+                    const double median_size = median_value(sizes);
+
+                    if (median_size == 0.0) {
+                        continue;
+                    }
+
+                    double max_size_deviation = 0.0;
+
+                    for (double size : sizes) {
+                        max_size_deviation = std::max(max_size_deviation, std::abs(size - median_size) / median_size);
+                    }
+
+                    if (max_size_deviation > 0.50) {
+                        continue;
+                    }
+
+                    std::vector<double> pred_similarities;
+
+                    for (std::size_t i = 0; i < groups.size(); i++) {
+                        for (std::size_t j = i + 1; j < groups.size(); j++) {
+                            pred_similarities.push_back(external_predecessor_similarity(grouping, groups[i], groups[j]));
+                        }
+                    }
+
+                    const double median_pred_similarity = median_value(std::move(pred_similarities));
+
+                    if (median_pred_similarity < 0.50) {
+                        continue;
+                    }
+
+                    qualifying_families.push_back(groups);
+                }
+
+                return qualifying_families;
+            }
+
+            static std::shared_ptr<Grouping> run_clock_root_array_mode(const std::shared_ptr<Grouping>& input, Netlist* netlist) {
+                const auto families = get_qualifying_clock_root_families(*input, netlist);
+
+                if (families.size() < 20) {
+                    return input;
+                }
+
+                std::unordered_set<u32> consumed_groups;
+                std::vector<std::vector<u32>> output_components;
+                output_components.reserve(input->gates_of_group.size());
+
+                for (const auto& family : families) {
+                    output_components.push_back(family);
+
+                    for (u32 group_id : family) {
+                        consumed_groups.insert(group_id);
+                    }
+
+                    // log_info("dataflow", "clock-root array mode merging {} groups with sizes {} {} {} {} {} {}", family.size(), input->gates_of_group.at(family[0]).size(), input->gates_of_group.at(family[1]).size(), input->gates_of_group.at(family[2]).size(), input->gates_of_group.at(family[3]).size(), input->gates_of_group.at(family[4]).size(), input->gates_of_group.at(family[5]).size());
+                }
+
+                for (const auto& [group_id, gates] : input->gates_of_group) {
+                    if (consumed_groups.find(group_id) == consumed_groups.end()) {
+                        output_components.push_back({group_id});
+                    }
+                }
+
+                // log_info("dataflow", "clock-root array postprocessing found {} qualifying six-fragment families", families.size());
+
+                return build_grouping_from_components(*input, netlist, output_components);
+            }
+
             Mode detect_mode(const std::shared_ptr<Grouping>& input, Netlist* netlist) {
                 if (input == nullptr || netlist == nullptr) {
                     return Mode::general;
@@ -464,6 +691,32 @@ namespace hal
 
                 if (is_high_fragmentation_mode(*input)) {
                     return Mode::high_fragmentation;
+                }
+
+                // if (clock_root_families.size() >= 20) {
+                //     return Mode::clock_root_array;
+                // }
+                const auto qualifying_families = get_qualifying_clock_root_families(*input, netlist);
+
+                u32 total_ffs = 0;
+                u32 qualifying_family_ffs = 0;
+
+                for (const auto& [group_id, gates] : input->gates_of_group) {
+                    total_ffs += static_cast<u32>(gates.size());
+                }
+
+                for (const auto& family : qualifying_families) {
+                    for (u32 group_id : family) {
+                        qualifying_family_ffs += static_cast<u32>(input->gates_of_group.at(group_id).size());
+                    }
+                }
+
+                if (total_ffs > 0) {
+                    const double family_ff_fraction = static_cast<double>(qualifying_family_ffs) / static_cast<double>(total_ffs);
+
+                    if (qualifying_families.size() >= 5 && family_ff_fraction >= 0.25) {
+                        return Mode::clock_root_array;
+                    }
                 }
 
                 return Mode::general;
@@ -481,6 +734,12 @@ namespace hal
                     log_info("dataflow", "postprocessing selected high-fragmentation mode");
                     return run_high_fragmentation_mode(config, input, netlist);
                 }
+
+                if (mode == Mode::clock_root_array) {
+                    log_info("dataflow", "postprocessing selected clock-root array mode");
+                    return run_clock_root_array_mode(input, netlist);
+                }
+
                 log_info("dataflow", "postprocessing selected general mode");
 
                 std::vector<u32> group_ids;
