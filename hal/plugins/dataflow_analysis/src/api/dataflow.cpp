@@ -109,6 +109,7 @@ namespace hal
                 merge_config.tiny_component_min_groups = 4;
                 merge_config.tiny_component_min_ffs = 8;
 
+                const auto postprocess_mode = dataflow::PostProcess::detect_mode(final_grouping, config.netlist);
                 final_grouping = dataflow::PostProcess::run(merge_config, final_grouping, config.netlist);
 
                 dataflow::PostProcessSplitCount::Configuration split_config;
@@ -121,7 +122,9 @@ namespace hal
                 split_config.max_centroid_spacing = 15.0;
                 split_config.ignore_layout_when_no_successors = true;
 
-                final_grouping = dataflow::PostProcessSplitCount::run(split_config, final_grouping, config.netlist);
+                if (postprocess_mode == dataflow::PostProcess::Mode::general) {
+                    final_grouping = dataflow::PostProcessSplitCount::run(split_config, final_grouping, config.netlist);
+                }
             }
 
             dataflow::processing::clear();

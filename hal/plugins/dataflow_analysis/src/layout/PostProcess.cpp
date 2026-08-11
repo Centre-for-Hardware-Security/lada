@@ -278,11 +278,210 @@ namespace hal
                 return contacts;
             }
 
+            static std::vector<u32> get_control_signature(const Grouping& grouping, u32 group_id, PinType pin_type) {
+                const auto controls = grouping.get_control_signals_of_group(group_id);
+                const auto it = controls.find(pin_type);
+
+                if (it == controls.end() || it->second.empty()) {
+                    return {};
+                }
+
+                std::vector<u32> result(it->second.begin(), it->second.end());
+                std::sort(result.begin(), result.end());
+                return result;
+            }
+
+            static bool have_same_nonempty_control_set(const Grouping& grouping, u32 group_a, u32 group_b, PinType pin_type) {
+                const auto signature_a = get_control_signature(grouping, group_a, pin_type);
+                const auto signature_b = get_control_signature(grouping, group_b, pin_type);
+
+                if (signature_a.empty() || signature_b.empty()) {
+                    return false;
+                }
+
+                return signature_a == signature_b;
+            }
+
+            static std::map<std::vector<u32>, u32> build_clock_signature_frequencies(const Grouping& grouping) {
+                std::map<std::vector<u32>, u32> frequencies;
+
+                for (const auto& [group_id, gates] : grouping.gates_of_group) {
+                    const auto signature = get_control_signature(grouping, group_id, PinType::clock);
+
+                    if (!signature.empty()) {
+                        frequencies[signature]++;
+                    }
+                }
+
+                return frequencies;
+            }
+
+            static bool is_high_fragmentation_mode(const Grouping& grouping) {
+                if (grouping.gates_of_group.empty()) {
+                    return false;
+                }
+
+                u32 total_ffs = 0;
+                u32 tiny_groups = 0;
+
+                for (const auto& [group_id, gates] : grouping.gates_of_group) {
+                    total_ffs += static_cast<u32>(gates.size());
+
+                    if (gates.size() <= 2) {
+                        tiny_groups++;
+                    }
+                }
+
+                const double mean_group_size = static_cast<double>(total_ffs) / static_cast<double>(grouping.gates_of_group.size());
+                const double tiny_group_fraction = static_cast<double>(tiny_groups) / static_cast<double>(grouping.gates_of_group.size());
+
+                return mean_group_size <= 3.0 && tiny_group_fraction >= 0.80;
+            }
+
+            static std::shared_ptr<Grouping> build_grouping_from_components(const Grouping& input, Netlist* netlist, const std::vector<std::vector<u32>>& components) {
+                std::vector<std::vector<Gate*>> output_groups;
+                output_groups.reserve(components.size());
+
+                for (const auto& component : components) {
+                    std::vector<Gate*> merged_gates;
+
+                    for (u32 group_id : component) {
+                        const auto group_it = input.gates_of_group.find(group_id);
+
+                        if (group_it == input.gates_of_group.end()) {
+                            continue;
+                        }
+
+                        for (u32 gate_id : group_it->second) {
+                            Gate* gate = netlist->get_gate_by_id(gate_id);
+
+                            if (gate != nullptr) {
+                                merged_gates.push_back(gate);
+                            }
+                        }
+                    }
+
+                    if (!merged_gates.empty()) {
+                        output_groups.push_back(std::move(merged_gates));
+                    }
+                }
+
+                return std::make_shared<Grouping>(input.netlist_abstr, output_groups);
+            }
+
+            static std::shared_ptr<Grouping> run_high_fragmentation_mode(const Configuration& config, const std::shared_ptr<Grouping>& input, Netlist* netlist) {
+                Configuration local_config = config;
+                local_config.k_nearest = 16;
+
+                std::vector<u32> group_ids;
+                std::unordered_map<u32, u32> group_to_index;
+
+                for (const auto& [group_id, gates] : input->gates_of_group) {
+                    group_to_index[group_id] = static_cast<u32>(group_ids.size());
+                    group_ids.push_back(group_id);
+                }
+
+                UnionFind components(static_cast<u32>(group_ids.size()));
+
+                std::unordered_map<u32, u32> coordinate_count;
+                const auto contacts = build_layout_contacts(local_config, *input, coordinate_count);
+                const auto clock_frequencies = build_clock_signature_frequencies(*input);
+
+                u32 accepted_edges = 0;
+
+                for (const auto& [pair_key, contact] : contacts) {
+                    const auto [group_a, group_b] = decode_pair_key(pair_key);
+
+                    const u32 coordinate_count_a = coordinate_count[group_a];
+                    const u32 coordinate_count_b = coordinate_count[group_b];
+
+                    if (coordinate_count_a == 0 || coordinate_count_b == 0) {
+                        continue;
+                    }
+
+                    const double coverage_a = static_cast<double>(contact.touched_low_group.size()) / static_cast<double>(coordinate_count_a);
+                    const double coverage_b = static_cast<double>(contact.touched_high_group.size()) / static_cast<double>(coordinate_count_b);
+                    const double layout_coverage = std::min(coverage_a, coverage_b);
+
+                    const double pred_similarity = external_predecessor_similarity(*input, group_a, group_b);
+
+                    const bool same_clock = have_same_nonempty_control_set(*input, group_a, group_b, PinType::clock);
+                    const bool same_reset = have_same_nonempty_control_set(*input, group_a, group_b, PinType::reset);
+
+                    const auto clock_a = get_control_signature(*input, group_a, PinType::clock);
+                    const auto clock_b = get_control_signature(*input, group_b, PinType::clock);
+
+                    u32 clock_sig_count_a = 0;
+                    u32 clock_sig_count_b = 0;
+
+                    const auto frequency_a_it = clock_frequencies.find(clock_a);
+                    const auto frequency_b_it = clock_frequencies.find(clock_b);
+
+                    if (frequency_a_it != clock_frequencies.end()) {
+                        clock_sig_count_a = frequency_a_it->second;
+                    }
+
+                    if (frequency_b_it != clock_frequencies.end()) {
+                        clock_sig_count_b = frequency_b_it->second;
+                    }
+
+                    const bool high_confidence_mode = pred_similarity >= 0.99 && layout_coverage >= 0.30 && (same_clock || std::max(clock_sig_count_a, clock_sig_count_b) >= 15);
+                    const bool clock_supported_mode = same_clock && pred_similarity >= 0.60 && layout_coverage >= 0.70;
+                    const bool reset_supported_mode = same_reset && pred_similarity >= 0.90 && layout_coverage >= 0.40;
+
+                    if (!high_confidence_mode && !clock_supported_mode && !reset_supported_mode) {
+                        continue;
+                    }
+
+                    components.unite(group_to_index.at(group_a), group_to_index.at(group_b));
+                    accepted_edges++;
+
+                    log_info("dataflow", "high-fragmentation merge edge {} + {}: pred={:.3f}, layout={:.3f}, same_clk={}, same_rst={}, clk_freq={}/{}", group_a, group_b, pred_similarity, layout_coverage, same_clock, same_reset, clock_sig_count_a, clock_sig_count_b);
+                }
+
+                std::unordered_map<u32, std::vector<u32>> component_map;
+
+                for (u32 index = 0; index < group_ids.size(); index++) {
+                    component_map[components.find(index)].push_back(group_ids[index]);
+                }
+
+                std::vector<std::vector<u32>> output_components;
+                output_components.reserve(component_map.size());
+
+                for (auto& [root, groups] : component_map) {
+                    output_components.push_back(std::move(groups));
+                }
+
+                // log_info("dataflow", "high-fragmentation postprocessing accepted {} merge edges and produced {} groups", accepted_edges, output_components.size());
+
+                return build_grouping_from_components(*input, netlist, output_components);
+            }
+
+            Mode detect_mode(const std::shared_ptr<Grouping>& input, Netlist* netlist) {
+                if (input == nullptr || netlist == nullptr) {
+                    return Mode::general;
+                }
+
+                if (is_high_fragmentation_mode(*input)) {
+                    return Mode::high_fragmentation;
+                }
+
+                return Mode::general;
+            }
+
             std::shared_ptr<Grouping> run(const Configuration& config, const std::shared_ptr<Grouping>& input, Netlist* netlist)
             {
                 if (input == nullptr || netlist == nullptr) {
                     return input;
                 }
+
+                const Mode mode = detect_mode(input, netlist);
+
+                if (mode == Mode::high_fragmentation) {
+                    log_info("dataflow", "postprocessing selected high-fragmentation mode");
+                    return run_high_fragmentation_mode(config, input, netlist);
+                }
+                log_info("dataflow", "postprocessing selected general mode");
 
                 std::vector<u32> group_ids;
                 group_ids.reserve(input->gates_of_group.size());

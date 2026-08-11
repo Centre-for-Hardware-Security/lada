@@ -27,6 +27,13 @@ namespace hal
             };
 
             std::shared_ptr<Grouping> run(const Configuration& config, const std::shared_ptr<Grouping>& input, Netlist* netlist);
+
+            enum class Mode {
+                general,
+                high_fragmentation
+            };
+
+            Mode detect_mode(const std::shared_ptr<Grouping>& input, Netlist* netlist);
         }
     }
 }
