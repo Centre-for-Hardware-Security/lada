@@ -13,3 +13,5 @@ No layout 2 - Regular DANA with the fixed evaluation script parser. Back to benc
 10 - More parameter optimization for mips and wb_dma. Not that good.
 11 - Optimization for riscv. NMI improvement in riscv, others not affected.
 12 - Optimization for xge_mac. Xge_mac does improve but warp and dma_ahb64 decrease.
+13 - General case weighted function (don't make separate runs for riscv and xge_mac)
+14 - General case weighted function with more conservative parameters (less of a decrease in aes_cypher).

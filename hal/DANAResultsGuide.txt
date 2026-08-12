@@ -83,6 +83,8 @@ LSI no layout 1 - Rerun LSI with the fixed evaluation script parser. Mostly the 
 78 - More parameter optimization for mips and wb_dma. Not that good.
 79 - Optimized for riscv. NMI improvement only on riscv, so nothing happened with these benchmarks. 
 80 - Optimized for xge_mac. Again, nothing happened here. 
+81 - General case weighted function (that means it doesn't make separate runs for riscv and xge_mac)
+82 - General case weighted function with more conservative parameters 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
 

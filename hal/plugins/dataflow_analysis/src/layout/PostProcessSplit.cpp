@@ -559,7 +559,7 @@ namespace hal
                         }
 
                         accepted_split_count++;
-                        log_info("dataflow", "postprocessing split group {} of size {} into {} groups; within={:.3f}, cross={:.3f}, gain={:.3f}, repeated={}", group_id, gates.size(), proposal_it->second.children.size(), proposal_it->second.within_score, proposal_it->second.cross_score, proposal_it->second.quality_gain, proposal_it->second.repeated_pattern);
+                        // log_info("dataflow", "postprocessing split group {} of size {} into {} groups; within={:.3f}, cross={:.3f}, gain={:.3f}, repeated={}", group_id, gates.size(), proposal_it->second.children.size(), proposal_it->second.within_score, proposal_it->second.cross_score, proposal_it->second.quality_gain, proposal_it->second.repeated_pattern);
                     }
 
                     return std::make_shared<Grouping>(input->netlist_abstr, output_groups);
@@ -575,7 +575,7 @@ namespace hal
                 for (u32 round = 0; round < config.max_rounds; round++) {
                     u32 accepted_split_count = 0;
                     auto next = split_once(config, current, netlist, accepted_split_count);
-                    log_info("dataflow", "layout/structural split postprocessing round {} accepted {} group splits", round, accepted_split_count);
+                    // log_info("dataflow", "layout/structural split postprocessing round {} accepted {} group splits", round, accepted_split_count);
                     if (accepted_split_count == 0) {
                         break;
                     }
