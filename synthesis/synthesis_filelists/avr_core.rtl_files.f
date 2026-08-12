@@ -1,0 +1,15 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/Adder.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/CLA16B.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/CLA16B1x16S.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/CLA16B2x8S.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/CLA16B4x4S.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/StandAdder.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/alu_avr.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/avr_core.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/avr_mul.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/bit_processor.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/io_adr_dec.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/io_reg_file.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/mul8x8comb.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/pm_fetch_dec.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/avr_core/reg_file.v

@@ -1,0 +1,10 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_core/EXEC_stage.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_core/RF_components.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_core/RF_stage.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_core/ctl_fsm.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_core/decode_pipe.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_core/forward.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_core/mem_module.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_core/mips789_defs.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_core/mips_core.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_core/ulit.v

@@ -28,8 +28,8 @@ from collections import defaultdict
 from pathlib import Path
 
 
-MIN_GATES = 10000
-MAX_GATES = 100000
+MIN_GATES = 1000 # 10000
+MAX_GATES = 200000 # 100000
 
 VERILOG_EXTS = {".v"}
 SYSTEMVERILOG_EXTS = {".sv"}

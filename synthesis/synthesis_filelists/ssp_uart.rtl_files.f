@@ -1,0 +1,10 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/ssp_uart/RTL/DPSFnmCE.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/ssp_uart/RTL/SSP_UART.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/ssp_uart/RTL/UART_BRG.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/ssp_uart/RTL/UART_INT.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/ssp_uart/RTL/UART_RTO.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/ssp_uart/RTL/UART_RXSM.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/ssp_uart/RTL/UART_TXSM.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/ssp_uart/RTL/fedet.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/ssp_uart/RTL/re1ce.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/ssp_uart/RTL/redet.v

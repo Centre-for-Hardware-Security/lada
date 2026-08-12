@@ -1,0 +1,12 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/EX_stage.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/ID_stage.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/IF_stage.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/MEM_stage.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/WB_stage.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/alu.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/data_mem.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/hazard_detection_unit.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/instruction_mem.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/mips_16_core_top.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/mips_16_defs.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/mips_16/register_file.v

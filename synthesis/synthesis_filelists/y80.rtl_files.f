@@ -1,0 +1,14 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/alu_log.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/alu_math.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/alu_shft.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/aluamux.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/alubmux.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/aluout.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/control.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/datapath.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/defines.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/extint.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/hierarchy.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/machine.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/version.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/y80/y80_top.v

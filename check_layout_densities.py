@@ -13,8 +13,8 @@ from collections import deque
 # Directories
 netlists_dir = "../resynth/netlists"
 run_dir = "innovus/run/"
-# innovus_script = "../scripts/innovus_abridged.tcl"
-innovus_script = "../scripts/innovus.tcl"
+innovus_script = "../scripts/innovus_abridged.tcl"
+# innovus_script = "../scripts/innovus.tcl"
 db_dir = "layout_data/"
 
 # Parse filename to extract design, tool, age, and speed

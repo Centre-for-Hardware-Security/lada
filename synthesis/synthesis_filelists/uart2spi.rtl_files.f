@@ -1,0 +1,11 @@
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/lib/registers.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/msg_hand/uart_msg_handler.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/spi/spi_cfg.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/spi/spi_core.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/spi/spi_ctl.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/spi/spi_if.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/top/uart2spi.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/uart_core/clk_ctl.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/uart_core/uart_core.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/uart_core/uart_rxfsm.v
+/afs/ece.cmu.edu/usr/kx2/Public/resynth/designs/uart2spi/uart_core/uart_txfsm.v
