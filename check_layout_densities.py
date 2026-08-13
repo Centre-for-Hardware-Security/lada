@@ -280,7 +280,7 @@ def extract_features(netlists, folder_path, output_dir, area_ratio):
         # First, grab the estimated area
         area = design_sizes[os.path.basename(netlist)][1]
         # Second, consider area as 75% density and take sqrt of computed area
-        density_dim = math.ceil(math.sqrt(area / area_ratio / (cellhgrid * fp_multiply)))
+        density_dim = math.ceil(math.sqrt(area / area_ratio) / (cellhgrid * fp_multiply))
 
         # # First, grab the number of gates 
         # num_gates = design_sizes[os.path.basename(netlist)]
@@ -299,11 +299,6 @@ def extract_features(netlists, folder_path, output_dir, area_ratio):
         # print(PI_dim)
         # print(PO_dim)
         # print(density_dim)
-
-        # Constants taken from the Innovus script
-        cellhgrid = 0.216
-        fp_multiply = 5.0
-        in_spacing = 2.016
 
         # Physical length represented by one unit of FP_TARGET.
         dimension_scale = cellhgrid * fp_multiply
@@ -493,7 +488,7 @@ def main():
     parser.add_argument(
         "--area-ratio",
         type=float,
-        default=0.81,
+        default=0.75,
         help="Divide estimated area of logic with this value to get the entire area of the floorplan."
     )
     args = parser.parse_args()

@@ -85,6 +85,8 @@ LSI no layout 1 - Rerun LSI with the fixed evaluation script parser. Mostly the 
 80 - Optimized for xge_mac. Again, nothing happened here. 
 81 - General case weighted function (that means it doesn't make separate runs for riscv and xge_mac)
 82 - General case weighted function with more conservative parameters 
+83 - Conservative parameter general function on the benchmarks without clock gating. NMI changes aren't that great but then again clock signal is still kept as a weight. 
+84 - Back to the benchmarks with clock gating. 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
 
