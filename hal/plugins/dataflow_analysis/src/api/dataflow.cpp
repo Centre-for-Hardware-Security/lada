@@ -109,12 +109,11 @@ namespace hal
                 // merge_config.tiny_fragment_max_size = 2;
                 // merge_config.tiny_component_min_groups = 4;
                 // merge_config.tiny_component_min_ffs = 8;
-
                 // const auto postprocess_mode = dataflow::PostProcess::detect_mode(final_grouping, config.netlist);
                 // final_grouping = dataflow::PostProcess::run(merge_config, final_grouping, config.netlist);
             
                 dataflow::PostProcessMerge::Configuration merge_config;
-                final_grouping = dataflow::PostProcessMerge::run(merge_config, final_grouping, config.netlist);
+                // final_grouping = dataflow::PostProcessMerge::run(merge_config, final_grouping, config.netlist);
 
                 dataflow::PostProcessSplitCount::Configuration split_config;
                 split_config.min_group_size = 16;

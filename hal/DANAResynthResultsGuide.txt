@@ -24,3 +24,5 @@ No layout 3 - Regenerated dataset with 75% layout utilization.
 Validation 
 No layout 0 - Eponymous
 0 - Validation set with layout analysis. Only a +2 NMI increase, many results go up and many go down. Ehhh
+1 - Merge only.
+2 - Split only.
