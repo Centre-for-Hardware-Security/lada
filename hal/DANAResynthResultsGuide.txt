@@ -16,4 +16,11 @@ No layout 2 - Regular DANA with the fixed evaluation script parser. Back to benc
 13 - General case weighted function (don't make separate runs for riscv and xge_mac)
 14 - General case weighted function with more conservative parameters (less of a decrease in aes_cypher).
 15 - Conservative parameter general function on the benchmarks without clock gating
-16 - Back to the benchmarks with clock gating.
+No layout 3 - Regenerated dataset with 75% layout utilization.
+16 - Regenerated dataset, now with layout analysis. 
+
+
+
+Validation 
+No layout 0 - Eponymous
+0 - Validation set with layout analysis. Only a +2 NMI increase, many results go up and many go down. Ehhh
