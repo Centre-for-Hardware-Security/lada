@@ -94,6 +94,13 @@ def main():
     )
 
     parser.add_argument(
+        "--pre-exist-dir",
+        type=Path,
+        default=Path("hal/resynth-benchmarks"),
+        help="Skip any file that's already in this directory. Default: hal/resynth-benchmarks",
+    )
+
+    parser.add_argument(
         "--dry-run",
         action="store_true",
         help="Print planned actions without running the executable or creating files.",
@@ -117,6 +124,7 @@ def main():
     layout_dir = args.layout_dir.resolve()
     netlists_dir = args.netlists_dir.resolve()
     output_dir = args.output_dir.resolve()
+    pre_exist_dir = args.pre_exist_dir.resolve() 
     script_dir = Path(__file__).resolve().parent
     exe = script_dir / "find_def_ff_coords"
     ff_coord_path = args.ff_coord_path
@@ -145,10 +153,11 @@ def main():
 
         source_netlist = netlists_dir / compressed_netlist_name
         design_dir = output_dir / design
+        pre_existing_dir = pre_exist_dir / design
         destination_netlist = design_dir / decompressed_netlist_name
 
         # Skip the entire design if its benchmark directory already exists.
-        if design_dir.exists():
+        if design_dir.exists() or pre_existing_dir.exists():
             print("Skipping {}: benchmark directory already exists.".format(design))
             already_exists.append(design)
             continue
