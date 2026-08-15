@@ -20,6 +20,9 @@ No layout 3 - Regenerated dataset with 75% layout utilization.
 16 - Regenerated dataset, now with layout analysis. 
 17 - New distance metric, reduced number of nearest neighbors. 
 18 - Revised distance again
+19 - Add predecessor-successor to candidate generation
+20 - Adjust weights to make immediate clock less important.
+21 - Make immediate clock weight reduction a bit more conservative.
 
 
 Validation 
@@ -29,3 +32,6 @@ No layout 0 - Eponymous
 2 - Split only.
 3 - New distance metric, reduced number of nearest neighbors. 
 4 - Revised distance again
+5 - Add predecessor-successor to candidate generation
+6 - Adjust weights to make immediate clock less important.
+7 - Make immediate clock weight reduction a bit more conservative.

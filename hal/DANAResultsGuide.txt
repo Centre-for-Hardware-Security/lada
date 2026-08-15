@@ -90,7 +90,9 @@ No layout 4 - Regenerated dataset with 75% layout utilization.
 84 - Back to the benchmarks with clock gating. Regenerated dataset, now with layout analysis. 
 85 - New distance metric, reduced number of nearest neighbors. 
 86 - Revised distance again
-87 - 
+87 - Add predecessor-successor to candidate generation.
+88 - Adjust weights to make immediate clock less important.
+89 - Make immediate clock weight reduction a bit more conservative.
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
 
