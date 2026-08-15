@@ -74,6 +74,8 @@ namespace hal
             struct CountProfile {
                 double mean_log_pred = 0.0;
                 double mean_log_succ = 0.0;
+                double std_log_pred = 0.0;
+                double std_log_succ = 0.0;
             };
 
             static u64 make_pair_key(u32 a, u32 b) {
@@ -251,14 +253,31 @@ namespace hal
                     return profile;
                 }
 
+                double sum_pred = 0.0;
+                double sum_succ = 0.0;
+                double sum_sq_pred = 0.0;
+                double sum_sq_succ = 0.0;
+
                 for (u32 gate_id : group_it->second) {
-                    profile.mean_log_pred += std::log1p(static_cast<double>(get_predecessor_count(grouping, gate_id)));
-                    profile.mean_log_succ += std::log1p(static_cast<double>(get_successor_count(grouping, gate_id)));
+                    const double log_pred = std::log1p(static_cast<double>(get_predecessor_count(grouping, gate_id)));
+                    const double log_succ = std::log1p(static_cast<double>(get_successor_count(grouping, gate_id)));
+
+                    sum_pred += log_pred;
+                    sum_succ += log_succ;
+                    sum_sq_pred += log_pred * log_pred;
+                    sum_sq_succ += log_succ * log_succ;
                 }
 
                 const double count = static_cast<double>(group_it->second.size());
-                profile.mean_log_pred /= count;
-                profile.mean_log_succ /= count;
+
+                profile.mean_log_pred = sum_pred / count;
+                profile.mean_log_succ = sum_succ / count;
+
+                const double variance_pred = std::max(0.0, sum_sq_pred / count - profile.mean_log_pred * profile.mean_log_pred);
+                const double variance_succ = std::max(0.0, sum_sq_succ / count - profile.mean_log_succ * profile.mean_log_succ);
+
+                profile.std_log_pred = std::sqrt(variance_pred);
+                profile.std_log_succ = std::sqrt(variance_succ);
 
                 return profile;
             }
@@ -271,11 +290,59 @@ namespace hal
                     return 0.0;
                 }
 
-                const double pred_diff = a_it->second.mean_log_pred - b_it->second.mean_log_pred;
-                const double succ_diff = a_it->second.mean_log_succ - b_it->second.mean_log_succ;
-                const double distance = std::sqrt(pred_diff * pred_diff + succ_diff * succ_diff);
+                const double mean_pred_diff = a_it->second.mean_log_pred - b_it->second.mean_log_pred;
+                const double mean_succ_diff = a_it->second.mean_log_succ - b_it->second.mean_log_succ;
+                const double std_pred_diff = a_it->second.std_log_pred - b_it->second.std_log_pred;
+                const double std_succ_diff = a_it->second.std_log_succ - b_it->second.std_log_succ;
 
-                return std::exp(-distance);
+                const double distance = std::sqrt(
+                    mean_pred_diff * mean_pred_diff +
+                    mean_succ_diff * mean_succ_diff +
+                    std_pred_diff * std_pred_diff +
+                    std_succ_diff * std_succ_diff
+                );
+
+                return 1.0 / (1.0 + distance);
+            }
+
+            static std::unordered_map<u32, double> build_local_scales(const Configuration& config, const std::vector<SpatialValue>& values, const bgi::rtree<SpatialValue, bgi::quadratic<16>>& tree) {
+                std::unordered_map<u32, double> local_scales;
+
+                if (values.size() < 2) {
+                    return local_scales;
+                }
+
+                const std::size_t local_scale_k = std::max<std::size_t>(1, config.local_scale_k);
+                const std::size_t query_count = std::min<std::size_t>(values.size(), local_scale_k + 1);
+
+                for (const auto& [point, gate_id] : values) {
+                    std::vector<SpatialValue> nearest;
+                    tree.query(bgi::nearest(point, query_count), std::back_inserter(nearest));
+
+                    std::vector<double> distances;
+
+                    for (const auto& [neighbor_point, neighbor_gate_id] : nearest) {
+                        if (neighbor_gate_id == gate_id) {
+                            continue;
+                        }
+
+                        const double distance = bg::distance(point, neighbor_point);
+
+                        if (distance > 0.0) {
+                            distances.push_back(distance);
+                        }
+                    }
+
+                    if (distances.empty()) {
+                        continue;
+                    }
+
+                    std::sort(distances.begin(), distances.end());
+                    const std::size_t index = std::min<std::size_t>(local_scale_k - 1, distances.size() - 1);
+                    local_scales[gate_id] = distances[index];
+                }
+
+                return local_scales;
             }
 
             static std::unordered_map<u64, ContactInfo> build_layout_contacts(const Configuration& config, const Grouping& grouping, std::unordered_map<u32, u32>& coordinate_count) {
@@ -295,6 +362,7 @@ namespace hal
                 }
 
                 bgi::rtree<SpatialValue, bgi::quadratic<16>> tree(values.begin(), values.end());
+                const auto local_scales = config.use_local_distance_filter ? build_local_scales(config, values, tree) : std::unordered_map<u32, double>();
                 std::unordered_map<u64, ContactInfo> contacts;
 
                 for (const auto& [point, gate_id] : values) {
@@ -331,14 +399,50 @@ namespace hal
                         const u32 high_group = std::max(source_group, neighbor_group);
                         auto& contact = contacts[make_pair_key(low_group, high_group)];
 
-                        if (source_group == low_group) {
-                            contact.touched_low_group.insert(gate_id);
-                            contact.touched_high_group.insert(neighbor_gate_id);
+                        bool is_local_contact = true;
+
+                        if (config.use_local_distance_filter) {
+                            const auto source_scale_it = local_scales.find(gate_id);
+                            const auto neighbor_scale_it = local_scales.find(neighbor_gate_id);
+
+                            if (source_scale_it == local_scales.end() || neighbor_scale_it == local_scales.end()) {
+                                is_local_contact = false;
+                            }
+                            else {
+                                const double local_scale = std::sqrt(source_scale_it->second * neighbor_scale_it->second);
+
+                                if (local_scale <= 0.0) {
+                                    is_local_contact = false;
+                                }
+                                else {
+                                    const double normalized_distance = bg::distance(point, neighbor_point) / local_scale;
+
+                                    if (normalized_distance > config.max_normalized_neighbor_distance) {
+                                        is_local_contact = false;
+                                    }
+                                }
+                            }
                         }
-                        else {
-                            contact.touched_high_group.insert(gate_id);
-                            contact.touched_low_group.insert(neighbor_gate_id);
+
+                        if (is_local_contact) {
+                            if (source_group == low_group) {
+                                contact.touched_low_group.insert(gate_id);
+                                contact.touched_high_group.insert(neighbor_gate_id);
+                            }
+                            else {
+                                contact.touched_high_group.insert(gate_id);
+                                contact.touched_low_group.insert(neighbor_gate_id);
+                            }
                         }
+
+                        // if (source_group == low_group) {
+                        //     contact.touched_low_group.insert(gate_id);
+                        //     contact.touched_high_group.insert(neighbor_gate_id);
+                        // }
+                        // else {
+                        //     contact.touched_high_group.insert(gate_id);
+                        //     contact.touched_low_group.insert(neighbor_gate_id);
+                        // }
 
                         accepted++;
 

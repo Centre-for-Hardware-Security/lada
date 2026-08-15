@@ -15,6 +15,10 @@ namespace hal
                 u32 k_nearest = 16;
                 u32 clock_root_k_nearest = 8;
 
+                bool use_local_distance_filter = true;
+                u32 local_scale_k = 8;
+                double max_normalized_neighbor_distance = 1.25;
+
                 double weight_predecessor = 0.36688;
                 double weight_successor = 0.16727;
                 double weight_layout = 0.13253;

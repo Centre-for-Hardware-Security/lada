@@ -88,6 +88,9 @@ LSI no layout 1 - Rerun LSI with the fixed evaluation script parser. Mostly the 
 83 - Conservative parameter general function on the benchmarks without clock gating. NMI changes aren't that great but then again clock signal is still kept as a weight. 
 No layout 4 - Regenerated dataset with 75% layout utilization.
 84 - Back to the benchmarks with clock gating. Regenerated dataset, now with layout analysis. 
+85 - New distance metric, reduced number of nearest neighbors. 
+86 - Revised distance again
+87 - 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
 

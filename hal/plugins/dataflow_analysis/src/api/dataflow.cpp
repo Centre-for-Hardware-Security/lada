@@ -113,7 +113,7 @@ namespace hal
                 // final_grouping = dataflow::PostProcess::run(merge_config, final_grouping, config.netlist);
             
                 dataflow::PostProcessMerge::Configuration merge_config;
-                // final_grouping = dataflow::PostProcessMerge::run(merge_config, final_grouping, config.netlist);
+                final_grouping = dataflow::PostProcessMerge::run(merge_config, final_grouping, config.netlist);
 
                 dataflow::PostProcessSplitCount::Configuration split_config;
                 split_config.min_group_size = 16;
