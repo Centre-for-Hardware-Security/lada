@@ -622,6 +622,7 @@ namespace hal
                         spanX, spanY, maxCoord, netlist_abstr.target_gates.size(), designArea, density);
                         
                     netlist_abstr.boundingBoxDistanceThreshold = (density < 0.15) ? mstResult.threshold : netlist_abstr.boundingBoxDistanceThreshold;
+                    // netlist_abstr.boundingBoxDistanceThreshold = netlist_abstr.boundingBoxDistanceThreshold;
                     
                     // log_info("dataflow", "{} {} {}", maxCoord, SpatialHashGrid::gridSize, netlist_abstr.boundingBoxDistanceThreshold);
 

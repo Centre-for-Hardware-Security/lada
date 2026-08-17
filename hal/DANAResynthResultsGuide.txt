@@ -23,6 +23,7 @@ No layout 3 - Regenerated dataset with 75% layout utilization.
 19 - Add predecessor-successor to candidate generation
 20 - Adjust weights to make immediate clock less important.
 21 - Make immediate clock weight reduction a bit more conservative.
+22 - Remove the ternary for filter threshold
 
 
 Validation 
@@ -35,3 +36,4 @@ No layout 0 - Eponymous
 5 - Add predecessor-successor to candidate generation
 6 - Adjust weights to make immediate clock less important.
 7 - Make immediate clock weight reduction a bit more conservative.
+8 - Remove the ternary for filter threshold

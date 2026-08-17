@@ -1,0 +1,2573 @@
+State:
+
+ID:165, Size:1, CLK: {808}, EN: {}, R: {}, S: {}
+  Successors:   {64, 148, 195, 223}
+  Predecessors: {51, 118, 130, 135, 187, 202}
+u_usb_phy/i_rx_phy/shift_en_reg, type: DFFHQNx1_ASAP7_75t_L, id: 80, RS: 
+
+ID:164, Size:3, CLK: {779}, EN: {}, R: {}, S: {}
+  Successors:   {72, 117, 164}
+  Predecessors: {118, 128, 143, 164}
+u_usb_phy/i_tx_phy/bit_cnt_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 38, RS: 
+u_usb_phy/i_tx_phy/bit_cnt_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 39, RS: 
+u_usb_phy/i_tx_phy/bit_cnt_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 40, RS: 
+
+ID:163, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {0, 1, 2, 3, 7, 8, 9, 10, 11, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 54, 58, 60, 63, 69, 71, 74, 78, 80, 81, 82, 83, 168, 170, 172, 175, 176, 178, 181, 184, 203, 205, 212, 217, 220, 222, 225, 228, 231, 233, 234, 237, 240}
+  Predecessors: {12, 121, 152, 171, 175, 177, 233}
+u_usb_core/u4/ep0_we_reg, type: DFFHQNx1_ASAP7_75t_L, id: 162, RS: 
+
+ID:162, Size:1, CLK: {3042}, EN: {}, R: {2282, 3065}, S: {}
+  Successors:   {76, 162, 174, 199}
+  Predecessors: {57, 76, 146, 158, 160, 162}
+u_uart_core/u_txfifo/empty_q_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1276, RS: 
+
+ID:161, Size:11, CLK: {1092}, EN: {}, R: {3053, 2282}, S: {}
+  Successors:   {5, 13, 14, 31, 32, 50, 52, 67, 127, 161, 167, 185, 188, 190, 192, 194, 197, 201, 208, 215}
+  Predecessors: {127, 131, 155, 160, 161, 218, 226}
+u_uart_core/u_rxfsm/fifo_data_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 429, RS: 
+u_uart_core/u_rxfsm/fifo_data_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 430, RS: 
+u_uart_core/u_rxfsm/fifo_data_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 431, RS: 
+u_uart_core/u_rxfsm/fifo_data_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 432, RS: 
+u_uart_core/u_rxfsm/fifo_data_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 433, RS: 
+u_uart_core/u_rxfsm/fifo_data_reg[5], type: DFFASRHQNx1_ASAP7_75t_L, id: 434, RS: 
+u_uart_core/u_rxfsm/fifo_data_reg[6], type: DFFASRHQNx1_ASAP7_75t_L, id: 435, RS: 
+u_uart_core/u_rxfsm/fifo_data_reg[7], type: DFFASRHQNx1_ASAP7_75t_L, id: 436, RS: 
+u_uart_core/u_rxfsm/cnt_reg[1],       type: DFFASRHQNx1_ASAP7_75t_L, id: 437, RS: 
+u_uart_core/u_rxfsm/cnt_reg[2],       type: DFFASRHQNx1_ASAP7_75t_L, id: 438, RS: 
+u_uart_core/u_rxfsm/cnt_reg[0],       type: DFFASRHQNx1_ASAP7_75t_L, id: 441, RS: 
+
+ID:160, Size:1, CLK: {678}, EN: {}, R: {3056, 2282}, S: {}
+  Successors:   {5, 13, 14, 31, 32, 43, 50, 52, 57, 67, 76, 127, 131, 146, 158, 160, 161, 162, 167, 174, 185, 188, 190, 192, 194, 197, 198, 199, 201, 207, 208, 215, 216, 218, 226, 235, 239}
+  Predecessors: {160, 209}
+u_uart_core/u_clk_ctl/mclk_div_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1738, RS: 
+
+ID:159, Size:4, CLK: {854}, EN: {}, R: {}, S: {}
+  Successors:   {44, 47, 48, 65, 87, 100, 101, 102, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 115, 116, 153, 155, 186, 210, 238}
+  Predecessors: {90, 137}
+u_usb_core/u4/reg_addr_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 232, RS: 
+u_usb_core/u4/reg_addr_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 233, RS: 
+u_usb_core/u4/reg_addr_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 234, RS: 
+u_usb_core/u4/reg_addr_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 235, RS: 
+
+ID:158, Size:4, CLK: {3042}, EN: {}, R: {3064, 2282}, S: {}
+  Successors:   {162, 226}
+  Predecessors: {146, 160, 198}
+u_uart_core/u_rxfifo/sync_rd_ptr_1_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 463,  RS: 
+u_uart_core/u_rxfifo/sync_rd_ptr_1_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 465,  RS: 
+u_uart_core/u_txfifo/sync_wr_ptr_1_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1277, RS: 
+u_uart_core/u_txfifo/sync_wr_ptr_1_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1278, RS: 
+
+ID:157, Size:6, CLK: {678}, EN: {}, R: {3061, 2282}, S: {}
+  Successors:   {65, 157}
+  Predecessors: {57, 157}
+u_uart_core/u_txfifo/sync_rd_ptr_0_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1292, RS: 
+u_uart_core/u_txfifo/sync_rd_ptr_0_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1295, RS: 
+u_uart_core/u_txfifo/sync_rd_ptr_0_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1298, RS: 
+u_uart_core/u_txfifo/sync_rd_ptr_1_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1794, RS: 
+u_uart_core/u_txfifo/sync_rd_ptr_1_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1795, RS: 
+u_uart_core/u_txfifo/sync_rd_ptr_1_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1796, RS: 
+
+ID:156, Size:8, CLK: {1390}, EN: {}, R: {3044, 2282}, S: {}
+  Successors:   {59, 66, 103, 135, 139, 156, 191, 213, 241}
+  Predecessors: {45, 53, 55, 66, 85, 117, 118, 139, 141, 149, 150, 156, 173, 180, 214, 232}
+u_usb_core/u1/u3/state_reg[8], type: DFFASRHQNx1_ASAP7_75t_L, id: 1777, RS: 
+u_usb_core/u1/u3/state_reg[7], type: DFFASRHQNx1_ASAP7_75t_L, id: 1778, RS: 
+u_usb_core/u1/u3/state_reg[5], type: DFFASRHQNx1_ASAP7_75t_L, id: 1779, RS: 
+u_usb_core/u1/u3/state_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1780, RS: 
+u_usb_core/u1/u3/state_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1781, RS: 
+u_usb_core/u1/u3/state_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1785, RS: 
+u_usb_core/u1/u3/state_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1786, RS: 
+u_usb_core/u1/u3/state_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1834, RS: 
+
+ID:155, Size:5, CLK: {4442}, EN: {}, R: {3059, 2282}, S: {}
+  Successors:   {43, 76, 87, 127, 131, 161, 167, 174, 199, 207}
+  Predecessors: {139, 147, 159, 169}
+u_uart_core/u_cfg/u_uart_ctrl_be0/gen_bit_reg[0].u_bit_reg/data_out_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1698, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_be0/gen_bit_reg[4].u_bit_reg/data_out_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1802, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_be0/gen_bit_reg[3].u_bit_reg/data_out_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1804, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_be0/gen_bit_reg[2].u_bit_reg/data_out_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1808, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_be0/gen_bit_reg[1].u_bit_reg/data_out_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1809, RS: 
+
+ID:154, Size:11, CLK: {839}, EN: {}, R: {3045, 2282}, S: {}
+  Successors:   {140}
+  Predecessors: {61, 118, 149, 150}
+u_usb_core/u1/frame_no_r_reg[1],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1677, RS: 
+u_usb_core/u1/frame_no_r_reg[5],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1683, RS: 
+u_usb_core/u1/frame_no_r_reg[2],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1684, RS: 
+u_usb_core/u1/frame_no_r_reg[3],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1685, RS: 
+u_usb_core/u1/frame_no_r_reg[6],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1687, RS: 
+u_usb_core/u1/frame_no_r_reg[0],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1688, RS: 
+u_usb_core/u1/frame_no_r_reg[4],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1690, RS: 
+u_usb_core/u1/frame_no_r_reg[9],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1692, RS: 
+u_usb_core/u1/frame_no_r_reg[7],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1693, RS: 
+u_usb_core/u1/frame_no_r_reg[10], type: DFFASRHQNx1_ASAP7_75t_L, id: 1694, RS: 
+u_usb_core/u1/frame_no_r_reg[8],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1697, RS: 
+
+ID:153, Size:8, CLK: {2103}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[14][0], type: DFFHQNx1_ASAP7_75t_L, id: 1414, RS: 
+u_uart_core/u_txfifo/mem_reg[14][1], type: DFFHQNx1_ASAP7_75t_L, id: 1415, RS: 
+u_uart_core/u_txfifo/mem_reg[14][2], type: DFFHQNx1_ASAP7_75t_L, id: 1416, RS: 
+u_uart_core/u_txfifo/mem_reg[14][3], type: DFFHQNx1_ASAP7_75t_L, id: 1417, RS: 
+u_uart_core/u_txfifo/mem_reg[14][4], type: DFFHQNx1_ASAP7_75t_L, id: 1418, RS: 
+u_uart_core/u_txfifo/mem_reg[14][5], type: DFFHQNx1_ASAP7_75t_L, id: 1419, RS: 
+u_uart_core/u_txfifo/mem_reg[14][6], type: DFFHQNx1_ASAP7_75t_L, id: 1420, RS: 
+u_uart_core/u_txfifo/mem_reg[14][7], type: DFFHQNx1_ASAP7_75t_L, id: 1421, RS: 
+
+ID:152, Size:13, CLK: {849}, EN: {}, R: {}, S: {}
+  Successors:   {49, 88, 126, 132, 134, 137, 138, 139, 140, 144, 147, 151, 152, 163, 171, 232}
+  Predecessors: {12, 88, 118, 137, 138, 139, 144, 151, 152, 171, 175, 177, 182, 232, 233}
+u_usb_core/u4/state_reg[14], type: DFFHQNx1_ASAP7_75t_L, id: 159, RS: 
+u_usb_core/u4/state_reg[15], type: DFFHQNx1_ASAP7_75t_L, id: 160, RS: 
+u_usb_core/u4/state_reg[13], type: DFFHQNx1_ASAP7_75t_L, id: 161, RS: 
+u_usb_core/u4/state_reg[18], type: DFFHQNx1_ASAP7_75t_L, id: 163, RS: 
+u_usb_core/u4/state_reg[19], type: DFFHQNx1_ASAP7_75t_L, id: 164, RS: 
+u_usb_core/u4/state_reg[2],  type: DFFHQNx1_ASAP7_75t_L, id: 166, RS: 
+u_usb_core/u4/state_reg[8],  type: DFFHQNx1_ASAP7_75t_L, id: 172, RS: 
+u_usb_core/u4/state_reg[10], type: DFFHQNx1_ASAP7_75t_L, id: 173, RS: 
+u_usb_core/u4/state_reg[12], type: DFFHQNx1_ASAP7_75t_L, id: 175, RS: 
+u_usb_core/u4/state_reg[6],  type: DFFHQNx1_ASAP7_75t_L, id: 188, RS: 
+u_usb_core/u4/state_reg[1],  type: DFFHQNx1_ASAP7_75t_L, id: 316, RS: 
+u_usb_core/u4/state_reg[17], type: DFFHQNx1_ASAP7_75t_L, id: 319, RS: 
+u_usb_core/u4/state_reg[0],  type: DFFHQNx1_ASAP7_75t_L, id: 320, RS: 
+
+ID:151, Size:7, CLK: {849}, EN: {}, R: {}, S: {}
+  Successors:   {132, 151, 152, 171}
+  Predecessors: {12, 88, 118, 137, 138, 139, 144, 151, 152, 171, 175, 177, 182, 232, 233}
+u_usb_core/u4/state_reg[3],  type: DFFHQNx1_ASAP7_75t_L, id: 165, RS: 
+u_usb_core/u4/state_reg[4],  type: DFFHQNx1_ASAP7_75t_L, id: 167, RS: 
+u_usb_core/u4/state_reg[7],  type: DFFHQNx1_ASAP7_75t_L, id: 168, RS: 
+u_usb_core/u4/state_reg[9],  type: DFFHQNx1_ASAP7_75t_L, id: 169, RS: 
+u_usb_core/u4/state_reg[16], type: DFFHQNx1_ASAP7_75t_L, id: 170, RS: 
+u_usb_core/u4/state_reg[5],  type: DFFHQNx1_ASAP7_75t_L, id: 171, RS: 
+u_usb_core/u4/state_reg[11], type: DFFHQNx1_ASAP7_75t_L, id: 174, RS: 
+
+ID:150, Size:8, CLK: {1284}, EN: {}, R: {}, S: {}
+  Successors:   {56, 61, 66, 70, 84, 86, 89, 92, 93, 94, 95, 96, 97, 98, 99, 103, 117, 119, 134, 138, 139, 141, 154, 156, 166, 175, 177, 179, 180, 191, 213, 219, 229, 232, 241}
+  Predecessors: {77, 121, 141, 173, 193, 214}
+u_usb_core/u1/u0/token1_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 651, RS: 
+u_usb_core/u1/u0/token1_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 652, RS: 
+u_usb_core/u1/u0/token1_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 653, RS: 
+u_usb_core/u1/u0/token1_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 654, RS: 
+u_usb_core/u1/u0/token1_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 655, RS: 
+u_usb_core/u1/u0/token1_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 656, RS: 
+u_usb_core/u1/u0/token1_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 657, RS: 
+u_usb_core/u1/u0/token1_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 658, RS: 
+
+ID:149, Size:8, CLK: {1285}, EN: {}, R: {}, S: {}
+  Successors:   {56, 61, 66, 70, 84, 86, 89, 92, 93, 94, 95, 96, 97, 98, 99, 103, 117, 119, 134, 138, 139, 141, 154, 156, 166, 175, 177, 179, 180, 191, 213, 219, 229, 232, 241}
+  Predecessors: {45, 77, 121, 141, 173, 193, 214}
+u_usb_core/u1/u0/token0_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 660, RS: 
+u_usb_core/u1/u0/token0_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 661, RS: 
+u_usb_core/u1/u0/token0_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 662, RS: 
+u_usb_core/u1/u0/token0_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 663, RS: 
+u_usb_core/u1/u0/token0_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 664, RS: 
+u_usb_core/u1/u0/token0_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 665, RS: 
+u_usb_core/u1/u0/token0_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 666, RS: 
+u_usb_core/u1/u0/token0_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 667, RS: 
+
+ID:148, Size:8, CLK: {805}, EN: {}, R: {}, S: {}
+  Successors:   {121, 148, 193}
+  Predecessors: {118, 136, 148, 165, 223}
+u_usb_phy/i_rx_phy/hold_reg_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 68, RS: 
+u_usb_phy/i_rx_phy/hold_reg_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 69, RS: 
+u_usb_phy/i_rx_phy/hold_reg_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 70, RS: 
+u_usb_phy/i_rx_phy/hold_reg_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 71, RS: 
+u_usb_phy/i_rx_phy/hold_reg_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 72, RS: 
+u_usb_phy/i_rx_phy/hold_reg_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 73, RS: 
+u_usb_phy/i_rx_phy/hold_reg_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 74, RS: 
+u_usb_phy/i_rx_phy/hold_reg_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 75, RS: 
+
+ID:147, Size:12, CLK: {853}, EN: {}, R: {}, S: {}
+  Successors:   {48, 100, 101, 102, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 115, 116, 147, 153, 155, 210}
+  Predecessors: {49, 92, 93, 94, 95, 96, 97, 98, 99, 139, 147, 152, 232}
+u_usb_core/u4/reg_wdata_reg[8],  type: DFFHQNx1_ASAP7_75t_L, id: 239, RS: 
+u_usb_core/u4/reg_wdata_reg[0],  type: DFFHQNx1_ASAP7_75t_L, id: 240, RS: 
+u_usb_core/u4/reg_wdata_reg[9],  type: DFFHQNx1_ASAP7_75t_L, id: 241, RS: 
+u_usb_core/u4/reg_wdata_reg[1],  type: DFFHQNx1_ASAP7_75t_L, id: 242, RS: 
+u_usb_core/u4/reg_wdata_reg[10], type: DFFHQNx1_ASAP7_75t_L, id: 243, RS: 
+u_usb_core/u4/reg_wdata_reg[2],  type: DFFHQNx1_ASAP7_75t_L, id: 244, RS: 
+u_usb_core/u4/reg_wdata_reg[11], type: DFFHQNx1_ASAP7_75t_L, id: 245, RS: 
+u_usb_core/u4/reg_wdata_reg[3],  type: DFFHQNx1_ASAP7_75t_L, id: 246, RS: 
+u_usb_core/u4/reg_wdata_reg[4],  type: DFFHQNx1_ASAP7_75t_L, id: 247, RS: 
+u_usb_core/u4/reg_wdata_reg[5],  type: DFFHQNx1_ASAP7_75t_L, id: 248, RS: 
+u_usb_core/u4/reg_wdata_reg[6],  type: DFFHQNx1_ASAP7_75t_L, id: 249, RS: 
+u_usb_core/u4/reg_wdata_reg[7],  type: DFFHQNx1_ASAP7_75t_L, id: 250, RS: 
+
+ID:146, Size:8, CLK: {3042}, EN: {}, R: {3063, 2282}, S: {}
+  Successors:   {146, 158, 162}
+  Predecessors: {146, 160, 238}
+u_uart_core/u_txfifo/sync_wr_ptr_1_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1279, RS: 
+u_uart_core/u_txfifo/sync_wr_ptr_1_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1280, RS: 
+u_uart_core/u_txfifo/sync_wr_ptr_1_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1281, RS: 
+u_uart_core/u_txfifo/sync_wr_ptr_0_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1282, RS: 
+u_uart_core/u_txfifo/sync_wr_ptr_0_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1283, RS: 
+u_uart_core/u_txfifo/sync_wr_ptr_0_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1284, RS: 
+u_uart_core/u_txfifo/sync_wr_ptr_0_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1285, RS: 
+u_uart_core/u_txfifo/sync_wr_ptr_0_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1286, RS: 
+
+ID:145, Size:10, CLK: {678}, EN: {}, R: {3051, 2282}, S: {}
+  Successors:   {145, 186}
+  Predecessors: {145, 235}
+u_uart_core/u_rxfifo/sync_wr_ptr_0_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 451,  RS: 
+u_uart_core/u_rxfifo/sync_wr_ptr_0_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 452,  RS: 
+u_uart_core/u_rxfifo/sync_wr_ptr_0_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 453,  RS: 
+u_uart_core/u_rxfifo/sync_wr_ptr_0_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 454,  RS: 
+u_uart_core/u_rxfifo/sync_wr_ptr_0_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 455,  RS: 
+u_uart_core/u_rxfifo/sync_wr_ptr_1_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1671, RS: 
+u_uart_core/u_rxfifo/sync_wr_ptr_1_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1672, RS: 
+u_uart_core/u_rxfifo/sync_wr_ptr_1_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1673, RS: 
+u_uart_core/u_rxfifo/sync_wr_ptr_1_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1674, RS: 
+u_uart_core/u_rxfifo/sync_wr_ptr_1_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1675, RS: 
+
+ID:144, Size:14, CLK: {866}, EN: {}, R: {}, S: {}
+  Successors:   {117, 139, 144, 151, 152}
+  Predecessors: {12, 91, 118, 122, 138, 144, 152, 175, 177, 233}
+u_usb_core/u4/rom_size_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 176,  RS: 
+u_usb_core/u4/rom_size_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 177,  RS: 
+u_usb_core/u4/rom_size_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 178,  RS: 
+u_usb_core/u4/rom_size_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 179,  RS: 
+u_usb_core/u4/rom_size_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 180,  RS: 
+u_usb_core/u4/rom_size_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 181,  RS: 
+u_usb_core/u4/rom_size_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 182,  RS: 
+u_usb_core/u4/rom_adr_reg[5],  type: DFFHQNx1_ASAP7_75t_L, id: 183,  RS: 
+u_usb_core/u4/rom_adr_reg[3],  type: DFFHQNx1_ASAP7_75t_L, id: 184,  RS: 
+u_usb_core/u4/rom_adr_reg[6],  type: DFFHQNx1_ASAP7_75t_L, id: 1659, RS: 
+u_usb_core/u4/rom_adr_reg[4],  type: DFFHQNx1_ASAP7_75t_L, id: 1660, RS: 
+u_usb_core/u4/rom_adr_reg[2],  type: DFFHQNx1_ASAP7_75t_L, id: 1661, RS: 
+u_usb_core/u4/rom_adr_reg[0],  type: DFFHQNx1_ASAP7_75t_L, id: 1662, RS: 
+u_usb_core/u4/rom_adr_reg[1],  type: DFFHQNx1_ASAP7_75t_L, id: 1663, RS: 
+
+ID:143, Size:11, CLK: {780}, EN: {}, R: {}, S: {}
+  Successors:   {72, 117, 128, 129, 136, 139, 143, 164, 202}
+  Predecessors: {72, 117, 118, 128, 136, 139, 143}
+u_usb_phy/i_tx_phy/txdn_reg,             type: DFFHQNx1_ASAP7_75t_L, id: 22, RS: 
+u_usb_phy/i_tx_phy/txdp_reg,             type: DFFHQNx1_ASAP7_75t_L, id: 23, RS: 
+u_usb_phy/i_tx_phy/txoe_reg,             type: DFFHQNx1_ASAP7_75t_L, id: 25, RS: 
+u_usb_phy/i_tx_phy/txoe_r2_reg,          type: DFFHQNx1_ASAP7_75t_L, id: 26, RS: 
+u_usb_phy/i_tx_phy/txoe_r1_reg,          type: DFFHQNx1_ASAP7_75t_L, id: 27, RS: 
+u_usb_phy/i_tx_phy/tx_ip_sync_reg,       type: DFFHQNx1_ASAP7_75t_L, id: 28, RS: 
+u_usb_phy/i_tx_phy/append_eop_sync4_reg, type: DFFHQNx1_ASAP7_75t_L, id: 31, RS: 
+u_usb_phy/i_tx_phy/append_eop_sync3_reg, type: DFFHQNx1_ASAP7_75t_L, id: 32, RS: 
+u_usb_phy/i_tx_phy/append_eop_sync2_reg, type: DFFHQNx1_ASAP7_75t_L, id: 33, RS: 
+u_usb_phy/i_tx_phy/append_eop_sync1_reg, type: DFFHQNx1_ASAP7_75t_L, id: 34, RS: 
+u_usb_phy/i_tx_phy/sd_bs_o_reg,          type: DFFHQNx1_ASAP7_75t_L, id: 43, RS: 
+
+ID:142, Size:24, CLK: {1283}, EN: {}, R: {}, S: {}
+  Successors:   {121, 142}
+  Predecessors: {45, 77, 121, 141, 142, 173, 193, 214}
+u_usb_core/u1/u0/d2_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 626, RS: 
+u_usb_core/u1/u0/d1_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 627, RS: 
+u_usb_core/u1/u0/d0_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 628, RS: 
+u_usb_core/u1/u0/d2_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 629, RS: 
+u_usb_core/u1/u0/d1_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 630, RS: 
+u_usb_core/u1/u0/d0_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 631, RS: 
+u_usb_core/u1/u0/d2_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 632, RS: 
+u_usb_core/u1/u0/d1_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 633, RS: 
+u_usb_core/u1/u0/d0_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 634, RS: 
+u_usb_core/u1/u0/d2_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 635, RS: 
+u_usb_core/u1/u0/d1_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 636, RS: 
+u_usb_core/u1/u0/d0_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 637, RS: 
+u_usb_core/u1/u0/d2_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 638, RS: 
+u_usb_core/u1/u0/d1_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 639, RS: 
+u_usb_core/u1/u0/d0_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 640, RS: 
+u_usb_core/u1/u0/d2_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 641, RS: 
+u_usb_core/u1/u0/d1_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 642, RS: 
+u_usb_core/u1/u0/d0_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 643, RS: 
+u_usb_core/u1/u0/d2_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 644, RS: 
+u_usb_core/u1/u0/d1_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 645, RS: 
+u_usb_core/u1/u0/d0_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 646, RS: 
+u_usb_core/u1/u0/d2_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 647, RS: 
+u_usb_core/u1/u0/d1_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 648, RS: 
+u_usb_core/u1/u0/d0_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 649, RS: 
+
+ID:141, Size:8, CLK: {678}, EN: {}, R: {3045, 2282}, S: {}
+  Successors:   {45, 56, 68, 70, 85, 86, 89, 117, 119, 121, 134, 135, 136, 138, 139, 141, 142, 149, 150, 156, 166, 173, 175, 177, 189, 213, 229}
+  Predecessors: {45, 51, 77, 103, 118, 126, 138, 141, 149, 150, 166, 173, 180, 191, 214, 229, 241}
+u_usb_core/u1/u3/in_token_reg,      type: DFFASRHQNx1_ASAP7_75t_L, id: 1599, RS: 
+u_usb_core/u1/u3/setup_token_reg,   type: DFFASRHQNx1_ASAP7_75t_L, id: 1600, RS: 
+u_usb_core/u0/rx_active_reg,        type: DFFASRHQNx1_ASAP7_75t_L, id: 1682, RS: 
+u_usb_core/u1/u1/send_token_r_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1699, RS: 
+u_usb_core/u1/u2/send_data_r_reg,   type: DFFASRHQNx1_ASAP7_75t_L, id: 1712, RS: 
+u_usb_core/u1/u0/rxv2_reg,          type: DFFASRHQNx1_ASAP7_75t_L, id: 1713, RS: 
+u_usb_core/u1/u0/rxv1_reg,          type: DFFASRHQNx1_ASAP7_75t_L, id: 1714, RS: 
+u_usb_core/u1/u1/zero_length_r_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1776, RS: 
+
+ID:140, Size:8, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {0, 1, 2, 3, 7, 8, 9, 10, 11, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 54, 58, 60, 63, 69, 71, 74, 78, 80, 81, 82, 83, 168, 170, 172, 176, 178, 181, 184, 203, 205, 212, 217, 220, 222, 225, 228, 231, 234, 237, 240}
+  Predecessors: {12, 114, 117, 125, 132, 135, 139, 152, 154, 171}
+u_usb_core/u4/ep0_dout_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 138, RS: 
+u_usb_core/u4/ep0_dout_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 139, RS: 
+u_usb_core/u4/ep0_dout_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 140, RS: 
+u_usb_core/u4/ep0_dout_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 141, RS: 
+u_usb_core/u4/ep0_dout_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 142, RS: 
+u_usb_core/u4/ep0_dout_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 143, RS: 
+u_usb_core/u4/ep0_dout_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 144, RS: 
+u_usb_core/u4/ep0_dout_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 145, RS: 
+
+ID:139, Size:17, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {44, 47, 48, 49, 53, 56, 61, 65, 66, 86, 87, 88, 100, 101, 102, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 115, 116, 117, 118, 134, 135, 136, 137, 138, 139, 140, 143, 147, 151, 152, 153, 155, 156, 182, 186, 189, 196, 200, 210, 232, 238}
+  Predecessors: {45, 56, 68, 117, 118, 129, 134, 135, 136, 137, 139, 141, 143, 144, 149, 150, 152, 156, 173, 200, 214, 232, 236}
+u_usb_phy/i_tx_phy/TxReady_o_reg,       type: DFFHQNx1_ASAP7_75t_L, id: 17,  RS: 
+u_usb_phy/i_tx_phy/append_eop_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 35,  RS: 
+u_usb_core/u4/reg_req_reg,              type: DFFHQNx1_ASAP7_75t_L, id: 236, RS: 
+u_usb_core/u4/reg_byte_cnt_reg[1],      type: DFFHQNx1_ASAP7_75t_L, id: 237, RS: 
+u_usb_core/u4/reg_byte_cnt_reg[0],      type: DFFHQNx1_ASAP7_75t_L, id: 238, RS: 
+u_usb_core/u4/reg_wphase_reg,           type: DFFHQNx1_ASAP7_75t_L, id: 251, RS: 
+u_usb_core/rom1/dout_reg[0],            type: DFFHQNx1_ASAP7_75t_L, id: 321, RS: 
+u_usb_core/rom1/dout_reg[1],            type: DFFHQNx1_ASAP7_75t_L, id: 322, RS: 
+u_usb_core/rom1/dout_reg[2],            type: DFFHQNx1_ASAP7_75t_L, id: 323, RS: 
+u_usb_core/rom1/dout_reg[5],            type: DFFHQNx1_ASAP7_75t_L, id: 326, RS: 
+u_usb_core/rom1/dout_reg[6],            type: DFFHQNx1_ASAP7_75t_L, id: 327, RS: 
+u_usb_core/rom1/dout_reg[7],            type: DFFHQNx1_ASAP7_75t_L, id: 328, RS: 
+u_usb_core/u1/u0/token_valid_str1_reg,  type: DFFHQNx1_ASAP7_75t_L, id: 608, RS: 
+u_usb_core/u1/u3/rx_ack_to_cnt_reg[5],  type: DFFHQNx1_ASAP7_75t_L, id: 705, RS: 
+u_usb_core/u1/u3/rx_ack_to_clr_reg,     type: DFFHQNx1_ASAP7_75t_L, id: 712, RS: 
+u_usb_core/u1/u3/tx_data_to_cnt_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 724, RS: 
+u_usb_core/u1/u3/this_dpid_reg[1],      type: DFFHQNx1_ASAP7_75t_L, id: 730, RS: 
+
+ID:138, Size:9, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {53, 56, 86, 89, 119, 121, 124, 136, 138, 141, 144, 151, 152, 166, 175, 177, 213, 214, 229}
+  Predecessors: {12, 45, 51, 68, 103, 117, 118, 130, 134, 135, 136, 138, 139, 141, 149, 150, 152, 187, 189, 196, 200, 202}
+u_usb_phy/i_rx_phy/sync_err_reg,        type: DFFHQNx1_ASAP7_75t_L, id: 84,  RS: 
+u_usb_core/u1/ctrl_out_reg,             type: DFFHQNx1_ASAP7_75t_L, id: 135, RS: 
+u_usb_core/u1/ctrl_in_reg,              type: DFFHQNx1_ASAP7_75t_L, id: 136, RS: 
+u_usb_core/u1/ctrl_setup_reg,           type: DFFHQNx1_ASAP7_75t_L, id: 137, RS: 
+u_usb_core/u4/fifo_we_rom_r_reg,        type: DFFHQNx1_ASAP7_75t_L, id: 186, RS: 
+u_usb_core/u4/rom_sel_r_reg,            type: DFFHQNx1_ASAP7_75t_L, id: 187, RS: 
+u_usb_core/u1/u2/sizd_is_zero_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 693, RS: 
+u_usb_core/u1/u3/rx_ack_to_cnt_reg[7],  type: DFFHQNx1_ASAP7_75t_L, id: 711, RS: 
+u_usb_core/u1/u3/tx_data_to_cnt_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 722, RS: 
+
+ID:137, Size:16, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {119, 123, 135, 139, 151, 152, 159, 169}
+  Predecessors: {4, 88, 125, 139, 152, 232}
+u_usb_core/u4/set_address_reg,     type: DFFHQNx1_ASAP7_75t_L, id: 204, RS: 
+u_usb_core/u4/get_descriptor_reg,  type: DFFHQNx1_ASAP7_75t_L, id: 205, RS: 
+u_usb_core/u4/set_descriptor_reg,  type: DFFHQNx1_ASAP7_75t_L, id: 206, RS: 
+u_usb_core/u4/get_status_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 207, RS: 
+u_usb_core/u4/clear_feature_reg,   type: DFFHQNx1_ASAP7_75t_L, id: 208, RS: 
+u_usb_core/u4/set_feature_reg,     type: DFFHQNx1_ASAP7_75t_L, id: 209, RS: 
+u_usb_core/u4/get_config_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 210, RS: 
+u_usb_core/u4/set_config_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 212, RS: 
+u_usb_core/u4/get_interface_reg,   type: DFFHQNx1_ASAP7_75t_L, id: 213, RS: 
+u_usb_core/u4/set_interface_reg,   type: DFFHQNx1_ASAP7_75t_L, id: 214, RS: 
+u_usb_core/u4/v_set_feature_reg,   type: DFFHQNx1_ASAP7_75t_L, id: 215, RS: 
+u_usb_core/u4/v_get_status_reg,    type: DFFHQNx1_ASAP7_75t_L, id: 216, RS: 
+u_usb_core/u4/synch_frame_reg,     type: DFFHQNx1_ASAP7_75t_L, id: 217, RS: 
+u_usb_core/u4/v_set_int_reg,       type: DFFHQNx1_ASAP7_75t_L, id: 218, RS: 
+u_usb_core/u4/v_set_reg_waddr_reg, type: DFFHQNx1_ASAP7_75t_L, id: 252, RS: 
+u_usb_core/u4/v_set_reg_raddr_reg, type: DFFHQNx1_ASAP7_75t_L, id: 253, RS: 
+
+ID:136, Size:9, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {49, 53, 62, 77, 117, 118, 119, 124, 135, 136, 138, 139, 143, 148, 175, 177, 179, 189, 196, 223, 233}
+  Predecessors: {51, 62, 68, 118, 134, 135, 136, 138, 139, 141, 143, 183, 187, 195, 200, 202, 223}
+u_usb_phy/usb_rst_reg,                  type: DFFHQNx1_ASAP7_75t_L, id: 6,   RS: 
+u_usb_phy/i_tx_phy/sd_nrzi_o_reg,       type: DFFHQNx1_ASAP7_75t_L, id: 24,  RS: 
+u_usb_phy/i_rx_phy/sd_nrzi_reg,         type: DFFHQNx1_ASAP7_75t_L, id: 85,  RS: 
+u_usb_phy/i_rx_phy/rx_valid_reg,        type: DFFHQNx1_ASAP7_75t_L, id: 88,  RS: 
+u_usb_phy/i_rx_phy/dpll_state_reg[1],   type: DFFHQNx1_ASAP7_75t_L, id: 94,  RS: 
+u_usb_phy/i_rx_phy/dpll_state_reg[0],   type: DFFHQNx1_ASAP7_75t_L, id: 95,  RS: 
+u_usb_core/u4/set_adr_pending_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 203, RS: 
+u_usb_core/u1/u3/rx_ack_to_cnt_reg[3],  type: DFFHQNx1_ASAP7_75t_L, id: 707, RS: 
+u_usb_core/u1/u3/tx_data_to_cnt_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 726, RS: 
+
+ID:135, Size:10, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {51, 53, 86, 117, 119, 129, 130, 134, 135, 136, 138, 139, 140, 165, 183, 187, 189, 196}
+  Predecessors: {55, 56, 66, 68, 117, 118, 119, 135, 136, 137, 139, 141, 156, 173, 200, 204, 206, 211, 214}
+u_usb_phy/i_tx_phy/data_done_reg,       type: DFFHQNx1_ASAP7_75t_L, id: 29,  RS: 
+u_usb_phy/i_rx_phy/rx_valid_r_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 87,  RS: 
+u_usb_phy/i_rx_phy/rxdn_s_reg,          type: DFFHQNx1_ASAP7_75t_L, id: 97,  RS: 
+u_usb_phy/i_rx_phy/rxdp_s_reg,          type: DFFHQNx1_ASAP7_75t_L, id: 101, RS: 
+u_usb_phy/i_rx_phy/rxd_s_reg,           type: DFFHQNx1_ASAP7_75t_L, id: 105, RS: 
+u_usb_core/u4/configured_reg,           type: DFFHQNx1_ASAP7_75t_L, id: 211, RS: 
+u_usb_core/u1/u2/rx_data_done_r_reg,    type: DFFHQNx1_ASAP7_75t_L, id: 698, RS: 
+u_usb_core/u1/u3/token_pid_sel_reg[1],  type: DFFHQNx1_ASAP7_75t_L, id: 700, RS: 
+u_usb_core/u1/u3/rx_ack_to_cnt_reg[1],  type: DFFHQNx1_ASAP7_75t_L, id: 709, RS: 
+u_usb_core/u1/u3/tx_data_to_cnt_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 728, RS: 
+
+ID:134, Size:12, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {15, 20, 53, 117, 119, 134, 136, 138, 139, 189, 196}
+  Predecessors: {68, 77, 88, 133, 134, 135, 139, 141, 149, 150, 152, 173, 200, 214, 232}
+u_usb_core/tx_data_st_reg[7],           type: DFFHQNx1_ASAP7_75t_L, id: 7,   RS: 
+u_usb_core/tx_data_st_reg[6],           type: DFFHQNx1_ASAP7_75t_L, id: 8,   RS: 
+u_usb_core/tx_data_st_reg[5],           type: DFFHQNx1_ASAP7_75t_L, id: 9,   RS: 
+u_usb_core/tx_data_st_reg[4],           type: DFFHQNx1_ASAP7_75t_L, id: 10,  RS: 
+u_usb_core/tx_data_st_reg[3],           type: DFFHQNx1_ASAP7_75t_L, id: 11,  RS: 
+u_usb_core/tx_data_st_reg[2],           type: DFFHQNx1_ASAP7_75t_L, id: 12,  RS: 
+u_usb_core/tx_data_st_reg[1],           type: DFFHQNx1_ASAP7_75t_L, id: 13,  RS: 
+u_usb_core/tx_data_st_reg[0],           type: DFFHQNx1_ASAP7_75t_L, id: 14,  RS: 
+u_usb_core/u4/hdr_done_r_reg,           type: DFFHQNx1_ASAP7_75t_L, id: 148, RS: 
+u_usb_core/u1/u0/token_valid_r1_reg,    type: DFFHQNx1_ASAP7_75t_L, id: 659, RS: 
+u_usb_core/u1/u3/rx_ack_to_cnt_reg[2],  type: DFFHQNx1_ASAP7_75t_L, id: 708, RS: 
+u_usb_core/u1/u3/tx_data_to_cnt_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 727, RS: 
+
+ID:133, Size:8, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {134}
+  Predecessors: {0, 1, 2, 3, 7, 8, 9, 10, 11, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 54, 58, 60, 63, 69, 71, 74, 78, 80, 81, 82, 83, 168, 170, 172, 176, 177, 178, 181, 184, 203, 205, 212, 217, 220, 222, 225, 228, 231, 234, 237, 240}
+u_usb_core/u11/u0/do_reg_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 1252, RS: 
+u_usb_core/u11/u0/do_reg_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 1253, RS: 
+u_usb_core/u11/u0/do_reg_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 1254, RS: 
+u_usb_core/u11/u0/do_reg_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 1255, RS: 
+u_usb_core/u11/u0/do_reg_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 1256, RS: 
+u_usb_core/u11/u0/do_reg_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 1257, RS: 
+u_usb_core/u11/u0/do_reg_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 1258, RS: 
+u_usb_core/u11/u0/do_reg_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 1259, RS: 
+
+ID:132, Size:4, CLK: {855}, EN: {}, R: {}, S: {}
+  Successors:   {132, 140}
+  Predecessors: {118, 126, 132, 151, 152, 175, 177, 233}
+u_usb_core/u4/tx_bcnt_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 150, RS: 
+u_usb_core/u4/tx_bcnt_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 151, RS: 
+u_usb_core/u4/tx_bcnt_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 152, RS: 
+u_usb_core/u4/tx_bcnt_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 153, RS: 
+
+ID:131, Size:4, CLK: {1093}, EN: {}, R: {3052, 2282}, S: {}
+  Successors:   {127, 161, 167, 185}
+  Predecessors: {127, 155, 160, 218, 226}
+u_uart_core/u_rxfsm/rxpos_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 442, RS: 
+u_uart_core/u_rxfsm/rxpos_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 443, RS: 
+u_uart_core/u_rxfsm/rxpos_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 444, RS: 
+u_uart_core/u_rxfsm/rxpos_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 445, RS: 
+
+ID:130, Size:3, CLK: {807}, EN: {}, R: {}, S: {}
+  Successors:   {51, 130, 138, 165}
+  Predecessors: {51, 118, 130, 135, 187, 202}
+u_usb_phy/i_rx_phy/fs_state_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 81, RS: 
+u_usb_phy/i_rx_phy/fs_state_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 82, RS: 
+u_usb_phy/i_rx_phy/fs_state_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 83, RS: 
+
+ID:129, Size:3, CLK: {776}, EN: {}, R: {}, S: {}
+  Successors:   {79, 117, 129, 139}
+  Predecessors: {117, 118, 129, 135, 143, 236}
+u_usb_phy/i_tx_phy/state_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 19, RS: 
+u_usb_phy/i_tx_phy/state_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 20, RS: 
+u_usb_phy/i_tx_phy/state_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 61, RS: 
+
+ID:128, Size:3, CLK: {777}, EN: {}, R: {}, S: {}
+  Successors:   {117, 128, 143, 164}
+  Predecessors: {72, 118, 128, 143}
+u_usb_phy/i_tx_phy/one_cnt_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 21, RS: 
+u_usb_phy/i_tx_phy/one_cnt_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 41, RS: 
+u_usb_phy/i_tx_phy/one_cnt_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 42, RS: 
+
+ID:127, Size:3, CLK: {1091}, EN: {}, R: {3052, 2282}, S: {}
+  Successors:   {127, 131, 161, 167, 185}
+  Predecessors: {127, 131, 155, 160, 161, 218}
+u_uart_core/u_rxfsm/rxstate_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 439, RS: 
+u_uart_core/u_rxfsm/rxstate_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 440, RS: 
+u_uart_core/u_rxfsm/rxstate_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 446, RS: 
+
+ID:126, Size:7, CLK: {856}, EN: {}, R: {}, S: {}
+  Successors:   {56, 86, 89, 103, 119, 132, 141, 166, 175, 177, 213, 229}
+  Predecessors: {12, 91, 122, 152}
+u_usb_core/u4/ep0_size_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 149, RS: 
+u_usb_core/u4/ep0_size_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 154, RS: 
+u_usb_core/u4/ep0_size_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 155, RS: 
+u_usb_core/u4/ep0_size_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 156, RS: 
+u_usb_core/u4/ep0_size_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 157, RS: 
+u_usb_core/u4/ep0_size_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 158, RS: 
+u_usb_core/u4/ep0_size_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 318, RS: 
+
+ID:125, Size:7, CLK: {863}, EN: {}, R: {}, S: {}
+  Successors:   {137, 140}
+  Predecessors: {49, 88, 92, 93, 94, 95, 96, 97, 98, 99}
+u_usb_core/u4/hdr0_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 308, RS: 
+u_usb_core/u4/hdr0_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 309, RS: 
+u_usb_core/u4/hdr0_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 310, RS: 
+u_usb_core/u4/hdr0_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 311, RS: 
+u_usb_core/u4/hdr0_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 312, RS: 
+u_usb_core/u4/hdr0_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 313, RS: 
+u_usb_core/u4/hdr0_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 314, RS: 
+
+ID:124, Size:7, CLK: {850}, EN: {}, R: {}, S: {}
+  Successors:   {66, 92, 93, 94, 95, 96, 97, 98, 99, 179, 232}
+  Predecessors: {118, 123, 136, 138}
+u_usb_core/u4/funct_adr_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 189, RS: 
+u_usb_core/u4/funct_adr_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 191, RS: 
+u_usb_core/u4/funct_adr_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 193, RS: 
+u_usb_core/u4/funct_adr_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 195, RS: 
+u_usb_core/u4/funct_adr_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 197, RS: 
+u_usb_core/u4/funct_adr_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 199, RS: 
+u_usb_core/u4/funct_adr_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 201, RS: 
+
+ID:123, Size:7, CLK: {851}, EN: {}, R: {}, S: {}
+  Successors:   {124}
+  Predecessors: {91, 118, 137}
+u_usb_core/u4/funct_adr_tmp_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 190, RS: 
+u_usb_core/u4/funct_adr_tmp_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 192, RS: 
+u_usb_core/u4/funct_adr_tmp_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 194, RS: 
+u_usb_core/u4/funct_adr_tmp_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 196, RS: 
+u_usb_core/u4/funct_adr_tmp_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 198, RS: 
+u_usb_core/u4/funct_adr_tmp_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 200, RS: 
+u_usb_core/u4/funct_adr_tmp_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 202, RS: 
+
+ID:122, Size:7, CLK: {857}, EN: {}, R: {}, S: {}
+  Successors:   {126, 144}
+  Predecessors: {49, 88, 92, 93, 94, 95, 96, 97, 98, 99}
+u_usb_core/u4/hdr6_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 255, RS: 
+u_usb_core/u4/hdr6_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 256, RS: 
+u_usb_core/u4/hdr6_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 257, RS: 
+u_usb_core/u4/hdr6_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 258, RS: 
+u_usb_core/u4/hdr6_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 259, RS: 
+u_usb_core/u4/hdr6_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 260, RS: 
+u_usb_core/u4/hdr6_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 261, RS: 
+
+ID:121, Size:17, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {45, 85, 92, 93, 94, 95, 96, 97, 98, 99, 142, 149, 150, 163}
+  Predecessors: {138, 141, 142, 148}
+u_usb_core/u0/rx_data_reg[0],        type: DFFHQNx1_ASAP7_75t_L, id: 118, RS: 
+u_usb_core/u0/rx_data_reg[1],        type: DFFHQNx1_ASAP7_75t_L, id: 119, RS: 
+u_usb_core/u0/rx_data_reg[2],        type: DFFHQNx1_ASAP7_75t_L, id: 120, RS: 
+u_usb_core/u0/rx_data_reg[3],        type: DFFHQNx1_ASAP7_75t_L, id: 121, RS: 
+u_usb_core/u0/rx_data_reg[4],        type: DFFHQNx1_ASAP7_75t_L, id: 122, RS: 
+u_usb_core/u0/rx_data_reg[5],        type: DFFHQNx1_ASAP7_75t_L, id: 123, RS: 
+u_usb_core/u0/rx_data_reg[7],        type: DFFHQNx1_ASAP7_75t_L, id: 125, RS: 
+u_usb_core/u1/rx_ctrl_data_d_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 126, RS: 
+u_usb_core/u1/rx_ctrl_data_d_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 127, RS: 
+u_usb_core/u1/rx_ctrl_data_d_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 128, RS: 
+u_usb_core/u1/rx_ctrl_data_d_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 129, RS: 
+u_usb_core/u1/rx_ctrl_data_d_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 130, RS: 
+u_usb_core/u1/rx_ctrl_data_d_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 131, RS: 
+u_usb_core/u1/rx_ctrl_data_d_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 132, RS: 
+u_usb_core/u1/rx_ctrl_data_d_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 133, RS: 
+u_usb_core/u4/fifo_we_rom_r2_reg,    type: DFFHQNx1_ASAP7_75t_L, id: 185, RS: 
+u_usb_core/u1/u0/rx_active_r_reg,    type: DFFHQNx1_ASAP7_75t_L, id: 668, RS: 
+
+ID:120, Size:8, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {72}
+  Predecessors: {79}
+u_usb_phy/i_tx_phy/hold_reg_d_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 45, RS: 
+u_usb_phy/i_tx_phy/hold_reg_d_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 47, RS: 
+u_usb_phy/i_tx_phy/hold_reg_d_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 49, RS: 
+u_usb_phy/i_tx_phy/hold_reg_d_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 51, RS: 
+u_usb_phy/i_tx_phy/hold_reg_d_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 53, RS: 
+u_usb_phy/i_tx_phy/hold_reg_d_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 55, RS: 
+u_usb_phy/i_tx_phy/hold_reg_d_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 57, RS: 
+u_usb_phy/i_tx_phy/hold_reg_d_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 59, RS: 
+
+ID:119, Size:12, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {55, 117, 118, 119, 135, 214, 229}
+  Predecessors: {45, 51, 77, 103, 118, 119, 126, 134, 135, 136, 137, 138, 141, 149, 150, 166, 173, 180, 191, 204, 206, 214, 223, 229}
+u_usb_phy/i_rx_phy/bit_stuff_err_reg, type: DFFHQNx1_ASAP7_75t_L, id: 77,  RS: 
+u_usb_phy/i_rx_phy/fs_ce_r2_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 92,  RS: 
+u_usb_phy/i_rx_phy/fs_ce_r1_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 93,  RS: 
+u_usb_phy/i_rx_phy/rxdn_s_r_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 98,  RS: 
+u_usb_phy/i_rx_phy/rxdp_s_r_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 102, RS: 
+u_usb_core/u4/send_stall_reg,         type: DFFHQNx1_ASAP7_75t_L, id: 146, RS: 
+u_usb_core/u4/config_err_reg,         type: DFFHQNx1_ASAP7_75t_L, id: 147, RS: 
+u_usb_core/u1/u0/data_valid0_reg,     type: DFFHQNx1_ASAP7_75t_L, id: 609, RS: 
+u_usb_core/u1/u1/tx_valid_r1_reg,     type: DFFHQNx1_ASAP7_75t_L, id: 687, RS: 
+u_usb_core/u1/u1/send_data_r2_reg,    type: DFFHQNx1_ASAP7_75t_L, id: 688, RS: 
+u_usb_core/u1/u2/ff_we1_reg,          type: DFFHQNx1_ASAP7_75t_L, id: 692, RS: 
+u_usb_core/u1/u2/tx_dma_en_r2_reg,    type: DFFHQNx1_ASAP7_75t_L, id: 695, RS: 
+
+ID:118, Size:8, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {15, 20, 45, 51, 55, 56, 62, 64, 73, 77, 84, 86, 88, 89, 92, 93, 94, 95, 96, 97, 98, 99, 103, 117, 119, 123, 124, 128, 129, 130, 132, 135, 136, 138, 139, 141, 143, 144, 148, 151, 152, 154, 156, 164, 165, 166, 171, 173, 175, 177, 179, 187, 195, 213, 214, 223, 229, 232}
+  Predecessors: {73, 119, 136, 139, 191}
+u_usb_core/rst_local_reg,          type: DFFHQNx1_ASAP7_75t_L, id: 16,  RS: 
+u_usb_phy/i_rx_phy/fs_ce_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 91,  RS: 
+u_usb_core/u0/tx_ready_reg,        type: DFFHQNx1_ASAP7_75t_L, id: 109, RS: 
+u_usb_core/u1/u0/rx_busy_reg,      type: DFFHQNx1_ASAP7_75t_L, id: 650, RS: 
+u_usb_core/u1/u1/tx_valid_r_reg,   type: DFFHQNx1_ASAP7_75t_L, id: 686, RS: 
+u_usb_core/u1/u2/ff_we_reg,        type: DFFHQNx1_ASAP7_75t_L, id: 691, RS: 
+u_usb_core/u1/u2/tx_dma_en_r1_reg, type: DFFHQNx1_ASAP7_75t_L, id: 696, RS: 
+u_usb_core/u1/u2/mwe_r_reg,        type: DFFHQNx1_ASAP7_75t_L, id: 699, RS: 
+
+ID:117, Size:12, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {53, 79, 84, 89, 117, 129, 135, 138, 139, 140, 143, 156, 189, 196, 214, 236}
+  Predecessors: {45, 51, 56, 64, 68, 70, 117, 118, 119, 128, 129, 134, 135, 136, 139, 141, 143, 144, 149, 150, 164, 166, 183, 200, 219, 229, 236}
+u_usb_phy/i_tx_phy/ld_data_reg,         type: DFFHQNx1_ASAP7_75t_L, id: 18,  RS: 
+u_usb_phy/i_tx_phy/tx_ip_reg,           type: DFFHQNx1_ASAP7_75t_L, id: 30,  RS: 
+u_usb_phy/i_tx_phy/sft_done_reg,        type: DFFHQNx1_ASAP7_75t_L, id: 37,  RS: 
+u_usb_phy/i_rx_phy/byte_err_reg,        type: DFFHQNx1_ASAP7_75t_L, id: 62,  RS: 
+u_usb_core/rom1/dout_reg[3],            type: DFFHQNx1_ASAP7_75t_L, id: 324, RS: 
+u_usb_core/rom1/dout_reg[4],            type: DFFHQNx1_ASAP7_75t_L, id: 325, RS: 
+u_usb_core/u1/u1/crc16_add_reg,         type: DFFHQNx1_ASAP7_75t_L, id: 685, RS: 
+u_usb_core/u1/u3/rx_ack_to_cnt_reg[4],  type: DFFHQNx1_ASAP7_75t_L, id: 706, RS: 
+u_usb_core/u1/u3/next_dpid_reg[0],      type: DFFHQNx1_ASAP7_75t_L, id: 713, RS: 
+u_usb_core/u1/u3/pid_seq_err_reg,       type: DFFHQNx1_ASAP7_75t_L, id: 714, RS: 
+u_usb_core/u1/u3/next_dpid_reg[1],      type: DFFHQNx1_ASAP7_75t_L, id: 717, RS: 
+u_usb_core/u1/u3/tx_data_to_cnt_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 725, RS: 
+
+ID:116, Size:8, CLK: {2102}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[13][0], type: DFFHQNx1_ASAP7_75t_L, id: 1406, RS: 
+u_uart_core/u_txfifo/mem_reg[13][1], type: DFFHQNx1_ASAP7_75t_L, id: 1407, RS: 
+u_uart_core/u_txfifo/mem_reg[13][2], type: DFFHQNx1_ASAP7_75t_L, id: 1408, RS: 
+u_uart_core/u_txfifo/mem_reg[13][3], type: DFFHQNx1_ASAP7_75t_L, id: 1409, RS: 
+u_uart_core/u_txfifo/mem_reg[13][4], type: DFFHQNx1_ASAP7_75t_L, id: 1410, RS: 
+u_uart_core/u_txfifo/mem_reg[13][5], type: DFFHQNx1_ASAP7_75t_L, id: 1411, RS: 
+u_uart_core/u_txfifo/mem_reg[13][6], type: DFFHQNx1_ASAP7_75t_L, id: 1412, RS: 
+u_uart_core/u_txfifo/mem_reg[13][7], type: DFFHQNx1_ASAP7_75t_L, id: 1413, RS: 
+
+ID:115, Size:8, CLK: {2104}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[15][0], type: DFFHQNx1_ASAP7_75t_L, id: 1422, RS: 
+u_uart_core/u_txfifo/mem_reg[15][1], type: DFFHQNx1_ASAP7_75t_L, id: 1423, RS: 
+u_uart_core/u_txfifo/mem_reg[15][2], type: DFFHQNx1_ASAP7_75t_L, id: 1424, RS: 
+u_uart_core/u_txfifo/mem_reg[15][3], type: DFFHQNx1_ASAP7_75t_L, id: 1425, RS: 
+u_uart_core/u_txfifo/mem_reg[15][4], type: DFFHQNx1_ASAP7_75t_L, id: 1426, RS: 
+u_uart_core/u_txfifo/mem_reg[15][5], type: DFFHQNx1_ASAP7_75t_L, id: 1427, RS: 
+u_uart_core/u_txfifo/mem_reg[15][6], type: DFFHQNx1_ASAP7_75t_L, id: 1428, RS: 
+u_uart_core/u_txfifo/mem_reg[15][7], type: DFFHQNx1_ASAP7_75t_L, id: 1429, RS: 
+
+ID:114, Size:12, CLK: {852}, EN: {}, R: {}, S: {}
+  Successors:   {140}
+  Predecessors: {44, 87, 169, 182}
+u_usb_core/u4/reg_rdata_r_reg[0],  type: DFFHQNx1_ASAP7_75t_L, id: 219, RS: 
+u_usb_core/u4/reg_rdata_r_reg[1],  type: DFFHQNx1_ASAP7_75t_L, id: 220, RS: 
+u_usb_core/u4/reg_rdata_r_reg[2],  type: DFFHQNx1_ASAP7_75t_L, id: 221, RS: 
+u_usb_core/u4/reg_rdata_r_reg[3],  type: DFFHQNx1_ASAP7_75t_L, id: 222, RS: 
+u_usb_core/u4/reg_rdata_r_reg[4],  type: DFFHQNx1_ASAP7_75t_L, id: 223, RS: 
+u_usb_core/u4/reg_rdata_r_reg[5],  type: DFFHQNx1_ASAP7_75t_L, id: 224, RS: 
+u_usb_core/u4/reg_rdata_r_reg[6],  type: DFFHQNx1_ASAP7_75t_L, id: 225, RS: 
+u_usb_core/u4/reg_rdata_r_reg[7],  type: DFFHQNx1_ASAP7_75t_L, id: 226, RS: 
+u_usb_core/u4/reg_rdata_r_reg[8],  type: DFFHQNx1_ASAP7_75t_L, id: 227, RS: 
+u_usb_core/u4/reg_rdata_r_reg[9],  type: DFFHQNx1_ASAP7_75t_L, id: 228, RS: 
+u_usb_core/u4/reg_rdata_r_reg[10], type: DFFHQNx1_ASAP7_75t_L, id: 229, RS: 
+u_usb_core/u4/reg_rdata_r_reg[11], type: DFFHQNx1_ASAP7_75t_L, id: 230, RS: 
+
+ID:113, Size:8, CLK: {2101}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[12][0], type: DFFHQNx1_ASAP7_75t_L, id: 1398, RS: 
+u_uart_core/u_txfifo/mem_reg[12][1], type: DFFHQNx1_ASAP7_75t_L, id: 1399, RS: 
+u_uart_core/u_txfifo/mem_reg[12][2], type: DFFHQNx1_ASAP7_75t_L, id: 1400, RS: 
+u_uart_core/u_txfifo/mem_reg[12][3], type: DFFHQNx1_ASAP7_75t_L, id: 1401, RS: 
+u_uart_core/u_txfifo/mem_reg[12][4], type: DFFHQNx1_ASAP7_75t_L, id: 1402, RS: 
+u_uart_core/u_txfifo/mem_reg[12][5], type: DFFHQNx1_ASAP7_75t_L, id: 1403, RS: 
+u_uart_core/u_txfifo/mem_reg[12][6], type: DFFHQNx1_ASAP7_75t_L, id: 1404, RS: 
+u_uart_core/u_txfifo/mem_reg[12][7], type: DFFHQNx1_ASAP7_75t_L, id: 1405, RS: 
+
+ID:112, Size:8, CLK: {2100}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[11][0], type: DFFHQNx1_ASAP7_75t_L, id: 1390, RS: 
+u_uart_core/u_txfifo/mem_reg[11][1], type: DFFHQNx1_ASAP7_75t_L, id: 1391, RS: 
+u_uart_core/u_txfifo/mem_reg[11][2], type: DFFHQNx1_ASAP7_75t_L, id: 1392, RS: 
+u_uart_core/u_txfifo/mem_reg[11][3], type: DFFHQNx1_ASAP7_75t_L, id: 1393, RS: 
+u_uart_core/u_txfifo/mem_reg[11][4], type: DFFHQNx1_ASAP7_75t_L, id: 1394, RS: 
+u_uart_core/u_txfifo/mem_reg[11][5], type: DFFHQNx1_ASAP7_75t_L, id: 1395, RS: 
+u_uart_core/u_txfifo/mem_reg[11][6], type: DFFHQNx1_ASAP7_75t_L, id: 1396, RS: 
+u_uart_core/u_txfifo/mem_reg[11][7], type: DFFHQNx1_ASAP7_75t_L, id: 1397, RS: 
+
+ID:111, Size:8, CLK: {2099}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[10][0], type: DFFHQNx1_ASAP7_75t_L, id: 1382, RS: 
+u_uart_core/u_txfifo/mem_reg[10][1], type: DFFHQNx1_ASAP7_75t_L, id: 1383, RS: 
+u_uart_core/u_txfifo/mem_reg[10][2], type: DFFHQNx1_ASAP7_75t_L, id: 1384, RS: 
+u_uart_core/u_txfifo/mem_reg[10][3], type: DFFHQNx1_ASAP7_75t_L, id: 1385, RS: 
+u_uart_core/u_txfifo/mem_reg[10][4], type: DFFHQNx1_ASAP7_75t_L, id: 1386, RS: 
+u_uart_core/u_txfifo/mem_reg[10][5], type: DFFHQNx1_ASAP7_75t_L, id: 1387, RS: 
+u_uart_core/u_txfifo/mem_reg[10][6], type: DFFHQNx1_ASAP7_75t_L, id: 1388, RS: 
+u_uart_core/u_txfifo/mem_reg[10][7], type: DFFHQNx1_ASAP7_75t_L, id: 1389, RS: 
+
+ID:110, Size:8, CLK: {2097}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[8][0], type: DFFHQNx1_ASAP7_75t_L, id: 1366, RS: 
+u_uart_core/u_txfifo/mem_reg[8][1], type: DFFHQNx1_ASAP7_75t_L, id: 1367, RS: 
+u_uart_core/u_txfifo/mem_reg[8][2], type: DFFHQNx1_ASAP7_75t_L, id: 1368, RS: 
+u_uart_core/u_txfifo/mem_reg[8][3], type: DFFHQNx1_ASAP7_75t_L, id: 1369, RS: 
+u_uart_core/u_txfifo/mem_reg[8][4], type: DFFHQNx1_ASAP7_75t_L, id: 1370, RS: 
+u_uart_core/u_txfifo/mem_reg[8][5], type: DFFHQNx1_ASAP7_75t_L, id: 1371, RS: 
+u_uart_core/u_txfifo/mem_reg[8][6], type: DFFHQNx1_ASAP7_75t_L, id: 1372, RS: 
+u_uart_core/u_txfifo/mem_reg[8][7], type: DFFHQNx1_ASAP7_75t_L, id: 1373, RS: 
+
+ID:109, Size:8, CLK: {2096}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[7][0], type: DFFHQNx1_ASAP7_75t_L, id: 1358, RS: 
+u_uart_core/u_txfifo/mem_reg[7][1], type: DFFHQNx1_ASAP7_75t_L, id: 1359, RS: 
+u_uart_core/u_txfifo/mem_reg[7][2], type: DFFHQNx1_ASAP7_75t_L, id: 1360, RS: 
+u_uart_core/u_txfifo/mem_reg[7][3], type: DFFHQNx1_ASAP7_75t_L, id: 1361, RS: 
+u_uart_core/u_txfifo/mem_reg[7][4], type: DFFHQNx1_ASAP7_75t_L, id: 1362, RS: 
+u_uart_core/u_txfifo/mem_reg[7][5], type: DFFHQNx1_ASAP7_75t_L, id: 1363, RS: 
+u_uart_core/u_txfifo/mem_reg[7][6], type: DFFHQNx1_ASAP7_75t_L, id: 1364, RS: 
+u_uart_core/u_txfifo/mem_reg[7][7], type: DFFHQNx1_ASAP7_75t_L, id: 1365, RS: 
+
+ID:108, Size:8, CLK: {2095}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[6][0], type: DFFHQNx1_ASAP7_75t_L, id: 1350, RS: 
+u_uart_core/u_txfifo/mem_reg[6][1], type: DFFHQNx1_ASAP7_75t_L, id: 1351, RS: 
+u_uart_core/u_txfifo/mem_reg[6][2], type: DFFHQNx1_ASAP7_75t_L, id: 1352, RS: 
+u_uart_core/u_txfifo/mem_reg[6][3], type: DFFHQNx1_ASAP7_75t_L, id: 1353, RS: 
+u_uart_core/u_txfifo/mem_reg[6][4], type: DFFHQNx1_ASAP7_75t_L, id: 1354, RS: 
+u_uart_core/u_txfifo/mem_reg[6][5], type: DFFHQNx1_ASAP7_75t_L, id: 1355, RS: 
+u_uart_core/u_txfifo/mem_reg[6][6], type: DFFHQNx1_ASAP7_75t_L, id: 1356, RS: 
+u_uart_core/u_txfifo/mem_reg[6][7], type: DFFHQNx1_ASAP7_75t_L, id: 1357, RS: 
+
+ID:107, Size:8, CLK: {2094}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[5][0], type: DFFHQNx1_ASAP7_75t_L, id: 1342, RS: 
+u_uart_core/u_txfifo/mem_reg[5][1], type: DFFHQNx1_ASAP7_75t_L, id: 1343, RS: 
+u_uart_core/u_txfifo/mem_reg[5][2], type: DFFHQNx1_ASAP7_75t_L, id: 1344, RS: 
+u_uart_core/u_txfifo/mem_reg[5][3], type: DFFHQNx1_ASAP7_75t_L, id: 1345, RS: 
+u_uart_core/u_txfifo/mem_reg[5][4], type: DFFHQNx1_ASAP7_75t_L, id: 1346, RS: 
+u_uart_core/u_txfifo/mem_reg[5][5], type: DFFHQNx1_ASAP7_75t_L, id: 1347, RS: 
+u_uart_core/u_txfifo/mem_reg[5][6], type: DFFHQNx1_ASAP7_75t_L, id: 1348, RS: 
+u_uart_core/u_txfifo/mem_reg[5][7], type: DFFHQNx1_ASAP7_75t_L, id: 1349, RS: 
+
+ID:106, Size:8, CLK: {2093}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[4][0], type: DFFHQNx1_ASAP7_75t_L, id: 1334, RS: 
+u_uart_core/u_txfifo/mem_reg[4][1], type: DFFHQNx1_ASAP7_75t_L, id: 1335, RS: 
+u_uart_core/u_txfifo/mem_reg[4][2], type: DFFHQNx1_ASAP7_75t_L, id: 1336, RS: 
+u_uart_core/u_txfifo/mem_reg[4][3], type: DFFHQNx1_ASAP7_75t_L, id: 1337, RS: 
+u_uart_core/u_txfifo/mem_reg[4][4], type: DFFHQNx1_ASAP7_75t_L, id: 1338, RS: 
+u_uart_core/u_txfifo/mem_reg[4][5], type: DFFHQNx1_ASAP7_75t_L, id: 1339, RS: 
+u_uart_core/u_txfifo/mem_reg[4][6], type: DFFHQNx1_ASAP7_75t_L, id: 1340, RS: 
+u_uart_core/u_txfifo/mem_reg[4][7], type: DFFHQNx1_ASAP7_75t_L, id: 1341, RS: 
+
+ID:105, Size:8, CLK: {2092}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[3][0], type: DFFHQNx1_ASAP7_75t_L, id: 1326, RS: 
+u_uart_core/u_txfifo/mem_reg[3][1], type: DFFHQNx1_ASAP7_75t_L, id: 1327, RS: 
+u_uart_core/u_txfifo/mem_reg[3][2], type: DFFHQNx1_ASAP7_75t_L, id: 1328, RS: 
+u_uart_core/u_txfifo/mem_reg[3][3], type: DFFHQNx1_ASAP7_75t_L, id: 1329, RS: 
+u_uart_core/u_txfifo/mem_reg[3][4], type: DFFHQNx1_ASAP7_75t_L, id: 1330, RS: 
+u_uart_core/u_txfifo/mem_reg[3][5], type: DFFHQNx1_ASAP7_75t_L, id: 1331, RS: 
+u_uart_core/u_txfifo/mem_reg[3][6], type: DFFHQNx1_ASAP7_75t_L, id: 1332, RS: 
+u_uart_core/u_txfifo/mem_reg[3][7], type: DFFHQNx1_ASAP7_75t_L, id: 1333, RS: 
+
+ID:104, Size:8, CLK: {2091}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[2][0], type: DFFHQNx1_ASAP7_75t_L, id: 1318, RS: 
+u_uart_core/u_txfifo/mem_reg[2][1], type: DFFHQNx1_ASAP7_75t_L, id: 1319, RS: 
+u_uart_core/u_txfifo/mem_reg[2][2], type: DFFHQNx1_ASAP7_75t_L, id: 1320, RS: 
+u_uart_core/u_txfifo/mem_reg[2][3], type: DFFHQNx1_ASAP7_75t_L, id: 1321, RS: 
+u_uart_core/u_txfifo/mem_reg[2][4], type: DFFHQNx1_ASAP7_75t_L, id: 1322, RS: 
+u_uart_core/u_txfifo/mem_reg[2][5], type: DFFHQNx1_ASAP7_75t_L, id: 1323, RS: 
+u_uart_core/u_txfifo/mem_reg[2][6], type: DFFHQNx1_ASAP7_75t_L, id: 1324, RS: 
+u_uart_core/u_txfifo/mem_reg[2][7], type: DFFHQNx1_ASAP7_75t_L, id: 1325, RS: 
+
+ID:103, Size:9, CLK: {1313}, EN: {}, R: {2282, 3044}, S: {}
+  Successors:   {53, 103, 119, 138, 141, 175, 177}
+  Predecessors: {45, 66, 103, 118, 126, 149, 150, 156, 166, 180, 191}
+u_usb_core/u1/u2/sizd_c_reg[8], type: DFFASRHQNx1_ASAP7_75t_L, id: 1825, RS: 
+u_usb_core/u1/u2/sizd_c_reg[7], type: DFFASRHQNx1_ASAP7_75t_L, id: 1826, RS: 
+u_usb_core/u1/u2/sizd_c_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1827, RS: 
+u_usb_core/u1/u2/sizd_c_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1828, RS: 
+u_usb_core/u1/u2/sizd_c_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1829, RS: 
+u_usb_core/u1/u2/sizd_c_reg[5], type: DFFASRHQNx1_ASAP7_75t_L, id: 1830, RS: 
+u_usb_core/u1/u2/sizd_c_reg[6], type: DFFASRHQNx1_ASAP7_75t_L, id: 1831, RS: 
+u_usb_core/u1/u2/sizd_c_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1832, RS: 
+u_usb_core/u1/u2/sizd_c_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1833, RS: 
+
+ID:102, Size:8, CLK: {2090}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[1][0], type: DFFHQNx1_ASAP7_75t_L, id: 1310, RS: 
+u_uart_core/u_txfifo/mem_reg[1][1], type: DFFHQNx1_ASAP7_75t_L, id: 1311, RS: 
+u_uart_core/u_txfifo/mem_reg[1][2], type: DFFHQNx1_ASAP7_75t_L, id: 1312, RS: 
+u_uart_core/u_txfifo/mem_reg[1][3], type: DFFHQNx1_ASAP7_75t_L, id: 1313, RS: 
+u_uart_core/u_txfifo/mem_reg[1][4], type: DFFHQNx1_ASAP7_75t_L, id: 1314, RS: 
+u_uart_core/u_txfifo/mem_reg[1][5], type: DFFHQNx1_ASAP7_75t_L, id: 1315, RS: 
+u_uart_core/u_txfifo/mem_reg[1][6], type: DFFHQNx1_ASAP7_75t_L, id: 1316, RS: 
+u_uart_core/u_txfifo/mem_reg[1][7], type: DFFHQNx1_ASAP7_75t_L, id: 1317, RS: 
+
+ID:101, Size:8, CLK: {2089}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[0][0], type: DFFHQNx1_ASAP7_75t_L, id: 1302, RS: 
+u_uart_core/u_txfifo/mem_reg[0][1], type: DFFHQNx1_ASAP7_75t_L, id: 1303, RS: 
+u_uart_core/u_txfifo/mem_reg[0][2], type: DFFHQNx1_ASAP7_75t_L, id: 1304, RS: 
+u_uart_core/u_txfifo/mem_reg[0][3], type: DFFHQNx1_ASAP7_75t_L, id: 1305, RS: 
+u_uart_core/u_txfifo/mem_reg[0][4], type: DFFHQNx1_ASAP7_75t_L, id: 1306, RS: 
+u_uart_core/u_txfifo/mem_reg[0][5], type: DFFHQNx1_ASAP7_75t_L, id: 1307, RS: 
+u_uart_core/u_txfifo/mem_reg[0][6], type: DFFHQNx1_ASAP7_75t_L, id: 1308, RS: 
+u_uart_core/u_txfifo/mem_reg[0][7], type: DFFHQNx1_ASAP7_75t_L, id: 1309, RS: 
+
+ID:100, Size:8, CLK: {2098}, EN: {}, R: {}, S: {}
+  Successors:   {174}
+  Predecessors: {139, 147, 159, 169, 238}
+u_uart_core/u_txfifo/mem_reg[9][0], type: DFFHQNx1_ASAP7_75t_L, id: 1374, RS: 
+u_uart_core/u_txfifo/mem_reg[9][1], type: DFFHQNx1_ASAP7_75t_L, id: 1375, RS: 
+u_uart_core/u_txfifo/mem_reg[9][2], type: DFFHQNx1_ASAP7_75t_L, id: 1376, RS: 
+u_uart_core/u_txfifo/mem_reg[9][3], type: DFFHQNx1_ASAP7_75t_L, id: 1377, RS: 
+u_uart_core/u_txfifo/mem_reg[9][4], type: DFFHQNx1_ASAP7_75t_L, id: 1378, RS: 
+u_uart_core/u_txfifo/mem_reg[9][5], type: DFFHQNx1_ASAP7_75t_L, id: 1379, RS: 
+u_uart_core/u_txfifo/mem_reg[9][6], type: DFFHQNx1_ASAP7_75t_L, id: 1380, RS: 
+u_uart_core/u_txfifo/mem_reg[9][7], type: DFFHQNx1_ASAP7_75t_L, id: 1381, RS: 
+
+ID:99, Size:8, CLK: {926}, EN: {}, R: {}, S: {}
+  Successors:   {4, 6, 12, 90, 91, 122, 125, 147}
+  Predecessors: {118, 121, 124, 149, 150, 179, 232}
+u_usb_core/u10/mem_reg[7][0], type: DFFHQNx1_ASAP7_75t_L, id: 385, RS: 
+u_usb_core/u10/mem_reg[7][1], type: DFFHQNx1_ASAP7_75t_L, id: 386, RS: 
+u_usb_core/u10/mem_reg[7][2], type: DFFHQNx1_ASAP7_75t_L, id: 387, RS: 
+u_usb_core/u10/mem_reg[7][3], type: DFFHQNx1_ASAP7_75t_L, id: 388, RS: 
+u_usb_core/u10/mem_reg[7][4], type: DFFHQNx1_ASAP7_75t_L, id: 389, RS: 
+u_usb_core/u10/mem_reg[7][5], type: DFFHQNx1_ASAP7_75t_L, id: 390, RS: 
+u_usb_core/u10/mem_reg[7][6], type: DFFHQNx1_ASAP7_75t_L, id: 391, RS: 
+u_usb_core/u10/mem_reg[7][7], type: DFFHQNx1_ASAP7_75t_L, id: 392, RS: 
+
+ID:98, Size:8, CLK: {925}, EN: {}, R: {}, S: {}
+  Successors:   {4, 6, 12, 90, 91, 122, 125, 147}
+  Predecessors: {118, 121, 124, 149, 150, 179, 232}
+u_usb_core/u10/mem_reg[6][0], type: DFFHQNx1_ASAP7_75t_L, id: 377, RS: 
+u_usb_core/u10/mem_reg[6][1], type: DFFHQNx1_ASAP7_75t_L, id: 378, RS: 
+u_usb_core/u10/mem_reg[6][2], type: DFFHQNx1_ASAP7_75t_L, id: 379, RS: 
+u_usb_core/u10/mem_reg[6][3], type: DFFHQNx1_ASAP7_75t_L, id: 380, RS: 
+u_usb_core/u10/mem_reg[6][4], type: DFFHQNx1_ASAP7_75t_L, id: 381, RS: 
+u_usb_core/u10/mem_reg[6][5], type: DFFHQNx1_ASAP7_75t_L, id: 382, RS: 
+u_usb_core/u10/mem_reg[6][6], type: DFFHQNx1_ASAP7_75t_L, id: 383, RS: 
+u_usb_core/u10/mem_reg[6][7], type: DFFHQNx1_ASAP7_75t_L, id: 384, RS: 
+
+ID:97, Size:8, CLK: {924}, EN: {}, R: {}, S: {}
+  Successors:   {4, 6, 12, 90, 91, 122, 125, 147}
+  Predecessors: {118, 121, 124, 149, 150, 179, 232}
+u_usb_core/u10/mem_reg[5][0], type: DFFHQNx1_ASAP7_75t_L, id: 369, RS: 
+u_usb_core/u10/mem_reg[5][1], type: DFFHQNx1_ASAP7_75t_L, id: 370, RS: 
+u_usb_core/u10/mem_reg[5][2], type: DFFHQNx1_ASAP7_75t_L, id: 371, RS: 
+u_usb_core/u10/mem_reg[5][3], type: DFFHQNx1_ASAP7_75t_L, id: 372, RS: 
+u_usb_core/u10/mem_reg[5][4], type: DFFHQNx1_ASAP7_75t_L, id: 373, RS: 
+u_usb_core/u10/mem_reg[5][5], type: DFFHQNx1_ASAP7_75t_L, id: 374, RS: 
+u_usb_core/u10/mem_reg[5][6], type: DFFHQNx1_ASAP7_75t_L, id: 375, RS: 
+u_usb_core/u10/mem_reg[5][7], type: DFFHQNx1_ASAP7_75t_L, id: 376, RS: 
+
+ID:96, Size:8, CLK: {923}, EN: {}, R: {}, S: {}
+  Successors:   {4, 6, 12, 90, 91, 122, 125, 147}
+  Predecessors: {118, 121, 124, 149, 150, 179, 232}
+u_usb_core/u10/mem_reg[4][0], type: DFFHQNx1_ASAP7_75t_L, id: 361, RS: 
+u_usb_core/u10/mem_reg[4][1], type: DFFHQNx1_ASAP7_75t_L, id: 362, RS: 
+u_usb_core/u10/mem_reg[4][2], type: DFFHQNx1_ASAP7_75t_L, id: 363, RS: 
+u_usb_core/u10/mem_reg[4][3], type: DFFHQNx1_ASAP7_75t_L, id: 364, RS: 
+u_usb_core/u10/mem_reg[4][4], type: DFFHQNx1_ASAP7_75t_L, id: 365, RS: 
+u_usb_core/u10/mem_reg[4][5], type: DFFHQNx1_ASAP7_75t_L, id: 366, RS: 
+u_usb_core/u10/mem_reg[4][6], type: DFFHQNx1_ASAP7_75t_L, id: 367, RS: 
+u_usb_core/u10/mem_reg[4][7], type: DFFHQNx1_ASAP7_75t_L, id: 368, RS: 
+
+ID:95, Size:8, CLK: {922}, EN: {}, R: {}, S: {}
+  Successors:   {4, 6, 12, 90, 91, 122, 125, 147}
+  Predecessors: {118, 121, 124, 149, 150, 179, 232}
+u_usb_core/u10/mem_reg[3][0], type: DFFHQNx1_ASAP7_75t_L, id: 353, RS: 
+u_usb_core/u10/mem_reg[3][1], type: DFFHQNx1_ASAP7_75t_L, id: 354, RS: 
+u_usb_core/u10/mem_reg[3][2], type: DFFHQNx1_ASAP7_75t_L, id: 355, RS: 
+u_usb_core/u10/mem_reg[3][3], type: DFFHQNx1_ASAP7_75t_L, id: 356, RS: 
+u_usb_core/u10/mem_reg[3][4], type: DFFHQNx1_ASAP7_75t_L, id: 357, RS: 
+u_usb_core/u10/mem_reg[3][5], type: DFFHQNx1_ASAP7_75t_L, id: 358, RS: 
+u_usb_core/u10/mem_reg[3][6], type: DFFHQNx1_ASAP7_75t_L, id: 359, RS: 
+u_usb_core/u10/mem_reg[3][7], type: DFFHQNx1_ASAP7_75t_L, id: 360, RS: 
+
+ID:94, Size:8, CLK: {921}, EN: {}, R: {}, S: {}
+  Successors:   {4, 6, 12, 90, 91, 122, 125, 147}
+  Predecessors: {118, 121, 124, 149, 150, 179, 232}
+u_usb_core/u10/mem_reg[2][0], type: DFFHQNx1_ASAP7_75t_L, id: 345, RS: 
+u_usb_core/u10/mem_reg[2][1], type: DFFHQNx1_ASAP7_75t_L, id: 346, RS: 
+u_usb_core/u10/mem_reg[2][2], type: DFFHQNx1_ASAP7_75t_L, id: 347, RS: 
+u_usb_core/u10/mem_reg[2][3], type: DFFHQNx1_ASAP7_75t_L, id: 348, RS: 
+u_usb_core/u10/mem_reg[2][4], type: DFFHQNx1_ASAP7_75t_L, id: 349, RS: 
+u_usb_core/u10/mem_reg[2][5], type: DFFHQNx1_ASAP7_75t_L, id: 350, RS: 
+u_usb_core/u10/mem_reg[2][6], type: DFFHQNx1_ASAP7_75t_L, id: 351, RS: 
+u_usb_core/u10/mem_reg[2][7], type: DFFHQNx1_ASAP7_75t_L, id: 352, RS: 
+
+ID:93, Size:8, CLK: {920}, EN: {}, R: {}, S: {}
+  Successors:   {4, 6, 12, 90, 91, 122, 125, 147}
+  Predecessors: {118, 121, 124, 149, 150, 179, 232}
+u_usb_core/u10/mem_reg[1][0], type: DFFHQNx1_ASAP7_75t_L, id: 337, RS: 
+u_usb_core/u10/mem_reg[1][1], type: DFFHQNx1_ASAP7_75t_L, id: 338, RS: 
+u_usb_core/u10/mem_reg[1][2], type: DFFHQNx1_ASAP7_75t_L, id: 339, RS: 
+u_usb_core/u10/mem_reg[1][3], type: DFFHQNx1_ASAP7_75t_L, id: 340, RS: 
+u_usb_core/u10/mem_reg[1][4], type: DFFHQNx1_ASAP7_75t_L, id: 341, RS: 
+u_usb_core/u10/mem_reg[1][5], type: DFFHQNx1_ASAP7_75t_L, id: 342, RS: 
+u_usb_core/u10/mem_reg[1][6], type: DFFHQNx1_ASAP7_75t_L, id: 343, RS: 
+u_usb_core/u10/mem_reg[1][7], type: DFFHQNx1_ASAP7_75t_L, id: 344, RS: 
+
+ID:92, Size:8, CLK: {919}, EN: {}, R: {}, S: {}
+  Successors:   {4, 6, 12, 90, 91, 122, 125, 147}
+  Predecessors: {118, 121, 124, 149, 150, 179, 232}
+u_usb_core/u10/mem_reg[0][0], type: DFFHQNx1_ASAP7_75t_L, id: 329, RS: 
+u_usb_core/u10/mem_reg[0][1], type: DFFHQNx1_ASAP7_75t_L, id: 330, RS: 
+u_usb_core/u10/mem_reg[0][2], type: DFFHQNx1_ASAP7_75t_L, id: 331, RS: 
+u_usb_core/u10/mem_reg[0][3], type: DFFHQNx1_ASAP7_75t_L, id: 332, RS: 
+u_usb_core/u10/mem_reg[0][4], type: DFFHQNx1_ASAP7_75t_L, id: 333, RS: 
+u_usb_core/u10/mem_reg[0][5], type: DFFHQNx1_ASAP7_75t_L, id: 334, RS: 
+u_usb_core/u10/mem_reg[0][6], type: DFFHQNx1_ASAP7_75t_L, id: 335, RS: 
+u_usb_core/u10/mem_reg[0][7], type: DFFHQNx1_ASAP7_75t_L, id: 336, RS: 
+
+ID:91, Size:8, CLK: {861}, EN: {}, R: {}, S: {}
+  Successors:   {123, 126, 144}
+  Predecessors: {49, 88, 92, 93, 94, 95, 96, 97, 98, 99}
+u_usb_core/u4/hdr2_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 290, RS: 
+u_usb_core/u4/hdr2_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 291, RS: 
+u_usb_core/u4/hdr2_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 292, RS: 
+u_usb_core/u4/hdr2_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 293, RS: 
+u_usb_core/u4/hdr2_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 294, RS: 
+u_usb_core/u4/hdr2_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 295, RS: 
+u_usb_core/u4/hdr2_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 296, RS: 
+u_usb_core/u4/hdr2_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 297, RS: 
+
+ID:90, Size:8, CLK: {858}, EN: {}, R: {}, S: {}
+  Successors:   {159}
+  Predecessors: {49, 88, 92, 93, 94, 95, 96, 97, 98, 99}
+u_usb_core/u4/hdr5_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 263, RS: 
+u_usb_core/u4/hdr5_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 264, RS: 
+u_usb_core/u4/hdr5_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 265, RS: 
+u_usb_core/u4/hdr5_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 266, RS: 
+u_usb_core/u4/hdr5_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 267, RS: 
+u_usb_core/u4/hdr5_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 268, RS: 
+u_usb_core/u4/hdr5_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 269, RS: 
+u_usb_core/u4/hdr5_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 270, RS: 
+
+ID:166, Size:4, CLK: {1300}, EN: {}, R: {2282, 758}, S: {}
+  Successors:   {56, 86, 103, 117, 119, 141, 166, 175, 177, 229}
+  Predecessors: {118, 126, 138, 141, 149, 150, 166, 180, 229}
+u_usb_core/u1/u1/state_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1686, RS: 
+u_usb_core/u1/u1/state_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1764, RS: 
+u_usb_core/u1/u1/state_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1773, RS: 
+u_usb_core/u1/u1/state_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1822, RS: 
+
+ID:167, Size:2, CLK: {3042}, EN: {}, R: {3054, 2282}, S: {}
+  Successors:   {167, 230}
+  Predecessors: {127, 131, 155, 160, 161, 167, 218, 226}
+u_uart_core/u_rxfsm/error_ind_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 426, RS: 
+u_uart_core/u_rxfsm/error_ind_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 427, RS: 
+
+ID:0, Size:8, CLK: {1443}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[24][0], type: DFFHQNx1_ASAP7_75t_L, id: 932, RS: 
+u_usb_core/u11/u0/mem_reg[24][1], type: DFFHQNx1_ASAP7_75t_L, id: 933, RS: 
+u_usb_core/u11/u0/mem_reg[24][2], type: DFFHQNx1_ASAP7_75t_L, id: 934, RS: 
+u_usb_core/u11/u0/mem_reg[24][3], type: DFFHQNx1_ASAP7_75t_L, id: 935, RS: 
+u_usb_core/u11/u0/mem_reg[24][4], type: DFFHQNx1_ASAP7_75t_L, id: 936, RS: 
+u_usb_core/u11/u0/mem_reg[24][5], type: DFFHQNx1_ASAP7_75t_L, id: 937, RS: 
+u_usb_core/u11/u0/mem_reg[24][6], type: DFFHQNx1_ASAP7_75t_L, id: 938, RS: 
+u_usb_core/u11/u0/mem_reg[24][7], type: DFFHQNx1_ASAP7_75t_L, id: 939, RS: 
+
+ID:168, Size:8, CLK: {1438}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[19][0], type: DFFHQNx1_ASAP7_75t_L, id: 892, RS: 
+u_usb_core/u11/u0/mem_reg[19][1], type: DFFHQNx1_ASAP7_75t_L, id: 893, RS: 
+u_usb_core/u11/u0/mem_reg[19][2], type: DFFHQNx1_ASAP7_75t_L, id: 894, RS: 
+u_usb_core/u11/u0/mem_reg[19][3], type: DFFHQNx1_ASAP7_75t_L, id: 895, RS: 
+u_usb_core/u11/u0/mem_reg[19][4], type: DFFHQNx1_ASAP7_75t_L, id: 896, RS: 
+u_usb_core/u11/u0/mem_reg[19][5], type: DFFHQNx1_ASAP7_75t_L, id: 897, RS: 
+u_usb_core/u11/u0/mem_reg[19][6], type: DFFHQNx1_ASAP7_75t_L, id: 898, RS: 
+u_usb_core/u11/u0/mem_reg[19][7], type: DFFHQNx1_ASAP7_75t_L, id: 899, RS: 
+
+ID:1, Size:8, CLK: {1463}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[44][0], type: DFFHQNx1_ASAP7_75t_L, id: 1092, RS: 
+u_usb_core/u11/u0/mem_reg[44][1], type: DFFHQNx1_ASAP7_75t_L, id: 1093, RS: 
+u_usb_core/u11/u0/mem_reg[44][2], type: DFFHQNx1_ASAP7_75t_L, id: 1094, RS: 
+u_usb_core/u11/u0/mem_reg[44][3], type: DFFHQNx1_ASAP7_75t_L, id: 1095, RS: 
+u_usb_core/u11/u0/mem_reg[44][4], type: DFFHQNx1_ASAP7_75t_L, id: 1096, RS: 
+u_usb_core/u11/u0/mem_reg[44][5], type: DFFHQNx1_ASAP7_75t_L, id: 1097, RS: 
+u_usb_core/u11/u0/mem_reg[44][6], type: DFFHQNx1_ASAP7_75t_L, id: 1098, RS: 
+u_usb_core/u11/u0/mem_reg[44][7], type: DFFHQNx1_ASAP7_75t_L, id: 1099, RS: 
+
+ID:169, Size:1, CLK: {854}, EN: {}, R: {}, S: {}
+  Successors:   {44, 47, 48, 65, 87, 100, 101, 102, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 153, 155, 186, 210, 238}
+  Predecessors: {137}
+u_usb_core/u4/reg_rdwrn_reg, type: DFFHQNx1_ASAP7_75t_L, id: 231, RS: 
+
+ID:2, Size:8, CLK: {1423}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[4][0], type: DFFHQNx1_ASAP7_75t_L, id: 772, RS: 
+u_usb_core/u11/u0/mem_reg[4][1], type: DFFHQNx1_ASAP7_75t_L, id: 773, RS: 
+u_usb_core/u11/u0/mem_reg[4][2], type: DFFHQNx1_ASAP7_75t_L, id: 774, RS: 
+u_usb_core/u11/u0/mem_reg[4][3], type: DFFHQNx1_ASAP7_75t_L, id: 775, RS: 
+u_usb_core/u11/u0/mem_reg[4][4], type: DFFHQNx1_ASAP7_75t_L, id: 776, RS: 
+u_usb_core/u11/u0/mem_reg[4][5], type: DFFHQNx1_ASAP7_75t_L, id: 777, RS: 
+u_usb_core/u11/u0/mem_reg[4][6], type: DFFHQNx1_ASAP7_75t_L, id: 778, RS: 
+u_usb_core/u11/u0/mem_reg[4][7], type: DFFHQNx1_ASAP7_75t_L, id: 779, RS: 
+
+ID:170, Size:8, CLK: {1420}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[1][0], type: DFFHQNx1_ASAP7_75t_L, id: 748, RS: 
+u_usb_core/u11/u0/mem_reg[1][1], type: DFFHQNx1_ASAP7_75t_L, id: 749, RS: 
+u_usb_core/u11/u0/mem_reg[1][2], type: DFFHQNx1_ASAP7_75t_L, id: 750, RS: 
+u_usb_core/u11/u0/mem_reg[1][3], type: DFFHQNx1_ASAP7_75t_L, id: 751, RS: 
+u_usb_core/u11/u0/mem_reg[1][4], type: DFFHQNx1_ASAP7_75t_L, id: 752, RS: 
+u_usb_core/u11/u0/mem_reg[1][5], type: DFFHQNx1_ASAP7_75t_L, id: 753, RS: 
+u_usb_core/u11/u0/mem_reg[1][6], type: DFFHQNx1_ASAP7_75t_L, id: 754, RS: 
+u_usb_core/u11/u0/mem_reg[1][7], type: DFFHQNx1_ASAP7_75t_L, id: 755, RS: 
+
+ID:3, Size:8, CLK: {1425}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[6][0], type: DFFHQNx1_ASAP7_75t_L, id: 788, RS: 
+u_usb_core/u11/u0/mem_reg[6][1], type: DFFHQNx1_ASAP7_75t_L, id: 789, RS: 
+u_usb_core/u11/u0/mem_reg[6][2], type: DFFHQNx1_ASAP7_75t_L, id: 790, RS: 
+u_usb_core/u11/u0/mem_reg[6][3], type: DFFHQNx1_ASAP7_75t_L, id: 791, RS: 
+u_usb_core/u11/u0/mem_reg[6][4], type: DFFHQNx1_ASAP7_75t_L, id: 792, RS: 
+u_usb_core/u11/u0/mem_reg[6][5], type: DFFHQNx1_ASAP7_75t_L, id: 793, RS: 
+u_usb_core/u11/u0/mem_reg[6][6], type: DFFHQNx1_ASAP7_75t_L, id: 794, RS: 
+u_usb_core/u11/u0/mem_reg[6][7], type: DFFHQNx1_ASAP7_75t_L, id: 795, RS: 
+
+ID:171, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {140, 151, 152, 163, 171}
+  Predecessors: {118, 151, 152, 171, 175, 177, 233}
+u_usb_core/u4/write_done_reg, type: DFFHQNx1_ASAP7_75t_L, id: 317, RS: 
+
+ID:4, Size:8, CLK: {862}, EN: {}, R: {}, S: {}
+  Successors:   {137}
+  Predecessors: {49, 88, 92, 93, 94, 95, 96, 97, 98, 99}
+u_usb_core/u4/hdr1_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 299, RS: 
+u_usb_core/u4/hdr1_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 300, RS: 
+u_usb_core/u4/hdr1_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 301, RS: 
+u_usb_core/u4/hdr1_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 302, RS: 
+u_usb_core/u4/hdr1_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 303, RS: 
+u_usb_core/u4/hdr1_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 304, RS: 
+u_usb_core/u4/hdr1_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 305, RS: 
+u_usb_core/u4/hdr1_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 306, RS: 
+
+ID:172, Size:8, CLK: {1421}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[2][0], type: DFFHQNx1_ASAP7_75t_L, id: 756, RS: 
+u_usb_core/u11/u0/mem_reg[2][1], type: DFFHQNx1_ASAP7_75t_L, id: 757, RS: 
+u_usb_core/u11/u0/mem_reg[2][2], type: DFFHQNx1_ASAP7_75t_L, id: 758, RS: 
+u_usb_core/u11/u0/mem_reg[2][3], type: DFFHQNx1_ASAP7_75t_L, id: 759, RS: 
+u_usb_core/u11/u0/mem_reg[2][4], type: DFFHQNx1_ASAP7_75t_L, id: 760, RS: 
+u_usb_core/u11/u0/mem_reg[2][5], type: DFFHQNx1_ASAP7_75t_L, id: 761, RS: 
+u_usb_core/u11/u0/mem_reg[2][6], type: DFFHQNx1_ASAP7_75t_L, id: 762, RS: 
+u_usb_core/u11/u0/mem_reg[2][7], type: DFFHQNx1_ASAP7_75t_L, id: 763, RS: 
+
+ID:5, Size:8, CLK: {1107}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[6][0], type: DFFHQNx1_ASAP7_75t_L, id: 515, RS: 
+u_uart_core/u_rxfifo/mem_reg[6][1], type: DFFHQNx1_ASAP7_75t_L, id: 516, RS: 
+u_uart_core/u_rxfifo/mem_reg[6][2], type: DFFHQNx1_ASAP7_75t_L, id: 517, RS: 
+u_uart_core/u_rxfifo/mem_reg[6][3], type: DFFHQNx1_ASAP7_75t_L, id: 518, RS: 
+u_uart_core/u_rxfifo/mem_reg[6][4], type: DFFHQNx1_ASAP7_75t_L, id: 519, RS: 
+u_uart_core/u_rxfifo/mem_reg[6][5], type: DFFHQNx1_ASAP7_75t_L, id: 520, RS: 
+u_uart_core/u_rxfifo/mem_reg[6][6], type: DFFHQNx1_ASAP7_75t_L, id: 521, RS: 
+u_uart_core/u_rxfifo/mem_reg[6][7], type: DFFHQNx1_ASAP7_75t_L, id: 522, RS: 
+
+ID:173, Size:4, CLK: {1281}, EN: {}, R: {2282, 3044}, S: {}
+  Successors:   {45, 73, 85, 119, 134, 135, 139, 141, 142, 149, 150, 156, 173}
+  Predecessors: {45, 77, 118, 141, 173, 214}
+u_usb_core/u1/u0/state_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1716, RS: 
+u_usb_core/u1/u0/state_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1717, RS: 
+u_usb_core/u1/u0/state_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1720, RS: 
+u_usb_core/u1/u0/state_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1823, RS: 
+
+ID:6, Size:8, CLK: {859}, EN: {}, R: {}, S: {}
+  Successors:   {}
+  Predecessors: {49, 88, 92, 93, 94, 95, 96, 97, 98, 99}
+u_usb_core/u4/hdr4_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 272, RS: 
+u_usb_core/u4/hdr4_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 273, RS: 
+u_usb_core/u4/hdr4_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 274, RS: 
+u_usb_core/u4/hdr4_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 275, RS: 
+u_usb_core/u4/hdr4_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 276, RS: 
+u_usb_core/u4/hdr4_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 277, RS: 
+u_usb_core/u4/hdr4_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 278, RS: 
+u_usb_core/u4/hdr4_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 279, RS: 
+
+ID:174, Size:8, CLK: {1063}, EN: {}, R: {3054, 2282}, S: {}
+  Successors:   {207}
+  Predecessors: {43, 57, 100, 101, 102, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 115, 116, 153, 155, 160, 162, 239}
+u_uart_core/u_txfsm/txdata_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 414, RS: 
+u_uart_core/u_txfsm/txdata_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 415, RS: 
+u_uart_core/u_txfsm/txdata_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 416, RS: 
+u_uart_core/u_txfsm/txdata_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 417, RS: 
+u_uart_core/u_txfsm/txdata_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 418, RS: 
+u_uart_core/u_txfsm/txdata_reg[5], type: DFFASRHQNx1_ASAP7_75t_L, id: 419, RS: 
+u_uart_core/u_txfsm/txdata_reg[6], type: DFFASRHQNx1_ASAP7_75t_L, id: 420, RS: 
+u_uart_core/u_txfsm/txdata_reg[7], type: DFFASRHQNx1_ASAP7_75t_L, id: 421, RS: 
+
+ID:7, Size:8, CLK: {1426}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[7][0], type: DFFHQNx1_ASAP7_75t_L, id: 796, RS: 
+u_usb_core/u11/u0/mem_reg[7][1], type: DFFHQNx1_ASAP7_75t_L, id: 797, RS: 
+u_usb_core/u11/u0/mem_reg[7][2], type: DFFHQNx1_ASAP7_75t_L, id: 798, RS: 
+u_usb_core/u11/u0/mem_reg[7][3], type: DFFHQNx1_ASAP7_75t_L, id: 799, RS: 
+u_usb_core/u11/u0/mem_reg[7][4], type: DFFHQNx1_ASAP7_75t_L, id: 800, RS: 
+u_usb_core/u11/u0/mem_reg[7][5], type: DFFHQNx1_ASAP7_75t_L, id: 801, RS: 
+u_usb_core/u11/u0/mem_reg[7][6], type: DFFHQNx1_ASAP7_75t_L, id: 802, RS: 
+u_usb_core/u11/u0/mem_reg[7][7], type: DFFHQNx1_ASAP7_75t_L, id: 803, RS: 
+
+ID:175, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {132, 144, 151, 152, 163, 171, 175, 180}
+  Predecessors: {103, 118, 126, 136, 138, 141, 149, 150, 163, 166, 175, 177, 180, 191, 229, 233}
+u_usb_core/u11/gb_reg, type: DFFHQNx1_ASAP7_75t_L, id: 393, RS: 
+
+ID:8, Size:8, CLK: {1427}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[8][0], type: DFFHQNx1_ASAP7_75t_L, id: 804, RS: 
+u_usb_core/u11/u0/mem_reg[8][1], type: DFFHQNx1_ASAP7_75t_L, id: 805, RS: 
+u_usb_core/u11/u0/mem_reg[8][2], type: DFFHQNx1_ASAP7_75t_L, id: 806, RS: 
+u_usb_core/u11/u0/mem_reg[8][3], type: DFFHQNx1_ASAP7_75t_L, id: 807, RS: 
+u_usb_core/u11/u0/mem_reg[8][4], type: DFFHQNx1_ASAP7_75t_L, id: 808, RS: 
+u_usb_core/u11/u0/mem_reg[8][5], type: DFFHQNx1_ASAP7_75t_L, id: 809, RS: 
+u_usb_core/u11/u0/mem_reg[8][6], type: DFFHQNx1_ASAP7_75t_L, id: 810, RS: 
+u_usb_core/u11/u0/mem_reg[8][7], type: DFFHQNx1_ASAP7_75t_L, id: 811, RS: 
+
+ID:176, Size:8, CLK: {1422}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[3][0], type: DFFHQNx1_ASAP7_75t_L, id: 764, RS: 
+u_usb_core/u11/u0/mem_reg[3][1], type: DFFHQNx1_ASAP7_75t_L, id: 765, RS: 
+u_usb_core/u11/u0/mem_reg[3][2], type: DFFHQNx1_ASAP7_75t_L, id: 766, RS: 
+u_usb_core/u11/u0/mem_reg[3][3], type: DFFHQNx1_ASAP7_75t_L, id: 767, RS: 
+u_usb_core/u11/u0/mem_reg[3][4], type: DFFHQNx1_ASAP7_75t_L, id: 768, RS: 
+u_usb_core/u11/u0/mem_reg[3][5], type: DFFHQNx1_ASAP7_75t_L, id: 769, RS: 
+u_usb_core/u11/u0/mem_reg[3][6], type: DFFHQNx1_ASAP7_75t_L, id: 770, RS: 
+u_usb_core/u11/u0/mem_reg[3][7], type: DFFHQNx1_ASAP7_75t_L, id: 771, RS: 
+
+ID:9, Size:8, CLK: {1428}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[9][0], type: DFFHQNx1_ASAP7_75t_L, id: 812, RS: 
+u_usb_core/u11/u0/mem_reg[9][1], type: DFFHQNx1_ASAP7_75t_L, id: 813, RS: 
+u_usb_core/u11/u0/mem_reg[9][2], type: DFFHQNx1_ASAP7_75t_L, id: 814, RS: 
+u_usb_core/u11/u0/mem_reg[9][3], type: DFFHQNx1_ASAP7_75t_L, id: 815, RS: 
+u_usb_core/u11/u0/mem_reg[9][4], type: DFFHQNx1_ASAP7_75t_L, id: 816, RS: 
+u_usb_core/u11/u0/mem_reg[9][5], type: DFFHQNx1_ASAP7_75t_L, id: 817, RS: 
+u_usb_core/u11/u0/mem_reg[9][6], type: DFFHQNx1_ASAP7_75t_L, id: 818, RS: 
+u_usb_core/u11/u0/mem_reg[9][7], type: DFFHQNx1_ASAP7_75t_L, id: 819, RS: 
+
+ID:177, Size:6, CLK: {1006}, EN: {}, R: {}, S: {}
+  Successors:   {132, 133, 144, 151, 152, 163, 171, 175, 177, 180}
+  Predecessors: {103, 118, 126, 136, 138, 141, 149, 150, 166, 177, 180, 191, 229}
+u_usb_core/u11/rp_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 394, RS: 
+u_usb_core/u11/rp_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 395, RS: 
+u_usb_core/u11/rp_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 396, RS: 
+u_usb_core/u11/rp_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 397, RS: 
+u_usb_core/u11/rp_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 398, RS: 
+u_usb_core/u11/rp_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 399, RS: 
+
+ID:10, Size:8, CLK: {1429}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[10][0], type: DFFHQNx1_ASAP7_75t_L, id: 820, RS: 
+u_usb_core/u11/u0/mem_reg[10][1], type: DFFHQNx1_ASAP7_75t_L, id: 821, RS: 
+u_usb_core/u11/u0/mem_reg[10][2], type: DFFHQNx1_ASAP7_75t_L, id: 822, RS: 
+u_usb_core/u11/u0/mem_reg[10][3], type: DFFHQNx1_ASAP7_75t_L, id: 823, RS: 
+u_usb_core/u11/u0/mem_reg[10][4], type: DFFHQNx1_ASAP7_75t_L, id: 824, RS: 
+u_usb_core/u11/u0/mem_reg[10][5], type: DFFHQNx1_ASAP7_75t_L, id: 825, RS: 
+u_usb_core/u11/u0/mem_reg[10][6], type: DFFHQNx1_ASAP7_75t_L, id: 826, RS: 
+u_usb_core/u11/u0/mem_reg[10][7], type: DFFHQNx1_ASAP7_75t_L, id: 827, RS: 
+
+ID:178, Size:8, CLK: {1424}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[5][0], type: DFFHQNx1_ASAP7_75t_L, id: 780, RS: 
+u_usb_core/u11/u0/mem_reg[5][1], type: DFFHQNx1_ASAP7_75t_L, id: 781, RS: 
+u_usb_core/u11/u0/mem_reg[5][2], type: DFFHQNx1_ASAP7_75t_L, id: 782, RS: 
+u_usb_core/u11/u0/mem_reg[5][3], type: DFFHQNx1_ASAP7_75t_L, id: 783, RS: 
+u_usb_core/u11/u0/mem_reg[5][4], type: DFFHQNx1_ASAP7_75t_L, id: 784, RS: 
+u_usb_core/u11/u0/mem_reg[5][5], type: DFFHQNx1_ASAP7_75t_L, id: 785, RS: 
+u_usb_core/u11/u0/mem_reg[5][6], type: DFFHQNx1_ASAP7_75t_L, id: 786, RS: 
+u_usb_core/u11/u0/mem_reg[5][7], type: DFFHQNx1_ASAP7_75t_L, id: 787, RS: 
+
+ID:11, Size:8, CLK: {1432}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[13][0], type: DFFHQNx1_ASAP7_75t_L, id: 844, RS: 
+u_usb_core/u11/u0/mem_reg[13][1], type: DFFHQNx1_ASAP7_75t_L, id: 845, RS: 
+u_usb_core/u11/u0/mem_reg[13][2], type: DFFHQNx1_ASAP7_75t_L, id: 846, RS: 
+u_usb_core/u11/u0/mem_reg[13][3], type: DFFHQNx1_ASAP7_75t_L, id: 847, RS: 
+u_usb_core/u11/u0/mem_reg[13][4], type: DFFHQNx1_ASAP7_75t_L, id: 848, RS: 
+u_usb_core/u11/u0/mem_reg[13][5], type: DFFHQNx1_ASAP7_75t_L, id: 849, RS: 
+u_usb_core/u11/u0/mem_reg[13][6], type: DFFHQNx1_ASAP7_75t_L, id: 850, RS: 
+u_usb_core/u11/u0/mem_reg[13][7], type: DFFHQNx1_ASAP7_75t_L, id: 851, RS: 
+
+ID:179, Size:3, CLK: {928}, EN: {}, R: {3058, 2282}, S: {}
+  Successors:   {92, 93, 94, 95, 96, 97, 98, 99, 179, 232}
+  Predecessors: {118, 124, 136, 149, 150, 179, 232}
+u_usb_core/u10/wr_ptr_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1770, RS: 
+u_usb_core/u10/wr_ptr_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1771, RS: 
+u_usb_core/u10/wr_ptr_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1772, RS: 
+
+ID:12, Size:8, CLK: {860}, EN: {}, R: {}, S: {}
+  Successors:   {126, 138, 140, 144, 151, 152, 163}
+  Predecessors: {49, 88, 92, 93, 94, 95, 96, 97, 98, 99}
+u_usb_core/u4/hdr3_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 281, RS: 
+u_usb_core/u4/hdr3_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 282, RS: 
+u_usb_core/u4/hdr3_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 283, RS: 
+u_usb_core/u4/hdr3_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 284, RS: 
+u_usb_core/u4/hdr3_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 285, RS: 
+u_usb_core/u4/hdr3_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 286, RS: 
+u_usb_core/u4/hdr3_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 287, RS: 
+u_usb_core/u4/hdr3_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 288, RS: 
+
+ID:180, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {53, 56, 103, 119, 141, 156, 166, 175, 177, 191, 213, 229, 241}
+  Predecessors: {149, 150, 175, 177, 233}
+u_usb_core/ep_empty_reg, type: DFFHQNx1_ASAP7_75t_L, id: 15, RS: 
+
+ID:13, Size:8, CLK: {1106}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[5][0], type: DFFHQNx1_ASAP7_75t_L, id: 507, RS: 
+u_uart_core/u_rxfifo/mem_reg[5][1], type: DFFHQNx1_ASAP7_75t_L, id: 508, RS: 
+u_uart_core/u_rxfifo/mem_reg[5][2], type: DFFHQNx1_ASAP7_75t_L, id: 509, RS: 
+u_uart_core/u_rxfifo/mem_reg[5][3], type: DFFHQNx1_ASAP7_75t_L, id: 510, RS: 
+u_uart_core/u_rxfifo/mem_reg[5][4], type: DFFHQNx1_ASAP7_75t_L, id: 511, RS: 
+u_uart_core/u_rxfifo/mem_reg[5][5], type: DFFHQNx1_ASAP7_75t_L, id: 512, RS: 
+u_uart_core/u_rxfifo/mem_reg[5][6], type: DFFHQNx1_ASAP7_75t_L, id: 513, RS: 
+u_uart_core/u_rxfifo/mem_reg[5][7], type: DFFHQNx1_ASAP7_75t_L, id: 514, RS: 
+
+ID:181, Size:8, CLK: {1431}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[12][0], type: DFFHQNx1_ASAP7_75t_L, id: 836, RS: 
+u_usb_core/u11/u0/mem_reg[12][1], type: DFFHQNx1_ASAP7_75t_L, id: 837, RS: 
+u_usb_core/u11/u0/mem_reg[12][2], type: DFFHQNx1_ASAP7_75t_L, id: 838, RS: 
+u_usb_core/u11/u0/mem_reg[12][3], type: DFFHQNx1_ASAP7_75t_L, id: 839, RS: 
+u_usb_core/u11/u0/mem_reg[12][4], type: DFFHQNx1_ASAP7_75t_L, id: 840, RS: 
+u_usb_core/u11/u0/mem_reg[12][5], type: DFFHQNx1_ASAP7_75t_L, id: 841, RS: 
+u_usb_core/u11/u0/mem_reg[12][6], type: DFFHQNx1_ASAP7_75t_L, id: 842, RS: 
+u_usb_core/u11/u0/mem_reg[12][7], type: DFFHQNx1_ASAP7_75t_L, id: 843, RS: 
+
+ID:14, Size:8, CLK: {1105}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[4][0], type: DFFHQNx1_ASAP7_75t_L, id: 499, RS: 
+u_uart_core/u_rxfifo/mem_reg[4][1], type: DFFHQNx1_ASAP7_75t_L, id: 500, RS: 
+u_uart_core/u_rxfifo/mem_reg[4][2], type: DFFHQNx1_ASAP7_75t_L, id: 501, RS: 
+u_uart_core/u_rxfifo/mem_reg[4][3], type: DFFHQNx1_ASAP7_75t_L, id: 502, RS: 
+u_uart_core/u_rxfifo/mem_reg[4][4], type: DFFHQNx1_ASAP7_75t_L, id: 503, RS: 
+u_uart_core/u_rxfifo/mem_reg[4][5], type: DFFHQNx1_ASAP7_75t_L, id: 504, RS: 
+u_uart_core/u_rxfifo/mem_reg[4][6], type: DFFHQNx1_ASAP7_75t_L, id: 505, RS: 
+u_uart_core/u_rxfifo/mem_reg[4][7], type: DFFHQNx1_ASAP7_75t_L, id: 506, RS: 
+
+ID:182, Size:1, CLK: {678}, EN: {}, R: {3057, 2282}, S: {}
+  Successors:   {44, 87, 114, 151, 152, 182}
+  Predecessors: {139, 182}
+u_uart_core/u_cfg/reg_ack_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1691, RS: 
+
+ID:15, Size:8, CLK: {2068}, EN: {}, R: {}, S: {}
+  Successors:   {86, 89}
+  Predecessors: {118, 134, 229}
+u_usb_core/u1/u2/ff/mem_reg[0][0], type: DFFHQNx1_ASAP7_75t_L, id: 1268, RS: 
+u_usb_core/u1/u2/ff/mem_reg[0][1], type: DFFHQNx1_ASAP7_75t_L, id: 1269, RS: 
+u_usb_core/u1/u2/ff/mem_reg[0][2], type: DFFHQNx1_ASAP7_75t_L, id: 1270, RS: 
+u_usb_core/u1/u2/ff/mem_reg[0][3], type: DFFHQNx1_ASAP7_75t_L, id: 1271, RS: 
+u_usb_core/u1/u2/ff/mem_reg[0][4], type: DFFHQNx1_ASAP7_75t_L, id: 1272, RS: 
+u_usb_core/u1/u2/ff/mem_reg[0][5], type: DFFHQNx1_ASAP7_75t_L, id: 1273, RS: 
+u_usb_core/u1/u2/ff/mem_reg[0][6], type: DFFHQNx1_ASAP7_75t_L, id: 1274, RS: 
+u_usb_core/u1/u2/ff/mem_reg[0][7], type: DFFHQNx1_ASAP7_75t_L, id: 1275, RS: 
+
+ID:183, Size:2, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {117, 136}
+  Predecessors: {135}
+u_usb_phy/i_rx_phy/se0_r_reg, type: DFFHQNx1_ASAP7_75t_L, id: 63, RS: 
+u_usb_phy/i_rx_phy/rxd_r_reg, type: DFFHQNx1_ASAP7_75t_L, id: 96, RS: 
+
+ID:16, Size:8, CLK: {1452}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[33][0], type: DFFHQNx1_ASAP7_75t_L, id: 1004, RS: 
+u_usb_core/u11/u0/mem_reg[33][1], type: DFFHQNx1_ASAP7_75t_L, id: 1005, RS: 
+u_usb_core/u11/u0/mem_reg[33][2], type: DFFHQNx1_ASAP7_75t_L, id: 1006, RS: 
+u_usb_core/u11/u0/mem_reg[33][3], type: DFFHQNx1_ASAP7_75t_L, id: 1007, RS: 
+u_usb_core/u11/u0/mem_reg[33][4], type: DFFHQNx1_ASAP7_75t_L, id: 1008, RS: 
+u_usb_core/u11/u0/mem_reg[33][5], type: DFFHQNx1_ASAP7_75t_L, id: 1009, RS: 
+u_usb_core/u11/u0/mem_reg[33][6], type: DFFHQNx1_ASAP7_75t_L, id: 1010, RS: 
+u_usb_core/u11/u0/mem_reg[33][7], type: DFFHQNx1_ASAP7_75t_L, id: 1011, RS: 
+
+ID:184, Size:8, CLK: {1450}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[31][0], type: DFFHQNx1_ASAP7_75t_L, id: 988, RS: 
+u_usb_core/u11/u0/mem_reg[31][1], type: DFFHQNx1_ASAP7_75t_L, id: 989, RS: 
+u_usb_core/u11/u0/mem_reg[31][2], type: DFFHQNx1_ASAP7_75t_L, id: 990, RS: 
+u_usb_core/u11/u0/mem_reg[31][3], type: DFFHQNx1_ASAP7_75t_L, id: 991, RS: 
+u_usb_core/u11/u0/mem_reg[31][4], type: DFFHQNx1_ASAP7_75t_L, id: 992, RS: 
+u_usb_core/u11/u0/mem_reg[31][5], type: DFFHQNx1_ASAP7_75t_L, id: 993, RS: 
+u_usb_core/u11/u0/mem_reg[31][6], type: DFFHQNx1_ASAP7_75t_L, id: 994, RS: 
+u_usb_core/u11/u0/mem_reg[31][7], type: DFFHQNx1_ASAP7_75t_L, id: 995, RS: 
+
+ID:17, Size:8, CLK: {1451}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[32][0], type: DFFHQNx1_ASAP7_75t_L, id: 996,  RS: 
+u_usb_core/u11/u0/mem_reg[32][1], type: DFFHQNx1_ASAP7_75t_L, id: 997,  RS: 
+u_usb_core/u11/u0/mem_reg[32][2], type: DFFHQNx1_ASAP7_75t_L, id: 998,  RS: 
+u_usb_core/u11/u0/mem_reg[32][3], type: DFFHQNx1_ASAP7_75t_L, id: 999,  RS: 
+u_usb_core/u11/u0/mem_reg[32][4], type: DFFHQNx1_ASAP7_75t_L, id: 1000, RS: 
+u_usb_core/u11/u0/mem_reg[32][5], type: DFFHQNx1_ASAP7_75t_L, id: 1001, RS: 
+u_usb_core/u11/u0/mem_reg[32][6], type: DFFHQNx1_ASAP7_75t_L, id: 1002, RS: 
+u_usb_core/u11/u0/mem_reg[32][7], type: DFFHQNx1_ASAP7_75t_L, id: 1003, RS: 
+
+ID:185, Size:1, CLK: {3042}, EN: {}, R: {3053, 2282}, S: {}
+  Successors:   {5, 13, 14, 31, 32, 50, 52, 67, 185, 188, 190, 192, 194, 197, 201, 208, 215, 226, 235}
+  Predecessors: {127, 131, 160, 161, 185, 218}
+u_uart_core/u_rxfsm/fifo_wr_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 428, RS: 
+
+ID:18, Size:8, CLK: {1480}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[61][0], type: DFFHQNx1_ASAP7_75t_L, id: 1228, RS: 
+u_usb_core/u11/u0/mem_reg[61][1], type: DFFHQNx1_ASAP7_75t_L, id: 1229, RS: 
+u_usb_core/u11/u0/mem_reg[61][2], type: DFFHQNx1_ASAP7_75t_L, id: 1230, RS: 
+u_usb_core/u11/u0/mem_reg[61][3], type: DFFHQNx1_ASAP7_75t_L, id: 1231, RS: 
+u_usb_core/u11/u0/mem_reg[61][4], type: DFFHQNx1_ASAP7_75t_L, id: 1232, RS: 
+u_usb_core/u11/u0/mem_reg[61][5], type: DFFHQNx1_ASAP7_75t_L, id: 1233, RS: 
+u_usb_core/u11/u0/mem_reg[61][6], type: DFFHQNx1_ASAP7_75t_L, id: 1234, RS: 
+u_usb_core/u11/u0/mem_reg[61][7], type: DFFHQNx1_ASAP7_75t_L, id: 1235, RS: 
+
+ID:186, Size:1, CLK: {678}, EN: {}, R: {2282, 3065}, S: {}
+  Successors:   {87, 186}
+  Predecessors: {47, 139, 145, 159, 169, 186}
+u_uart_core/u_rxfifo/empty_q_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1835, RS: 
+
+ID:19, Size:8, CLK: {1449}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[30][0], type: DFFHQNx1_ASAP7_75t_L, id: 980, RS: 
+u_usb_core/u11/u0/mem_reg[30][1], type: DFFHQNx1_ASAP7_75t_L, id: 981, RS: 
+u_usb_core/u11/u0/mem_reg[30][2], type: DFFHQNx1_ASAP7_75t_L, id: 982, RS: 
+u_usb_core/u11/u0/mem_reg[30][3], type: DFFHQNx1_ASAP7_75t_L, id: 983, RS: 
+u_usb_core/u11/u0/mem_reg[30][4], type: DFFHQNx1_ASAP7_75t_L, id: 984, RS: 
+u_usb_core/u11/u0/mem_reg[30][5], type: DFFHQNx1_ASAP7_75t_L, id: 985, RS: 
+u_usb_core/u11/u0/mem_reg[30][6], type: DFFHQNx1_ASAP7_75t_L, id: 986, RS: 
+u_usb_core/u11/u0/mem_reg[30][7], type: DFFHQNx1_ASAP7_75t_L, id: 987, RS: 
+
+ID:187, Size:2, CLK: {808}, EN: {}, R: {}, S: {}
+  Successors:   {51, 130, 136, 138, 165}
+  Predecessors: {118, 135}
+u_usb_phy/i_rx_phy/sd_r_reg,  type: DFFHQNx1_ASAP7_75t_L, id: 89, RS: 
+u_usb_phy/i_rx_phy/se0_s_reg, type: DFFHQNx1_ASAP7_75t_L, id: 90, RS: 
+
+ID:20, Size:8, CLK: {2067}, EN: {}, R: {}, S: {}
+  Successors:   {86, 89}
+  Predecessors: {118, 134, 229}
+u_usb_core/u1/u2/ff/mem_reg[1][0], type: DFFHQNx1_ASAP7_75t_L, id: 1260, RS: 
+u_usb_core/u1/u2/ff/mem_reg[1][1], type: DFFHQNx1_ASAP7_75t_L, id: 1261, RS: 
+u_usb_core/u1/u2/ff/mem_reg[1][2], type: DFFHQNx1_ASAP7_75t_L, id: 1262, RS: 
+u_usb_core/u1/u2/ff/mem_reg[1][3], type: DFFHQNx1_ASAP7_75t_L, id: 1263, RS: 
+u_usb_core/u1/u2/ff/mem_reg[1][4], type: DFFHQNx1_ASAP7_75t_L, id: 1264, RS: 
+u_usb_core/u1/u2/ff/mem_reg[1][5], type: DFFHQNx1_ASAP7_75t_L, id: 1265, RS: 
+u_usb_core/u1/u2/ff/mem_reg[1][6], type: DFFHQNx1_ASAP7_75t_L, id: 1266, RS: 
+u_usb_core/u1/u2/ff/mem_reg[1][7], type: DFFHQNx1_ASAP7_75t_L, id: 1267, RS: 
+
+ID:188, Size:8, CLK: {1116}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[15][0], type: DFFHQNx1_ASAP7_75t_L, id: 587, RS: 
+u_uart_core/u_rxfifo/mem_reg[15][1], type: DFFHQNx1_ASAP7_75t_L, id: 588, RS: 
+u_uart_core/u_rxfifo/mem_reg[15][2], type: DFFHQNx1_ASAP7_75t_L, id: 589, RS: 
+u_uart_core/u_rxfifo/mem_reg[15][3], type: DFFHQNx1_ASAP7_75t_L, id: 590, RS: 
+u_uart_core/u_rxfifo/mem_reg[15][4], type: DFFHQNx1_ASAP7_75t_L, id: 591, RS: 
+u_uart_core/u_rxfifo/mem_reg[15][5], type: DFFHQNx1_ASAP7_75t_L, id: 592, RS: 
+u_uart_core/u_rxfifo/mem_reg[15][6], type: DFFHQNx1_ASAP7_75t_L, id: 593, RS: 
+u_uart_core/u_rxfifo/mem_reg[15][7], type: DFFHQNx1_ASAP7_75t_L, id: 594, RS: 
+
+ID:21, Size:8, CLK: {1482}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[63][0], type: DFFHQNx1_ASAP7_75t_L, id: 1244, RS: 
+u_usb_core/u11/u0/mem_reg[63][1], type: DFFHQNx1_ASAP7_75t_L, id: 1245, RS: 
+u_usb_core/u11/u0/mem_reg[63][2], type: DFFHQNx1_ASAP7_75t_L, id: 1246, RS: 
+u_usb_core/u11/u0/mem_reg[63][3], type: DFFHQNx1_ASAP7_75t_L, id: 1247, RS: 
+u_usb_core/u11/u0/mem_reg[63][4], type: DFFHQNx1_ASAP7_75t_L, id: 1248, RS: 
+u_usb_core/u11/u0/mem_reg[63][5], type: DFFHQNx1_ASAP7_75t_L, id: 1249, RS: 
+u_usb_core/u11/u0/mem_reg[63][6], type: DFFHQNx1_ASAP7_75t_L, id: 1250, RS: 
+u_usb_core/u11/u0/mem_reg[63][7], type: DFFHQNx1_ASAP7_75t_L, id: 1251, RS: 
+
+ID:189, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {53, 138, 189}
+  Predecessors: {68, 117, 134, 135, 136, 139, 141, 189}
+u_usb_core/u1/u3/tx_data_to_cnt_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 723, RS: 
+
+ID:22, Size:8, CLK: {1481}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[62][0], type: DFFHQNx1_ASAP7_75t_L, id: 1236, RS: 
+u_usb_core/u11/u0/mem_reg[62][1], type: DFFHQNx1_ASAP7_75t_L, id: 1237, RS: 
+u_usb_core/u11/u0/mem_reg[62][2], type: DFFHQNx1_ASAP7_75t_L, id: 1238, RS: 
+u_usb_core/u11/u0/mem_reg[62][3], type: DFFHQNx1_ASAP7_75t_L, id: 1239, RS: 
+u_usb_core/u11/u0/mem_reg[62][4], type: DFFHQNx1_ASAP7_75t_L, id: 1240, RS: 
+u_usb_core/u11/u0/mem_reg[62][5], type: DFFHQNx1_ASAP7_75t_L, id: 1241, RS: 
+u_usb_core/u11/u0/mem_reg[62][6], type: DFFHQNx1_ASAP7_75t_L, id: 1242, RS: 
+u_usb_core/u11/u0/mem_reg[62][7], type: DFFHQNx1_ASAP7_75t_L, id: 1243, RS: 
+
+ID:190, Size:8, CLK: {1111}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[10][0], type: DFFHQNx1_ASAP7_75t_L, id: 547, RS: 
+u_uart_core/u_rxfifo/mem_reg[10][1], type: DFFHQNx1_ASAP7_75t_L, id: 548, RS: 
+u_uart_core/u_rxfifo/mem_reg[10][2], type: DFFHQNx1_ASAP7_75t_L, id: 549, RS: 
+u_uart_core/u_rxfifo/mem_reg[10][3], type: DFFHQNx1_ASAP7_75t_L, id: 550, RS: 
+u_uart_core/u_rxfifo/mem_reg[10][4], type: DFFHQNx1_ASAP7_75t_L, id: 551, RS: 
+u_uart_core/u_rxfifo/mem_reg[10][5], type: DFFHQNx1_ASAP7_75t_L, id: 552, RS: 
+u_uart_core/u_rxfifo/mem_reg[10][6], type: DFFHQNx1_ASAP7_75t_L, id: 553, RS: 
+u_uart_core/u_rxfifo/mem_reg[10][7], type: DFFHQNx1_ASAP7_75t_L, id: 554, RS: 
+
+ID:23, Size:8, CLK: {1419}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[0][0], type: DFFHQNx1_ASAP7_75t_L, id: 740, RS: 
+u_usb_core/u11/u0/mem_reg[0][1], type: DFFHQNx1_ASAP7_75t_L, id: 741, RS: 
+u_usb_core/u11/u0/mem_reg[0][2], type: DFFHQNx1_ASAP7_75t_L, id: 742, RS: 
+u_usb_core/u11/u0/mem_reg[0][3], type: DFFHQNx1_ASAP7_75t_L, id: 743, RS: 
+u_usb_core/u11/u0/mem_reg[0][4], type: DFFHQNx1_ASAP7_75t_L, id: 744, RS: 
+u_usb_core/u11/u0/mem_reg[0][5], type: DFFHQNx1_ASAP7_75t_L, id: 745, RS: 
+u_usb_core/u11/u0/mem_reg[0][6], type: DFFHQNx1_ASAP7_75t_L, id: 746, RS: 
+u_usb_core/u11/u0/mem_reg[0][7], type: DFFHQNx1_ASAP7_75t_L, id: 747, RS: 
+
+ID:191, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {103, 118, 119, 141, 175, 177}
+  Predecessors: {45, 66, 149, 150, 156, 180}
+u_usb_core/u1/u2/tx_dma_en_r_reg, type: DFFHQNx1_ASAP7_75t_L, id: 697, RS: 
+
+ID:24, Size:8, CLK: {1453}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[34][0], type: DFFHQNx1_ASAP7_75t_L, id: 1012, RS: 
+u_usb_core/u11/u0/mem_reg[34][1], type: DFFHQNx1_ASAP7_75t_L, id: 1013, RS: 
+u_usb_core/u11/u0/mem_reg[34][2], type: DFFHQNx1_ASAP7_75t_L, id: 1014, RS: 
+u_usb_core/u11/u0/mem_reg[34][3], type: DFFHQNx1_ASAP7_75t_L, id: 1015, RS: 
+u_usb_core/u11/u0/mem_reg[34][4], type: DFFHQNx1_ASAP7_75t_L, id: 1016, RS: 
+u_usb_core/u11/u0/mem_reg[34][5], type: DFFHQNx1_ASAP7_75t_L, id: 1017, RS: 
+u_usb_core/u11/u0/mem_reg[34][6], type: DFFHQNx1_ASAP7_75t_L, id: 1018, RS: 
+u_usb_core/u11/u0/mem_reg[34][7], type: DFFHQNx1_ASAP7_75t_L, id: 1019, RS: 
+
+ID:192, Size:8, CLK: {1112}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[11][0], type: DFFHQNx1_ASAP7_75t_L, id: 555, RS: 
+u_uart_core/u_rxfifo/mem_reg[11][1], type: DFFHQNx1_ASAP7_75t_L, id: 556, RS: 
+u_uart_core/u_rxfifo/mem_reg[11][2], type: DFFHQNx1_ASAP7_75t_L, id: 557, RS: 
+u_uart_core/u_rxfifo/mem_reg[11][3], type: DFFHQNx1_ASAP7_75t_L, id: 558, RS: 
+u_uart_core/u_rxfifo/mem_reg[11][4], type: DFFHQNx1_ASAP7_75t_L, id: 559, RS: 
+u_uart_core/u_rxfifo/mem_reg[11][5], type: DFFHQNx1_ASAP7_75t_L, id: 560, RS: 
+u_uart_core/u_rxfifo/mem_reg[11][6], type: DFFHQNx1_ASAP7_75t_L, id: 561, RS: 
+u_uart_core/u_rxfifo/mem_reg[11][7], type: DFFHQNx1_ASAP7_75t_L, id: 562, RS: 
+
+ID:25, Size:8, CLK: {1468}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[49][0], type: DFFHQNx1_ASAP7_75t_L, id: 1132, RS: 
+u_usb_core/u11/u0/mem_reg[49][1], type: DFFHQNx1_ASAP7_75t_L, id: 1133, RS: 
+u_usb_core/u11/u0/mem_reg[49][2], type: DFFHQNx1_ASAP7_75t_L, id: 1134, RS: 
+u_usb_core/u11/u0/mem_reg[49][3], type: DFFHQNx1_ASAP7_75t_L, id: 1135, RS: 
+u_usb_core/u11/u0/mem_reg[49][4], type: DFFHQNx1_ASAP7_75t_L, id: 1136, RS: 
+u_usb_core/u11/u0/mem_reg[49][5], type: DFFHQNx1_ASAP7_75t_L, id: 1137, RS: 
+u_usb_core/u11/u0/mem_reg[49][6], type: DFFHQNx1_ASAP7_75t_L, id: 1138, RS: 
+u_usb_core/u11/u0/mem_reg[49][7], type: DFFHQNx1_ASAP7_75t_L, id: 1139, RS: 
+
+ID:193, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {85, 142, 149, 150}
+  Predecessors: {148}
+u_usb_core/u0/rx_data_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 124, RS: 
+
+ID:26, Size:8, CLK: {1466}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[47][0], type: DFFHQNx1_ASAP7_75t_L, id: 1116, RS: 
+u_usb_core/u11/u0/mem_reg[47][1], type: DFFHQNx1_ASAP7_75t_L, id: 1117, RS: 
+u_usb_core/u11/u0/mem_reg[47][2], type: DFFHQNx1_ASAP7_75t_L, id: 1118, RS: 
+u_usb_core/u11/u0/mem_reg[47][3], type: DFFHQNx1_ASAP7_75t_L, id: 1119, RS: 
+u_usb_core/u11/u0/mem_reg[47][4], type: DFFHQNx1_ASAP7_75t_L, id: 1120, RS: 
+u_usb_core/u11/u0/mem_reg[47][5], type: DFFHQNx1_ASAP7_75t_L, id: 1121, RS: 
+u_usb_core/u11/u0/mem_reg[47][6], type: DFFHQNx1_ASAP7_75t_L, id: 1122, RS: 
+u_usb_core/u11/u0/mem_reg[47][7], type: DFFHQNx1_ASAP7_75t_L, id: 1123, RS: 
+
+ID:194, Size:8, CLK: {1113}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[12][0], type: DFFHQNx1_ASAP7_75t_L, id: 563, RS: 
+u_uart_core/u_rxfifo/mem_reg[12][1], type: DFFHQNx1_ASAP7_75t_L, id: 564, RS: 
+u_uart_core/u_rxfifo/mem_reg[12][2], type: DFFHQNx1_ASAP7_75t_L, id: 565, RS: 
+u_uart_core/u_rxfifo/mem_reg[12][3], type: DFFHQNx1_ASAP7_75t_L, id: 566, RS: 
+u_uart_core/u_rxfifo/mem_reg[12][4], type: DFFHQNx1_ASAP7_75t_L, id: 567, RS: 
+u_uart_core/u_rxfifo/mem_reg[12][5], type: DFFHQNx1_ASAP7_75t_L, id: 568, RS: 
+u_uart_core/u_rxfifo/mem_reg[12][6], type: DFFHQNx1_ASAP7_75t_L, id: 569, RS: 
+u_uart_core/u_rxfifo/mem_reg[12][7], type: DFFHQNx1_ASAP7_75t_L, id: 570, RS: 
+
+ID:27, Size:8, CLK: {1461}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[42][0], type: DFFHQNx1_ASAP7_75t_L, id: 1076, RS: 
+u_usb_core/u11/u0/mem_reg[42][1], type: DFFHQNx1_ASAP7_75t_L, id: 1077, RS: 
+u_usb_core/u11/u0/mem_reg[42][2], type: DFFHQNx1_ASAP7_75t_L, id: 1078, RS: 
+u_usb_core/u11/u0/mem_reg[42][3], type: DFFHQNx1_ASAP7_75t_L, id: 1079, RS: 
+u_usb_core/u11/u0/mem_reg[42][4], type: DFFHQNx1_ASAP7_75t_L, id: 1080, RS: 
+u_usb_core/u11/u0/mem_reg[42][5], type: DFFHQNx1_ASAP7_75t_L, id: 1081, RS: 
+u_usb_core/u11/u0/mem_reg[42][6], type: DFFHQNx1_ASAP7_75t_L, id: 1082, RS: 
+u_usb_core/u11/u0/mem_reg[42][7], type: DFFHQNx1_ASAP7_75t_L, id: 1083, RS: 
+
+ID:195, Size:1, CLK: {806}, EN: {}, R: {}, S: {}
+  Successors:   {136, 195}
+  Predecessors: {64, 118, 165, 195, 223}
+u_usb_phy/i_rx_phy/rx_valid1_reg, type: DFFHQNx1_ASAP7_75t_L, id: 64, RS: 
+
+ID:28, Size:8, CLK: {1458}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[39][0], type: DFFHQNx1_ASAP7_75t_L, id: 1052, RS: 
+u_usb_core/u11/u0/mem_reg[39][1], type: DFFHQNx1_ASAP7_75t_L, id: 1053, RS: 
+u_usb_core/u11/u0/mem_reg[39][2], type: DFFHQNx1_ASAP7_75t_L, id: 1054, RS: 
+u_usb_core/u11/u0/mem_reg[39][3], type: DFFHQNx1_ASAP7_75t_L, id: 1055, RS: 
+u_usb_core/u11/u0/mem_reg[39][4], type: DFFHQNx1_ASAP7_75t_L, id: 1056, RS: 
+u_usb_core/u11/u0/mem_reg[39][5], type: DFFHQNx1_ASAP7_75t_L, id: 1057, RS: 
+u_usb_core/u11/u0/mem_reg[39][6], type: DFFHQNx1_ASAP7_75t_L, id: 1058, RS: 
+u_usb_core/u11/u0/mem_reg[39][7], type: DFFHQNx1_ASAP7_75t_L, id: 1059, RS: 
+
+ID:196, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {53, 138, 196}
+  Predecessors: {117, 134, 135, 136, 139, 196, 200}
+u_usb_core/u1/u3/rx_ack_to_cnt_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 704, RS: 
+
+ID:29, Size:8, CLK: {1457}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[38][0], type: DFFHQNx1_ASAP7_75t_L, id: 1044, RS: 
+u_usb_core/u11/u0/mem_reg[38][1], type: DFFHQNx1_ASAP7_75t_L, id: 1045, RS: 
+u_usb_core/u11/u0/mem_reg[38][2], type: DFFHQNx1_ASAP7_75t_L, id: 1046, RS: 
+u_usb_core/u11/u0/mem_reg[38][3], type: DFFHQNx1_ASAP7_75t_L, id: 1047, RS: 
+u_usb_core/u11/u0/mem_reg[38][4], type: DFFHQNx1_ASAP7_75t_L, id: 1048, RS: 
+u_usb_core/u11/u0/mem_reg[38][5], type: DFFHQNx1_ASAP7_75t_L, id: 1049, RS: 
+u_usb_core/u11/u0/mem_reg[38][6], type: DFFHQNx1_ASAP7_75t_L, id: 1050, RS: 
+u_usb_core/u11/u0/mem_reg[38][7], type: DFFHQNx1_ASAP7_75t_L, id: 1051, RS: 
+
+ID:197, Size:8, CLK: {1114}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[13][0], type: DFFHQNx1_ASAP7_75t_L, id: 571, RS: 
+u_uart_core/u_rxfifo/mem_reg[13][1], type: DFFHQNx1_ASAP7_75t_L, id: 572, RS: 
+u_uart_core/u_rxfifo/mem_reg[13][2], type: DFFHQNx1_ASAP7_75t_L, id: 573, RS: 
+u_uart_core/u_rxfifo/mem_reg[13][3], type: DFFHQNx1_ASAP7_75t_L, id: 574, RS: 
+u_uart_core/u_rxfifo/mem_reg[13][4], type: DFFHQNx1_ASAP7_75t_L, id: 575, RS: 
+u_uart_core/u_rxfifo/mem_reg[13][5], type: DFFHQNx1_ASAP7_75t_L, id: 576, RS: 
+u_uart_core/u_rxfifo/mem_reg[13][6], type: DFFHQNx1_ASAP7_75t_L, id: 577, RS: 
+u_uart_core/u_rxfifo/mem_reg[13][7], type: DFFHQNx1_ASAP7_75t_L, id: 578, RS: 
+
+ID:30, Size:8, CLK: {1455}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[36][0], type: DFFHQNx1_ASAP7_75t_L, id: 1028, RS: 
+u_usb_core/u11/u0/mem_reg[36][1], type: DFFHQNx1_ASAP7_75t_L, id: 1029, RS: 
+u_usb_core/u11/u0/mem_reg[36][2], type: DFFHQNx1_ASAP7_75t_L, id: 1030, RS: 
+u_usb_core/u11/u0/mem_reg[36][3], type: DFFHQNx1_ASAP7_75t_L, id: 1031, RS: 
+u_usb_core/u11/u0/mem_reg[36][4], type: DFFHQNx1_ASAP7_75t_L, id: 1032, RS: 
+u_usb_core/u11/u0/mem_reg[36][5], type: DFFHQNx1_ASAP7_75t_L, id: 1033, RS: 
+u_usb_core/u11/u0/mem_reg[36][6], type: DFFHQNx1_ASAP7_75t_L, id: 1034, RS: 
+u_usb_core/u11/u0/mem_reg[36][7], type: DFFHQNx1_ASAP7_75t_L, id: 1035, RS: 
+
+ID:198, Size:6, CLK: {3042}, EN: {}, R: {3065, 2282}, S: {}
+  Successors:   {158, 198, 216, 226}
+  Predecessors: {47, 160, 198}
+u_uart_core/u_rxfifo/sync_rd_ptr_0_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 458, RS: 
+u_uart_core/u_rxfifo/sync_rd_ptr_0_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 460, RS: 
+u_uart_core/u_rxfifo/sync_rd_ptr_1_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 461, RS: 
+u_uart_core/u_rxfifo/sync_rd_ptr_0_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 462, RS: 
+u_uart_core/u_rxfifo/sync_rd_ptr_0_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 464, RS: 
+u_uart_core/u_rxfifo/sync_rd_ptr_0_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 466, RS: 
+
+ID:31, Size:8, CLK: {1109}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[8][0], type: DFFHQNx1_ASAP7_75t_L, id: 531, RS: 
+u_uart_core/u_rxfifo/mem_reg[8][1], type: DFFHQNx1_ASAP7_75t_L, id: 532, RS: 
+u_uart_core/u_rxfifo/mem_reg[8][2], type: DFFHQNx1_ASAP7_75t_L, id: 533, RS: 
+u_uart_core/u_rxfifo/mem_reg[8][3], type: DFFHQNx1_ASAP7_75t_L, id: 534, RS: 
+u_uart_core/u_rxfifo/mem_reg[8][4], type: DFFHQNx1_ASAP7_75t_L, id: 535, RS: 
+u_uart_core/u_rxfifo/mem_reg[8][5], type: DFFHQNx1_ASAP7_75t_L, id: 536, RS: 
+u_uart_core/u_rxfifo/mem_reg[8][6], type: DFFHQNx1_ASAP7_75t_L, id: 537, RS: 
+u_uart_core/u_rxfifo/mem_reg[8][7], type: DFFHQNx1_ASAP7_75t_L, id: 538, RS: 
+
+ID:199, Size:3, CLK: {1061}, EN: {}, R: {3055, 2282}, S: {}
+  Successors:   {43, 199, 207}
+  Predecessors: {43, 155, 160, 162, 199, 239}
+u_uart_core/u_txfsm/cnt_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 408, RS: 
+u_uart_core/u_txfsm/cnt_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 412, RS: 
+u_uart_core/u_txfsm/cnt_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 413, RS: 
+
+ID:32, Size:8, CLK: {1110}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[9][0], type: DFFHQNx1_ASAP7_75t_L, id: 539, RS: 
+u_uart_core/u_rxfifo/mem_reg[9][1], type: DFFHQNx1_ASAP7_75t_L, id: 540, RS: 
+u_uart_core/u_rxfifo/mem_reg[9][2], type: DFFHQNx1_ASAP7_75t_L, id: 541, RS: 
+u_uart_core/u_rxfifo/mem_reg[9][3], type: DFFHQNx1_ASAP7_75t_L, id: 542, RS: 
+u_uart_core/u_rxfifo/mem_reg[9][4], type: DFFHQNx1_ASAP7_75t_L, id: 543, RS: 
+u_uart_core/u_rxfifo/mem_reg[9][5], type: DFFHQNx1_ASAP7_75t_L, id: 544, RS: 
+u_uart_core/u_rxfifo/mem_reg[9][6], type: DFFHQNx1_ASAP7_75t_L, id: 545, RS: 
+u_uart_core/u_rxfifo/mem_reg[9][7], type: DFFHQNx1_ASAP7_75t_L, id: 546, RS: 
+
+ID:200, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {53, 117, 134, 135, 136, 138, 139, 196, 200}
+  Predecessors: {139, 200}
+u_usb_core/u1/u3/rx_ack_to_cnt_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 710, RS: 
+
+ID:33, Size:8, CLK: {1448}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[29][0], type: DFFHQNx1_ASAP7_75t_L, id: 972, RS: 
+u_usb_core/u11/u0/mem_reg[29][1], type: DFFHQNx1_ASAP7_75t_L, id: 973, RS: 
+u_usb_core/u11/u0/mem_reg[29][2], type: DFFHQNx1_ASAP7_75t_L, id: 974, RS: 
+u_usb_core/u11/u0/mem_reg[29][3], type: DFFHQNx1_ASAP7_75t_L, id: 975, RS: 
+u_usb_core/u11/u0/mem_reg[29][4], type: DFFHQNx1_ASAP7_75t_L, id: 976, RS: 
+u_usb_core/u11/u0/mem_reg[29][5], type: DFFHQNx1_ASAP7_75t_L, id: 977, RS: 
+u_usb_core/u11/u0/mem_reg[29][6], type: DFFHQNx1_ASAP7_75t_L, id: 978, RS: 
+u_usb_core/u11/u0/mem_reg[29][7], type: DFFHQNx1_ASAP7_75t_L, id: 979, RS: 
+
+ID:201, Size:8, CLK: {1115}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[14][0], type: DFFHQNx1_ASAP7_75t_L, id: 579, RS: 
+u_uart_core/u_rxfifo/mem_reg[14][1], type: DFFHQNx1_ASAP7_75t_L, id: 580, RS: 
+u_uart_core/u_rxfifo/mem_reg[14][2], type: DFFHQNx1_ASAP7_75t_L, id: 581, RS: 
+u_uart_core/u_rxfifo/mem_reg[14][3], type: DFFHQNx1_ASAP7_75t_L, id: 582, RS: 
+u_uart_core/u_rxfifo/mem_reg[14][4], type: DFFHQNx1_ASAP7_75t_L, id: 583, RS: 
+u_uart_core/u_rxfifo/mem_reg[14][5], type: DFFHQNx1_ASAP7_75t_L, id: 584, RS: 
+u_uart_core/u_rxfifo/mem_reg[14][6], type: DFFHQNx1_ASAP7_75t_L, id: 585, RS: 
+u_uart_core/u_rxfifo/mem_reg[14][7], type: DFFHQNx1_ASAP7_75t_L, id: 586, RS: 
+
+ID:34, Size:8, CLK: {1476}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[57][0], type: DFFHQNx1_ASAP7_75t_L, id: 1196, RS: 
+u_usb_core/u11/u0/mem_reg[57][1], type: DFFHQNx1_ASAP7_75t_L, id: 1197, RS: 
+u_usb_core/u11/u0/mem_reg[57][2], type: DFFHQNx1_ASAP7_75t_L, id: 1198, RS: 
+u_usb_core/u11/u0/mem_reg[57][3], type: DFFHQNx1_ASAP7_75t_L, id: 1199, RS: 
+u_usb_core/u11/u0/mem_reg[57][4], type: DFFHQNx1_ASAP7_75t_L, id: 1200, RS: 
+u_usb_core/u11/u0/mem_reg[57][5], type: DFFHQNx1_ASAP7_75t_L, id: 1201, RS: 
+u_usb_core/u11/u0/mem_reg[57][6], type: DFFHQNx1_ASAP7_75t_L, id: 1202, RS: 
+u_usb_core/u11/u0/mem_reg[57][7], type: DFFHQNx1_ASAP7_75t_L, id: 1203, RS: 
+
+ID:202, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {51, 130, 136, 138, 165}
+  Predecessors: {143}
+u_usb_phy/i_rx_phy/rx_en_reg, type: DFFHQNx1_ASAP7_75t_L, id: 108, RS: 
+
+ID:35, Size:8, CLK: {1475}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[56][0], type: DFFHQNx1_ASAP7_75t_L, id: 1188, RS: 
+u_usb_core/u11/u0/mem_reg[56][1], type: DFFHQNx1_ASAP7_75t_L, id: 1189, RS: 
+u_usb_core/u11/u0/mem_reg[56][2], type: DFFHQNx1_ASAP7_75t_L, id: 1190, RS: 
+u_usb_core/u11/u0/mem_reg[56][3], type: DFFHQNx1_ASAP7_75t_L, id: 1191, RS: 
+u_usb_core/u11/u0/mem_reg[56][4], type: DFFHQNx1_ASAP7_75t_L, id: 1192, RS: 
+u_usb_core/u11/u0/mem_reg[56][5], type: DFFHQNx1_ASAP7_75t_L, id: 1193, RS: 
+u_usb_core/u11/u0/mem_reg[56][6], type: DFFHQNx1_ASAP7_75t_L, id: 1194, RS: 
+u_usb_core/u11/u0/mem_reg[56][7], type: DFFHQNx1_ASAP7_75t_L, id: 1195, RS: 
+
+ID:203, Size:8, CLK: {1478}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[59][0], type: DFFHQNx1_ASAP7_75t_L, id: 1212, RS: 
+u_usb_core/u11/u0/mem_reg[59][1], type: DFFHQNx1_ASAP7_75t_L, id: 1213, RS: 
+u_usb_core/u11/u0/mem_reg[59][2], type: DFFHQNx1_ASAP7_75t_L, id: 1214, RS: 
+u_usb_core/u11/u0/mem_reg[59][3], type: DFFHQNx1_ASAP7_75t_L, id: 1215, RS: 
+u_usb_core/u11/u0/mem_reg[59][4], type: DFFHQNx1_ASAP7_75t_L, id: 1216, RS: 
+u_usb_core/u11/u0/mem_reg[59][5], type: DFFHQNx1_ASAP7_75t_L, id: 1217, RS: 
+u_usb_core/u11/u0/mem_reg[59][6], type: DFFHQNx1_ASAP7_75t_L, id: 1218, RS: 
+u_usb_core/u11/u0/mem_reg[59][7], type: DFFHQNx1_ASAP7_75t_L, id: 1219, RS: 
+
+ID:36, Size:8, CLK: {1473}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[54][0], type: DFFHQNx1_ASAP7_75t_L, id: 1172, RS: 
+u_usb_core/u11/u0/mem_reg[54][1], type: DFFHQNx1_ASAP7_75t_L, id: 1173, RS: 
+u_usb_core/u11/u0/mem_reg[54][2], type: DFFHQNx1_ASAP7_75t_L, id: 1174, RS: 
+u_usb_core/u11/u0/mem_reg[54][3], type: DFFHQNx1_ASAP7_75t_L, id: 1175, RS: 
+u_usb_core/u11/u0/mem_reg[54][4], type: DFFHQNx1_ASAP7_75t_L, id: 1176, RS: 
+u_usb_core/u11/u0/mem_reg[54][5], type: DFFHQNx1_ASAP7_75t_L, id: 1177, RS: 
+u_usb_core/u11/u0/mem_reg[54][6], type: DFFHQNx1_ASAP7_75t_L, id: 1178, RS: 
+u_usb_core/u11/u0/mem_reg[54][7], type: DFFHQNx1_ASAP7_75t_L, id: 1179, RS: 
+
+ID:204, Size:2, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {62, 119, 135}
+  Predecessors: {206}
+u_usb_phy/i_rx_phy/rxdn_s1_reg, type: DFFHQNx1_ASAP7_75t_L, id: 99,  RS: 
+u_usb_phy/i_rx_phy/rxdp_s1_reg, type: DFFHQNx1_ASAP7_75t_L, id: 103, RS: 
+
+ID:37, Size:8, CLK: {1441}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[22][0], type: DFFHQNx1_ASAP7_75t_L, id: 916, RS: 
+u_usb_core/u11/u0/mem_reg[22][1], type: DFFHQNx1_ASAP7_75t_L, id: 917, RS: 
+u_usb_core/u11/u0/mem_reg[22][2], type: DFFHQNx1_ASAP7_75t_L, id: 918, RS: 
+u_usb_core/u11/u0/mem_reg[22][3], type: DFFHQNx1_ASAP7_75t_L, id: 919, RS: 
+u_usb_core/u11/u0/mem_reg[22][4], type: DFFHQNx1_ASAP7_75t_L, id: 920, RS: 
+u_usb_core/u11/u0/mem_reg[22][5], type: DFFHQNx1_ASAP7_75t_L, id: 921, RS: 
+u_usb_core/u11/u0/mem_reg[22][6], type: DFFHQNx1_ASAP7_75t_L, id: 922, RS: 
+u_usb_core/u11/u0/mem_reg[22][7], type: DFFHQNx1_ASAP7_75t_L, id: 923, RS: 
+
+ID:205, Size:8, CLK: {1444}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[25][0], type: DFFHQNx1_ASAP7_75t_L, id: 940, RS: 
+u_usb_core/u11/u0/mem_reg[25][1], type: DFFHQNx1_ASAP7_75t_L, id: 941, RS: 
+u_usb_core/u11/u0/mem_reg[25][2], type: DFFHQNx1_ASAP7_75t_L, id: 942, RS: 
+u_usb_core/u11/u0/mem_reg[25][3], type: DFFHQNx1_ASAP7_75t_L, id: 943, RS: 
+u_usb_core/u11/u0/mem_reg[25][4], type: DFFHQNx1_ASAP7_75t_L, id: 944, RS: 
+u_usb_core/u11/u0/mem_reg[25][5], type: DFFHQNx1_ASAP7_75t_L, id: 945, RS: 
+u_usb_core/u11/u0/mem_reg[25][6], type: DFFHQNx1_ASAP7_75t_L, id: 946, RS: 
+u_usb_core/u11/u0/mem_reg[25][7], type: DFFHQNx1_ASAP7_75t_L, id: 947, RS: 
+
+ID:38, Size:8, CLK: {1446}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[27][0], type: DFFHQNx1_ASAP7_75t_L, id: 956, RS: 
+u_usb_core/u11/u0/mem_reg[27][1], type: DFFHQNx1_ASAP7_75t_L, id: 957, RS: 
+u_usb_core/u11/u0/mem_reg[27][2], type: DFFHQNx1_ASAP7_75t_L, id: 958, RS: 
+u_usb_core/u11/u0/mem_reg[27][3], type: DFFHQNx1_ASAP7_75t_L, id: 959, RS: 
+u_usb_core/u11/u0/mem_reg[27][4], type: DFFHQNx1_ASAP7_75t_L, id: 960, RS: 
+u_usb_core/u11/u0/mem_reg[27][5], type: DFFHQNx1_ASAP7_75t_L, id: 961, RS: 
+u_usb_core/u11/u0/mem_reg[27][6], type: DFFHQNx1_ASAP7_75t_L, id: 962, RS: 
+u_usb_core/u11/u0/mem_reg[27][7], type: DFFHQNx1_ASAP7_75t_L, id: 963, RS: 
+
+ID:226, Size:1, CLK: {3042}, EN: {}, R: {3050, 2282}, S: {}
+  Successors:   {131, 161, 167, 226}
+  Predecessors: {158, 160, 185, 198, 216, 226, 235}
+u_uart_core/u_rxfifo/full_q_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 456, RS: 
+
+ID:59, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {84}
+  Predecessors: {156}
+u_usb_core/u1/u3/uc_dpd_set_reg, type: DFFHQNx1_ASAP7_75t_L, id: 719, RS: 
+
+ID:227, Size:3, CLK: {678}, EN: {}, R: {2282, 3066}, S: {}
+  Successors:   {75, 221}
+  Predecessors: {230}
+u_uart_core/u_rxfifo_err/in_data_2s_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1665, RS: 
+u_uart_core/u_par_err/in_data_2s_reg[0],    type: DFFASRHQNx1_ASAP7_75t_L, id: 1667, RS: 
+u_uart_core/u_frm_err/in_data_2s_reg[0],    type: DFFASRHQNx1_ASAP7_75t_L, id: 1669, RS: 
+
+ID:60, Size:8, CLK: {1470}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[51][0], type: DFFHQNx1_ASAP7_75t_L, id: 1148, RS: 
+u_usb_core/u11/u0/mem_reg[51][1], type: DFFHQNx1_ASAP7_75t_L, id: 1149, RS: 
+u_usb_core/u11/u0/mem_reg[51][2], type: DFFHQNx1_ASAP7_75t_L, id: 1150, RS: 
+u_usb_core/u11/u0/mem_reg[51][3], type: DFFHQNx1_ASAP7_75t_L, id: 1151, RS: 
+u_usb_core/u11/u0/mem_reg[51][4], type: DFFHQNx1_ASAP7_75t_L, id: 1152, RS: 
+u_usb_core/u11/u0/mem_reg[51][5], type: DFFHQNx1_ASAP7_75t_L, id: 1153, RS: 
+u_usb_core/u11/u0/mem_reg[51][6], type: DFFHQNx1_ASAP7_75t_L, id: 1154, RS: 
+u_usb_core/u11/u0/mem_reg[51][7], type: DFFHQNx1_ASAP7_75t_L, id: 1155, RS: 
+
+ID:228, Size:8, CLK: {1479}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[60][0], type: DFFHQNx1_ASAP7_75t_L, id: 1220, RS: 
+u_usb_core/u11/u0/mem_reg[60][1], type: DFFHQNx1_ASAP7_75t_L, id: 1221, RS: 
+u_usb_core/u11/u0/mem_reg[60][2], type: DFFHQNx1_ASAP7_75t_L, id: 1222, RS: 
+u_usb_core/u11/u0/mem_reg[60][3], type: DFFHQNx1_ASAP7_75t_L, id: 1223, RS: 
+u_usb_core/u11/u0/mem_reg[60][4], type: DFFHQNx1_ASAP7_75t_L, id: 1224, RS: 
+u_usb_core/u11/u0/mem_reg[60][5], type: DFFHQNx1_ASAP7_75t_L, id: 1225, RS: 
+u_usb_core/u11/u0/mem_reg[60][6], type: DFFHQNx1_ASAP7_75t_L, id: 1226, RS: 
+u_usb_core/u11/u0/mem_reg[60][7], type: DFFHQNx1_ASAP7_75t_L, id: 1227, RS: 
+
+ID:61, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {154}
+  Predecessors: {45, 139, 149, 150}
+u_usb_core/u1/frame_no_we_r_reg, type: DFFHQNx1_ASAP7_75t_L, id: 134, RS: 
+
+ID:229, Size:4, CLK: {678}, EN: {}, R: {3044, 2282}, S: {}
+  Successors:   {15, 20, 56, 86, 89, 117, 119, 141, 166, 175, 177, 213, 229}
+  Predecessors: {118, 119, 126, 138, 141, 149, 150, 166, 180, 229}
+u_usb_core/u1/u1/send_data_r_reg, type: DFFHQNx1_ASAP7_75t_L,    id: 689,  RS: 
+u_usb_core/u1/u2/ff/wp_reg,       type: DFFASRHQNx1_ASAP7_75t_L, id: 1782, RS: 
+u_usb_core/u1/u2/ep_empty_r_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1783, RS: 
+u_usb_core/u1/u2/ff/rp_reg,       type: DFFASRHQNx1_ASAP7_75t_L, id: 1784, RS: 
+
+ID:62, Size:5, CLK: {738}, EN: {}, R: {}, S: {}
+  Successors:   {62, 136}
+  Predecessors: {62, 118, 136, 204}
+u_usb_phy/rst_cnt_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 1, RS: 
+u_usb_phy/rst_cnt_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 2, RS: 
+u_usb_phy/rst_cnt_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 3, RS: 
+u_usb_phy/rst_cnt_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 4, RS: 
+u_usb_phy/rst_cnt_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 5, RS: 
+
+ID:230, Size:3, CLK: {678}, EN: {}, R: {2282, 3066}, S: {}
+  Successors:   {227}
+  Predecessors: {167}
+u_uart_core/u_rxfifo_err/in_data_s_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1430, RS: 
+u_uart_core/u_par_err/in_data_s_reg[0],    type: DFFASRHQNx1_ASAP7_75t_L, id: 1431, RS: 
+u_uart_core/u_frm_err/in_data_s_reg[0],    type: DFFASRHQNx1_ASAP7_75t_L, id: 1432, RS: 
+
+ID:63, Size:8, CLK: {1469}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[50][0], type: DFFHQNx1_ASAP7_75t_L, id: 1140, RS: 
+u_usb_core/u11/u0/mem_reg[50][1], type: DFFHQNx1_ASAP7_75t_L, id: 1141, RS: 
+u_usb_core/u11/u0/mem_reg[50][2], type: DFFHQNx1_ASAP7_75t_L, id: 1142, RS: 
+u_usb_core/u11/u0/mem_reg[50][3], type: DFFHQNx1_ASAP7_75t_L, id: 1143, RS: 
+u_usb_core/u11/u0/mem_reg[50][4], type: DFFHQNx1_ASAP7_75t_L, id: 1144, RS: 
+u_usb_core/u11/u0/mem_reg[50][5], type: DFFHQNx1_ASAP7_75t_L, id: 1145, RS: 
+u_usb_core/u11/u0/mem_reg[50][6], type: DFFHQNx1_ASAP7_75t_L, id: 1146, RS: 
+u_usb_core/u11/u0/mem_reg[50][7], type: DFFHQNx1_ASAP7_75t_L, id: 1147, RS: 
+
+ID:231, Size:8, CLK: {1456}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[37][0], type: DFFHQNx1_ASAP7_75t_L, id: 1036, RS: 
+u_usb_core/u11/u0/mem_reg[37][1], type: DFFHQNx1_ASAP7_75t_L, id: 1037, RS: 
+u_usb_core/u11/u0/mem_reg[37][2], type: DFFHQNx1_ASAP7_75t_L, id: 1038, RS: 
+u_usb_core/u11/u0/mem_reg[37][3], type: DFFHQNx1_ASAP7_75t_L, id: 1039, RS: 
+u_usb_core/u11/u0/mem_reg[37][4], type: DFFHQNx1_ASAP7_75t_L, id: 1040, RS: 
+u_usb_core/u11/u0/mem_reg[37][5], type: DFFHQNx1_ASAP7_75t_L, id: 1041, RS: 
+u_usb_core/u11/u0/mem_reg[37][6], type: DFFHQNx1_ASAP7_75t_L, id: 1042, RS: 
+u_usb_core/u11/u0/mem_reg[37][7], type: DFFHQNx1_ASAP7_75t_L, id: 1043, RS: 
+
+ID:64, Size:3, CLK: {804}, EN: {}, R: {}, S: {}
+  Successors:   {64, 117, 195}
+  Predecessors: {64, 118, 165, 223}
+u_usb_phy/i_rx_phy/bit_cnt_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 65, RS: 
+u_usb_phy/i_rx_phy/bit_cnt_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 66, RS: 
+u_usb_phy/i_rx_phy/bit_cnt_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 67, RS: 
+
+ID:232, Size:2, CLK: {678}, EN: {}, R: {2282, 3066}, S: {}
+  Successors:   {49, 88, 92, 93, 94, 95, 96, 97, 98, 99, 134, 137, 139, 147, 151, 152, 156, 179, 213, 232}
+  Predecessors: {49, 118, 124, 139, 149, 150, 152, 179, 232}
+u_usb_core/u10/full_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1767, RS: 
+u_usb_core/u10/empty_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1824, RS: 
+
+ID:65, Size:1, CLK: {678}, EN: {}, R: {3062, 2282}, S: {}
+  Successors:   {65, 87}
+  Predecessors: {65, 139, 157, 159, 169, 224, 238}
+u_uart_core/u_txfifo/full_q_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1821, RS: 
+
+ID:233, Size:6, CLK: {1007}, EN: {}, R: {}, S: {}
+  Successors:   {0, 1, 2, 3, 7, 8, 9, 10, 11, 16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 54, 58, 60, 63, 69, 71, 74, 78, 80, 81, 82, 83, 132, 144, 151, 152, 163, 168, 170, 171, 172, 175, 176, 178, 180, 181, 184, 203, 205, 212, 217, 220, 222, 225, 228, 231, 233, 234, 237, 240}
+  Predecessors: {136, 163, 233}
+u_usb_core/u11/wp_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 400, RS: 
+u_usb_core/u11/wp_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 401, RS: 
+u_usb_core/u11/wp_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 402, RS: 
+u_usb_core/u11/wp_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 403, RS: 
+u_usb_core/u11/wp_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 404, RS: 
+u_usb_core/u11/wp_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 405, RS: 
+
+ID:66, Size:2, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {103, 135, 156, 191, 213, 241}
+  Predecessors: {45, 124, 139, 149, 150, 156}
+u_usb_core/u1/u3/abort_reg,   type: DFFHQNx1_ASAP7_75t_L, id: 720, RS: 
+u_usb_core/u1/u3/match_r_reg, type: DFFHQNx1_ASAP7_75t_L, id: 731, RS: 
+
+ID:76, Size:1, CLK: {3042}, EN: {}, R: {3055, 2282}, S: {}
+  Successors:   {57, 76, 162}
+  Predecessors: {43, 76, 155, 160, 162, 239}
+u_uart_core/u_txfsm/fifo_rd_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 407, RS: 
+
+ID:234, Size:8, CLK: {1430}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[11][0], type: DFFHQNx1_ASAP7_75t_L, id: 828, RS: 
+u_usb_core/u11/u0/mem_reg[11][1], type: DFFHQNx1_ASAP7_75t_L, id: 829, RS: 
+u_usb_core/u11/u0/mem_reg[11][2], type: DFFHQNx1_ASAP7_75t_L, id: 830, RS: 
+u_usb_core/u11/u0/mem_reg[11][3], type: DFFHQNx1_ASAP7_75t_L, id: 831, RS: 
+u_usb_core/u11/u0/mem_reg[11][4], type: DFFHQNx1_ASAP7_75t_L, id: 832, RS: 
+u_usb_core/u11/u0/mem_reg[11][5], type: DFFHQNx1_ASAP7_75t_L, id: 833, RS: 
+u_usb_core/u11/u0/mem_reg[11][6], type: DFFHQNx1_ASAP7_75t_L, id: 834, RS: 
+u_usb_core/u11/u0/mem_reg[11][7], type: DFFHQNx1_ASAP7_75t_L, id: 835, RS: 
+
+ID:67, Size:8, CLK: {1108}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[7][0], type: DFFHQNx1_ASAP7_75t_L, id: 523, RS: 
+u_uart_core/u_rxfifo/mem_reg[7][1], type: DFFHQNx1_ASAP7_75t_L, id: 524, RS: 
+u_uart_core/u_rxfifo/mem_reg[7][2], type: DFFHQNx1_ASAP7_75t_L, id: 525, RS: 
+u_uart_core/u_rxfifo/mem_reg[7][3], type: DFFHQNx1_ASAP7_75t_L, id: 526, RS: 
+u_uart_core/u_rxfifo/mem_reg[7][4], type: DFFHQNx1_ASAP7_75t_L, id: 527, RS: 
+u_uart_core/u_rxfifo/mem_reg[7][5], type: DFFHQNx1_ASAP7_75t_L, id: 528, RS: 
+u_uart_core/u_rxfifo/mem_reg[7][6], type: DFFHQNx1_ASAP7_75t_L, id: 529, RS: 
+u_uart_core/u_rxfifo/mem_reg[7][7], type: DFFHQNx1_ASAP7_75t_L, id: 530, RS: 
+
+ID:77, Size:1, CLK: {678}, EN: {}, R: {758, 2282}, S: {}
+  Successors:   {45, 73, 85, 119, 134, 141, 142, 149, 150, 173}
+  Predecessors: {118, 136}
+u_usb_core/u0/rx_valid_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1670, RS: 
+
+ID:235, Size:10, CLK: {1117}, EN: {}, R: {3064, 2282}, S: {}
+  Successors:   {5, 13, 14, 31, 32, 50, 52, 67, 145, 188, 190, 192, 194, 197, 201, 208, 215, 226, 235}
+  Predecessors: {160, 185, 235}
+u_uart_core/u_rxfifo/grey_wr_ptr_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 595, RS: 
+u_uart_core/u_rxfifo/grey_wr_ptr_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 596, RS: 
+u_uart_core/u_rxfifo/wr_ptr_reg[4],      type: DFFASRHQNx1_ASAP7_75t_L, id: 597, RS: 
+u_uart_core/u_rxfifo/grey_wr_ptr_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 598, RS: 
+u_uart_core/u_rxfifo/wr_ptr_reg[3],      type: DFFASRHQNx1_ASAP7_75t_L, id: 599, RS: 
+u_uart_core/u_rxfifo/grey_wr_ptr_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 600, RS: 
+u_uart_core/u_rxfifo/wr_ptr_reg[2],      type: DFFASRHQNx1_ASAP7_75t_L, id: 601, RS: 
+u_uart_core/u_rxfifo/grey_wr_ptr_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 602, RS: 
+u_uart_core/u_rxfifo/wr_ptr_reg[1],      type: DFFASRHQNx1_ASAP7_75t_L, id: 603, RS: 
+u_uart_core/u_rxfifo/wr_ptr_reg[0],      type: DFFASRHQNx1_ASAP7_75t_L, id: 604, RS: 
+
+ID:68, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {53, 68, 117, 134, 135, 136, 138, 139, 189}
+  Predecessors: {68, 141}
+u_usb_core/u1/u3/tx_data_to_cnt_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 729, RS: 
+
+ID:240, Size:8, CLK: {1467}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[48][0], type: DFFHQNx1_ASAP7_75t_L, id: 1124, RS: 
+u_usb_core/u11/u0/mem_reg[48][1], type: DFFHQNx1_ASAP7_75t_L, id: 1125, RS: 
+u_usb_core/u11/u0/mem_reg[48][2], type: DFFHQNx1_ASAP7_75t_L, id: 1126, RS: 
+u_usb_core/u11/u0/mem_reg[48][3], type: DFFHQNx1_ASAP7_75t_L, id: 1127, RS: 
+u_usb_core/u11/u0/mem_reg[48][4], type: DFFHQNx1_ASAP7_75t_L, id: 1128, RS: 
+u_usb_core/u11/u0/mem_reg[48][5], type: DFFHQNx1_ASAP7_75t_L, id: 1129, RS: 
+u_usb_core/u11/u0/mem_reg[48][6], type: DFFHQNx1_ASAP7_75t_L, id: 1130, RS: 
+u_usb_core/u11/u0/mem_reg[48][7], type: DFFHQNx1_ASAP7_75t_L, id: 1131, RS: 
+
+ID:73, Size:1, CLK: {678}, EN: {}, R: {3044, 2282}, S: {}
+  Successors:   {73, 118}
+  Predecessors: {73, 77, 118, 173}
+u_usb_core/u1/u0/rx_busy_d_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1696, RS: 
+
+ID:241, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {55, 56, 86, 141, 213}
+  Predecessors: {45, 66, 149, 150, 156, 180}
+u_usb_core/u1/u3/send_token_reg, type: DFFHQNx1_ASAP7_75t_L, id: 702, RS: 
+
+ID:74, Size:8, CLK: {1462}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[43][0], type: DFFHQNx1_ASAP7_75t_L, id: 1084, RS: 
+u_usb_core/u11/u0/mem_reg[43][1], type: DFFHQNx1_ASAP7_75t_L, id: 1085, RS: 
+u_usb_core/u11/u0/mem_reg[43][2], type: DFFHQNx1_ASAP7_75t_L, id: 1086, RS: 
+u_usb_core/u11/u0/mem_reg[43][3], type: DFFHQNx1_ASAP7_75t_L, id: 1087, RS: 
+u_usb_core/u11/u0/mem_reg[43][4], type: DFFHQNx1_ASAP7_75t_L, id: 1088, RS: 
+u_usb_core/u11/u0/mem_reg[43][5], type: DFFHQNx1_ASAP7_75t_L, id: 1089, RS: 
+u_usb_core/u11/u0/mem_reg[43][6], type: DFFHQNx1_ASAP7_75t_L, id: 1090, RS: 
+u_usb_core/u11/u0/mem_reg[43][7], type: DFFHQNx1_ASAP7_75t_L, id: 1091, RS: 
+
+ID:239, Size:6, CLK: {3042}, EN: {}, R: {3054, 2282}, S: {}
+  Successors:   {43, 76, 174, 199, 207, 218, 239}
+  Predecessors: {160, 239}
+u_uart_core/u_txfsm/divcnt_reg[3],       type: DFFASRHQNx1_ASAP7_75t_L, id: 422, RS: 
+u_uart_core/u_txfsm/divcnt_reg[2],       type: DFFASRHQNx1_ASAP7_75t_L, id: 423, RS: 
+u_uart_core/u_txfsm/divcnt_reg[1],       type: DFFASRHQNx1_ASAP7_75t_L, id: 424, RS: 
+u_uart_core/u_txfsm/divcnt_reg[0],       type: DFFASRHQNx1_ASAP7_75t_L, id: 425, RS: 
+u_uart_core/u_si_sync/in_data_2s_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 606, RS: 
+u_uart_core/u_si_sync/in_data_s_reg[0],  type: DFFASRHQNx1_ASAP7_75t_L, id: 607, RS: 
+
+ID:72, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {128, 143}
+  Predecessors: {120, 143, 164}
+u_usb_phy/i_tx_phy/sd_raw_o_reg, type: DFFHQNx1_ASAP7_75t_L, id: 44, RS: 
+
+ID:238, Size:10, CLK: {2105}, EN: {}, R: {3061, 2282}, S: {}
+  Successors:   {65, 100, 101, 102, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 115, 116, 146, 153, 238}
+  Predecessors: {139, 159, 169, 238}
+u_uart_core/u_txfifo/wr_ptr_reg[0],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1797, RS: 
+u_uart_core/u_txfifo/wr_ptr_reg[1],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1810, RS: 
+u_uart_core/u_txfifo/grey_wr_ptr_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1813, RS: 
+u_uart_core/u_txfifo/wr_ptr_reg[2],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1814, RS: 
+u_uart_core/u_txfifo/grey_wr_ptr_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1815, RS: 
+u_uart_core/u_txfifo/wr_ptr_reg[3],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1816, RS: 
+u_uart_core/u_txfifo/wr_ptr_reg[4],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1817, RS: 
+u_uart_core/u_txfifo/grey_wr_ptr_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1818, RS: 
+u_uart_core/u_txfifo/grey_wr_ptr_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1819, RS: 
+u_uart_core/u_txfifo/grey_wr_ptr_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1820, RS: 
+
+ID:71, Size:8, CLK: {1472}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[53][0], type: DFFHQNx1_ASAP7_75t_L, id: 1164, RS: 
+u_usb_core/u11/u0/mem_reg[53][1], type: DFFHQNx1_ASAP7_75t_L, id: 1165, RS: 
+u_usb_core/u11/u0/mem_reg[53][2], type: DFFHQNx1_ASAP7_75t_L, id: 1166, RS: 
+u_usb_core/u11/u0/mem_reg[53][3], type: DFFHQNx1_ASAP7_75t_L, id: 1167, RS: 
+u_usb_core/u11/u0/mem_reg[53][4], type: DFFHQNx1_ASAP7_75t_L, id: 1168, RS: 
+u_usb_core/u11/u0/mem_reg[53][5], type: DFFHQNx1_ASAP7_75t_L, id: 1169, RS: 
+u_usb_core/u11/u0/mem_reg[53][6], type: DFFHQNx1_ASAP7_75t_L, id: 1170, RS: 
+u_usb_core/u11/u0/mem_reg[53][7], type: DFFHQNx1_ASAP7_75t_L, id: 1171, RS: 
+
+ID:237, Size:8, CLK: {1460}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[41][0], type: DFFHQNx1_ASAP7_75t_L, id: 1068, RS: 
+u_usb_core/u11/u0/mem_reg[41][1], type: DFFHQNx1_ASAP7_75t_L, id: 1069, RS: 
+u_usb_core/u11/u0/mem_reg[41][2], type: DFFHQNx1_ASAP7_75t_L, id: 1070, RS: 
+u_usb_core/u11/u0/mem_reg[41][3], type: DFFHQNx1_ASAP7_75t_L, id: 1071, RS: 
+u_usb_core/u11/u0/mem_reg[41][4], type: DFFHQNx1_ASAP7_75t_L, id: 1072, RS: 
+u_usb_core/u11/u0/mem_reg[41][5], type: DFFHQNx1_ASAP7_75t_L, id: 1073, RS: 
+u_usb_core/u11/u0/mem_reg[41][6], type: DFFHQNx1_ASAP7_75t_L, id: 1074, RS: 
+u_usb_core/u11/u0/mem_reg[41][7], type: DFFHQNx1_ASAP7_75t_L, id: 1075, RS: 
+
+ID:70, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {86, 117}
+  Predecessors: {45, 141, 149, 150, 219}
+u_usb_core/u1/u3/this_dpid_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 715, RS: 
+
+ID:236, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {117, 129, 139}
+  Predecessors: {117}
+u_usb_phy/i_tx_phy/sft_done_r_reg, type: DFFHQNx1_ASAP7_75t_L, id: 36, RS: 
+
+ID:69, Size:8, CLK: {1464}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[45][0], type: DFFHQNx1_ASAP7_75t_L, id: 1100, RS: 
+u_usb_core/u11/u0/mem_reg[45][1], type: DFFHQNx1_ASAP7_75t_L, id: 1101, RS: 
+u_usb_core/u11/u0/mem_reg[45][2], type: DFFHQNx1_ASAP7_75t_L, id: 1102, RS: 
+u_usb_core/u11/u0/mem_reg[45][3], type: DFFHQNx1_ASAP7_75t_L, id: 1103, RS: 
+u_usb_core/u11/u0/mem_reg[45][4], type: DFFHQNx1_ASAP7_75t_L, id: 1104, RS: 
+u_usb_core/u11/u0/mem_reg[45][5], type: DFFHQNx1_ASAP7_75t_L, id: 1105, RS: 
+u_usb_core/u11/u0/mem_reg[45][6], type: DFFHQNx1_ASAP7_75t_L, id: 1106, RS: 
+u_usb_core/u11/u0/mem_reg[45][7], type: DFFHQNx1_ASAP7_75t_L, id: 1107, RS: 
+
+ID:225, Size:8, CLK: {1454}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[35][0], type: DFFHQNx1_ASAP7_75t_L, id: 1020, RS: 
+u_usb_core/u11/u0/mem_reg[35][1], type: DFFHQNx1_ASAP7_75t_L, id: 1021, RS: 
+u_usb_core/u11/u0/mem_reg[35][2], type: DFFHQNx1_ASAP7_75t_L, id: 1022, RS: 
+u_usb_core/u11/u0/mem_reg[35][3], type: DFFHQNx1_ASAP7_75t_L, id: 1023, RS: 
+u_usb_core/u11/u0/mem_reg[35][4], type: DFFHQNx1_ASAP7_75t_L, id: 1024, RS: 
+u_usb_core/u11/u0/mem_reg[35][5], type: DFFHQNx1_ASAP7_75t_L, id: 1025, RS: 
+u_usb_core/u11/u0/mem_reg[35][6], type: DFFHQNx1_ASAP7_75t_L, id: 1026, RS: 
+u_usb_core/u11/u0/mem_reg[35][7], type: DFFHQNx1_ASAP7_75t_L, id: 1027, RS: 
+
+ID:58, Size:8, CLK: {1465}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[46][0], type: DFFHQNx1_ASAP7_75t_L, id: 1108, RS: 
+u_usb_core/u11/u0/mem_reg[46][1], type: DFFHQNx1_ASAP7_75t_L, id: 1109, RS: 
+u_usb_core/u11/u0/mem_reg[46][2], type: DFFHQNx1_ASAP7_75t_L, id: 1110, RS: 
+u_usb_core/u11/u0/mem_reg[46][3], type: DFFHQNx1_ASAP7_75t_L, id: 1111, RS: 
+u_usb_core/u11/u0/mem_reg[46][4], type: DFFHQNx1_ASAP7_75t_L, id: 1112, RS: 
+u_usb_core/u11/u0/mem_reg[46][5], type: DFFHQNx1_ASAP7_75t_L, id: 1113, RS: 
+u_usb_core/u11/u0/mem_reg[46][6], type: DFFHQNx1_ASAP7_75t_L, id: 1114, RS: 
+u_usb_core/u11/u0/mem_reg[46][7], type: DFFHQNx1_ASAP7_75t_L, id: 1115, RS: 
+
+ID:224, Size:4, CLK: {678}, EN: {}, R: {3062, 2282}, S: {}
+  Successors:   {65, 224}
+  Predecessors: {57, 224}
+u_uart_core/u_txfifo/sync_rd_ptr_0_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1287, RS: 
+u_uart_core/u_txfifo/sync_rd_ptr_0_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1289, RS: 
+u_uart_core/u_txfifo/sync_rd_ptr_1_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1792, RS: 
+u_uart_core/u_txfifo/sync_rd_ptr_1_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1793, RS: 
+
+ID:57, Size:10, CLK: {2088}, EN: {}, R: {3063, 2282}, S: {}
+  Successors:   {57, 157, 162, 174, 224}
+  Predecessors: {57, 76, 160}
+u_uart_core/u_txfifo/grey_rd_ptr_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1288, RS: 
+u_uart_core/u_txfifo/grey_rd_ptr_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1290, RS: 
+u_uart_core/u_txfifo/rd_ptr_reg[4],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1291, RS: 
+u_uart_core/u_txfifo/grey_rd_ptr_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1293, RS: 
+u_uart_core/u_txfifo/rd_ptr_reg[3],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1294, RS: 
+u_uart_core/u_txfifo/grey_rd_ptr_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1296, RS: 
+u_uart_core/u_txfifo/rd_ptr_reg[2],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1297, RS: 
+u_uart_core/u_txfifo/grey_rd_ptr_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1299, RS: 
+u_uart_core/u_txfifo/rd_ptr_reg[1],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1300, RS: 
+u_uart_core/u_txfifo/rd_ptr_reg[0],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1301, RS: 
+
+ID:223, Size:3, CLK: {806}, EN: {}, R: {}, S: {}
+  Successors:   {64, 119, 136, 148, 195, 223}
+  Predecessors: {118, 136, 165, 223}
+u_usb_phy/i_rx_phy/one_cnt_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 76, RS: 
+u_usb_phy/i_rx_phy/one_cnt_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 78, RS: 
+u_usb_phy/i_rx_phy/one_cnt_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 79, RS: 
+
+ID:56, Size:1, CLK: {678}, EN: {}, R: {3044, 2282}, S: {}
+  Successors:   {56, 79, 117, 135, 139}
+  Predecessors: {56, 118, 126, 138, 139, 141, 149, 150, 166, 180, 229, 241}
+u_usb_core/u0/TxValid_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1787, RS: 
+
+ID:222, Size:8, CLK: {1474}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[55][0], type: DFFHQNx1_ASAP7_75t_L, id: 1180, RS: 
+u_usb_core/u11/u0/mem_reg[55][1], type: DFFHQNx1_ASAP7_75t_L, id: 1181, RS: 
+u_usb_core/u11/u0/mem_reg[55][2], type: DFFHQNx1_ASAP7_75t_L, id: 1182, RS: 
+u_usb_core/u11/u0/mem_reg[55][3], type: DFFHQNx1_ASAP7_75t_L, id: 1183, RS: 
+u_usb_core/u11/u0/mem_reg[55][4], type: DFFHQNx1_ASAP7_75t_L, id: 1184, RS: 
+u_usb_core/u11/u0/mem_reg[55][5], type: DFFHQNx1_ASAP7_75t_L, id: 1185, RS: 
+u_usb_core/u11/u0/mem_reg[55][6], type: DFFHQNx1_ASAP7_75t_L, id: 1186, RS: 
+u_usb_core/u11/u0/mem_reg[55][7], type: DFFHQNx1_ASAP7_75t_L, id: 1187, RS: 
+
+ID:55, Size:1, CLK: {678}, EN: {}, R: {3044, 2282}, S: {}
+  Successors:   {55, 135, 156, 213}
+  Predecessors: {55, 118, 119, 241}
+u_usb_core/u1/u3/send_stall_r_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1689, RS: 
+
+ID:221, Size:2, CLK: {678}, EN: {}, R: {2282, 3066}, S: {}
+  Successors:   {48}
+  Predecessors: {227}
+u_uart_core/u_par_err/in_data_3s_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1666, RS: 
+u_uart_core/u_frm_err/in_data_3s_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1668, RS: 
+
+ID:54, Size:8, CLK: {1471}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[52][0], type: DFFHQNx1_ASAP7_75t_L, id: 1156, RS: 
+u_usb_core/u11/u0/mem_reg[52][1], type: DFFHQNx1_ASAP7_75t_L, id: 1157, RS: 
+u_usb_core/u11/u0/mem_reg[52][2], type: DFFHQNx1_ASAP7_75t_L, id: 1158, RS: 
+u_usb_core/u11/u0/mem_reg[52][3], type: DFFHQNx1_ASAP7_75t_L, id: 1159, RS: 
+u_usb_core/u11/u0/mem_reg[52][4], type: DFFHQNx1_ASAP7_75t_L, id: 1160, RS: 
+u_usb_core/u11/u0/mem_reg[52][5], type: DFFHQNx1_ASAP7_75t_L, id: 1161, RS: 
+u_usb_core/u11/u0/mem_reg[52][6], type: DFFHQNx1_ASAP7_75t_L, id: 1162, RS: 
+u_usb_core/u11/u0/mem_reg[52][7], type: DFFHQNx1_ASAP7_75t_L, id: 1163, RS: 
+
+ID:220, Size:8, CLK: {1477}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[58][0], type: DFFHQNx1_ASAP7_75t_L, id: 1204, RS: 
+u_usb_core/u11/u0/mem_reg[58][1], type: DFFHQNx1_ASAP7_75t_L, id: 1205, RS: 
+u_usb_core/u11/u0/mem_reg[58][2], type: DFFHQNx1_ASAP7_75t_L, id: 1206, RS: 
+u_usb_core/u11/u0/mem_reg[58][3], type: DFFHQNx1_ASAP7_75t_L, id: 1207, RS: 
+u_usb_core/u11/u0/mem_reg[58][4], type: DFFHQNx1_ASAP7_75t_L, id: 1208, RS: 
+u_usb_core/u11/u0/mem_reg[58][5], type: DFFHQNx1_ASAP7_75t_L, id: 1209, RS: 
+u_usb_core/u11/u0/mem_reg[58][6], type: DFFHQNx1_ASAP7_75t_L, id: 1210, RS: 
+u_usb_core/u11/u0/mem_reg[58][7], type: DFFHQNx1_ASAP7_75t_L, id: 1211, RS: 
+
+ID:53, Size:3, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {156}
+  Predecessors: {68, 103, 117, 134, 135, 136, 138, 139, 180, 189, 196, 200}
+u_usb_core/u1/u2/idma_done_reg,  type: DFFHQNx1_ASAP7_75t_L, id: 694, RS: 
+u_usb_core/u1/u3/rx_ack_to_reg,  type: DFFHQNx1_ASAP7_75t_L, id: 703, RS: 
+u_usb_core/u1/u3/tx_data_to_reg, type: DFFHQNx1_ASAP7_75t_L, id: 721, RS: 
+
+ID:219, Size:2, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {70, 117, 219}
+  Predecessors: {84, 149, 150, 219}
+u_usb_core/u1/u3/uc_dpd_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 716, RS: 
+u_usb_core/u1/u3/uc_dpd_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 718, RS: 
+
+ID:52, Size:8, CLK: {1102}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[1][0], type: DFFHQNx1_ASAP7_75t_L, id: 475, RS: 
+u_uart_core/u_rxfifo/mem_reg[1][1], type: DFFHQNx1_ASAP7_75t_L, id: 476, RS: 
+u_uart_core/u_rxfifo/mem_reg[1][2], type: DFFHQNx1_ASAP7_75t_L, id: 477, RS: 
+u_uart_core/u_rxfifo/mem_reg[1][3], type: DFFHQNx1_ASAP7_75t_L, id: 478, RS: 
+u_uart_core/u_rxfifo/mem_reg[1][4], type: DFFHQNx1_ASAP7_75t_L, id: 479, RS: 
+u_uart_core/u_rxfifo/mem_reg[1][5], type: DFFHQNx1_ASAP7_75t_L, id: 480, RS: 
+u_uart_core/u_rxfifo/mem_reg[1][6], type: DFFHQNx1_ASAP7_75t_L, id: 481, RS: 
+u_uart_core/u_rxfifo/mem_reg[1][7], type: DFFHQNx1_ASAP7_75t_L, id: 482, RS: 
+
+ID:218, Size:5, CLK: {3042}, EN: {}, R: {3052, 2282}, S: {}
+  Successors:   {127, 131, 161, 167, 185, 218}
+  Predecessors: {160, 218, 239}
+u_uart_core/u_rxfsm/offset_reg[3],       type: DFFASRHQNx1_ASAP7_75t_L, id: 447, RS: 
+u_uart_core/u_rxfsm/offset_reg[2],       type: DFFASRHQNx1_ASAP7_75t_L, id: 448, RS: 
+u_uart_core/u_rxfsm/offset_reg[1],       type: DFFASRHQNx1_ASAP7_75t_L, id: 449, RS: 
+u_uart_core/u_rxfsm/offset_reg[0],       type: DFFASRHQNx1_ASAP7_75t_L, id: 450, RS: 
+u_uart_core/u_si_sync/in_data_3s_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 605, RS: 
+
+ID:51, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {51, 117, 119, 130, 136, 138, 141, 165}
+  Predecessors: {51, 118, 130, 135, 187, 202}
+u_usb_phy/i_rx_phy/rx_active_reg, type: DFFHQNx1_ASAP7_75t_L, id: 86, RS: 
+
+ID:217, Size:8, CLK: {1459}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[40][0], type: DFFHQNx1_ASAP7_75t_L, id: 1060, RS: 
+u_usb_core/u11/u0/mem_reg[40][1], type: DFFHQNx1_ASAP7_75t_L, id: 1061, RS: 
+u_usb_core/u11/u0/mem_reg[40][2], type: DFFHQNx1_ASAP7_75t_L, id: 1062, RS: 
+u_usb_core/u11/u0/mem_reg[40][3], type: DFFHQNx1_ASAP7_75t_L, id: 1063, RS: 
+u_usb_core/u11/u0/mem_reg[40][4], type: DFFHQNx1_ASAP7_75t_L, id: 1064, RS: 
+u_usb_core/u11/u0/mem_reg[40][5], type: DFFHQNx1_ASAP7_75t_L, id: 1065, RS: 
+u_usb_core/u11/u0/mem_reg[40][6], type: DFFHQNx1_ASAP7_75t_L, id: 1066, RS: 
+u_usb_core/u11/u0/mem_reg[40][7], type: DFFHQNx1_ASAP7_75t_L, id: 1067, RS: 
+
+ID:50, Size:8, CLK: {1101}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[0][0], type: DFFHQNx1_ASAP7_75t_L, id: 467, RS: 
+u_uart_core/u_rxfifo/mem_reg[0][1], type: DFFHQNx1_ASAP7_75t_L, id: 468, RS: 
+u_uart_core/u_rxfifo/mem_reg[0][2], type: DFFHQNx1_ASAP7_75t_L, id: 469, RS: 
+u_uart_core/u_rxfifo/mem_reg[0][3], type: DFFHQNx1_ASAP7_75t_L, id: 470, RS: 
+u_uart_core/u_rxfifo/mem_reg[0][4], type: DFFHQNx1_ASAP7_75t_L, id: 471, RS: 
+u_uart_core/u_rxfifo/mem_reg[0][5], type: DFFHQNx1_ASAP7_75t_L, id: 472, RS: 
+u_uart_core/u_rxfifo/mem_reg[0][6], type: DFFHQNx1_ASAP7_75t_L, id: 473, RS: 
+u_uart_core/u_rxfifo/mem_reg[0][7], type: DFFHQNx1_ASAP7_75t_L, id: 474, RS: 
+
+ID:216, Size:2, CLK: {3042}, EN: {}, R: {3050, 2282}, S: {}
+  Successors:   {226}
+  Predecessors: {160, 198}
+u_uart_core/u_rxfifo/sync_rd_ptr_1_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 457, RS: 
+u_uart_core/u_rxfifo/sync_rd_ptr_1_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 459, RS: 
+
+ID:49, Size:3, CLK: {927}, EN: {}, R: {3050, 2282}, S: {}
+  Successors:   {4, 6, 12, 49, 90, 91, 122, 125, 147, 232}
+  Predecessors: {49, 136, 139, 152, 232}
+u_usb_core/u10/rd_ptr_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1704, RS: 
+u_usb_core/u10/rd_ptr_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1705, RS: 
+u_usb_core/u10/rd_ptr_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1706, RS: 
+
+ID:215, Size:8, CLK: {1104}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[3][0], type: DFFHQNx1_ASAP7_75t_L, id: 491, RS: 
+u_uart_core/u_rxfifo/mem_reg[3][1], type: DFFHQNx1_ASAP7_75t_L, id: 492, RS: 
+u_uart_core/u_rxfifo/mem_reg[3][2], type: DFFHQNx1_ASAP7_75t_L, id: 493, RS: 
+u_uart_core/u_rxfifo/mem_reg[3][3], type: DFFHQNx1_ASAP7_75t_L, id: 494, RS: 
+u_uart_core/u_rxfifo/mem_reg[3][4], type: DFFHQNx1_ASAP7_75t_L, id: 495, RS: 
+u_uart_core/u_rxfifo/mem_reg[3][5], type: DFFHQNx1_ASAP7_75t_L, id: 496, RS: 
+u_uart_core/u_rxfifo/mem_reg[3][6], type: DFFHQNx1_ASAP7_75t_L, id: 497, RS: 
+u_uart_core/u_rxfifo/mem_reg[3][7], type: DFFHQNx1_ASAP7_75t_L, id: 498, RS: 
+
+ID:48, Size:3, CLK: {678}, EN: {}, R: {3060, 2282}, S: {}
+  Successors:   {48, 87}
+  Predecessors: {48, 75, 139, 147, 159, 169, 221}
+u_uart_core/u_cfg/u_intr_bit0/data_out_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1700, RS: 
+u_uart_core/u_cfg/u_intr_bit2/data_out_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1811, RS: 
+u_uart_core/u_cfg/u_intr_bit1/data_out_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1812, RS: 
+
+ID:214, Size:1, CLK: {678}, EN: {}, R: {3044, 2282}, S: {}
+  Successors:   {85, 119, 134, 135, 139, 141, 142, 149, 150, 156, 173}
+  Predecessors: {117, 118, 119, 138}
+u_usb_core/u0/rx_err_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1676, RS: 
+
+ID:47, Size:10, CLK: {1100}, EN: {}, R: {3050, 2282}, S: {}
+  Successors:   {47, 87, 186, 198}
+  Predecessors: {47, 139, 159, 169}
+u_uart_core/u_rxfifo/rd_ptr_reg[0],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1695, RS: 
+u_uart_core/u_rxfifo/rd_ptr_reg[1],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1701, RS: 
+u_uart_core/u_rxfifo/grey_rd_ptr_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1702, RS: 
+u_uart_core/u_rxfifo/rd_ptr_reg[2],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1703, RS: 
+u_uart_core/u_rxfifo/grey_rd_ptr_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1711, RS: 
+u_uart_core/u_rxfifo/rd_ptr_reg[3],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1715, RS: 
+u_uart_core/u_rxfifo/rd_ptr_reg[4],      type: DFFASRHQNx1_ASAP7_75t_L, id: 1718, RS: 
+u_uart_core/u_rxfifo/grey_rd_ptr_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1719, RS: 
+u_uart_core/u_rxfifo/grey_rd_ptr_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1721, RS: 
+u_uart_core/u_rxfifo/grey_rd_ptr_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1728, RS: 
+
+ID:213, Size:2, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {86}
+  Predecessors: {45, 55, 66, 118, 126, 138, 141, 149, 150, 156, 180, 229, 232, 241}
+u_usb_core/u1/u1/tx_first_r_reg,       type: DFFHQNx1_ASAP7_75t_L, id: 690, RS: 
+u_usb_core/u1/u3/token_pid_sel_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 701, RS: 
+
+ID:46, Size:11, CLK: {1014}, EN: {}, R: {3056, 2282}, S: {}
+  Successors:   {46, 209}
+  Predecessors: {46, 209, 210}
+u_uart_core/u_clk_ctl/low_count_reg[5],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1754, RS: 
+u_uart_core/u_clk_ctl/low_count_reg[4],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1755, RS: 
+u_uart_core/u_clk_ctl/low_count_reg[3],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1756, RS: 
+u_uart_core/u_clk_ctl/low_count_reg[2],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1757, RS: 
+u_uart_core/u_clk_ctl/low_count_reg[1],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1758, RS: 
+u_uart_core/u_clk_ctl/low_count_reg[0],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1759, RS: 
+u_uart_core/u_clk_ctl/low_count_reg[6],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1761, RS: 
+u_uart_core/u_clk_ctl/low_count_reg[7],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1763, RS: 
+u_uart_core/u_clk_ctl/low_count_reg[9],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1766, RS: 
+u_uart_core/u_clk_ctl/low_count_reg[8],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1769, RS: 
+u_uart_core/u_clk_ctl/low_count_reg[10], type: DFFASRHQNx1_ASAP7_75t_L, id: 1775, RS: 
+
+ID:212, Size:8, CLK: {1445}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[26][0], type: DFFHQNx1_ASAP7_75t_L, id: 948, RS: 
+u_usb_core/u11/u0/mem_reg[26][1], type: DFFHQNx1_ASAP7_75t_L, id: 949, RS: 
+u_usb_core/u11/u0/mem_reg[26][2], type: DFFHQNx1_ASAP7_75t_L, id: 950, RS: 
+u_usb_core/u11/u0/mem_reg[26][3], type: DFFHQNx1_ASAP7_75t_L, id: 951, RS: 
+u_usb_core/u11/u0/mem_reg[26][4], type: DFFHQNx1_ASAP7_75t_L, id: 952, RS: 
+u_usb_core/u11/u0/mem_reg[26][5], type: DFFHQNx1_ASAP7_75t_L, id: 953, RS: 
+u_usb_core/u11/u0/mem_reg[26][6], type: DFFHQNx1_ASAP7_75t_L, id: 954, RS: 
+u_usb_core/u11/u0/mem_reg[26][7], type: DFFHQNx1_ASAP7_75t_L, id: 955, RS: 
+
+ID:45, Size:4, CLK: {1286}, EN: {}, R: {3045, 2282}, S: {}
+  Successors:   {61, 66, 70, 85, 103, 117, 119, 138, 139, 141, 142, 149, 156, 173, 191, 213, 241}
+  Predecessors: {77, 118, 121, 141, 173}
+u_usb_core/u1/u0/pid_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1678, RS: 
+u_usb_core/u1/u0/pid_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1679, RS: 
+u_usb_core/u1/u0/pid_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1680, RS: 
+u_usb_core/u1/u0/pid_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1681, RS: 
+
+ID:211, Size:1, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {135}
+  Predecessors: {206}
+u_usb_phy/i_rx_phy/rxd_s1_reg, type: DFFHQNx1_ASAP7_75t_L, id: 106, RS: 
+
+ID:44, Size:3, CLK: {1011}, EN: {}, R: {3057, 2282}, S: {}
+  Successors:   {114}
+  Predecessors: {139, 159, 169, 182, 210}
+u_uart_core/u_cfg/reg_rdata_reg[11], type: DFFASRHQNx1_ASAP7_75t_L, id: 1707, RS: 
+u_uart_core/u_cfg/reg_rdata_reg[10], type: DFFASRHQNx1_ASAP7_75t_L, id: 1708, RS: 
+u_uart_core/u_cfg/reg_rdata_reg[9],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1709, RS: 
+
+ID:210, Size:12, CLK: {4450}, EN: {}, R: {679, 2282}, S: {}
+  Successors:   {44, 46, 87, 209}
+  Predecessors: {139, 147, 159, 169}
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[11].u_bit_reg/data_out_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1788, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[10].u_bit_reg/data_out_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 1789, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[9].u_bit_reg/data_out_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1790, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[8].u_bit_reg/data_out_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1791, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[7].u_bit_reg/data_out_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1798, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[6].u_bit_reg/data_out_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1799, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[5].u_bit_reg/data_out_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1800, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[4].u_bit_reg/data_out_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1801, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[3].u_bit_reg/data_out_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1803, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[2].u_bit_reg/data_out_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1805, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[1].u_bit_reg/data_out_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1806, RS: 
+u_uart_core/u_cfg/u_uart_ctrl_reg2/gen_bit_reg[0].u_bit_reg/data_out_reg,  type: DFFASRHQNx1_ASAP7_75t_L, id: 1807, RS: 
+
+ID:43, Size:3, CLK: {1062}, EN: {}, R: {3055, 2282}, S: {}
+  Successors:   {43, 76, 174, 199, 207}
+  Predecessors: {43, 155, 160, 199, 239}
+u_uart_core/u_txfsm/txstate_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 409, RS: 
+u_uart_core/u_txfsm/txstate_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 410, RS: 
+u_uart_core/u_txfsm/txstate_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 411, RS: 
+
+ID:209, Size:11, CLK: {1013}, EN: {}, R: {3057, 2282}, S: {}
+  Successors:   {46, 160, 209}
+  Predecessors: {46, 209, 210}
+u_uart_core/u_clk_ctl/high_count_reg[3],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1724, RS: 
+u_uart_core/u_clk_ctl/high_count_reg[2],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1725, RS: 
+u_uart_core/u_clk_ctl/high_count_reg[1],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1726, RS: 
+u_uart_core/u_clk_ctl/high_count_reg[0],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1727, RS: 
+u_uart_core/u_clk_ctl/high_count_reg[4],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1729, RS: 
+u_uart_core/u_clk_ctl/high_count_reg[5],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1751, RS: 
+u_uart_core/u_clk_ctl/high_count_reg[6],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1760, RS: 
+u_uart_core/u_clk_ctl/high_count_reg[7],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1762, RS: 
+u_uart_core/u_clk_ctl/high_count_reg[9],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1765, RS: 
+u_uart_core/u_clk_ctl/high_count_reg[8],  type: DFFASRHQNx1_ASAP7_75t_L, id: 1768, RS: 
+u_uart_core/u_clk_ctl/high_count_reg[10], type: DFFASRHQNx1_ASAP7_75t_L, id: 1774, RS: 
+
+ID:42, Size:8, CLK: {1434}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[15][0], type: DFFHQNx1_ASAP7_75t_L, id: 860, RS: 
+u_usb_core/u11/u0/mem_reg[15][1], type: DFFHQNx1_ASAP7_75t_L, id: 861, RS: 
+u_usb_core/u11/u0/mem_reg[15][2], type: DFFHQNx1_ASAP7_75t_L, id: 862, RS: 
+u_usb_core/u11/u0/mem_reg[15][3], type: DFFHQNx1_ASAP7_75t_L, id: 863, RS: 
+u_usb_core/u11/u0/mem_reg[15][4], type: DFFHQNx1_ASAP7_75t_L, id: 864, RS: 
+u_usb_core/u11/u0/mem_reg[15][5], type: DFFHQNx1_ASAP7_75t_L, id: 865, RS: 
+u_usb_core/u11/u0/mem_reg[15][6], type: DFFHQNx1_ASAP7_75t_L, id: 866, RS: 
+u_usb_core/u11/u0/mem_reg[15][7], type: DFFHQNx1_ASAP7_75t_L, id: 867, RS: 
+
+ID:208, Size:8, CLK: {1103}, EN: {}, R: {}, S: {}
+  Successors:   {87}
+  Predecessors: {160, 161, 185, 235}
+u_uart_core/u_rxfifo/mem_reg[2][0], type: DFFHQNx1_ASAP7_75t_L, id: 483, RS: 
+u_uart_core/u_rxfifo/mem_reg[2][1], type: DFFHQNx1_ASAP7_75t_L, id: 484, RS: 
+u_uart_core/u_rxfifo/mem_reg[2][2], type: DFFHQNx1_ASAP7_75t_L, id: 485, RS: 
+u_uart_core/u_rxfifo/mem_reg[2][3], type: DFFHQNx1_ASAP7_75t_L, id: 486, RS: 
+u_uart_core/u_rxfifo/mem_reg[2][4], type: DFFHQNx1_ASAP7_75t_L, id: 487, RS: 
+u_uart_core/u_rxfifo/mem_reg[2][5], type: DFFHQNx1_ASAP7_75t_L, id: 488, RS: 
+u_uart_core/u_rxfifo/mem_reg[2][6], type: DFFHQNx1_ASAP7_75t_L, id: 489, RS: 
+u_uart_core/u_rxfifo/mem_reg[2][7], type: DFFHQNx1_ASAP7_75t_L, id: 490, RS: 
+
+ID:41, Size:8, CLK: {1437}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[18][0], type: DFFHQNx1_ASAP7_75t_L, id: 884, RS: 
+u_usb_core/u11/u0/mem_reg[18][1], type: DFFHQNx1_ASAP7_75t_L, id: 885, RS: 
+u_usb_core/u11/u0/mem_reg[18][2], type: DFFHQNx1_ASAP7_75t_L, id: 886, RS: 
+u_usb_core/u11/u0/mem_reg[18][3], type: DFFHQNx1_ASAP7_75t_L, id: 887, RS: 
+u_usb_core/u11/u0/mem_reg[18][4], type: DFFHQNx1_ASAP7_75t_L, id: 888, RS: 
+u_usb_core/u11/u0/mem_reg[18][5], type: DFFHQNx1_ASAP7_75t_L, id: 889, RS: 
+u_usb_core/u11/u0/mem_reg[18][6], type: DFFHQNx1_ASAP7_75t_L, id: 890, RS: 
+u_usb_core/u11/u0/mem_reg[18][7], type: DFFHQNx1_ASAP7_75t_L, id: 891, RS: 
+
+ID:207, Size:1, CLK: {3042}, EN: {}, R: {2282, 3066}, S: {}
+  Successors:   {207}
+  Predecessors: {43, 155, 160, 174, 199, 207, 239}
+u_uart_core/u_txfsm/so_reg, type: DFFASRHQNx1_ASAP7_75t_L, id: 406, RS: 
+
+ID:40, Size:8, CLK: {1436}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[17][0], type: DFFHQNx1_ASAP7_75t_L, id: 876, RS: 
+u_usb_core/u11/u0/mem_reg[17][1], type: DFFHQNx1_ASAP7_75t_L, id: 877, RS: 
+u_usb_core/u11/u0/mem_reg[17][2], type: DFFHQNx1_ASAP7_75t_L, id: 878, RS: 
+u_usb_core/u11/u0/mem_reg[17][3], type: DFFHQNx1_ASAP7_75t_L, id: 879, RS: 
+u_usb_core/u11/u0/mem_reg[17][4], type: DFFHQNx1_ASAP7_75t_L, id: 880, RS: 
+u_usb_core/u11/u0/mem_reg[17][5], type: DFFHQNx1_ASAP7_75t_L, id: 881, RS: 
+u_usb_core/u11/u0/mem_reg[17][6], type: DFFHQNx1_ASAP7_75t_L, id: 882, RS: 
+u_usb_core/u11/u0/mem_reg[17][7], type: DFFHQNx1_ASAP7_75t_L, id: 883, RS: 
+
+ID:206, Size:3, CLK: {678}, EN: {}, R: {}, S: {}
+  Successors:   {119, 135, 204, 211}
+  Predecessors: {}
+u_usb_phy/i_rx_phy/rxdn_s0_reg, type: DFFHQNx1_ASAP7_75t_L, id: 100, RS: 
+u_usb_phy/i_rx_phy/rxdp_s0_reg, type: DFFHQNx1_ASAP7_75t_L, id: 104, RS: 
+u_usb_phy/i_rx_phy/rxd_s0_reg,  type: DFFHQNx1_ASAP7_75t_L, id: 107, RS: 
+
+ID:39, Size:8, CLK: {1435}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[16][0], type: DFFHQNx1_ASAP7_75t_L, id: 868, RS: 
+u_usb_core/u11/u0/mem_reg[16][1], type: DFFHQNx1_ASAP7_75t_L, id: 869, RS: 
+u_usb_core/u11/u0/mem_reg[16][2], type: DFFHQNx1_ASAP7_75t_L, id: 870, RS: 
+u_usb_core/u11/u0/mem_reg[16][3], type: DFFHQNx1_ASAP7_75t_L, id: 871, RS: 
+u_usb_core/u11/u0/mem_reg[16][4], type: DFFHQNx1_ASAP7_75t_L, id: 872, RS: 
+u_usb_core/u11/u0/mem_reg[16][5], type: DFFHQNx1_ASAP7_75t_L, id: 873, RS: 
+u_usb_core/u11/u0/mem_reg[16][6], type: DFFHQNx1_ASAP7_75t_L, id: 874, RS: 
+u_usb_core/u11/u0/mem_reg[16][7], type: DFFHQNx1_ASAP7_75t_L, id: 875, RS: 
+
+ID:75, Size:1, CLK: {678}, EN: {}, R: {2282, 679}, S: {}
+  Successors:   {48}
+  Predecessors: {227}
+u_uart_core/u_rxfifo_err/in_data_3s_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1664, RS: 
+
+ID:78, Size:8, CLK: {1447}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[28][0], type: DFFHQNx1_ASAP7_75t_L, id: 964, RS: 
+u_usb_core/u11/u0/mem_reg[28][1], type: DFFHQNx1_ASAP7_75t_L, id: 965, RS: 
+u_usb_core/u11/u0/mem_reg[28][2], type: DFFHQNx1_ASAP7_75t_L, id: 966, RS: 
+u_usb_core/u11/u0/mem_reg[28][3], type: DFFHQNx1_ASAP7_75t_L, id: 967, RS: 
+u_usb_core/u11/u0/mem_reg[28][4], type: DFFHQNx1_ASAP7_75t_L, id: 968, RS: 
+u_usb_core/u11/u0/mem_reg[28][5], type: DFFHQNx1_ASAP7_75t_L, id: 969, RS: 
+u_usb_core/u11/u0/mem_reg[28][6], type: DFFHQNx1_ASAP7_75t_L, id: 970, RS: 
+u_usb_core/u11/u0/mem_reg[28][7], type: DFFHQNx1_ASAP7_75t_L, id: 971, RS: 
+
+ID:79, Size:8, CLK: {778}, EN: {}, R: {}, S: {}
+  Successors:   {120}
+  Predecessors: {56, 86, 117, 129}
+u_usb_phy/i_tx_phy/hold_reg_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 46, RS: 
+u_usb_phy/i_tx_phy/hold_reg_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 48, RS: 
+u_usb_phy/i_tx_phy/hold_reg_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 50, RS: 
+u_usb_phy/i_tx_phy/hold_reg_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 52, RS: 
+u_usb_phy/i_tx_phy/hold_reg_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 54, RS: 
+u_usb_phy/i_tx_phy/hold_reg_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 56, RS: 
+u_usb_phy/i_tx_phy/hold_reg_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 58, RS: 
+u_usb_phy/i_tx_phy/hold_reg_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 60, RS: 
+
+ID:80, Size:8, CLK: {1433}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[14][0], type: DFFHQNx1_ASAP7_75t_L, id: 852, RS: 
+u_usb_core/u11/u0/mem_reg[14][1], type: DFFHQNx1_ASAP7_75t_L, id: 853, RS: 
+u_usb_core/u11/u0/mem_reg[14][2], type: DFFHQNx1_ASAP7_75t_L, id: 854, RS: 
+u_usb_core/u11/u0/mem_reg[14][3], type: DFFHQNx1_ASAP7_75t_L, id: 855, RS: 
+u_usb_core/u11/u0/mem_reg[14][4], type: DFFHQNx1_ASAP7_75t_L, id: 856, RS: 
+u_usb_core/u11/u0/mem_reg[14][5], type: DFFHQNx1_ASAP7_75t_L, id: 857, RS: 
+u_usb_core/u11/u0/mem_reg[14][6], type: DFFHQNx1_ASAP7_75t_L, id: 858, RS: 
+u_usb_core/u11/u0/mem_reg[14][7], type: DFFHQNx1_ASAP7_75t_L, id: 859, RS: 
+
+ID:81, Size:8, CLK: {1440}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[21][0], type: DFFHQNx1_ASAP7_75t_L, id: 908, RS: 
+u_usb_core/u11/u0/mem_reg[21][1], type: DFFHQNx1_ASAP7_75t_L, id: 909, RS: 
+u_usb_core/u11/u0/mem_reg[21][2], type: DFFHQNx1_ASAP7_75t_L, id: 910, RS: 
+u_usb_core/u11/u0/mem_reg[21][3], type: DFFHQNx1_ASAP7_75t_L, id: 911, RS: 
+u_usb_core/u11/u0/mem_reg[21][4], type: DFFHQNx1_ASAP7_75t_L, id: 912, RS: 
+u_usb_core/u11/u0/mem_reg[21][5], type: DFFHQNx1_ASAP7_75t_L, id: 913, RS: 
+u_usb_core/u11/u0/mem_reg[21][6], type: DFFHQNx1_ASAP7_75t_L, id: 914, RS: 
+u_usb_core/u11/u0/mem_reg[21][7], type: DFFHQNx1_ASAP7_75t_L, id: 915, RS: 
+
+ID:82, Size:8, CLK: {1439}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[20][0], type: DFFHQNx1_ASAP7_75t_L, id: 900, RS: 
+u_usb_core/u11/u0/mem_reg[20][1], type: DFFHQNx1_ASAP7_75t_L, id: 901, RS: 
+u_usb_core/u11/u0/mem_reg[20][2], type: DFFHQNx1_ASAP7_75t_L, id: 902, RS: 
+u_usb_core/u11/u0/mem_reg[20][3], type: DFFHQNx1_ASAP7_75t_L, id: 903, RS: 
+u_usb_core/u11/u0/mem_reg[20][4], type: DFFHQNx1_ASAP7_75t_L, id: 904, RS: 
+u_usb_core/u11/u0/mem_reg[20][5], type: DFFHQNx1_ASAP7_75t_L, id: 905, RS: 
+u_usb_core/u11/u0/mem_reg[20][6], type: DFFHQNx1_ASAP7_75t_L, id: 906, RS: 
+u_usb_core/u11/u0/mem_reg[20][7], type: DFFHQNx1_ASAP7_75t_L, id: 907, RS: 
+
+ID:83, Size:8, CLK: {1442}, EN: {}, R: {}, S: {}
+  Successors:   {133}
+  Predecessors: {140, 163, 233}
+u_usb_core/u11/u0/mem_reg[23][0], type: DFFHQNx1_ASAP7_75t_L, id: 924, RS: 
+u_usb_core/u11/u0/mem_reg[23][1], type: DFFHQNx1_ASAP7_75t_L, id: 925, RS: 
+u_usb_core/u11/u0/mem_reg[23][2], type: DFFHQNx1_ASAP7_75t_L, id: 926, RS: 
+u_usb_core/u11/u0/mem_reg[23][3], type: DFFHQNx1_ASAP7_75t_L, id: 927, RS: 
+u_usb_core/u11/u0/mem_reg[23][4], type: DFFHQNx1_ASAP7_75t_L, id: 928, RS: 
+u_usb_core/u11/u0/mem_reg[23][5], type: DFFHQNx1_ASAP7_75t_L, id: 929, RS: 
+u_usb_core/u11/u0/mem_reg[23][6], type: DFFHQNx1_ASAP7_75t_L, id: 930, RS: 
+u_usb_core/u11/u0/mem_reg[23][7], type: DFFHQNx1_ASAP7_75t_L, id: 931, RS: 
+
+ID:84, Size:16, CLK: {1389}, EN: {}, R: {758, 2282}, S: {}
+  Successors:   {84, 219}
+  Predecessors: {59, 84, 117, 118, 149, 150}
+u_usb_core/u1/u3/ep7_dpid_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1722, RS: 
+u_usb_core/u1/u3/ep7_dpid_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1723, RS: 
+u_usb_core/u1/u3/ep3_dpid_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1730, RS: 
+u_usb_core/u1/u3/ep3_dpid_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1731, RS: 
+u_usb_core/u1/u3/ep2_dpid_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1732, RS: 
+u_usb_core/u1/u3/ep2_dpid_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1733, RS: 
+u_usb_core/u1/u3/ep6_dpid_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1734, RS: 
+u_usb_core/u1/u3/ep6_dpid_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1735, RS: 
+u_usb_core/u1/u3/ep0_dpid_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1736, RS: 
+u_usb_core/u1/u3/ep0_dpid_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1737, RS: 
+u_usb_core/u1/u3/ep5_dpid_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1739, RS: 
+u_usb_core/u1/u3/ep5_dpid_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1740, RS: 
+u_usb_core/u1/u3/ep1_dpid_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1741, RS: 
+u_usb_core/u1/u3/ep1_dpid_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1742, RS: 
+u_usb_core/u1/u3/ep4_dpid_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1743, RS: 
+u_usb_core/u1/u3/ep4_dpid_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1744, RS: 
+
+ID:85, Size:16, CLK: {1282}, EN: {}, R: {}, S: {}
+  Successors:   {85, 156}
+  Predecessors: {45, 77, 85, 121, 141, 173, 193, 214}
+u_usb_core/u1/u0/crc16_sum_reg[14], type: DFFHQNx1_ASAP7_75t_L, id: 610, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[13], type: DFFHQNx1_ASAP7_75t_L, id: 611, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[12], type: DFFHQNx1_ASAP7_75t_L, id: 612, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[11], type: DFFHQNx1_ASAP7_75t_L, id: 613, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[10], type: DFFHQNx1_ASAP7_75t_L, id: 614, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[9],  type: DFFHQNx1_ASAP7_75t_L, id: 615, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[8],  type: DFFHQNx1_ASAP7_75t_L, id: 616, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[7],  type: DFFHQNx1_ASAP7_75t_L, id: 617, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[6],  type: DFFHQNx1_ASAP7_75t_L, id: 618, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[5],  type: DFFHQNx1_ASAP7_75t_L, id: 619, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[4],  type: DFFHQNx1_ASAP7_75t_L, id: 620, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[3],  type: DFFHQNx1_ASAP7_75t_L, id: 621, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[2],  type: DFFHQNx1_ASAP7_75t_L, id: 622, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[1],  type: DFFHQNx1_ASAP7_75t_L, id: 623, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[0],  type: DFFHQNx1_ASAP7_75t_L, id: 624, RS: 
+u_usb_core/u1/u0/crc16_sum_reg[15], type: DFFHQNx1_ASAP7_75t_L, id: 625, RS: 
+
+ID:86, Size:8, CLK: {837}, EN: {}, R: {}, S: {}
+  Successors:   {79}
+  Predecessors: {15, 20, 70, 89, 118, 126, 135, 138, 139, 141, 149, 150, 166, 213, 229, 241}
+u_usb_core/u0/DataOut_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 110, RS: 
+u_usb_core/u0/DataOut_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 111, RS: 
+u_usb_core/u0/DataOut_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 112, RS: 
+u_usb_core/u0/DataOut_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 113, RS: 
+u_usb_core/u0/DataOut_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 114, RS: 
+u_usb_core/u0/DataOut_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 115, RS: 
+u_usb_core/u0/DataOut_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 116, RS: 
+u_usb_core/u0/DataOut_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 117, RS: 
+
+ID:87, Size:9, CLK: {1011}, EN: {}, R: {3058, 2282}, S: {}
+  Successors:   {114}
+  Predecessors: {5, 13, 14, 31, 32, 47, 48, 50, 52, 65, 67, 139, 155, 159, 169, 182, 186, 188, 190, 192, 194, 197, 201, 208, 210, 215}
+u_uart_core/u_cfg/reg_rdata_reg[8], type: DFFASRHQNx1_ASAP7_75t_L, id: 1710, RS: 
+u_uart_core/u_cfg/reg_rdata_reg[6], type: DFFASRHQNx1_ASAP7_75t_L, id: 1745, RS: 
+u_uart_core/u_cfg/reg_rdata_reg[5], type: DFFASRHQNx1_ASAP7_75t_L, id: 1746, RS: 
+u_uart_core/u_cfg/reg_rdata_reg[7], type: DFFASRHQNx1_ASAP7_75t_L, id: 1747, RS: 
+u_uart_core/u_cfg/reg_rdata_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 1748, RS: 
+u_uart_core/u_cfg/reg_rdata_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 1749, RS: 
+u_uart_core/u_cfg/reg_rdata_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 1750, RS: 
+u_uart_core/u_cfg/reg_rdata_reg[4], type: DFFASRHQNx1_ASAP7_75t_L, id: 1752, RS: 
+u_uart_core/u_cfg/reg_rdata_reg[3], type: DFFASRHQNx1_ASAP7_75t_L, id: 1753, RS: 
+
+ID:88, Size:8, CLK: {864}, EN: {}, R: {}, S: {}
+  Successors:   {4, 6, 12, 88, 90, 91, 122, 125, 134, 137, 151, 152}
+  Predecessors: {88, 118, 139, 152, 232}
+u_usb_core/u4/le_reg[7], type: DFFHQNx1_ASAP7_75t_L, id: 254, RS: 
+u_usb_core/u4/le_reg[6], type: DFFHQNx1_ASAP7_75t_L, id: 262, RS: 
+u_usb_core/u4/le_reg[5], type: DFFHQNx1_ASAP7_75t_L, id: 271, RS: 
+u_usb_core/u4/le_reg[4], type: DFFHQNx1_ASAP7_75t_L, id: 280, RS: 
+u_usb_core/u4/le_reg[3], type: DFFHQNx1_ASAP7_75t_L, id: 289, RS: 
+u_usb_core/u4/le_reg[2], type: DFFHQNx1_ASAP7_75t_L, id: 298, RS: 
+u_usb_core/u4/le_reg[1], type: DFFHQNx1_ASAP7_75t_L, id: 307, RS: 
+u_usb_core/u4/le_reg[0], type: DFFHQNx1_ASAP7_75t_L, id: 315, RS: 
+
+ID:89, Size:16, CLK: {1301}, EN: {}, R: {}, S: {}
+  Successors:   {86, 89}
+  Predecessors: {15, 20, 89, 117, 118, 126, 138, 141, 149, 150, 229}
+u_usb_core/u1/u1/crc16_reg[14], type: DFFHQNx1_ASAP7_75t_L, id: 669, RS: 
+u_usb_core/u1/u1/crc16_reg[13], type: DFFHQNx1_ASAP7_75t_L, id: 670, RS: 
+u_usb_core/u1/u1/crc16_reg[12], type: DFFHQNx1_ASAP7_75t_L, id: 671, RS: 
+u_usb_core/u1/u1/crc16_reg[11], type: DFFHQNx1_ASAP7_75t_L, id: 672, RS: 
+u_usb_core/u1/u1/crc16_reg[10], type: DFFHQNx1_ASAP7_75t_L, id: 673, RS: 
+u_usb_core/u1/u1/crc16_reg[9],  type: DFFHQNx1_ASAP7_75t_L, id: 674, RS: 
+u_usb_core/u1/u1/crc16_reg[8],  type: DFFHQNx1_ASAP7_75t_L, id: 675, RS: 
+u_usb_core/u1/u1/crc16_reg[7],  type: DFFHQNx1_ASAP7_75t_L, id: 676, RS: 
+u_usb_core/u1/u1/crc16_reg[6],  type: DFFHQNx1_ASAP7_75t_L, id: 677, RS: 
+u_usb_core/u1/u1/crc16_reg[5],  type: DFFHQNx1_ASAP7_75t_L, id: 678, RS: 
+u_usb_core/u1/u1/crc16_reg[4],  type: DFFHQNx1_ASAP7_75t_L, id: 679, RS: 
+u_usb_core/u1/u1/crc16_reg[3],  type: DFFHQNx1_ASAP7_75t_L, id: 680, RS: 
+u_usb_core/u1/u1/crc16_reg[2],  type: DFFHQNx1_ASAP7_75t_L, id: 681, RS: 
+u_usb_core/u1/u1/crc16_reg[1],  type: DFFHQNx1_ASAP7_75t_L, id: 682, RS: 
+u_usb_core/u1/u1/crc16_reg[0],  type: DFFHQNx1_ASAP7_75t_L, id: 683, RS: 
+u_usb_core/u1/u1/crc16_reg[15], type: DFFHQNx1_ASAP7_75t_L, id: 684, RS: 
+
