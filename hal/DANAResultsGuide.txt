@@ -94,6 +94,8 @@ No layout 4 - Regenerated dataset with 75% layout utilization.
 88 - Adjust weights to make immediate clock less important.
 89 - Make immediate clock weight reduction a bit more conservative.
 90 - Remove the ternary for filter threshold
+91 - Add back ternary, benchmarks without clock gating
+92 - Set clock signal weight to 0, then try benchmarks without clock gating again
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
 

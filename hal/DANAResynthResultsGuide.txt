@@ -24,7 +24,8 @@ No layout 3 - Regenerated dataset with 75% layout utilization.
 20 - Adjust weights to make immediate clock less important.
 21 - Make immediate clock weight reduction a bit more conservative.
 22 - Remove the ternary for filter threshold
-
+23 - Add back ternary, benchmarks without clock gating
+24 - Set clock signal weight to 0, then try benchmarks without clock gating again
 
 Validation 
 No layout 0 - Eponymous
