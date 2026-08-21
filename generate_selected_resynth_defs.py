@@ -24,8 +24,8 @@ import sys
 from collections import deque
 from pathlib import Path
 
-MIN_GATES = 10000
-MAX_GATES = 100000
+MIN_GATES = 1000 # 10000
+MAX_GATES = 200000 # 100000
 
 
 def parse_arguments():
@@ -374,6 +374,7 @@ def run_innovus(netlist, area, innovus_bin, innovus_script, run_dir, layout_dir,
     env["DESIGN_NAME"] = module_name
     env["CLK_PERIOD"] = "1000" if parsed["speed"] == "fast" else "1000000"
     env["NO_CLK_GATING"] = "1"
+    env["OUTPUT_DIR"] = layout_dir
 
     subprocess.run(
         [innovus_bin, "-files", str(innovus_script)],

@@ -1,0 +1,123 @@
+State:
+
+ID:5, Size:19, CLK: {94}, EN: {}, R: {833, 377}, S: {}
+  Successors:   {0, 1, 5}
+  Predecessors: {0, 2, 3, 5, 6}
+predictorSamp_reg[18], type: DFFASRHQNx1_ASAP7_75t_L, id: 81, RS: 
+predictorSamp_reg[17], type: DFFASRHQNx1_ASAP7_75t_L, id: 82, RS: 
+predictorSamp_reg[16], type: DFFASRHQNx1_ASAP7_75t_L, id: 83, RS: 
+predictorSamp_reg[15], type: DFFASRHQNx1_ASAP7_75t_L, id: 84, RS: 
+predictorSamp_reg[14], type: DFFASRHQNx1_ASAP7_75t_L, id: 85, RS: 
+predictorSamp_reg[13], type: DFFASRHQNx1_ASAP7_75t_L, id: 86, RS: 
+predictorSamp_reg[12], type: DFFASRHQNx1_ASAP7_75t_L, id: 87, RS: 
+predictorSamp_reg[11], type: DFFASRHQNx1_ASAP7_75t_L, id: 88, RS: 
+predictorSamp_reg[10], type: DFFASRHQNx1_ASAP7_75t_L, id: 89, RS: 
+predictorSamp_reg[9],  type: DFFASRHQNx1_ASAP7_75t_L, id: 90, RS: 
+predictorSamp_reg[8],  type: DFFASRHQNx1_ASAP7_75t_L, id: 91, RS: 
+predictorSamp_reg[7],  type: DFFASRHQNx1_ASAP7_75t_L, id: 92, RS: 
+predictorSamp_reg[6],  type: DFFASRHQNx1_ASAP7_75t_L, id: 93, RS: 
+predictorSamp_reg[5],  type: DFFASRHQNx1_ASAP7_75t_L, id: 94, RS: 
+predictorSamp_reg[4],  type: DFFASRHQNx1_ASAP7_75t_L, id: 95, RS: 
+predictorSamp_reg[3],  type: DFFASRHQNx1_ASAP7_75t_L, id: 96, RS: 
+predictorSamp_reg[2],  type: DFFASRHQNx1_ASAP7_75t_L, id: 97, RS: 
+predictorSamp_reg[1],  type: DFFASRHQNx1_ASAP7_75t_L, id: 98, RS: 
+predictorSamp_reg[0],  type: DFFASRHQNx1_ASAP7_75t_L, id: 99, RS: 
+
+ID:1, Size:16, CLK: {94}, EN: {}, R: {833, 377}, S: {}
+  Successors:   {0, 1, 6}
+  Predecessors: {0, 1, 3, 4, 5}
+sampDiff_reg[15], type: DFFASRHQNx1_ASAP7_75t_L, id: 45, RS: 
+sampDiff_reg[14], type: DFFASRHQNx1_ASAP7_75t_L, id: 46, RS: 
+sampDiff_reg[13], type: DFFASRHQNx1_ASAP7_75t_L, id: 47, RS: 
+sampDiff_reg[12], type: DFFASRHQNx1_ASAP7_75t_L, id: 48, RS: 
+sampDiff_reg[11], type: DFFASRHQNx1_ASAP7_75t_L, id: 49, RS: 
+sampDiff_reg[10], type: DFFASRHQNx1_ASAP7_75t_L, id: 50, RS: 
+sampDiff_reg[9],  type: DFFASRHQNx1_ASAP7_75t_L, id: 51, RS: 
+sampDiff_reg[8],  type: DFFASRHQNx1_ASAP7_75t_L, id: 52, RS: 
+sampDiff_reg[7],  type: DFFASRHQNx1_ASAP7_75t_L, id: 53, RS: 
+sampDiff_reg[6],  type: DFFASRHQNx1_ASAP7_75t_L, id: 54, RS: 
+sampDiff_reg[5],  type: DFFASRHQNx1_ASAP7_75t_L, id: 55, RS: 
+sampDiff_reg[4],  type: DFFASRHQNx1_ASAP7_75t_L, id: 56, RS: 
+sampDiff_reg[3],  type: DFFASRHQNx1_ASAP7_75t_L, id: 57, RS: 
+sampDiff_reg[16], type: DFFASRHQNx1_ASAP7_75t_L, id: 58, RS: 
+sampDiff_reg[17], type: DFFASRHQNx1_ASAP7_75t_L, id: 76, RS: 
+sampDiff_reg[18], type: DFFASRHQNx1_ASAP7_75t_L, id: 79, RS: 
+
+ID:6, Size:12, CLK: {94}, EN: {}, R: {833, 377}, S: {}
+  Successors:   {0, 2, 5, 6}
+  Predecessors: {0, 1, 3, 4, 6}
+outValid_reg,        type: DFFASRHQNx1_ASAP7_75t_L, id: 24, RS: 
+dequantSamp_reg[15], type: DFFASRHQNx1_ASAP7_75t_L, id: 59, RS: 
+dequantSamp_reg[12], type: DFFASRHQNx1_ASAP7_75t_L, id: 61, RS: 
+dequantSamp_reg[10], type: DFFASRHQNx1_ASAP7_75t_L, id: 62, RS: 
+dequantSamp_reg[7],  type: DFFASRHQNx1_ASAP7_75t_L, id: 65, RS: 
+dequantSamp_reg[6],  type: DFFASRHQNx1_ASAP7_75t_L, id: 66, RS: 
+dequantSamp_reg[9],  type: DFFASRHQNx1_ASAP7_75t_L, id: 68, RS: 
+dequantSamp_reg[8],  type: DFFASRHQNx1_ASAP7_75t_L, id: 69, RS: 
+dequantSamp_reg[13], type: DFFASRHQNx1_ASAP7_75t_L, id: 70, RS: 
+dequantSamp_reg[11], type: DFFASRHQNx1_ASAP7_75t_L, id: 71, RS: 
+dequantSamp_reg[5],  type: DFFASRHQNx1_ASAP7_75t_L, id: 72, RS: 
+dequantSamp_reg[14], type: DFFASRHQNx1_ASAP7_75t_L, id: 74, RS: 
+
+ID:0, Size:20, CLK: {94}, EN: {}, R: {833, 377}, S: {}
+  Successors:   {0, 1, 2, 5, 6}
+  Predecessors: {0, 1, 2, 3, 4, 5, 6}
+prePCM_reg[3],       type: DFFASRHQNx1_ASAP7_75t_L, id: 26, RS: 
+inReady_reg,         type: DFFASRHQNx1_ASAP7_75t_L, id: 27, RS: 
+outPCM_reg[1],       type: DFFASRHQNx1_ASAP7_75t_L, id: 28, RS: 
+outPCM_reg[0],       type: DFFASRHQNx1_ASAP7_75t_L, id: 29, RS: 
+outPCM_reg[2],       type: DFFASRHQNx1_ASAP7_75t_L, id: 30, RS: 
+outPCM_reg[3],       type: DFFASRHQNx1_ASAP7_75t_L, id: 31, RS: 
+sampDiff_reg[0],     type: DFFASRHQNx1_ASAP7_75t_L, id: 32, RS: 
+sampDiff_reg[1],     type: DFFASRHQNx1_ASAP7_75t_L, id: 33, RS: 
+prePCM_reg[0],       type: DFFASRHQNx1_ASAP7_75t_L, id: 34, RS: 
+prePCM_reg[2],       type: DFFASRHQNx1_ASAP7_75t_L, id: 35, RS: 
+prePCM_reg[1],       type: DFFASRHQNx1_ASAP7_75t_L, id: 36, RS: 
+sampDiff_reg[2],     type: DFFASRHQNx1_ASAP7_75t_L, id: 37, RS: 
+dequantSamp_reg[0],  type: DFFASRHQNx1_ASAP7_75t_L, id: 60, RS: 
+dequantSamp_reg[4],  type: DFFASRHQNx1_ASAP7_75t_L, id: 63, RS: 
+dequantSamp_reg[2],  type: DFFASRHQNx1_ASAP7_75t_L, id: 64, RS: 
+dequantSamp_reg[1],  type: DFFASRHQNx1_ASAP7_75t_L, id: 67, RS: 
+dequantSamp_reg[3],  type: DFFASRHQNx1_ASAP7_75t_L, id: 73, RS: 
+dequantSamp_reg[17], type: DFFASRHQNx1_ASAP7_75t_L, id: 77, RS: 
+dequantSamp_reg[18], type: DFFASRHQNx1_ASAP7_75t_L, id: 78, RS: 
+sampDiff_reg[19],    type: DFFASRHQNx1_ASAP7_75t_L, id: 80, RS: 
+
+ID:2, Size:8, CLK: {94}, EN: {}, R: {833, 377}, S: {}
+  Successors:   {0, 2, 4, 5}
+  Predecessors: {0, 2, 3, 4, 6}
+stepIndex_reg[6],    type: DFFASRHQNx1_ASAP7_75t_L, id: 38, RS: 
+stepIndex_reg[4],    type: DFFASRHQNx1_ASAP7_75t_L, id: 39, RS: 
+stepIndex_reg[3],    type: DFFASRHQNx1_ASAP7_75t_L, id: 40, RS: 
+stepIndex_reg[1],    type: DFFASRHQNx1_ASAP7_75t_L, id: 41, RS: 
+stepIndex_reg[5],    type: DFFASRHQNx1_ASAP7_75t_L, id: 42, RS: 
+stepIndex_reg[2],    type: DFFASRHQNx1_ASAP7_75t_L, id: 43, RS: 
+stepIndex_reg[0],    type: DFFASRHQNx1_ASAP7_75t_L, id: 44, RS: 
+dequantSamp_reg[16], type: DFFASRHQNx1_ASAP7_75t_L, id: 75, RS: 
+
+ID:3, Size:3, CLK: {94}, EN: {}, R: {833, 377}, S: {}
+  Successors:   {0, 1, 2, 3, 5, 6}
+  Predecessors: {3}
+pcmSq_reg[2], type: DFFASRHQNx1_ASAP7_75t_L, id: 22, RS: 
+pcmSq_reg[1], type: DFFASRHQNx1_ASAP7_75t_L, id: 23, RS: 
+pcmSq_reg[0], type: DFFASRHQNx1_ASAP7_75t_L, id: 25, RS: 
+
+ID:4, Size:15, CLK: {94}, EN: {}, R: {}, S: {}
+  Successors:   {0, 1, 2, 6}
+  Predecessors: {2}
+stepSize_reg[14], type: DFFHQNx1_ASAP7_75t_L, id: 7,  RS: 
+stepSize_reg[13], type: DFFHQNx1_ASAP7_75t_L, id: 8,  RS: 
+stepSize_reg[12], type: DFFHQNx1_ASAP7_75t_L, id: 9,  RS: 
+stepSize_reg[11], type: DFFHQNx1_ASAP7_75t_L, id: 10, RS: 
+stepSize_reg[10], type: DFFHQNx1_ASAP7_75t_L, id: 11, RS: 
+stepSize_reg[9],  type: DFFHQNx1_ASAP7_75t_L, id: 12, RS: 
+stepSize_reg[8],  type: DFFHQNx1_ASAP7_75t_L, id: 13, RS: 
+stepSize_reg[7],  type: DFFHQNx1_ASAP7_75t_L, id: 14, RS: 
+stepSize_reg[6],  type: DFFHQNx1_ASAP7_75t_L, id: 15, RS: 
+stepSize_reg[5],  type: DFFHQNx1_ASAP7_75t_L, id: 16, RS: 
+stepSize_reg[4],  type: DFFHQNx1_ASAP7_75t_L, id: 17, RS: 
+stepSize_reg[3],  type: DFFHQNx1_ASAP7_75t_L, id: 18, RS: 
+stepSize_reg[2],  type: DFFHQNx1_ASAP7_75t_L, id: 19, RS: 
+stepSize_reg[1],  type: DFFHQNx1_ASAP7_75t_L, id: 20, RS: 
+stepSize_reg[0],  type: DFFHQNx1_ASAP7_75t_L, id: 21, RS: 
+

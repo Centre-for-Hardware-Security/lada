@@ -106,6 +106,12 @@ def parse_args():
     )
 
     parser.add_argument(
+        "--layout-dir",
+        default="../ff_coords",
+        help="Select the directory for the FF coords, defaults to ../ff_coords"
+    )
+
+    parser.add_argument(
         "--library",
         required=True,
         choices=["lsi", "asap7"],
@@ -236,7 +242,8 @@ def run_dana(netlist_path, args, result_number):
     ])
 
     if args.layout_analysis:
-        cmd.extend(["--layout-dir", "../ff_coords/"])
+        cmd.extend(["--layout-dir", f"../{args.layout_dir}/"])
+        # cmd.extend(["--layout-dir", "../ff_coords/"])
 
     print("\nRunning command:")
     print(" ".join(cmd))
