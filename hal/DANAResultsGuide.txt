@@ -97,6 +97,8 @@ No layout 4 - Regenerated dataset with 75% layout utilization.
 91 - Add back ternary, benchmarks without clock gating
 92 - Set clock signal weight to 0, then try benchmarks without clock gating again
 93 - Benchmarks without clock gating, set to correct folder for FF coords without clock gating
+94 - Runtime measure, with layout analysis 
+No layout 5 - Runtime measure, without layout analysis 
 
 Idea - DANA original passes + layout distance xy, y, and z (remove the other layout filter passes) 
 

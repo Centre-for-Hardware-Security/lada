@@ -9,6 +9,10 @@ import csv
 import json
 import os
 
+DANA_RUNTIME_PATTERN = re.compile(
+    r"dataflow processing finished in\s+([0-9]+(?:\.[0-9]+)?)s"
+)
+
 def get_next_available_csv_path(results_dir, base_filename):
     """
     Returns the first available numbered CSV path.
@@ -107,7 +111,7 @@ def parse_args():
 
     parser.add_argument(
         "--layout-dir",
-        default="../ff_coords",
+        default="ff_coords",
         help="Select the directory for the FF coords, defaults to ../ff_coords"
     )
 
@@ -229,7 +233,6 @@ def run_dana(netlist_path, args, result_number):
 
     if has_project:
         cmd.extend(["-p", str(netlist_path)])
-        # cmd.extend(["-p", str(project_dir)])
     else:
         cmd.extend(["-i", str(netlist_path)])
 
@@ -243,31 +246,82 @@ def run_dana(netlist_path, args, result_number):
 
     if args.layout_analysis:
         cmd.extend(["--layout-dir", f"../{args.layout_dir}/"])
-        # cmd.extend(["--layout-dir", "../ff_coords/"])
 
     print("\nRunning command:")
     print(" ".join(cmd))
 
-    completed = subprocess.run(cmd)
+    design_name = extract_design_name(netlist_path)
 
-    if completed.returncode != 0:
+    # Run HAL/DANA while capturing its output.
+    #
+    # stderr is redirected to stdout so that we catch the runtime line
+    # regardless of which stream HAL's logging system uses.
+    #
+    # Each line is immediately printed again so that the console behavior
+    # remains essentially the same as before.
+    process = subprocess.Popen(
+        cmd,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+        universal_newlines=True,
+        bufsize=1,
+    )
+
+    dana_runtime = None
+
+    for line in process.stdout:
+        print(line, end="")
+
+        runtime_match = DANA_RUNTIME_PATTERN.search(line)
+
+        if runtime_match:
+            dana_runtime = float(runtime_match.group(1))
+
+    return_code = process.wait()
+
+    # Record the runtime separately from evaluation results. This way,
+    # we still retain the DANA runtime even if the evaluation script
+    # subsequently fails.
+    runtime_row = None
+
+    if dana_runtime is not None:
+        runtime_row = {
+            "design": design_name,
+            "netlist": str(netlist_path),
+            "runtime_seconds": dana_runtime,
+        }
+
+        print(
+            f"\nRecorded DANA runtime for {design_name}: "
+            f"{dana_runtime:.2f} s"
+        )
+    else:
+        print(
+            f"\nWARNING: Could not find DANA runtime in the output "
+            f"for {netlist_path}"
+        )
+
+    if return_code != 0:
         print(f"WARNING: DANA failed for {netlist_path}")
-        return None
-        # return False
+        return None, runtime_row
 
     results_dir = Path(args.output_dir)
     results_dir.mkdir(parents=True, exist_ok=True)
     groups_file = results_dir / "groups.txt"
-    
-    if not groups_file.is_file():
-        print(f"WARNING: DANA finished but groups.txt was not found for {netlist_path}")
-        return None
-        # return False
 
-    design_name = extract_design_name(netlist_path)
+    if not groups_file.is_file():
+        print(
+            f"WARNING: DANA finished but groups.txt was not found "
+            f"for {netlist_path}"
+        )
+        return None, runtime_row
+
     layout_tag = "layout" if args.layout_analysis else "nolayout"
 
-    new_name = f"{result_number}_{design_name}_{args.library}_{layout_tag}.txt"
+    new_name = (
+        f"{result_number}_{design_name}_"
+        f"{args.library}_{layout_tag}.txt"
+    )
     new_path = results_dir / new_name
 
     shutil.move(str(groups_file), str(new_path))
@@ -278,11 +332,15 @@ def run_dana(netlist_path, args, result_number):
         results_file=new_path,
         netlist_path=netlist_path,
         design_name=design_name,
-        result_number = result_number,
+        result_number=result_number,
         args=args,
     )
 
-    return eval_row
+    # Also put the DANA runtime in the evaluation summary CSV.
+    if eval_row is not None:
+        eval_row["runtime_seconds"] = dana_runtime
+
+    return eval_row, runtime_row
 
 
 def main():
@@ -317,9 +375,17 @@ def main():
     next_result_number = get_initial_result_number(results_dir)
 
     all_eval_rows = []
+    all_runtime_rows = []
 
     for netlist_path in netlists:
-        eval_row = run_dana(netlist_path, args, next_result_number)
+        eval_row, runtime_row = run_dana(
+            netlist_path,
+            args,
+            next_result_number,
+        )
+
+        if runtime_row is not None:
+            all_runtime_rows.append(runtime_row)
 
         if eval_row is not None:
             all_eval_rows.append(eval_row)
@@ -337,11 +403,56 @@ def main():
         )
 
         with summary_csv.open("w", newline="", encoding="utf-8") as f:
-            writer = csv.DictWriter(f, fieldnames=list(all_eval_rows[0].keys()))
+            writer = csv.DictWriter(
+                f,
+                fieldnames=list(all_eval_rows[0].keys()),
+            )
             writer.writeheader()
             writer.writerows(all_eval_rows)
 
         print(f"\nSaved evaluation summary: {summary_csv}")
+
+    # ------------------------------------------------------------
+    # Print DANA runtime statistics
+    # ------------------------------------------------------------
+
+    if all_runtime_rows:
+        print("\n" + "=" * 80)
+        print("DANA RUNTIME SUMMARY")
+        print("=" * 80)
+
+        for row in all_runtime_rows:
+            print(
+                f"{row['design']:<30} "
+                f"{row['runtime_seconds']:>10.2f} s"
+            )
+
+        average_runtime = (
+            sum(row["runtime_seconds"] for row in all_runtime_rows)
+            / len(all_runtime_rows)
+        )
+
+        longest = max(
+            all_runtime_rows,
+            key=lambda row: row["runtime_seconds"],
+        )
+
+        print("-" * 80)
+        print(
+            f"Average runtime:       {average_runtime:.2f} s"
+        )
+        print(
+            f"Longest runtime:       {longest['runtime_seconds']:.2f} s"
+        )
+        print(
+            f"Longest-running design: {longest['design']}"
+        )
+        print(
+            f"Netlist:               {longest['netlist']}"
+        )
+        print("=" * 80)
+    else:
+        print("\nWARNING: No DANA runtimes were recorded.")
 
 
 if __name__ == "__main__":

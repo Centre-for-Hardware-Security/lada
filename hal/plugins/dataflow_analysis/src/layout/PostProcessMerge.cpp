@@ -344,56 +344,59 @@ namespace hal
             static std::unordered_map<u64, ContactInfo> build_layout_contacts(const Configuration& config, const Grouping& grouping, std::unordered_map<u32, u32>& coordinate_count) {
                 std::vector<SpatialValue> values;
 
+                // Build R tree points from FF coordinates map  
                 for (const auto& [group_id, gate_ids] : grouping.gates_of_group) {
                     for (u32 gate_id : gate_ids) {
                         const auto coord_it = grouping.netlist_abstr.gateIdToCoord.find(gate_id);
-
+                        // values.emplace_back(Point(static_cast<double>(coord.x), static_cast<double>(coord.y)), gate_id);
                         if (coord_it == grouping.netlist_abstr.gateIdToCoord.end()) {
                             continue;
                         }
-
                         values.emplace_back(Point(static_cast<double>(coord_it->second.x), static_cast<double>(coord_it->second.y)), gate_id);
                         coordinate_count[group_id]++;
                     }
                 }
 
+                // Build R tree 
                 bgi::rtree<SpatialValue, bgi::quadratic<16>> tree(values.begin(), values.end());
                 std::unordered_map<u64, ContactInfo> contacts;
 
+                // Assemble a list of candidate pairs 
                 for (const auto& [point, gate_id] : values) {
+                    // Get parent group if it exists
                     const auto parent_it = grouping.parent_group_of_gate.find(gate_id);
-
                     if (parent_it == grouping.parent_group_of_gate.end()) {
                         continue;
                     }
-
                     const u32 source_group = parent_it->second;
+
+                    // Get the k nearest neighbors of current FF/point
                     std::vector<SpatialValue> nearest;
                     tree.query(bgi::nearest(point, config.k_nearest + 1), std::back_inserter(nearest));
 
                     u32 accepted = 0;
 
+                    // Buid candidate pairs between the groups that these neighboring FFs belong to
                     for (const auto& [neighbor_point, neighbor_gate_id] : nearest) {
+                        // Redundant skip  
                         if (neighbor_gate_id == gate_id) {
                             continue;
                         }
 
+                        // Skip neighbors that have the same parent group 
                         const auto neighbor_parent_it = grouping.parent_group_of_gate.find(neighbor_gate_id);
-
                         if (neighbor_parent_it == grouping.parent_group_of_gate.end()) {
                             continue;
                         }
-
                         const u32 neighbor_group = neighbor_parent_it->second;
-
                         if (neighbor_group == source_group) {
                             continue;
                         }
 
+                        // Build candidate pair and add to contacts 
                         const u32 low_group = std::min(source_group, neighbor_group);
                         const u32 high_group = std::max(source_group, neighbor_group);
                         auto& contact = contacts[make_pair_key(low_group, high_group)];
-
                         if (source_group == low_group) {
                             contact.touched_low_group.insert(gate_id);
                             contact.touched_high_group.insert(neighbor_gate_id);
@@ -404,7 +407,6 @@ namespace hal
                         }
 
                         accepted++;
-
                         if (accepted >= config.k_nearest) {
                             break;
                         }
@@ -455,6 +457,7 @@ namespace hal
                 }
 
                 for (const auto& [root_id, groups] : groups_by_root) {
+                    // Skip checks for a clock root that has only 1 or 0 groups associated with it (there's nothing to compare)
                     if (groups.size() < 2) {
                         continue;
                     }
@@ -465,6 +468,7 @@ namespace hal
                         distances.clear();
                         const Point& a = centroids.at(group_a);
 
+                        // Loop over the other groups 
                         for (u32 group_b : groups) {
                             if (group_a == group_b) {
                                 continue;
@@ -485,7 +489,6 @@ namespace hal
                     }
                 }
             }
-
 
             static void add_structural_candidates(const Configuration& config, const Grouping& grouping, const std::vector<u32>& group_ids, std::unordered_set<u64>& candidate_pairs) {
                 if (config.structural_k_nearest == 0 || group_ids.size() < 2) {

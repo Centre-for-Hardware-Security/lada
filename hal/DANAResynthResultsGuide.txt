@@ -27,6 +27,8 @@ No layout 3 - Regenerated dataset with 75% layout utilization.
 23 - Add back ternary, benchmarks without clock gating
 24 - Set clock signal weight to 0, then try benchmarks without clock gating again
 25 - Benchmarks without clock gating, set to correct folder for FF coords without clock gating
+26 - Runtime measure, with layout analysis 
+No layout 4 - Runtime measure, without layout analysis
 
 Validation 
 No layout 0 - Eponymous
@@ -41,3 +43,5 @@ No layout 0 - Eponymous
 8 - Remove the ternary for filter threshold
 No layout 1 - Without clock gating benchmarks 
 9 - Benchmarks without clock gating, set to correct folder for FF coords without clock gating
+10 - Runtime measure, with layout analysis 
+No layout 2 - Runtime measure, without layout analysis

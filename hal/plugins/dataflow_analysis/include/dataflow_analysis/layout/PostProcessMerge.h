@@ -31,23 +31,24 @@ namespace hal
                 // double weight_count_profile = 0.125;
 
                 // Best option
-                // double weight_predecessor = 0.25;
-                // double weight_successor = 0.15;
-                // double weight_layout = 0.20;
-                // double weight_immediate_clock = 0.10;
-                // double weight_clock_root = 0.20;  
-                // double weight_count_profile = 0.10;
+                double weight_predecessor = 0.25;
+                double weight_successor = 0.15;
+                double weight_layout = 0.20;
+                double weight_immediate_clock = 0.10;
+                double weight_clock_root = 0.20;  
+                double weight_count_profile = 0.10;
 
-                // double min_merge_score = 0.75;
+                double min_merge_score = 0.75;
 
-                double weight_predecessor = 0.125;
-                double weight_successor = 0.125;
-                double weight_layout = 0.0;
-                double weight_immediate_clock = 0.0;
-                double weight_clock_root = 0.0;
-                double weight_count_profile = 0.75;
+                // Clock 0 parameter
+                // double weight_predecessor = 0.125;
+                // double weight_successor = 0.125;
+                // double weight_layout = 0.0;
+                // double weight_immediate_clock = 0.0;   
+                // double weight_clock_root = 0.0;
+                // double weight_count_profile = 0.75;
 
-                double min_merge_score = 0.80;
+                // double min_merge_score = 0.80;
 
                 
             };
