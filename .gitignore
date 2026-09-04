@@ -46,6 +46,7 @@ cadence.cmu.bash
 
 # Directories
 innovus
+innovus_util_sweep
 scrapped
 synthesis/run
 synthesis_without_clock_gating/run
