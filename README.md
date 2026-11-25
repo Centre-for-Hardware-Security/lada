@@ -1,8 +1,22 @@
-# re_registers
+# lada
 
 This project aims to reverse engineer the register groupings from individual flip-flops in the gate-level netlist, by utilizing netlist structural features and layout locality data. 
 
-The paper title is "LaDA: Reverse Engineering Registers through Layout and Dataflow Analysis." It is submitted for consideration in DATE 2027.
+The paper title is "LaDA: Reverse Engineering Registers through Layout and Dataflow Analysis." It has been accepted in DATE 2027.
+
+## How to cite
+
+```
+@inproceedings{xu2027,
+  author={Xu, Kevin and Pagliarini, Samuel},
+  booktitle={2027 Design, Automation \& Test in Europe Conference \& Exhibition (DATE)}, 
+  title={{LADA: Reverse Engineering Registers through Layout and Dataflow Analysis}}, 
+  year={2027},
+  volume={},
+  number={},
+  pages={},
+  doi={}}
+```
 
 ## Directory Hierarchy
 
